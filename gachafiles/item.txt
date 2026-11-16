@@ -1691,7 +1691,7 @@
 846. Truants Stopwatch, 4.7, Generic
 #(Tag:mental)(Tag:tool)A silver stopwatch that, when started, speeds up the starter's perception. The longer it stays active, the more its energy drain grows exponentially.
 847. Heavenly Tribulation Ticket, 3.8, Generic
-#(Tag:electric)(Tag:holy)(Tag:ticket)"Pissing off the Heavens has never been easier." When ripped, it summons a Heavenly Tribulation of sky-aimed energized lightning equal to an Epic rank attack meant to kill you. Withstanding and tempering with it considerably improves physical abilities.
+#(Tag:electric)(Tag:enhancer)(Tag:holy)(Tag:ticket)"Pissing off the Heavens has never been easier." When ripped, it summons a Heavenly Tribulation of sky-aimed energized lightning equal to an Epic rank attack meant to kill you. Withstanding and tempering with it considerably improves physical abilities.
 848. Gravitational Beam Emitter, 5.9, Blame
 #(Tag:gravity)(Tag:gun)(Tag:tech)(Tag:weapon) A super high-tech pistol-shaped device firing Condensed Graviton Energy Beams that rip through anything, with outputs from anti-personnel to anti-spacecraft. It draws energy from the user instead of ammo. Beware intense recoil.
 849. The City, 9.6, Blame
