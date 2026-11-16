@@ -220,13 +220,17 @@
       });
       host.insertBefore(b, before || null);
     };
-    const shown = q ? tags : tags.slice(0, 40);
+    // Truncation must never hide the active tag: keep it in the visible list
+    // and push only unselected chips behind "more".
+    const shown = q ? tags : tags.filter((t, i) => i < 40 || t === selected);
+    const visible = new Set(shown);
+    const rest = tags.filter(t => !visible.has(t));
     for (const t of shown) addChip(t);
-    if (!q && tags.length > shown.length) {
+    if (!q && rest.length) {
       const more = document.createElement("button");
-      more.textContent = `+${tags.length - shown.length} more (search above)`;
+      more.textContent = `+${rest.length} more (search above)`;
       more.addEventListener("click", () => {
-        for (const t of tags.slice(shown.length)) addChip(t, more);
+        for (const t of rest) addChip(t, more);
         more.remove();
       });
       host.appendChild(more);

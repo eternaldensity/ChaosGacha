@@ -174,6 +174,39 @@ function boot(page, seed, fetchPayload) {
     dom.window.close();
   }
 
+  // ---------- selected tags survive chip truncation ----------
+  {
+    const { dom } = await boot("entries.html");
+    const w = dom.window, d = w.document;
+    const chips = () => [...d.querySelectorAll("#eqTags button")];
+    const isMore = b => /more \(search above\)/.test(b.textContent);
+    const more = chips().find(isMore);
+    ok("entries tags: long chip list is truncated", !!more, String(chips().length));
+    if (more) {
+      more.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+      const all = chips().filter(b => !isMore(b));
+      const deep = all[all.length - 1];
+      const tag = deep.textContent.replace(/\s*\(\d+\)$/, "");
+      deep.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+      // Rebuild the truncated list without expanding it again.
+      const q = d.getElementById("eqTagQ");
+      q.value = "";
+      q.dispatchEvent(new w.Event("input", { bubbles: true }));
+      const picked = chips().find(b => b.textContent.startsWith(tag + " "));
+      ok("entries tags: a selected tag stays visible when the list truncates",
+        !!picked && picked.classList.contains("sel"),
+        `${tag} / ${chips().length} chips`);
+      // A selected tag also remains pinned after the category pool changes.
+      const cat = [...d.querySelectorAll("#eqCats button")]
+        .find(b => /^skill$/i.test(b.textContent));
+      if (cat) cat.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+      const still = chips().find(b => b.textContent.startsWith(tag + " "));
+      ok("entries tags: a selected tag survives a category change",
+        !!still && still.classList.contains("sel"), tag);
+    }
+    dom.window.close();
+  }
+
   // ---------- gacha page ----------
   {
     const { dom, errors } = await boot("gacha.html");
@@ -402,6 +435,27 @@ function boot(page, seed, fetchPayload) {
     ok("ticket tags: added ticket carries the selection",
       !!(db.tickets && db.tickets[0]) && db.tickets[0].tag === "fire",
       JSON.stringify(db.tickets && db.tickets[0]));
+
+    // The active tag must stay visible when the chip list is truncated.
+    q.value = "";
+    q.dispatchEvent(new w.Event("input", { bubbles: true }));
+    const isMore = b => /more \(search above\)/.test(b.textContent);
+    const more = [...d.querySelectorAll("#tkTags button")].find(isMore);
+    ok("ticket tags: long chip list is truncated", !!more);
+    if (more) {
+      more.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+      const all = [...d.querySelectorAll("#tkTags button")].filter(b => !isMore(b));
+      const deep = all[all.length - 1];
+      const name = deep.textContent.replace(/\s*\(\d+\)$/, "");
+      deep.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+      // Re-render without expanding: the pick must reappear in the top list.
+      tier.dispatchEvent(new w.Event("change", { bubbles: true }));
+      const picked = [...d.querySelectorAll("#tkTags button")]
+        .find(b => b.textContent.startsWith(name + " "));
+      ok("ticket tags: selected tag stays visible when the list truncates",
+        !!picked && picked.classList.contains("sel") &&
+        d.getElementById("tkTag").value === name, name);
+    }
     dom.window.close();
   }
 

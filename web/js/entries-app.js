@@ -263,11 +263,18 @@
       if (!state.cats.has(e.f)) continue;
       for (const t of entryTags(e)) tagCounts[t] = (tagCounts[t] || 0) + 1;
     }
+    // Selected tags stay in the pool even when the current categories no
+    // longer carry them, so they remain visible and can always be cleared.
+    for (const t of state.tags) if (tagCounts[t] == null) tagCounts[t] = 0;
     const tags = Object.keys(tagCounts)
       .filter(t => !q || t.includes(q) || tagDesc(t).toLowerCase().includes(q))
       .sort((a, b) => tagCounts[b] - tagCounts[a] || a.localeCompare(b));
     tg.innerHTML = "";
-    const shown = q ? tags : tags.slice(0, 60);
+    // Truncation must never hide a selected tag: keep every enabled chip in
+    // the visible list and push only the unselected remainder behind "more".
+    const shown = q ? tags : tags.filter((t, i) => i < 60 || state.tags.has(t));
+    const visible = new Set(shown);
+    const rest = tags.filter(t => !visible.has(t));
     for (const t of shown) {
       const b = document.createElement("button");
       b.textContent = `${t} (${tagCounts[t]})`;
@@ -285,11 +292,11 @@
     }
     if (!shown.length) {
       tg.innerHTML = "<span class='muted small'>No tags match.</span>";
-    } else if (!q && tags.length > shown.length) {
+    } else if (!q && rest.length) {
       const more = document.createElement("button");
-      more.textContent = `+${tags.length - shown.length} more (search above)`;
+      more.textContent = `+${rest.length} more (search above)`;
       more.addEventListener("click", () => {
-        for (const t of tags.slice(shown.length)) {
+        for (const t of rest) {
           const b = document.createElement("button");
           b.textContent = `${t} (${tagCounts[t]})`;
           const d = tagDesc(t);
