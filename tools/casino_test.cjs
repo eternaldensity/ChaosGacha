@@ -120,7 +120,7 @@ function boot(seed) {
     ok("casino: the boss wards the elevator", G.floor === 2,
       "floor " + G.floor);
 
-    exit.guards = exit.guards.filter(g => g.type !== "collector" && g.type !== "roller");
+    exit.guards = exit.guards.filter(g => !C.BOSS_TYPES.includes(g.type));
     dbg.tap("e");
     ok("casino: clearing the boss lets the elevator climb", G.floor === 3,
       "floor " + G.floor);
@@ -133,7 +133,7 @@ function boot(seed) {
     p.x = C.W / 2; p.y = C.H / 2 + 60;
     C.onEnterRoom();
     C.curRoom().guards = C.curRoom().guards.filter(g =>
-      g.type !== "collector" && g.type !== "roller");
+      !C.BOSS_TYPES.includes(g.type));
     p.x = C.W / 2; p.y = C.H / 2;
     dbg.tap("e");
     ok("casino: the final elevator wins the run", G.won === true);
@@ -212,15 +212,19 @@ function boot(seed) {
       `${base.toFixed(1)} -> ${boosted.toFixed(1)}`);
 
     // ---- shop + security rooms --------------------------------------------
-    let shopAt = null, secAt = null;
-    for (let t = 0; t < 80 && (!shopAt || !secAt); t++) {
+    // One board carrying both keeps the current plan valid for both rooms.
+    let pair2 = null;
+    for (let t = 0; t < 300 && !pair2; t++) {
       G.floor = 40 + t; C.newFloor();
+      let sh = null, se = null;
       for (let y = 0; y < C.GRID; y++) for (let x = 0; x < C.GRID; x++) {
         const k = C.roomKind(x, y);
-        if (k === "shop" && !shopAt) shopAt = { x, y };
-        if (k === "security" && !secAt) secAt = { x, y };
+        if (k === "shop") sh = { x, y };
+        if (k === "security") se = { x, y };
       }
+      if (sh && se) pair2 = { shop: sh, sec: se };
     }
+    const shopAt = pair2 && pair2.shop, secAt = pair2 && pair2.sec;
     ok("casino: boards stock a shop and a security office", !!shopAt && !!secAt);
 
     G.p.coins = 1000;
@@ -406,6 +410,80 @@ function boot(seed) {
     secRoom.alert = 0;
     for (let i = 0; i < 60; i++) C.updateGuards(1 / 60);
     ok("casino: looped cameras no longer spot you", secRoom.alert === 0);
+
+    // ---- blackjack table, event altar, themed bosses ----------------------
+    ok("casino: blackjack counts soft hands",
+      C.bjTotal([{ rank: "A" }, { rank: "K" }]) === 21 &&
+      C.bjTotal([{ rank: "A" }, { rank: "6" }, { rank: "10" }]) === 17);
+
+    // Find one board that carries both, so the current plan stays valid.
+    let pair = null;
+    for (let t = 0; t < 300 && !pair; t++) {
+      G.floor = 200 + t; C.newFloor();
+      let tb = null, ev = null;
+      for (let y = 0; y < C.GRID; y++) for (let x = 0; x < C.GRID; x++) {
+        const k = C.roomKind(x, y);
+        if (k === "table") tb = { x, y };
+        if (k === "event") ev = { x, y };
+      }
+      if (tb && ev) pair = { table: tb, event: ev };
+    }
+    const tableAt = pair && pair.table, eventAt = pair && pair.event;
+    ok("casino: boards can stock a table and an event altar", !!tableAt && !!eventAt);
+
+    G.p.coins = 500;
+    G.roomX = tableAt.x; G.roomY = tableAt.y;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 40;
+    C.onEnterRoom();
+    dbg.tap("e");
+    ok("casino: E at the table opens blackjack",
+      !!G.draft && G.draft.kind === "blackjack", G.draft && G.draft.kind);
+    const bjCoins = G.p.coins;
+    const dealBtn = [...d.querySelectorAll("#draftList button")]
+      .find(b => /^Deal /.test(b.textContent));
+    if (dealBtn) dealBtn.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+    const bj = G.draft.bj;
+    ok("casino: dealing takes the bet and deals two cards each",
+      G.p.coins === bjCoins - 25 && bj.player.length === 2 && bj.dealer.length === 2,
+      `${bjCoins} -> ${G.p.coins}, ${bj.player.length}/${bj.dealer.length}`);
+    if (bj.phase === "play") {
+      const stand = [...d.querySelectorAll("#draftList button")]
+        .find(b => /^Stand/.test(b.textContent));
+      if (stand) stand.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+    }
+    ok("casino: a hand resolves with a message",
+      bj.phase === "done" && !!bj.result, bj.result);
+    C.closeDraft();
+
+    G.p.coins = 500;
+    G.roomX = eventAt.x; G.roomY = eventAt.y;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 40;
+    C.onEnterRoom();
+    dbg.tap("e");
+    ok("casino: E at the altar opens an event",
+      !!G.draft && G.draft.kind === "event", G.draft && G.draft.kind);
+    const choice = [...d.querySelectorAll("#draftList button")]
+      .find(b => !/ dim/.test(b.className));
+    if (choice) choice.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+    ok("casino: an event choice resolves and spends the altar",
+      C.curRoom().event.used === true &&
+      /Leave/.test(d.getElementById("draftList").textContent));
+    C.closeDraft();
+    dbg.tap("e");
+    ok("casino: a spent altar says so",
+      /Spent altar/.test(d.getElementById("cardTitle").textContent),
+      d.getElementById("cardTitle").textContent);
+
+    ok("casino: floor bosses are themed",
+      C.floorBossKind(2) === "roller" && C.floorBossKind(3) === "collector" &&
+      C.floorBossKind(C.FLOORS) === "house");
+    G.floor = C.FLOORS; C.newFloor();
+    G.roomX = C.GRID - 1; G.roomY = C.GRID - 1;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 60;
+    C.onEnterRoom();
+    ok("casino: the penthouse elevator is held by the House",
+      C.curRoom().guards.some(g => g.type === "house"),
+      C.curRoom().guards.map(g => g.type).join(","));
 
     // ---- save / resume ----------------------------------------------------
     dbg.newRun(false);

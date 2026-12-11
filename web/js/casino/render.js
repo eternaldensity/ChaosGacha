@@ -407,6 +407,9 @@
       } else if (gd.type === "roller") {
         ctx.fillStyle = "#ffe066"; ctx.font = "bold 14px monospace"; ctx.textAlign = "center";
         ctx.fillText("🎲", gd.x, gd.y - 24 * sc);
+      } else if (gd.type === "house") {
+        ctx.fillStyle = "#ffe066"; ctx.font = "bold 16px monospace"; ctx.textAlign = "center";
+        ctx.fillText("🏛", gd.x, gd.y - 26 * sc);
       }
       if (gd.chase) {
         ctx.fillStyle = "#ff2222"; ctx.font = "bold 14px monospace"; ctx.textAlign = "center";
@@ -621,6 +624,31 @@
       ctx.fillText("🛒", x - 30, y + 1);
       ctx.font = "bold 10px monospace";
       ctx.fillText("CHIP CAGE (E)", x + 18, y + 1);
+      ctx.textBaseline = "alphabetic";
+    } else if (room.kind === "table") {
+      ctx.fillStyle = "#0e2a1a";
+      ctx.fillRect(x - 70, y - 34, 140, 68);
+      ctx.strokeStyle = "#ffe066"; ctx.lineWidth = 3;
+      ctx.strokeRect(x - 70, y - 34, 140, 68);
+      ctx.fillStyle = "#e8e4da"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.font = "bold 14px monospace";
+      ctx.fillText("♠ ♥ ♦ ♣", x, y - 6);
+      ctx.fillStyle = "#ffe066"; ctx.font = "bold 10px monospace";
+      ctx.fillText("BLACKJACK (E)", x, y + 16);
+      ctx.textBaseline = "alphabetic";
+    } else if (room.kind === "event") {
+      const used = room.event && room.event.used;
+      ctx.fillStyle = used ? "#1a1a22" : "#241a30";
+      ctx.beginPath();
+      ctx.moveTo(x, y - 34); ctx.lineTo(x + 34, y + 16); ctx.lineTo(x - 34, y + 16);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = used ? "#333a47" : "#c77dff"; ctx.lineWidth = 3; ctx.stroke();
+      ctx.fillStyle = used ? "#333a47" : "#c77dff";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.font = "bold 18px monospace";
+      ctx.fillText(used ? "·" : "🔮", x, y + 2);
+      ctx.font = "bold 10px monospace";
+      ctx.fillText(used ? "SPENT" : "ALTAR (E)", x, y + 34);
       ctx.textBaseline = "alphabetic";
     } else if (room.kind === "security") {
       ctx.fillStyle = "#101820";

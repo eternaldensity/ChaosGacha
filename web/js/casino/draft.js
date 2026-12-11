@@ -149,6 +149,102 @@
     render();
   };
 
+  // ---- blackjack table ---------------------------------------------------
+  // Real 21 in the draft overlay: deal 25, hit, stand, or double down. The
+  // stake is taken on the deal and paid back with winnings on a win.
+  const BJ_BET = 25;
+  const BJ_RANKS = ["A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"];
+  const BJ_SUITS = ["♠", "♥", "♦", "♣"];
+  function bjCard() {
+    return { rank: BJ_RANKS[Math.floor(Math.random() * BJ_RANKS.length)],
+      suit: BJ_SUITS[Math.floor(Math.random() * BJ_SUITS.length)] };
+  }
+  function bjVal(rank) {
+    return rank === "A" ? 11 : rank === "J" || rank === "Q" || rank === "K"
+      ? 10 : Number(rank);
+  }
+  function bjTotal(cards) {
+    let total = cards.reduce((n, c) => n + bjVal(c.rank), 0);
+    let aces = cards.filter(c => c.rank === "A").length;
+    while (total > 21 && aces > 0) { total -= 10; aces--; }
+    return total;
+  }
+  const bjText = cards => cards.map(c => c.rank + c.suit).join(" ");
+  C.bjTotal = bjTotal; // exposed for tests
+
+  C.bjDeal = function (mode) {
+    const G = C.G, bj = mode.bj;
+    if (G.p.coins < BJ_BET) return;
+    G.p.coins -= BJ_BET;
+    bj.stake = BJ_BET;
+    bj.player = [bjCard(), bjCard()];
+    bj.dealer = [bjCard(), bjCard()];
+    bj.result = "";
+    bj.phase = "play";
+    const pt = bjTotal(bj.player), dt = bjTotal(bj.dealer);
+    if (pt === 21 || dt === 21) {
+      bj.phase = "done";
+      if (pt === 21 && dt === 21) {
+        G.p.coins += BJ_BET; bj.result = "Both blackjack: push.";
+      } else if (pt === 21) {
+        const win = Math.round(BJ_BET * 2.5);
+        G.p.coins += win;
+        bj.result = "Blackjack! +" + (win - BJ_BET) + "🪙";
+        if (C.audio.jackpot) C.audio.jackpot();
+      } else {
+        bj.result = "Dealer blackjack. -" + BJ_BET + "🪙";
+      }
+    }
+    C.audio.click();
+    C.updateHud();
+    render();
+  };
+
+  // Draws the dealer out and settles the hand against bj.stake.
+  C.bjFinish = function (mode, busted) {
+    const G = C.G, bj = mode.bj;
+    bj.phase = "done";
+    const pt = bjTotal(bj.player);
+    if (!busted) while (bjTotal(bj.dealer) < 17) bj.dealer.push(bjCard());
+    const dt = bjTotal(bj.dealer);
+    if (busted) {
+      bj.result = "Bust. -" + bj.stake + "🪙";
+    } else if (dt > 21 || pt > dt) {
+      const win = bj.stake * 2;
+      G.p.coins += win;
+      bj.result = (dt > 21 ? "Dealer busts" : "You win") + ": +" + (win - bj.stake) + "🪙";
+      C.audio.coins();
+    } else if (pt === dt) {
+      G.p.coins += bj.stake;
+      bj.result = "Push: bet returned.";
+    } else {
+      bj.result = "Dealer wins. -" + bj.stake + "🪙";
+    }
+    C.updateHud();
+    render();
+  };
+
+  C.bjHit = function (mode) {
+    const bj = mode.bj;
+    if (bj.phase !== "play") return;
+    bj.player.push(bjCard());
+    if (bjTotal(bj.player) > 21) C.bjFinish(mode, true);
+    else render();
+  };
+  C.bjStand = function (mode) {
+    if (mode.bj.phase !== "play") return;
+    C.bjFinish(mode, false);
+  };
+  C.bjDouble = function (mode) {
+    const G = C.G, bj = mode.bj;
+    if (bj.phase !== "play" || bj.player.length !== 2 || G.p.coins < BJ_BET) return;
+    G.p.coins -= BJ_BET;
+    bj.stake += BJ_BET;
+    bj.player.push(bjCard());
+    if (bjTotal(bj.player) > 21) C.bjFinish(mode, true);
+    else C.bjFinish(mode, false);
+  };
+
   function render() {
     const G = C.G, mode = G.draft;
     const box = C.ui.draftList;
@@ -159,7 +255,65 @@
       if (cls) d.className = cls;
       return d;
     };
-    if (mode.kind === "shop") {
+    if (mode.kind === "blackjack") {
+      const bj = mode.bj, pp = C.G.p;
+      box.appendChild(el("p", "🃏 Blackjack · bet " + BJ_BET + "🪙 · you have " +
+        pp.coins + "🪙 · dealer stands on 17", "small"));
+      const line = (who, cards, hideHole) => {
+        const shown = hideHole ? cards.slice(0, 1) : cards;
+        const total = hideHole
+          ? bjTotal(shown) + " + ?" : String(bjTotal(cards));
+        return el("p", who + ": " + bjText(shown) +
+          (hideHole && cards.length > 1 ? " 🂠" : "") + "  (" + total + ")");
+      };
+      if (bj.dealer.length) {
+        box.appendChild(line("Dealer", bj.dealer, bj.phase === "play"));
+        box.appendChild(line("You", bj.player, false));
+      }
+      if (bj.result) box.appendChild(el("p", bj.result));
+      const shop = (label, fn, disabled) => {
+        const b = el("button", label, "draftBtn" + (disabled ? " dim" : ""));
+        if (!disabled) b.addEventListener("click", fn);
+        box.appendChild(b);
+      };
+      if (bj.phase === "bet") {
+        shop("Deal " + BJ_BET + "🪙", () => C.bjDeal(mode), pp.coins < BJ_BET);
+      } else if (bj.phase === "play") {
+        shop("Hit", () => C.bjHit(mode), false);
+        shop("Stand", () => C.bjStand(mode), false);
+        shop("Double (" + BJ_BET * 2 + "🪙)", () => C.bjDouble(mode),
+          bj.player.length !== 2 || pp.coins < BJ_BET);
+      } else {
+        shop("Deal again (" + BJ_BET + "🪙)", () => C.bjDeal(mode), pp.coins < BJ_BET);
+      }
+      if (bj.phase !== "play") {
+        const leave = el("button", "Leave the table", "draftBtn dim");
+        leave.addEventListener("click", () => C.closeDraft());
+        box.appendChild(leave);
+      }
+    } else if (mode.kind === "event") {
+      const ev = mode.room.event;
+      box.appendChild(el("h3", ev.title));
+      box.appendChild(el("p", ev.text));
+      if (mode.result != null) {
+        box.appendChild(el("p", mode.result, "small"));
+        const done = el("button", "Leave", "draftBtn dim");
+        done.addEventListener("click", () => C.closeDraft());
+        box.appendChild(done);
+      } else {
+        for (const ch of ev.choices) {
+          const afford = ch.cost == null || C.G.p.coins >= ch.cost;
+          const b = el("button", ch.label, "draftBtn" + (afford ? "" : " dim"));
+          if (afford) b.addEventListener("click", () => {
+            mode.result = ch.apply(C.G) || "";
+            ev.used = true;
+            C.updateHud();
+            render();
+          });
+          box.appendChild(b);
+        }
+      }
+    } else if (mode.kind === "shop") {
       const room = mode.room;
       box.appendChild(el("p", "🛒 The chip cage. You have " + C.G.p.coins +
         "🪙. Each offer sells once.", "small"));
@@ -224,6 +378,8 @@
       box.appendChild(done);
     }
     C.ui.draftTitle.textContent = mode.kind === "shop" ? "🛒 Chip cage"
+      : mode.kind === "blackjack" ? "🃏 Blackjack"
+      : mode.kind === "event" ? "🔮 Back room"
       : mode.kind === "build" ? "🔧 Tinker bench"
       : mode.kind === "new" ? "🎰 Slots full: draft!" : "🎒 Stash manager";
   }

@@ -235,6 +235,7 @@
     warlord: { U: "#6b1010", u: "#420a0a" },
     collector: { U: "#3a0a0a", u: "#240606" },
     roller: { U: "#4a3a0a", u: "#2e2506" },
+    house: { U: "#2a1a4a", u: "#1a1030" },
   };
 
   // Facing angle (0=east, y-down) -> sprite direction + horizontal flip.

@@ -234,7 +234,14 @@
       const j = Math.floor(Math.random() * (i + 1));
       const t = cells[i]; cells[i] = cells[j]; cells[j] = t;
     }
-    ["vault", "gacha", "shop", "lounge", "security"].forEach((kind, i) => {
+    // Vault and chip cage every floor; three more rotate from the rest so
+    // floors read differently (and not every floor has a table/office).
+    const extras = ["gacha", "lounge", "security", "table", "event"];
+    for (let i = extras.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = extras[i]; extras[i] = extras[j]; extras[j] = t;
+    }
+    ["vault", "shop"].concat(extras.slice(0, 3)).forEach((kind, i) => {
       const c = cells[i];
       if (c) plan[c[1]][c[0]] = kind;
     });
@@ -298,6 +305,94 @@
     return pool.slice(0, 4).map(make => Object.assign(make(), { bought: false }));
   };
 
+  // Back-room events: one altar per event room, a short choice with a cost,
+  // a boon, or both. The altar is spent after the choice.
+  C.EVENTS = [
+    { id: "loan", title: "🦈 The loan shark",
+      text: "A shark in a cheap suit peels off a fat stack. \"Interest is... spiritual.\"",
+      choices: [
+        { label: "Take 120 coins (Threat +1)", apply(G) {
+            G.p.coins += 120; G.threat += 1;
+            return "You pocket 120 coins. Security marks you."; } },
+        { label: "Walk away", apply() { return "You keep your soul. For now."; } },
+      ] },
+    { id: "wallet", title: "👛 Lost wallet",
+      text: "A wallet on the carpet, still warm.",
+      choices: [
+        { label: "Keep the coins (+40🪙)", apply(G) {
+            G.p.coins += 40; return "+40 coins."; } },
+        { label: "Return it (+1 silver ticket)", apply(G) {
+            G.p.tickets.silver++; return "The owner tips you: +1 silver ticket."; } },
+      ] },
+    { id: "idol", title: "🗿 Cursed idol",
+      text: "It hums. It would look great in your inventory.",
+      choices: [
+        { label: "Take it (-1 max HP, +1 platinum ticket)", apply(G) {
+            G.p.curseHp = (G.p.curseHp || 0) - 1;
+            G.p.maxHp = C.maxHp();
+            G.p.hp = Math.max(1, Math.min(G.p.hp, G.p.maxHp));
+            G.p.tickets.platinum++;
+            return "The idol drinks a little of you. +1 platinum ticket."; } },
+        { label: "Leave it", apply() { return "The humming stops, disappointed."; } },
+      ] },
+    { id: "box", title: "📦 Mystery box",
+      text: "Thirty coins, no questions, one box.",
+      choices: [
+        { label: "Pay 30🪙 and open it", cost: 30, apply(G) {
+            G.p.coins -= 30;
+            const tiers = C.allowedTiers(C.curRoom().depth);
+            const t = tiers[Math.min(tiers.length - 1,
+              Math.floor(Math.random() * tiers.length))];
+            const g = C.gachaRoll(t.id, "random");
+            const res = g.res;
+            G.prizeLog.push({ name: res.name, rarity: res.rarity,
+              category: res.category, source: res.source || "",
+              description: res.description || "", odds: res.odds || 0,
+              tags: res.tags || [] });
+            return "[" + t.label + "] " + res.name + ": " + C.applyPrize(res); } },
+        { label: "Leave it", apply() { return "The box waits."; } },
+      ] },
+    { id: "sweep", title: "🚨 Security sweep",
+      text: "Boots, radios, and a clipboard with your face on it.",
+      choices: [
+        { label: "Bribe them (20🪙, Threat -1)", cost: 20, apply(G) {
+            G.p.coins -= 20; G.threat = Math.max(0, G.threat - 1);
+            return "The clipboard loses your page. Threat -1."; } },
+        { label: "Slip away (+25 coins in the confusion)", apply(G) {
+            G.p.coins += 25; return "You lift 25 coins on the way out."; } },
+      ] },
+    { id: "drinks", title: "🍸 Comped drinks",
+      text: "The bartender slides something over.",
+      choices: [
+        { label: "Drink it (+1 HP)", apply(G) {
+            G.p.hp = Math.min(G.p.maxHp, G.p.hp + 1); return "+1 HP."; } },
+        { label: "Check the coaster (+10 coins)", apply(G) {
+            G.p.coins += 10; return "A 10-coin chip hides under the glass."; } },
+      ] },
+    { id: "scrap", title: "🔧 Broken machine",
+      text: "A dead cabinet, still warm, leaking parts.",
+      choices: [
+        { label: "Strip it (+5 🧩 parts)", apply(G) {
+            G.p.parts += 5; return "+5 parts."; } },
+        { label: "Kick it (random ticket)", apply(G) {
+            const tk = ["bronze", "silver", "gold"][Math.floor(Math.random() * 3)];
+            G.p.tickets[tk]++;
+            return "It coughs up a " + tk + " ticket."; } },
+      ] },
+    { id: "donate", title: "🎩 The charity case",
+      text: "A house suit asks for a donation to the \"Employee Relief Fund\".",
+      choices: [
+        { label: "Donate 50🪙 (+1 CHA)", cost: 50, apply(G) {
+            G.p.coins -= 50; C.modStat("CHA", 1);
+            return "+1 CHA. The suit is delighted."; } },
+        { label: "Decline", apply() { return "The suit remembers your face."; } },
+      ] },
+  ];
+  C.rollEvent = function () {
+    return Object.assign({ used: false },
+      C.EVENTS[Math.floor(Math.random() * C.EVENTS.length)]);
+  };
+
   C.useConsole = function (room) {
     if (room.consoleUsed) {
       C.showCard("Console dark", "The security desk is already picked clean.", "", 1800);
@@ -328,10 +423,29 @@
       C.useConsole(room);
       return true;
     }
+    if (room.kind === "table" && near(C.W / 2, C.H / 2)) {
+      C.openDraft({ kind: "blackjack", room, bj: {
+        stake: 0, player: [], dealer: [], phase: "bet", result: "" } });
+      return true;
+    }
+    if (room.kind === "event" && near(C.W / 2, C.H / 2)) {
+      if (room.event.used) {
+        C.showCard("Spent altar", "The back room has nothing left to offer.", "", 1800);
+        return true;
+      }
+      C.openDraft({ kind: "event", room, result: null });
+      return true;
+    }
     return false;
   };
+  C.BOSS_TYPES = ["collector", "roller", "house"];
   C.exitBossAlive = function (room) {
-    return (room.guards || []).some(g => g.type === "collector" || g.type === "roller");
+    return (room.guards || []).some(g => C.BOSS_TYPES.includes(g.type));
+  };
+  // Each floor has its own gatekeeper; the penthouse is the House itself.
+  C.floorBossKind = function (floor) {
+    if (floor >= C.FLOORS) return "house";
+    return floor % 2 === 0 ? "roller" : "collector";
   };
 
   C.getRoom = function (x, y) {
@@ -354,6 +468,7 @@
       gacha: { n: 12, gacha: 9 }, vault: { n: 12, gacha: 4 },
       exit: { n: 8, gacha: 3 }, lounge: { n: 2, gacha: 1 },
       shop: { n: 0, gacha: 0 }, security: { n: 0, gacha: 0 },
+      table: { n: 0, gacha: 0 }, event: { n: 0, gacha: 0 },
     }[kind] || { n: 12, gacha: 4 };
     const pool = C.allowedTiers(depth);
     const tierPool = kind === "vault" && pool.length > 2 ? pool.slice(-2) : pool;
@@ -390,8 +505,10 @@
     // Guards by room type: entry and lounges are calm, vaults run a skeleton
     // crew, exits hold a gatekeeper (the boss joins on first entry at F2+).
     const mutGuards = (C.G.mutator && C.G.mutator.guards) || 0;
-    const nGuards = kind === "entry" || kind === "lounge" || kind === "shop" ? 0
+    const nGuards = kind === "entry" || kind === "lounge" || kind === "shop" ||
+        kind === "event" ? 0
       : kind === "security" ? 2
+      : kind === "table" ? 1
       : kind === "vault" ? 1
       : kind === "exit" ? 1
       : Math.min(6, 1 + Math.floor(danger / 1.6) + (C.G.guardBonus || 0) + mutGuards);
@@ -403,6 +520,7 @@
       placed++;
     }
     if (kind === "shop") room.shop = C.rollShop(room);
+    if (kind === "event") room.event = C.rollEvent(room);
     if (kind === "security") {
       room.cameras = [
         { x: C.WALL + 40, y: C.WALL + 40, phase: 0 },
@@ -447,7 +565,17 @@
     b.chase = true;
     b.x = C.WALL + 80;
     b.y = C.WALL + 100 + Math.random() * 80;
-    if (kind === "roller") {
+    if (kind === "house") {
+      b.hp = 34 + depth * 3;
+      b.speed = 122;
+      b.affix = "elemental";
+      b.element = Math.random() < 0.5 ? "fire" : "frost";
+      b.type = "house";
+      b.touchDmg = 2;
+      b.size = 1.9;
+      b.ranged = true;
+      b.sumCd = 5;
+    } else if (kind === "roller") {
       b.hp = 14 + depth * 2;
       b.speed = 175;
       b.affix = "charger";
@@ -601,16 +729,18 @@
     // The elevator is warded while its floor boss lives.
     if (room.kind === "exit" && C.G.floor >= 2 && !room.bossSpawned) {
       room.bossSpawned = true;
-      const bossKind = Math.random() < 0.5 ? "collector" : "roller";
+      const bossKind = C.floorBossKind(C.G.floor);
       room.guards.push(C.makeBoss(room, room.danger, room.depth, bossKind));
-      C.showCard(bossKind === "roller" ? "🎲 HIGH ROLLER" : "💀 DEBT COLLECTOR",
+      C.showCard({ roller: "🎲 HIGH ROLLER", collector: "💀 DEBT COLLECTOR",
+        house: "🏛 THE HOUSE" }[bossKind] || "FLOOR BOSS",
         "It holds the elevator key. Kill it to leave the floor.", "", 3000);
     }
     if (!room._seen) {
       room._seen = true;
       const KINDS = { entry: "Lobby", hall: "Slots hall", gacha: "Gacha lounge",
         vault: "★ VAULT ★", exit: "⬆ ELEVATOR", lounge: "Lounge",
-        shop: "🛒 Chip cage", security: "👁 Security office" };
+        shop: "🛒 Chip cage", security: "👁 Security office",
+        table: "🃏 Blackjack table", event: "🔮 Back-room event" };
       const tiers = [...new Set(room.machines.map(m => m.tier))].join(", ");
       C.showCard("F" + C.G.floor + " · " + (KINDS[room.kind] || "Casino") +
         " · depth " + room.depth + " · danger " + room.danger.toFixed(1),
@@ -618,6 +748,8 @@
           ? "The way up. " + (C.exitBossAlive(room) ? "The boss holds the key." : "Step on the gold pad, press E.")
           : room.kind === "shop" ? "Four offers, cash only. Press E at the counter."
           : room.kind === "security" ? "Console at the centre: one free score per floor."
+          : room.kind === "table" ? "Press E at the table: blackjack, coins on the line."
+          : room.kind === "event" ? "An altar of strange offers: E to hear it out."
           : room.vault ? "Top-tier machines, skeleton crew. Grab it all, loudly."
           : room.machines.length + " machines (" + tiers + "). " + room.guards.length + " guards on floor.",
         room.depth >= 4 ? "Platinum+ country. Watch the timer." : "", 2600);

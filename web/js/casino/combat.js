@@ -597,6 +597,18 @@
         "Chips everywhere: +" + ramt + " coins, gold ticket, parts. Grab them.",
         "", 4000);
     }
+    if (gd.type === "house") {
+      const mk = (data) => room.pickups.push(Object.assign(
+        { x: gd.x, y: gd.y, bob: Math.random() * 6, age: 0 }, data));
+      const hamt = Math.round((150 + room.depth * 12) * (C.coinMult ? C.coinMult() : 1));
+      mk({ kind: "coins", amount: hamt });
+      mk({ kind: "ticket", tier: "platinum" });
+      mk({ kind: "ticket", tier: "gold" });
+      mk({ kind: "parts", amount: 6 });
+      C.showCard("🏛 THE HOUSE FALLS",
+        "The penthouse folds: +" + hamt + " coins, platinum + gold tickets, parts.",
+        "The elevator is yours.", 4500);
+    }
     if (gd.type === "collector") {
       // The Collector drops what it was carrying: a payout on the floor.
       const mk = (data) => room.pickups.push(Object.assign(
@@ -1009,6 +1021,26 @@
         hurtTouch(gd, p, d);
         if (gd.atkCd > 0) gd.atkCd -= dt;
         continue;
+      }
+      // The House deals the table: summons staff and erupts in a ring.
+      if (gd.type === "house") {
+        gd.sumCd = (gd.sumCd || 5) - dt;
+        if (gd.sumCd <= 0) {
+          gd.sumCd = 7;
+          const staff = room.guards.filter(o => o.type === "guard" || o.type === "pitboss").length;
+          if (staff < 4) {
+            for (let i = 0; i < 2; i++) {
+              const ng = C.makeGuard(room, room.danger);
+              ng.x = Math.max(C.WALL + 20, Math.min(C.W - C.WALL - 20, gd.x + (i ? 46 : -46)));
+              ng.y = Math.max(C.WALL + 20, Math.min(C.H - C.WALL - 20, gd.y + 26));
+              setGuardState(ng, "chase");
+              room.guards.push(ng);
+            }
+          }
+          C.rings.push({ x: gd.x, y: gd.y, age: 0, max: 0.4, r: 120, col: "#ff5555" });
+          C.floater(gd.x, gd.y - 50, "THE HOUSE ALWAYS WINS", "#ff5555");
+          if (Math.hypot(p.x - gd.x, p.y - gd.y) < 120) C.hurtPlayer(1, gd.element);
+        }
       }
       // Warlords bellow rally: patch up the pack every few seconds.
       if (gd.type === "warlord") {
