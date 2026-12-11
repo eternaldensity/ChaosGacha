@@ -243,6 +243,10 @@
     prevC = !!C.keys["c"];
     C.tickRestock(dt);
 
+    // Autosave: the run survives a refresh; room changes save too.
+    C.G.saveT = (C.G.saveT || 0) + dt;
+    if (C.G.saveT >= 15) { C.G.saveT = 0; if (C.saveRun) C.saveRun(); }
+
     C.updateGuards(dt);
     C.updateRam(dt);
     C.updatePets(dt);

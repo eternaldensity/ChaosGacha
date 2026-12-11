@@ -665,6 +665,7 @@
 
   C.die = function () {
     C.G.over = true;
+    if (C.clearSavedRun) C.clearSavedRun();
     if (C.ui.deathTitle) {
       C.ui.deathTitle.textContent = C.G.retired ? "Cashed out." : "Soul collected.";
     }

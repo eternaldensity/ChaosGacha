@@ -110,6 +110,8 @@
   C.startGame = function () {
     if (!C.G || !C.G.title) return;
     C.G.title = false;
+    // A fresh run replaces any saved one.
+    if (C.clearSavedRun) C.clearSavedRun();
     C.hideTitle();
     C.showCard("Find a machine, press E, keep moving",
       "Pulls finish on their own and drop loot on the floor. Guards hear pulls, don't get cornered.",
@@ -605,6 +607,7 @@
         room.depth >= 4 ? "Platinum+ country. Watch the timer." : "", 2600);
     }
     C.updateHud();
+    if (C.saveRun) C.saveRun();
   };
 
   // ---- floor elevator ----------------------------------------------------

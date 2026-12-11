@@ -15,7 +15,10 @@
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) e.preventDefault();
     C.keys[e.key.toLowerCase()] = true;
     const k = e.key.toLowerCase();
-    if (k === "enter" && C.G && C.G.title) C.startGame();
+    if (k === "enter" && C.G && C.G.title) {
+      // A saved run is one Enter away; a fresh run would overwrite it.
+      if (C.hasSavedRun()) C.loadRun(); else C.startGame();
+    }
     else if ((k === "enter" || k === " ") && C.G && C.G.over) {
       if (!C.spinDeath()) { C.resolveDeathRest(); C.newRun(false); }
     }
@@ -39,6 +42,16 @@
   C.ui.sumClose.addEventListener("click", () => C.toggleSummary(false));
   C.ui.startBtn.addEventListener("click", () => { C.audio.ensure(); C.audio.click(); C.startGame(); });
   C.ui.victoryContinue.addEventListener("click", () => { C.audio.click(); C.continueEndless(); });
+  const contBtn = C.el("continueBtn");
+  if (contBtn && C.hasSavedRun()) {
+    contBtn.style.display = "block";
+    contBtn.addEventListener("click", () => { C.audio.ensure(); C.audio.click(); C.loadRun(); });
+  }
+  // Persist on the way out (tab close, refresh, backgrounding).
+  addEventListener("beforeunload", () => { if (C.saveRun) C.saveRun(); });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && C.saveRun) C.saveRun();
+  });
   C.ui.victoryRetire.addEventListener("click", () => { C.audio.click(); C.retireRun(); });
 
   // Test/debug hook (same idea as the tree app's __treeDebug): lets the

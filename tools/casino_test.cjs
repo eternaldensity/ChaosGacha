@@ -32,7 +32,7 @@ function startServer() {
   });
 }
 
-function boot() {
+function boot(seed) {
   const vc = new VirtualConsole();
   const errors = [];
   vc.on("jsdomError", e => {
@@ -43,6 +43,7 @@ function boot() {
     url: BASE + "casino.html", runScripts: "dangerously", resources: "usable",
     pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
+      if (seed) for (const [k, v] of Object.entries(seed)) w.localStorage.setItem(k, v);
       const noop = () => {};
       w.Element.prototype.scrollIntoView = noop;
       const ctx = new Proxy({}, {
@@ -249,6 +250,48 @@ function boot() {
     const silverAfter = G.p.tickets.silver;
     dbg.tap("e");
     ok("casino: the console only pays once", G.p.tickets.silver === silverAfter);
+
+    // ---- save / resume ----------------------------------------------------
+    dbg.newRun(false);
+    G = dbg.G();
+    G.p.coins = 4242;
+    G.roomX = 1; G.roomY = 1;
+    C.onEnterRoom();
+    const floorBefore = G.floor, depthBefore = C.curRoom().depth;
+    ok("casino: an active run saves", C.saveRun() === true && C.hasSavedRun());
+    dbg.newRun(false); // wipe the in-memory run, keep the save
+    ok("casino: the save is independent of the live run",
+      C.G.p.coins === 100 && C.G.roomX === 0);
+    ok("casino: a saved run resumes", C.loadRun() === true);
+    G = dbg.G();
+    ok("casino: resume restores the run",
+      G.p.coins === 4242 && G.roomX === 1 && G.roomY === 1 &&
+      G.floor === floorBefore && C.curRoom().depth === depthBefore &&
+      C.G.title === false,
+      `${G.p.coins} coins, room ${G.roomX},${G.roomY}, floor ${G.floor}`);
+
+    const savedRun = w.localStorage.getItem("chaosCasinoRun.v1");
+
+    C.openDraft({ kind: "manage" });
+    ok("casino: a draft state is never saved", C.saveRun() === false);
+    C.closeDraft();
+
+    C.die();
+    ok("casino: death clears the saved run", C.hasSavedRun() === false);
+    C.newRun(false);
+
+    // Cross-refresh: a second page boots with the stored run and continues.
+    const { dom: dom2 } = await boot({ "chaosCasinoRun.v1": savedRun });
+    const w2 = dom2.window, d2 = w2.document;
+    const contBtn = d2.getElementById("continueBtn");
+    ok("casino: a saved run surfaces the continue button",
+      !!contBtn && contBtn.style.display !== "none");
+    contBtn.dispatchEvent(new w2.MouseEvent("click", { bubbles: true }));
+    const G2 = w2.__casinoDebug.G();
+    ok("casino: continue restores the run after a reload",
+      G2.p.coins === 4242 && G2.roomX === 1 && G2.floor === floorBefore,
+      `${G2.p.coins} coins, room ${G2.roomX},${G2.roomY}`);
+    dom2.window.close();
 
     dom.window.close();
   } finally {

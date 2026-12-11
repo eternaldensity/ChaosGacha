@@ -67,6 +67,9 @@
   #title li { margin:3px 0; }
   #title .cols { display:flex; gap:16px; flex-wrap:wrap; font-size:.85rem; }
   #title .cols div { flex:1; min-width:220px; }
+  #continueBtn { display:block; width:100%; margin-top:12px; font-size:1.1rem; min-height:48px;
+    background:#1c3a2a; color:#fff; border:2px solid #11d939; border-radius:10px; cursor:pointer; }
+  #continueBtn:hover { background:#245040; }
   #startBtn { display:block; width:100%; margin-top:12px; font-size:1.1rem; min-height:48px;
     background:#2a3342; color:#fff; border:2px solid var(--accent); border-radius:10px; cursor:pointer; }
   #startBtn:hover { background:#354052; }
@@ -197,7 +200,8 @@
           <li>Powers burn <b>⚡ mana</b> (it regens). Watch the bar under the stats.</li>
         </ul>
       </div></div>
-      <button id="startBtn" tabindex="-1">Take the coins (Enter)</button>
+      <button id="continueBtn" tabindex="-1" style="display:none">Continue saved run</button>
+      <button id="startBtn" tabindex="-1">Take the coins (fresh run)</button>
     </div></div>
     <div id="draft" class="hide"><div class="dbox"><h2 id="draftTitle">Draft</h2><div id="draftList"></div></div></div>
     <div id="victory" class="hide"><div class="vbox">
@@ -268,6 +272,7 @@
 <script src="js/casino/config.js"></script>
 <script src="js/casino/dom.js"></script>
 <script src="js/casino/legacy.js"></script>
+<script src="js/casino/save.js"></script>
 <script src="js/casino/state.js"></script>
 <script src="js/casino/hud.js"></script>
 <script src="js/casino/stats.js"></script>
