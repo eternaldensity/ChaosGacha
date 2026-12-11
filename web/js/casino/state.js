@@ -304,6 +304,7 @@
       return;
     }
     room.consoleUsed = true;
+    for (const cam of room.cameras || []) { cam.off = true; cam.spotT = 0; }
     C.G.threat = Math.max(0, C.G.threat - 1);
     C.G.p.surveyT = Math.max(C.G.p.surveyT || 0, 60);
     C.G.p.tickets.silver++;
@@ -402,6 +403,16 @@
       placed++;
     }
     if (kind === "shop") room.shop = C.rollShop(room);
+    if (kind === "security") {
+      room.cameras = [
+        { x: C.WALL + 40, y: C.WALL + 40, phase: 0 },
+        { x: C.W - C.WALL - 40, y: C.WALL + 40, phase: 2.1 },
+      ].map(c => Object.assign(c, {
+        base: Math.atan2(C.H / 2 - c.y, C.W / 2 - c.x),
+        a: 0, spotT: 0, off: false,
+      }));
+      for (const c of room.cameras) c.a = c.base;
+    }
     C.rooms.set(k, room);
     return room;
   };
@@ -562,6 +573,8 @@
       statuses: {}, affix, affix2, shield, element,
       teleT: 0, dashT: 0, dashCd: 2, dashDx: 0, dashDy: 0,
       healCd: 0, sumCd: 3, rallyCd: 4, phase: Math.random(), facing: 0,
+      // Stealth state: guards wander until they see or hear you.
+      state: "patrol", lostT: 0, searchT: 0, target: null, wp: null, wpT: 0,
     };
   };
 

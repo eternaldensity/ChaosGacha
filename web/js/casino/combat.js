@@ -752,8 +752,91 @@
     return a;
   }
 
+  // ---- stealth -----------------------------------------------------------
+  // Segment-vs-room sight test: sample the line and stop at any wall (maze
+  // walls and conjured cover block; machine cabinets do not).
+  C.hasLos = function (room, x1, y1, x2, y2) {
+    const dx = x2 - x1, dy = y2 - y1;
+    const d = Math.hypot(dx, dy);
+    const steps = Math.max(1, Math.ceil(d / 10));
+    for (let i = 1; i < steps; i++) {
+      const t = i / steps, x = x1 + dx * t, y = y1 + dy * t;
+      if (C.pointBlocked(room, x, y) || C.pointBlockedTemp(room, x, y)) return false;
+    }
+    return true;
+  };
+  // Guard field of view: a wide cone, plus a short blind-spot radius.
+  C.inCone = function (gd, tx, ty) {
+    const d = Math.hypot(tx - gd.x, ty - gd.y);
+    if (d < 46) return true;
+    let da = Math.atan2(ty - gd.y, tx - gd.x) - (gd.facing || 0);
+    while (da > Math.PI) da -= Math.PI * 2;
+    while (da < -Math.PI) da += Math.PI * 2;
+    return Math.abs(da) < 1.15;
+  };
+  C.guardSees = function (gd, p, room) {
+    if (gd.pacified || (gd.possessed && gd.possessed > 0)) return false;
+    if (C.G.p.cloakT > 0) return false;
+    const d = Math.hypot(p.x - gd.x, p.y - gd.y);
+    const sight = gd.sight * (1 - (p.presence || 0)) * (p.sightMult || 1) * C.noticeMult();
+    if (d > sight) return false;
+    if (!C.inCone(gd, p.x, p.y)) return false;
+    return C.hasLos(room, gd.x, gd.y, p.x, p.y);
+  };
+  function setGuardState(gd, st) { gd.state = st; gd.chase = st === "chase"; }
+  // Noise/spotting alert: look at (x, y) unless already hunting the player.
+  C.alertGuard = function (gd, x, y) {
+    if (gd.pacified || (gd.possessed && gd.possessed > 0)) return;
+    if (gd.state === "chase" || gd.chase) return;
+    setGuardState(gd, "search");
+    gd.target = { x, y };
+    gd.searchT = 5;
+  };
+  function moveToward(gd, tx, ty, spd, room, dt) {
+    const a = Math.atan2(ty - gd.y, tx - gd.x);
+    gd.facing = a;
+    gd.x += Math.cos(a) * spd * dt;
+    gd.y += Math.sin(a) * spd * dt;
+    const fixed = C.collideCircle(gd.x, gd.y, 9, C.solids(room));
+    gd.x = fixed[0]; gd.y = fixed[1];
+  }
+  // Security cameras sweep a cone; a slow exposure raises the alarm. The
+  // room console loops them (cameras go off).
+  function updateCameras(dt, room) {
+    if (!room.cameras || !room.cameras.length) return;
+    const p = C.G.p;
+    room.camCd = Math.max(0, (room.camCd || 0) - dt);
+    for (const cam of room.cameras) {
+      if (cam.off) continue;
+      cam.a = cam.base + Math.sin(C.G.t * 0.7 + cam.phase) * 0.8;
+      const d = Math.hypot(p.x - cam.x, p.y - cam.y);
+      if (d > 360) { cam.spotT = 0; continue; }
+      let da = Math.atan2(p.y - cam.y, p.x - cam.x) - cam.a;
+      while (da > Math.PI) da -= Math.PI * 2;
+      while (da < -Math.PI) da += Math.PI * 2;
+      if (Math.abs(da) > 0.55 || !C.hasLos(room, cam.x, cam.y, p.x, p.y)) {
+        cam.spotT = 0;
+        continue;
+      }
+      cam.spotT = (cam.spotT || 0) + dt;
+      if (cam.spotT > 0.6 && room.camCd <= 0) {
+        cam.spotT = 0;
+        room.camCd = 3;
+        room.alert = 5;
+        C.floater(p.x, p.y - 30, "📷 SPOTTED!", "#ff5555");
+        if (C.audio.wave) C.audio.wave();
+        for (const gd of room.guards) {
+          if (gd.pacified) continue;
+          setGuardState(gd, "chase");
+          gd.target = { x: p.x, y: p.y };
+        }
+      }
+    }
+  }
+
   C.updateGuards = function (dt) {
     const p = C.G.p, room = C.curRoom();
+    updateCameras(dt, room);
     for (const gd of [...room.guards]) {
       const d = Math.hypot(gd.x - p.x, gd.y - p.y);
       if (gd.flashT > 0) gd.flashT -= dt;
@@ -790,7 +873,8 @@
       }
       // Cloaked: the trail goes cold, chasers give up.
       if (C.G.p.cloakT > 0) {
-        gd.chase = false;
+        setGuardState(gd, "patrol");
+        gd.target = null;
         const cl = C.tickGuardStatuses(gd, dt);
         if (cl.died) continue;
         if (gd.atkCd > 0) gd.atkCd -= dt;
@@ -799,9 +883,47 @@
       // DoTs tick even on unaware guards; slow/stun matter once chasing.
       const st = C.tickGuardStatuses(gd, dt);
       if (st.died) continue;
-      if (!gd.pacified && !gd.chase &&
-          (d < gd.sight * (1 - (C.G.p.presence || 0)) * (C.G.p.sightMult || 1) * C.noticeMult() || room.alert > 0)) gd.chase = true;
-      if (!gd.chase) { if (gd.atkCd > 0) gd.atkCd -= dt; continue; }
+      // ---- stealth states: patrol -> chase -> search -> patrol ----------
+      if (gd.state == null) gd.state = gd.chase ? "chase" : "patrol";
+      if (gd.chase && gd.state !== "chase") gd.state = "chase";
+      const sees = C.guardSees(gd, p, room);
+      if (sees) {
+        if (gd.state !== "chase") setGuardState(gd, "chase");
+        gd.lostT = 0;
+        gd.target = { x: p.x, y: p.y };
+      }
+      if (gd.state === "patrol") {
+        // Slow wander between waypoints; a stuck guard re-picks.
+        gd.wpT = (gd.wpT || 0) + dt;
+        if (!gd.wp || gd.wpT > 4 ||
+            Math.hypot(gd.wp.x - gd.x, gd.wp.y - gd.y) < 14) {
+          gd.wp = {
+            x: C.WALL + 30 + Math.random() * (C.W - C.WALL * 2 - 60),
+            y: C.WALL + 30 + Math.random() * (C.H - C.WALL * 2 - 60),
+          };
+          gd.wpT = 0;
+        }
+        moveToward(gd, gd.wp.x, gd.wp.y, gd.speed * 0.4, room, dt);
+        if (gd.atkCd > 0) gd.atkCd -= dt;
+        continue;
+      }
+      if (gd.state === "search") {
+        gd.searchT = (gd.searchT || 0) - dt;
+        if (gd.target) {
+          if (Math.hypot(gd.target.x - gd.x, gd.target.y - gd.y) > 16) {
+            moveToward(gd, gd.target.x, gd.target.y, gd.speed * 0.8, room, dt);
+          } else {
+            gd.facing += dt * 2.4; // look around
+          }
+        }
+        if (sees) { setGuardState(gd, "chase"); gd.lostT = 0; }
+        else if (gd.searchT <= 0) {
+          setGuardState(gd, "patrol");
+          gd.target = null; gd.wp = null;
+        }
+        if (gd.atkCd > 0) gd.atkCd -= dt;
+        continue;
+      }
       // No body-stacking, no standing inside the player: hard shove out to
       // arm's length, and guard pairs slide around each other tangentially
       // so piles flow apart instead of grinding one HP bar.
@@ -933,6 +1055,15 @@
         if (gd.ranged && d < 380 && d > 120 && gd.atkCd <= 0) foeShot(gd, a);
       }
       if (gd.atkCd > 0) gd.atkCd -= dt;
+      if (!sees) {
+        gd.lostT = (gd.lostT || 0) + dt;
+        if (gd.lostT > 2.5) {
+          setGuardState(gd, "search");
+          gd.searchT = 5;
+          gd.target = gd.target || { x: p.x, y: p.y };
+          C.floater(gd.x, gd.y - 30, "?", "#ffe066");
+        }
+      } else gd.lostT = 0;
     }
   };
 

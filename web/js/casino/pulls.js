@@ -74,7 +74,11 @@
       room.alert = 5;
       const noise = C.noiseRadius();
       for (const gd of room.guards) {
-        if (!gd.pacified && Math.hypot(gd.x - C.G.p.x, gd.y - C.G.p.y) < noise) gd.chase = true;
+        if (!gd.pacified && Math.hypot(gd.x - C.G.p.x, gd.y - C.G.p.y) < noise) {
+          // They investigate the machine, not you: slip away while they look.
+          if (C.alertGuard) C.alertGuard(gd, m.x, m.y);
+          else gd.chase = true;
+        }
       }
     }
     C.updateHud();

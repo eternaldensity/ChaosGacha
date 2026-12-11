@@ -376,6 +376,20 @@
     for (const gd of room.guards) {
       const sc = gd.size || 1; // bosses (and hounds) break the mold
       const flash = gd.flashT > 0;
+      // Vision cone: faint white patrolling, amber searching, red hunting.
+      // Readable stealth needs to show what a guard can actually see.
+      {
+        const coneR = Math.min(300, gd.sight || 220);
+        const fa = gd.facing || 0;
+        ctx.fillStyle = gd.chase ? "rgba(255,60,60,.10)"
+          : gd.state === "search" ? "rgba(255,200,60,.10)"
+          : "rgba(255,255,255,.045)";
+        ctx.beginPath();
+        ctx.moveTo(gd.x, gd.y);
+        ctx.arc(gd.x, gd.y, coneR, fa - 1.15, fa + 1.15);
+        ctx.closePath();
+        ctx.fill();
+      }
       if (gd.type === "hound") {
         const hf = gd.chase ? Math.floor(C.G.t * 10) % 2 : 0;
         C.drawSprite("hound_" + hf, gd.x, gd.y - 4, {
@@ -397,6 +411,9 @@
       if (gd.chase) {
         ctx.fillStyle = "#ff2222"; ctx.font = "bold 14px monospace"; ctx.textAlign = "center";
         ctx.fillText("!", gd.x, gd.y - 24);
+      } else if (gd.state === "search") {
+        ctx.fillStyle = "#ffe066"; ctx.font = "bold 13px monospace"; ctx.textAlign = "center";
+        ctx.fillText("?", gd.x, gd.y - 24);
       }
       // Pacified guards are friends (dim ♪, never re-acquire).
       if (gd.pacified) {
@@ -618,6 +635,20 @@
       ctx.font = "bold 10px monospace";
       ctx.fillText(room.consoleUsed ? "CONSOLE DARK" : "CONSOLE (E)", x + 20, y + 1);
       ctx.textBaseline = "alphabetic";
+      for (const cam of room.cameras || []) {
+        if (!cam.off) {
+          ctx.fillStyle = "rgba(125,249,255,.07)";
+          ctx.beginPath(); ctx.moveTo(cam.x, cam.y);
+          ctx.arc(cam.x, cam.y, 230, cam.a - 0.55, cam.a + 0.55);
+          ctx.closePath(); ctx.fill();
+        }
+        ctx.fillStyle = cam.off ? "#333a47" : "#7df9ff";
+        ctx.fillRect(cam.x - 8, cam.y - 6, 16, 12);
+        ctx.fillStyle = "#0b0d12";
+        ctx.fillRect(cam.x + 2, cam.y - 3, 8, 6);
+        ctx.fillStyle = cam.off ? "#333a47" : "#ff5555";
+        ctx.beginPath(); ctx.arc(cam.x + 10, cam.y, 2.5, 0, Math.PI * 2); ctx.fill();
+      }
     }
   }
 

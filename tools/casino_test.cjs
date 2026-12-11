@@ -341,6 +341,72 @@ function boot(seed) {
       Object.keys(G.p.families || {}).length + " families");
     C.closeDraft();
 
+    // ---- stealth: LOS, cones, chase/search, cameras -----------------------
+    const fakeRoom = { walls: [{ x: 400, y: 0, w: 40, h: 540 }], tempWalls: [] };
+    ok("casino: walls block line of sight",
+      C.hasLos(fakeRoom, 100, 270, 700, 270) === false &&
+      C.hasLos(fakeRoom, 100, 100, 300, 100) === true);
+    const coneGd = { x: 0, y: 0, facing: 0 };
+    ok("casino: guards only see inside their cone",
+      C.inCone(coneGd, 100, 0) && !C.inCone(coneGd, -100, 0) &&
+      C.inCone(coneGd, -20, 0), "close range is a blind-spot exception");
+
+    dbg.newRun(false);
+    G = dbg.G();
+    const room2 = C.curRoom();
+    room2.guards = [];
+    const gd = C.makeGuard(room2, 1);
+    gd.x = 200; gd.y = 270; gd.facing = 0; gd.speed = 0;
+    gd.state = "patrol"; gd.chase = false; gd.sight = 215;
+    room2.guards.push(gd);
+    G.p.x = 300; G.p.y = 270; G.p.inv = 999;
+    C.updateGuards(1 / 60);
+    ok("casino: a guard that sees you gives chase", gd.state === "chase",
+      String(gd.state));
+    G.p.x = 850; G.p.y = 500;
+    for (let i = 0; i < 200; i++) C.updateGuards(1 / 60);
+    ok("casino: losing sight starts a search", gd.state === "search",
+      String(gd.state));
+    for (let i = 0; i < 400; i++) C.updateGuards(1 / 60);
+    ok("casino: a tired search returns to patrol", gd.state === "patrol",
+      String(gd.state));
+    C.alertGuard(gd, 111, 222);
+    ok("casino: noise sends guards to investigate",
+      gd.state === "search" && gd.target && gd.target.x === 111,
+      JSON.stringify(gd.target));
+    gd.state = "chase"; gd.chase = true;
+    C.alertGuard(gd, 0, 0);
+    ok("casino: noise never downgrades a chase", gd.state === "chase");
+
+    // Cameras: expose yourself to one and the alarm goes up.
+    let camAt = null;
+    for (let t = 0; t < 80 && !camAt; t++) {
+      G.floor = 60 + t; C.newFloor();
+      for (let y = 0; y < C.GRID && !camAt; y++) for (let x = 0; x < C.GRID && !camAt; x++) {
+        if (C.roomKind(x, y) === "security") camAt = { x, y };
+      }
+    }
+    ok("casino: a security office exists for camera tests", !!camAt);
+    G.roomX = camAt.x; G.roomY = camAt.y;
+    G.p.x = C.W / 2; G.p.y = C.H / 2;
+    C.onEnterRoom();
+    const secRoom = C.curRoom();
+    secRoom.guards = [];
+    const cam = secRoom.cameras[0];
+    ok("casino: security rooms carry cameras", !!cam);
+    for (let i = 0; i < 60; i++) {
+      G.p.x = cam.x + Math.cos(cam.a) * 60;
+      G.p.y = cam.y + Math.sin(cam.a) * 60;
+      C.updateGuards(1 / 60);
+    }
+    ok("casino: a camera raises the alarm", secRoom.alert > 0, String(secRoom.alert));
+    C.useConsole(secRoom);
+    ok("casino: the console loops the cameras",
+      secRoom.cameras.every(c => c.off === true));
+    secRoom.alert = 0;
+    for (let i = 0; i < 60; i++) C.updateGuards(1 / 60);
+    ok("casino: looped cameras no longer spot you", secRoom.alert === 0);
+
     // ---- save / resume ----------------------------------------------------
     dbg.newRun(false);
     G = dbg.G();
