@@ -26,6 +26,7 @@
     if (!C.G || !C.G.draft) return;
     C.G.draft = null;
     C.ui.draftBox.classList.add("hide");
+    if (C.resetInputEdges) C.resetInputEdges();
   };
 
   // Swap a stashed ability into slot i (attuning: 8s cooldown, Doc rule).

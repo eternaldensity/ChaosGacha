@@ -26,7 +26,13 @@
     return w;
   };
 
-  C.roomKey = (x, y) => x + "," + y;
+  C.roomKey = (x, y) => (C.G ? C.G.floor : 1) + ":" + x + "," + y;
+  C.inBounds = (x, y) => x >= 0 && y >= 0 && x < C.GRID && y < C.GRID;
+  // Depth keeps climbing across floors: local rooms span 0..3 each floor,
+  // so machine tiers and danger scale with the floor rather than the walk.
+  C.roomDepth = function (x, y) {
+    return ((C.G ? C.G.floor : 1) - 1) * 3 + Math.floor((x + y) / 2);
+  };
 
   // Persistent one-liners describing what each prize does (see the build bar).
   C.noteBuild = function (txt, cls) {
@@ -43,6 +49,7 @@
   C.newRun = function (showTitle, useBanked) {
     C.G = {
       over: false, title: showTitle !== false, t: 0, kills: 0, pulls: 0, threat: 0,
+      floor: 1, plan: null, won: false, victory: false, retired: false,
       roomX: 0, roomY: 0, waveT: 50, maxDepth: 0,
       feats: {}, curses: [], costMult: 1, guardBonus: 0, alertMult: 1, prizeLog: [],
       machine: null,
@@ -82,6 +89,8 @@
     // Last run's slot-machine spoils (forfeited by fresh starts).
     let spoils = "";
     if (useBanked !== false && C.banked) spoils = C.applyBanked(C.G.p);
+    C.newFloor();
+    if (C.resetInputEdges) C.resetInputEdges();
     C.getRoom(0, 0);
     C.hideDeath();
     C.updateHud();
@@ -204,21 +213,59 @@
     return true;
   }
 
+  // One board per floor. Entry and elevator corners are fixed; the middle
+  // cells get a shuffled mix of room types so every floor reads differently.
+  C.newFloorPlan = function () {
+    const N = C.GRID;
+    const plan = Array.from({ length: N }, () => Array(N).fill("hall"));
+    plan[0][0] = "entry";
+    plan[N - 1][N - 1] = "exit";
+    const cells = [];
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+      if ((x === 0 && y === 0) || (x === N - 1 && y === N - 1)) continue;
+      cells.push([x, y]);
+    }
+    for (let i = cells.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = cells[i]; cells[i] = cells[j]; cells[j] = t;
+    }
+    ["vault", "gacha", "lounge"].forEach((kind, i) => {
+      const c = cells[i];
+      if (c) plan[c[1]][c[0]] = kind;
+    });
+    return plan;
+  };
+  C.newFloor = function () { C.G.plan = C.newFloorPlan(); };
+  C.roomKind = function (x, y) {
+    return (C.G.plan && C.G.plan[y] && C.G.plan[y][x]) || "hall";
+  };
+  C.elevatorPos = () => ({ x: C.W / 2, y: C.H / 2 });
+  C.exitBossAlive = function (room) {
+    return (room.guards || []).some(g => g.type === "collector" || g.type === "roller");
+  };
+
   C.getRoom = function (x, y) {
+    x = Math.max(0, Math.min(C.GRID - 1, x));
+    y = Math.max(0, Math.min(C.GRID - 1, y));
     const k = C.roomKey(x, y);
     if (C.rooms.has(k)) return C.rooms.get(k);
-    const depth = Math.abs(x) + Math.abs(y);
+    const kind = C.roomKind(x, y);
+    const depth = C.roomDepth(x, y);
     const danger = 1 + depth * 0.6 + Math.random() * 0.5;
-    const vrnd = C.rng((x * 73471) ^ (y * 192837) ^ 0x51ab);
-    const vault = depth >= 3 && vrnd() < 0.15;
     const room = {
-      x, y, depth, danger, machines: [], guards: [], vault,
-      walls: C.genWalls(x, y, depth), tempWalls: [], pickups: [], placed: [], scorch: [],
-      alert: 0, _seen: false,
+      x, y, floor: C.G.floor, kind, depth, danger, machines: [], guards: [],
+      vault: kind === "vault",
+      walls: C.genWalls(x, y, depth), tempWalls: [], pickups: [], placed: [],
+      scorch: [], alert: 0, _seen: false,
     };
-    // 12 machines: 8 slots + 4 gacha. Vaults stock the top two tiers.
+    // Machine line-up by room type: 12 spots on the top/bottom strips.
+    const MIX = {
+      entry: { n: 6, gacha: 2 }, hall: { n: 12, gacha: 4 },
+      gacha: { n: 12, gacha: 9 }, vault: { n: 12, gacha: 4 },
+      exit: { n: 8, gacha: 3 }, lounge: { n: 2, gacha: 1 },
+    }[kind] || { n: 12, gacha: 4 };
     const pool = C.allowedTiers(depth);
-    const tierPool = vault && pool.length > 2 ? pool.slice(-2) : pool;
+    const tierPool = kind === "vault" && pool.length > 2 ? pool.slice(-2) : pool;
     const pickTier = () => {
       const P = tierPool;
       const ws = P.map((t, i) => (i + 1) * (depth >= t.minDepth + 2 ? 2 : 1));
@@ -231,26 +278,29 @@
     for (let i = 0; i < 6; i++) spots.push({ x: 120 + i * 144, y: C.WALL + 46 });
     for (let i = 0; i < 6; i++) spots.push({ x: 120 + i * 144, y: C.H - C.WALL - 46 });
     // Shuffle kinds so gacha isn't always the bottom row.
-    const kinds = ["slot", "slot", "slot", "slot", "slot", "slot", "slot", "slot",
-      "gacha", "gacha", "gacha", "gacha"];
+    const kinds = [];
+    for (let i = 0; i < MIX.n; i++) kinds.push(i < MIX.gacha ? "gacha" : "slot");
     for (let i = kinds.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       const t = kinds[i]; kinds[i] = kinds[j]; kinds[j] = t;
     }
-    kinds.forEach((kind, i) => {
+    kinds.forEach((mk, i) => {
       const t = pickTier();
       room.machines.push({
-        id: i, kind, tier: t.id, color: t.color, pull: null, hp: 3 + C.tierIdx(t.id), maxHp: 3 + C.tierIdx(t.id),
+        id: i, kind: mk, tier: t.id, color: t.color, pull: null,
+        hp: 3 + C.tierIdx(t.id), maxHp: 3 + C.tierIdx(t.id),
         idleSyms: ["◈", "◈", "◈"], lastPrize: null,
-        cat: kind === "gacha"
+        cat: mk === "gacha"
           ? (Math.random() < 0.55 ? "random" : C.CATS[Math.floor(Math.random() * C.CATS.length)])
           : null,
         x: spots[i].x, y: spots[i].y,
       });
     });
-    // Vaults run a skeleton crew (1 guard max); curses can add patrols.
-    const nGuards = vault
-      ? 1
+    // Guards by room type: entry and lounges are calm, vaults run a skeleton
+    // crew, exits hold a gatekeeper (the boss joins on first entry at F2+).
+    const nGuards = kind === "entry" || kind === "lounge" ? 0
+      : kind === "vault" ? 1
+      : kind === "exit" ? 1
       : Math.min(6, 1 + Math.floor(danger / 1.6) + (C.G.guardBonus || 0));
     let placed = 0, guardTries = 0;
     while (placed < nGuards && guardTries++ < 40) {
@@ -268,7 +318,9 @@
   // Neighbor intel for surveyed doors (generates + caches the neighbor room).
   // Returns {depth, guards, best} where best is {label, color} of top machine.
   C.neighborInfo = function (dx, dy) {
-    const room = C.getRoom(C.G.roomX + dx, C.G.roomY + dy);
+    const nx = C.G.roomX + dx, ny = C.G.roomY + dy;
+    if (!C.inBounds(nx, ny)) return null; // board edge: sealed
+    const room = C.getRoom(nx, ny);
     let best = null;
     for (const m of room.machines) {
       if (!best || C.tierIdx(m.tier) > C.tierIdx(best.tier)) best = m;
@@ -426,23 +478,116 @@
     C.G.p.inv = Math.max(C.G.p.inv, 0.75);
     C.projs.length = 0;
     C.floaters.length = 0;
-    if (room.vault && room.depth >= 6 && !room.bossSpawned) {
+    if (room.kind === "lounge" && !room._rested) {
+      room._rested = true;
+      C.G.p.hp = Math.min(C.G.p.maxHp, C.G.p.hp + 1);
+      C.showCard("🛋 Lounge", "You catch your breath: +1 HP. One comped rest per floor.", "", 2600);
+    }
+    if (room.vault && C.G.floor >= 2 && !room.bossSpawned) {
       room.bossSpawned = true;
-      if (Math.random() < 0.35) {
+      if (Math.random() < 0.3) {
         room.guards.push(C.makeBoss(room, room.danger, room.depth, "roller"));
         C.showCard("🎲 HIGH ROLLER",
           "The vault's champion. Fast, rich, and rude: kill it for a shower.", "", 3000);
       }
     }
+    // The elevator is warded while its floor boss lives.
+    if (room.kind === "exit" && C.G.floor >= 2 && !room.bossSpawned) {
+      room.bossSpawned = true;
+      const bossKind = Math.random() < 0.5 ? "collector" : "roller";
+      room.guards.push(C.makeBoss(room, room.danger, room.depth, bossKind));
+      C.showCard(bossKind === "roller" ? "🎲 HIGH ROLLER" : "💀 DEBT COLLECTOR",
+        "It holds the elevator key. Kill it to leave the floor.", "", 3000);
+    }
     if (!room._seen) {
       room._seen = true;
+      const KINDS = { entry: "Lobby", hall: "Slots hall", gacha: "Gacha lounge",
+        vault: "★ VAULT ★", exit: "⬆ ELEVATOR", lounge: "Lounge" };
       const tiers = [...new Set(room.machines.map(m => m.tier))].join(", ");
-      C.showCard(room.vault ? "★ VAULT ★ Depth " + room.depth : "Depth " + room.depth + " · Danger " + room.danger.toFixed(1),
-        room.vault
-          ? "Top-tier machines, skeleton crew. Grab it all, loudly."
-          : "Machines: " + tiers + ". " + room.guards.length + " guards on floor.",
+      C.showCard("F" + C.G.floor + " · " + (KINDS[room.kind] || "Casino") +
+        " · depth " + room.depth + " · danger " + room.danger.toFixed(1),
+        room.kind === "exit"
+          ? "The way up. " + (C.exitBossAlive(room) ? "The boss holds the key." : "Step on the gold pad, press E.")
+          : room.vault ? "Top-tier machines, skeleton crew. Grab it all, loudly."
+          : room.machines.length + " machines (" + tiers + "). " + room.guards.length + " guards on floor.",
         room.depth >= 4 ? "Platinum+ country. Watch the timer." : "", 2600);
     }
     C.updateHud();
+  };
+
+  // ---- floor elevator ----------------------------------------------------
+  C.tryElevator = function () {
+    const room = C.curRoom();
+    if (room.kind !== "exit" || C.G.over || C.G.title || C.G.victory) return false;
+    const pad = C.elevatorPos();
+    if (Math.hypot(C.G.p.x - pad.x, C.G.p.y - pad.y) > 70) return false;
+    if (C.exitBossAlive(room)) {
+      C.showCard("Elevator warded", "The floor boss still holds the key. Kill it first.", "", 2200);
+      return true;
+    }
+    C.takeElevator();
+    return true;
+  };
+
+  C.takeElevator = function () {
+    const G = C.G;
+    if (G.floor >= C.FLOORS) { C.winRun(); return; }
+    const coins = Math.round((80 + G.floor * 50) * C.coinMult());
+    const tickets = ["gold", G.floor >= 2 ? "platinum" : "silver"];
+    G.p.coins += coins;
+    for (const tk of tickets) G.p.tickets[tk] = (G.p.tickets[tk] || 0) + 1;
+    G.p.hp = Math.min(G.p.maxHp, G.p.hp + 1);
+    G.floor++;
+    C.newFloor();
+    G.roomX = 0; G.roomY = 0;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 60;
+    G.p.inv = Math.max(G.p.inv, 1.2);
+    C.projs.length = 0;
+    C.onEnterRoom();
+    C.showCard("⬆ Floor " + G.floor + (G.floor === C.FLOORS ? " · PENTHOUSE" : ""),
+      "A fresh board. " + (G.floor >= 2
+        ? "The elevator is guarded now." : "Find the gold elevator in the far corner."),
+      "+" + coins + " coins, " + tickets.join(" + ") + " tickets, +1 HP.", 4000);
+    C.updateHud();
+  };
+
+  C.winRun = function () {
+    const G = C.G;
+    if (G.won || G.over) return;
+    G.won = true; G.victory = true;
+    C.saveBest(G.maxDepth || 0, G.t, G.kills);
+    C.ui.victoryTitle.textContent = "🏆 You escape the Chaos Casino";
+    C.ui.victoryBody.textContent =
+      "Five floors, soul intact. " + C.fmtTime(G.t) + " survived · " + G.kills +
+      " kills · " + G.pulls + " pulls · " + G.prizeLog.length + " prizes · " +
+      G.p.coins + " coins left on the table.";
+    C.ui.victory.classList.remove("hide");
+    C.audio.jackpot();
+    C.updateHud();
+  };
+
+  C.continueEndless = function () {
+    const G = C.G;
+    if (!G || !G.victory) return;
+    G.victory = false;
+    if (C.resetInputEdges) C.resetInputEdges();
+    C.ui.victory.classList.add("hide");
+    G.floor++;
+    C.newFloor();
+    G.roomX = 0; G.roomY = 0;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 60;
+    G.p.inv = Math.max(G.p.inv, 1.2);
+    C.onEnterRoom();
+    C.showCard("🎲 Endless: floor " + G.floor,
+      "The house never closes. Danger keeps climbing, machines keep improving.", "", 3200);
+    C.updateHud();
+  };
+
+  C.retireRun = function () {
+    const G = C.G;
+    if (!G || !G.victory) return;
+    G.victory = false; G.retired = true;
+    C.ui.victory.classList.add("hide");
+    C.die();
   };
 })(window.Casino);

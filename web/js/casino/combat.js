@@ -186,6 +186,7 @@
       const dirs = [["N", 0, -1], ["S", 0, 1], ["W", -1, 0], ["E", 1, 0]];
       const lines = dirs.map(([k, dx, dy]) => {
         const info = C.neighborInfo(dx, dy);
+        if (!info) return k + ": sealed";
         return k + ": depth " + info.depth + ", " + info.guards + " guards" +
           (info.best ? ", best " + info.best.label : "");
       });
@@ -664,6 +665,9 @@
 
   C.die = function () {
     C.G.over = true;
+    if (C.ui.deathTitle) {
+      C.ui.deathTitle.textContent = C.G.retired ? "Cashed out." : "Soul collected.";
+    }
     C.audio.death();
     C.spawnP(C.G.p.x, C.G.p.y - 6, 30, { col: ["#7CFC00", "#2ecc71", "#ffffff"], spd: 200, life: 0.7, size: 3 });
     C.ui.card.classList.remove("show");

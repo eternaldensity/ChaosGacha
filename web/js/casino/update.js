@@ -9,6 +9,13 @@
   let prevQ = false;
   let prevC = false;
 
+  // Edge-trigger state can't settle while a modal pauses the sim (an E press
+  // that opened the victory overlay stays "held"). Reset it whenever the sim
+  // resumes so the next press always registers.
+  C.resetInputEdges = function () {
+    prevE = prevP = prevB = prevQ = prevC = false;
+  };
+
   C.frame = function (ts) {
     requestAnimationFrame(C.frame);
     const dt = Math.min(0.05, (ts - last) / 1000 || 0.016);
@@ -35,11 +42,24 @@
     else if (p.x < C.WALL + 4 && Math.abs(p.y - C.H / 2) < doorR) entered = "W";
     else if (p.x > C.W - C.WALL - 4 && Math.abs(p.y - C.H / 2) < doorR) entered = "E";
     if (entered) {
-      if (entered === "N") { C.G.roomY--; p.y = C.H - C.WALL - 20; p.x = C.W / 2; }
-      if (entered === "S") { C.G.roomY++; p.y = C.WALL + 20; p.x = C.W / 2; }
-      if (entered === "W") { C.G.roomX--; p.x = C.W - C.WALL - 20; p.y = C.H / 2; }
-      if (entered === "E") { C.G.roomX++; p.x = C.WALL + 20; p.y = C.H / 2; }
-      C.onEnterRoom();
+      const dx = entered === "W" ? -1 : entered === "E" ? 1 : 0;
+      const dy = entered === "N" ? -1 : entered === "S" ? 1 : 0;
+      const nx = C.G.roomX + dx, ny = C.G.roomY + dy;
+      if (!C.inBounds(nx, ny)) {
+        // Board edge: sealed doors bounce you back inside.
+        if (entered === "N") p.y = C.WALL + 20;
+        if (entered === "S") p.y = C.H - C.WALL - 20;
+        if (entered === "W") p.x = C.WALL + 20;
+        if (entered === "E") p.x = C.W - C.WALL - 20;
+        C.floater(p.x, p.y - 26, "sealed", "#8b93a3");
+      } else {
+        C.G.roomX = nx; C.G.roomY = ny;
+        if (entered === "N") { p.y = C.H - C.WALL - 20; p.x = C.W / 2; }
+        if (entered === "S") { p.y = C.WALL + 20; p.x = C.W / 2; }
+        if (entered === "W") { p.x = C.W - C.WALL - 20; p.y = C.H / 2; }
+        if (entered === "E") { p.x = C.WALL + 20; p.y = C.H / 2; }
+        C.onEnterRoom();
+      }
     }
     p.x = Math.max(C.WALL - 2, Math.min(C.W - C.WALL + 2, p.x));
     p.y = Math.max(C.WALL - 2, Math.min(C.H - C.WALL + 2, p.y));
@@ -73,6 +93,7 @@
   C.update = function (dt) {
     if (C.G.title) return; // title screen: frozen room behind the intro
     if (C.G.draft) return; // draft modal pauses the sim
+    if (C.G.victory) return; // victory overlay waits for a choice
     const p = C.G.p, room = C.curRoom();
     if (C.G.cardT > 0) {
       C.G.cardT -= dt;

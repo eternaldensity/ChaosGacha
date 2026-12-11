@@ -16,6 +16,8 @@
 
   C.tryStartPull = function () {
     if (C.G.over || C.G.title) return;
+    // The elevator pad is the way up, not a machine.
+    if (C.tryElevator && C.tryElevator()) return;
     const m = C.nearestMachine(true);
     if (!m) return;
     const t = C.tierById(m.tier);

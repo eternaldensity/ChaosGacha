@@ -462,87 +462,90 @@
   function drawDepthPill(room) {
     const ctx = C.ctx;
     ctx.font = "bold 12px monospace";
-    const label = "DEPTH " + room.depth + " · DANGER " + room.danger.toFixed(1);
+    const label = "F" + C.G.floor + " · DEPTH " + room.depth + " · DANGER " + room.danger.toFixed(1);
     const w = ctx.measureText(label).width + 20;
     const x = C.WALL + 8, y = 8;
     ctx.fillStyle = "rgba(5,6,10,.88)";
     rr(x, y, w, 24, 12); ctx.fill();
     ctx.strokeStyle = dangerColor(room.danger); ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "#fff"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
-    ctx.fillText("DEPTH " + room.depth + " · ", x + 10, y + 13);
-    const pre = ctx.measureText("DEPTH " + room.depth + " · ").width;
+    ctx.fillText("F" + C.G.floor + " · DEPTH " + room.depth + " · ", x + 10, y + 13);
+    const pre = ctx.measureText("F" + C.G.floor + " · DEPTH " + room.depth + " · ").width;
     ctx.fillStyle = dangerColor(room.danger);
     ctx.fillText("DANGER " + room.danger.toFixed(1), x + 10 + pre, y + 13);
     ctx.textBaseline = "alphabetic";
   }
 
-  // Gold EXIT doorways with pulsing outward chevrons.
+  // Gold EXIT doorways with pulsing outward chevrons; board edges are
+  // sealed with dark chained mats instead.
   function drawDoors() {
     const ctx = C.ctx, cx = C.W / 2, cy = C.H / 2, W2 = C.WALL;
+    const dirs = { N: [0, -1], S: [0, 1], W: [-1, 0], E: [1, 0] };
+    const sealed = {}, intel = {};
     const surveyed = !!(C.G.p.survey || C.G.p.surveyT > 0);
-    const intel = surveyed ? {
-      N: C.neighborInfo(0, -1), S: C.neighborInfo(0, 1),
-      W: C.neighborInfo(-1, 0), E: C.neighborInfo(1, 0),
-    } : null;
-    const postColor = (k) => (intel && intel[k].best) ? intel[k].best.color : "#ffe066";
+    for (const k of Object.keys(dirs)) {
+      const nx = C.G.roomX + dirs[k][0], ny = C.G.roomY + dirs[k][1];
+      sealed[k] = !C.inBounds(nx, ny);
+      if (surveyed && !sealed[k]) intel[k] = C.neighborInfo(dirs[k][0], dirs[k][1]);
+    }
+    const postColor = k => (!sealed[k] && intel[k] && intel[k].best)
+      ? intel[k].best.color : "#ffe066";
     const bob = (Math.sin(C.G.t * 4) + 1) / 2; // 0..1 pulse
     const gold = "rgba(255,224,102," + (0.55 + 0.45 * bob).toFixed(2) + ")";
     // Mats inside the wall gaps.
-    ctx.fillStyle = "#3a2f10";
-    ctx.fillRect(cx - 34, 0, 68, W2);
-    ctx.fillRect(cx - 34, C.H - W2, 68, W2);
-    ctx.fillRect(0, cy - 34, W2, 68);
-    ctx.fillRect(C.W - W2, cy - 34, W2, 68);
-    // Side posts: gold, or best-machine color when surveyed.
-    ctx.fillStyle = postColor("N");
-    ctx.fillRect(cx - 36, 0, 3, W2); ctx.fillRect(cx + 33, 0, 3, W2);
-    ctx.fillStyle = postColor("S");
-    ctx.fillRect(cx - 36, C.H - W2, 3, W2); ctx.fillRect(cx + 33, C.H - W2, 3, W2);
-    ctx.fillStyle = postColor("W");
-    ctx.fillRect(0, cy - 36, W2, 3); ctx.fillRect(0, cy + 33, W2, 3);
-    ctx.fillStyle = postColor("E");
-    ctx.fillRect(C.W - W2, cy - 36, W2, 3); ctx.fillRect(C.W - W2, cy + 33, W2, 3);
-    // EXIT labels inside the mats, each tagged with the depth beyond:
-    // red = deadlier, green = safer, gray = same. Walk in to go through.
-    const here = Math.abs(C.G.roomX) + Math.abs(C.G.roomY);
-    const depths = {
-      N: Math.abs(C.G.roomX) + Math.abs(C.G.roomY - 1),
-      S: Math.abs(C.G.roomX) + Math.abs(C.G.roomY + 1),
-      W: Math.abs(C.G.roomX - 1) + Math.abs(C.G.roomY),
-      E: Math.abs(C.G.roomX + 1) + Math.abs(C.G.roomY),
-    };
-    function depthTag(d) {
-      if (d > here) return { txt: "D" + d + " ▲", col: "#ff8888" };
-      if (d < here) return { txt: "D" + d + " ▼", col: "#11d939" };
-      return { txt: "D" + d + " ＝", col: "#c7ccd6" };
+    for (const [k, [dx, dy]] of Object.entries(dirs)) {
+      const horiz = dx === 0;
+      const x = horiz ? cx - 34 : (dx < 0 ? 0 : C.W - W2);
+      const y = horiz ? (dy < 0 ? 0 : C.H - W2) : cy - 34;
+      ctx.fillStyle = sealed[k] ? "#1a1216" : "#3a2f10";
+      ctx.fillRect(x, y, horiz ? 68 : W2, horiz ? W2 : 68);
     }
+    const post = (k, x, y, w, h) => {
+      ctx.fillStyle = sealed[k] ? "#5a2a2a" : postColor(k);
+      ctx.fillRect(x, y, w, h);
+    };
+    post("N", cx - 36, 0, 3, W2); post("N", cx + 33, 0, 3, W2);
+    post("S", cx - 36, C.H - W2, 3, W2); post("S", cx + 33, C.H - W2, 3, W2);
+    post("W", 0, cy - 36, W2, 3); post("W", 0, cy + 33, W2, 3);
+    post("E", C.W - W2, cy - 36, W2, 3); post("E", C.W - W2, cy + 33, W2, 3);
+    // Labels inside the mats, then depth tags (red ▲ deadlier, green ▼ safer).
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.fillStyle = "#ffe066"; ctx.font = "bold 11px monospace";
-    ctx.fillText("EXIT", cx, W2 / 2 - 8);
-    ctx.fillText("EXIT", cx, C.H - W2 / 2 - 8);
-    ctx.fillText("EXIT", W2 / 2, cy - 8);
-    ctx.fillText("EXIT", C.W - W2 / 2, cy - 8);
-    ctx.font = "bold 10px monospace";
-    const tags = { N: [cx, W2 / 2 + 9], S: [cx, C.H - W2 / 2 + 9],
+    ctx.font = "bold 11px monospace";
+    const labelAt = { N: [cx, W2 / 2 - 8], S: [cx, C.H - W2 / 2 - 8],
+      W: [W2 / 2, cy - 8], E: [C.W - W2 / 2, cy - 8] };
+    const tagAt = { N: [cx, W2 / 2 + 9], S: [cx, C.H - W2 / 2 + 9],
       W: [W2 / 2, cy + 9], E: [C.W - W2 / 2, cy + 9] };
-    for (const k of ["N", "S", "W", "E"]) {
-      if (intel) {
-        // Surveyed: depth + guard count; posts already show best machine.
+    const here = C.roomDepth(C.G.roomX, C.G.roomY);
+    for (const k of Object.keys(dirs)) {
+      const [lx, ly] = labelAt[k];
+      if (sealed[k]) {
+        ctx.fillStyle = "#ff8888";
+        ctx.fillText("SEALED", lx, ly);
+        continue;
+      }
+      ctx.fillStyle = "#ffe066";
+      ctx.fillText("EXIT", lx, ly);
+      ctx.font = "bold 10px monospace";
+      const [tx, ty] = tagAt[k];
+      if (intel[k]) {
         const inf = intel[k];
         const arrow = inf.depth > here ? "▲" : inf.depth < here ? "▼" : "＝";
         ctx.fillStyle = inf.depth > here ? "#ff8888" : inf.depth < here ? "#11d939" : "#c7ccd6";
-        ctx.fillText("D" + inf.depth + arrow + "·" + inf.guards + "g", tags[k][0], tags[k][1]);
+        ctx.fillText("D" + inf.depth + arrow + "·" + inf.guards + "g", tx, ty);
       } else {
-        const tag = depthTag(depths[k]);
+        const d = C.roomDepth(C.G.roomX + dirs[k][0], C.G.roomY + dirs[k][1]);
+        const tag = d > here ? { txt: "D" + d + " ▲", col: "#ff8888" }
+          : d < here ? { txt: "D" + d + " ▼", col: "#11d939" }
+          : { txt: "D" + d + " ＝", col: "#c7ccd6" };
         ctx.fillStyle = tag.col;
-        ctx.fillText(tag.txt, tags[k][0], tags[k][1]);
+        ctx.fillText(tag.txt, tx, ty);
       }
+      ctx.font = "bold 11px monospace";
     }
-    // Outward chevrons just inside the room (door corridors stay clear).
+    // Outward chevrons just inside the room (never on sealed sides).
     const off = 4 + bob * 7;
     ctx.strokeStyle = gold; ctx.lineWidth = 3; ctx.lineCap = "round";
     function chev(x, y, dx, dy) {
-      // double chevron pointing along (dx, dy)
       for (let k = 0; k < 2; k++) {
         const bx = x + dx * k * 9, by = y + dy * k * 9;
         ctx.beginPath();
@@ -552,10 +555,30 @@
         ctx.stroke();
       }
     }
-    chev(cx, W2 + 16 + off, 0, -1);
-    chev(cx, C.H - W2 - 16 - off, 0, 1);
-    chev(W2 + 16 + off, cy, -1, 0);
-    chev(C.W - W2 - 16 - off, cy, 1, 0);
+    if (!sealed.N) chev(cx, W2 + 16 + off, 0, -1);
+    if (!sealed.S) chev(cx, C.H - W2 - 16 - off, 0, 1);
+    if (!sealed.W) chev(W2 + 16 + off, cy, -1, 0);
+    if (!sealed.E) chev(C.W - W2 - 16 - off, cy, 1, 0);
+    ctx.textBaseline = "alphabetic";
+  }
+
+  // Elevator pad in the exit room: warded (red) while its floor boss lives.
+  function drawElevator(room) {
+    if (room.kind !== "exit") return;
+    const ctx = C.ctx, pad = C.elevatorPos();
+    const locked = C.exitBossAlive(room);
+    const pulse = 0.5 + 0.5 * Math.sin(C.G.t * 3);
+    ctx.fillStyle = locked ? "#2a1520" : "#3a2f10";
+    ctx.fillRect(pad.x - 44, pad.y - 28, 88, 56);
+    ctx.strokeStyle = locked ? "#ff5555"
+      : "rgba(255,224,102," + (0.6 + 0.4 * pulse).toFixed(2) + ")";
+    ctx.lineWidth = 3;
+    ctx.strokeRect(pad.x - 44, pad.y - 28, 88, 56);
+    ctx.fillStyle = locked ? "#ff8888" : "#ffe066";
+    ctx.font = "bold 24px monospace"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillText("⬆", pad.x, pad.y - 6);
+    ctx.font = "bold 9px monospace";
+    ctx.fillText(locked ? "WARDED" : "ELEVATOR (E)", pad.x, pad.y + 17);
     ctx.textBaseline = "alphabetic";
   }
 
@@ -663,6 +686,7 @@
     }
     ctx.globalAlpha = 1;
     drawMachines(room, C.nearestMachine(false));
+    drawElevator(room);
     drawPickups(room);
     drawPlaced(room);
     drawGuards(room);
@@ -768,36 +792,47 @@
     } catch (e) { vigCache = false; }
   }
 
-  // 7x7 visited-room grid: brightness by depth, gold = vault, white = you.
+  // Full-floor board: every room is a cell; visited ones light up, the
+  // elevator is always marked, the current room is outlined.
   function drawMinimap(room) {
-    const ctx = C.ctx, cell = 11, R = 3;
-    const size = (R * 2 + 1) * cell;
-    const ox = C.W - size - 10, oy = 30;
-    ctx.fillStyle = "rgba(5,6,10,.8)";
-    ctx.fillRect(ox - 5, oy - 5, size + 10, size + 10);
+    const ctx = C.ctx, cell = 13, N = C.GRID;
+    const size = N * cell;
+    const ox = C.W - size - 18, oy = 34;
+    ctx.fillStyle = "rgba(5,6,10,.85)";
+    ctx.fillRect(ox - 6, oy - 6, size + 12, size + 12);
     ctx.strokeStyle = "#333a47"; ctx.lineWidth = 1;
-    ctx.strokeRect(ox - 5, oy - 5, size + 10, size + 10);
-    for (let dy = -R; dy <= R; dy++) {
-      for (let dx = -R; dx <= R; dx++) {
-        const r = C.rooms.get(C.roomKey(C.G.roomX + dx, C.G.roomY + dy));
-        if (!r) continue;
-        const x = ox + (dx + R) * cell, y = oy + (dy + R) * cell;
-        const d = Math.abs(C.G.roomX + dx) + Math.abs(C.G.roomY + dy);
-        ctx.globalAlpha = r._seen ? 1 : 0.35;
-        ctx.fillStyle = d >= 6 ? "#5a2a2a" : d >= 3 ? "#3a2a4d" : "#2a3342";
-        ctx.fillRect(x + 1, y + 1, cell - 2, cell - 2);
-        if (r.vault) {
-          ctx.strokeStyle = "#ffe066"; ctx.lineWidth = 1;
-          ctx.strokeRect(x + 1.5, y + 1.5, cell - 3, cell - 3);
-        }
-        if (dx === 0 && dy === 0) {
-          ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;
-          ctx.strokeRect(x + 0.5, y + 0.5, cell - 1, cell - 1);
-          ctx.fillStyle = "#fff";
-          ctx.fillRect(x + cell / 2 - 1, y + cell / 2 - 1, 2, 2);
+    ctx.strokeRect(ox - 6, oy - 6, size + 12, size + 12);
+    ctx.fillStyle = "#8b93a3"; ctx.font = "bold 9px monospace"; ctx.textAlign = "left";
+    ctx.fillText("FLOOR " + C.G.floor, ox - 4, oy - 10);
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+      const rr = C.rooms.get(C.roomKey(x, y));
+      const px = ox + x * cell, py = oy + y * cell;
+      const visited = !!(rr && rr._seen);
+      const here = x === C.G.roomX && y === C.G.roomY;
+      const isExit = x === N - 1 && y === N - 1;
+      const isEntry = x === 0 && y === 0;
+      ctx.globalAlpha = visited ? 1 : 0.45;
+      ctx.fillStyle = rr && rr.vault ? "#3a2a10" : visited ? "#2a3342" : "#171b22";
+      ctx.fillRect(px + 1, py + 1, cell - 2, cell - 2);
+      ctx.textAlign = "center";
+      if (isExit) {
+        ctx.fillStyle = "#ffe066"; ctx.font = "bold 9px monospace";
+        ctx.fillText("⬆", px + cell / 2, py + cell / 2 + 3);
+      } else if (isEntry && !visited) {
+        ctx.fillStyle = "#8b93a3"; ctx.font = "8px monospace";
+        ctx.fillText("IN", px + cell / 2, py + cell / 2 + 3);
+      } else if (visited && rr && rr.kind !== "hall") {
+        const g = { vault: "★", gacha: "🎲", lounge: "🛋" }[rr.kind];
+        if (g) {
+          ctx.fillStyle = "#ffe066"; ctx.font = "8px monospace";
+          ctx.fillText(g, px + cell / 2, py + cell / 2 + 3);
         }
       }
+      if (here) {
+        ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;
+        ctx.strokeRect(px + 0.5, py + 0.5, cell - 1, cell - 1);
+      }
+      ctx.globalAlpha = 1;
     }
-    ctx.globalAlpha = 1;
   }
 })(window.Casino);

@@ -7,6 +7,7 @@
     C.el("hParts").textContent = "🧩 " + (p.parts || 0);
     C.el("hHp").textContent = "❤ " + Math.max(0, p.hp) + "/" + p.maxHp;
     C.el("hThreat").textContent = "★ Threat " + C.G.threat;
+    C.el("hFloor").textContent = "🏢 Floor " + C.G.floor + "/" + C.FLOORS;
     C.el("hDepth").textContent = "🚪 Depth " + room.depth + " · Danger " + room.danger.toFixed(1);
     C.el("hTime").textContent = "⏱ " + C.fmtTime(C.G.t) + " · ☠" + C.G.kills + " · 🎰" + C.G.pulls;
     const prim = p.slots[0] ? "[" + C.SLOT_KEYS[0] + "] " + p.slots[0].name : null;

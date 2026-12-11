@@ -10,6 +10,7 @@
       return;
     }
     if ((e.key === "b" || e.key === "B") && C.G && C.G.over) { C.toggleSummary(); return; }
+    if (e.key === "Enter" && C.G && C.G.victory) { C.continueEndless(); return; }
     if (e.key === "Escape" && C.G && C.G.draft) { C.closeDraft(); return; }
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) e.preventDefault();
     C.keys[e.key.toLowerCase()] = true;
@@ -37,6 +38,23 @@
   C.ui.sumCopyAll.addEventListener("click", () => C.copyText(C.allEntriesText(), C.ui.sumCopyAll));
   C.ui.sumClose.addEventListener("click", () => C.toggleSummary(false));
   C.ui.startBtn.addEventListener("click", () => { C.audio.ensure(); C.audio.click(); C.startGame(); });
+  C.ui.victoryContinue.addEventListener("click", () => { C.audio.click(); C.continueEndless(); });
+  C.ui.victoryRetire.addEventListener("click", () => { C.audio.click(); C.retireRun(); });
+
+  // Test/debug hook (same idea as the tree app's __treeDebug): lets the
+  // jsdom suite drive the real loop without a browser.
+  window.__casinoDebug = {
+    C, G: () => C.G,
+    newRun: title => C.newRun(title),
+    update: dt => C.update(dt),
+    room: (x, y) => C.getRoom(x, y),
+    hold: (k, down) => { C.keys[k] = !!down; },
+    tap: k => {
+      C.keys[k] = true; C.update(1 / 60);
+      C.keys[k] = false; C.update(1 / 60);
+    },
+    elevator: () => C.takeElevator(),
+  };
 
   C.newRun(true);
   requestAnimationFrame(C.frame);

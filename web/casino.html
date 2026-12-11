@@ -97,6 +97,14 @@
   #draft .dbox { max-width:560px; max-height:100%; overflow:auto; background:#10131a;
     border:1px solid var(--accent); border-radius:12px; padding:16px 20px; }
   #draft h2 { margin:0 0 8px; text-align:center; font-size:1.1rem; }
+  #victory { position:absolute; inset:0; z-index:9; background:rgba(5,6,12,.9);
+    border-radius:10px; display:flex; align-items:center; justify-content:center; padding:18px; }
+  #victory.hide { display:none; }
+  #victory .vbox { max-width:560px; max-height:100%; overflow:auto; text-align:center;
+    background:#10131a; border:2px solid #ffe066; border-radius:12px; padding:18px 22px; }
+  #victory h2 { margin:0 0 8px; color:#ffe066; }
+  #victory p { font-size:.9rem; }
+  #victory button { display:block; width:100%; margin:8px 0 0; }
   #draftList .small { font-size:.85rem; opacity:.85; }
   .draftBtn { display:block; width:100%; margin:6px 0; padding:8px 10px; text-align:left;
     background:#20242e; color:#fff; border:1px solid #444; border-radius:8px; cursor:pointer; }
@@ -134,7 +142,7 @@
       <h2>🎰 CHAOS CASINO</h2>
       <p class="story">Broke in an endless realm of slot and gacha machines, you traded your
         <b>soul</b> for <b>100 coins</b>. Casino security is coming to collect it.
-        Pull the machines, get powerful, push deeper, and try to stay free.</p>
+        Pull the machines, get powerful, climb the floors, and try to stay free.</p>
       <div class="cols"><div>
         <b>How it works</b>
         <ul>
@@ -142,7 +150,8 @@
           <li>🎲 <b>Gacha</b> machines eat 1 ticket, spit out a <b>prize</b> (weapon, power, pet…).</li>
           <li>Press <kbd>E</kbd> at a machine to start a pull, then <b>walk away</b>. Come back for the loot.</li>
           <li>Every prize lands in the <b>build bar</b> under the HUD: weapons, powers, passives, pets.</li>
-          <li>Doors are tagged <b>D3 ▲</b> (deadlier) / <b>D1 ▼</b> (safer), walk into gold EXIT mats.</li>
+          <li>Each floor is a 4×4 board. Find the <b>gold elevator</b> (far corner) and clear <b>5 floors</b> to escape.</li>
+          <li>Doors are tagged with their depth; the board edge is sealed. Walk into gold EXIT mats.</li>
           <li>Pulls are <b>slow and loud</b>: nearby guards come to investigate.</li>
           <li>AoE and stray shots <b>wreck machines into parts</b> 🧩, tinkers build rigs, turrets and barricades from them.</li>
         </ul>
@@ -191,7 +200,13 @@
       <button id="startBtn" tabindex="-1">Take the coins (Enter)</button>
     </div></div>
     <div id="draft" class="hide"><div class="dbox"><h2 id="draftTitle">Draft</h2><div id="draftList"></div></div></div>
-    <div id="death"><div class="deadbox"><h2>Soul collected.</h2><p id="deathStats"></p><p id="deathLegacy"></p>
+    <div id="victory" class="hide"><div class="vbox">
+      <h2 id="victoryTitle">🏆</h2>
+      <p id="victoryBody"></p>
+      <button id="victoryContinue" class="pick">Keep playing (endless)</button>
+      <button id="victoryRetire" class="pick">Retire (cash out)</button>
+    </div></div>
+    <div id="death"><div class="deadbox"><h2 id="deathTitle">Soul collected.</h2><p id="deathStats"></p><p id="deathLegacy"></p>
       <div id="deathMachine" class="hide">
         <h3 id="dmTitle">Soul Slot</h3>
         <div id="dmReels"><div class="dmreel">?</div><div class="dmreel">?</div><div class="dmreel">?</div></div>
@@ -226,6 +241,7 @@
     <span class="pill" id="hCoins">🪙 100</span>
     <span class="pill" id="hHp">❤ 3/3</span>
     <span class="pill" id="hThreat">★ Threat 0</span>
+    <span class="pill" id="hFloor">🏢 Floor 1/5</span>
     <span class="pill" id="hDepth">🚪 Depth 0 · Danger 1.0</span>
     <span class="pill" id="hTime">⏱ 0:00</span>
     <span class="pill" id="hWeapon">🥊 Unarmed</span>

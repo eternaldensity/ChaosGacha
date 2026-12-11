@@ -3,6 +3,9 @@
 window.Casino = window.Casino || {};
 (function (C) {
   C.W = 960; C.H = 540; C.WALL = 46;
+  // Floor structure: a GRID x GRID room board per floor, FLOORS floors to
+  // escape (endless afterwards). Depth keeps scaling across floors.
+  C.GRID = 4; C.FLOORS = 5;
 
   // Machine footprint + interaction/pickup radii.
   C.MW = 96; C.MH = 84;
