@@ -68,7 +68,8 @@
   function updateWaves(dt, room) {
     C.G.waveT -= dt;
     if (C.G.waveT > 0) return;
-    C.G.waveT = Math.max(25, 60 - C.G.threat * 5 - room.danger * 2);
+    C.G.waveT = Math.max(25, 60 - C.G.threat * 5 - room.danger * 2) *
+      (((C.G.mutator && C.G.mutator.waveMult) || 1));
     // Threat 4+: the Collector may come instead of a pack (one at a time).
     if (C.G.threat >= 4 && !room.guards.some(g => g.type === "collector") && Math.random() < 0.3) {
       room.guards.push(C.makeBoss(room, room.danger, room.depth));

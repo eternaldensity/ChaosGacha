@@ -229,17 +229,101 @@
       const j = Math.floor(Math.random() * (i + 1));
       const t = cells[i]; cells[i] = cells[j]; cells[j] = t;
     }
-    ["vault", "gacha", "lounge"].forEach((kind, i) => {
+    ["vault", "gacha", "shop", "lounge", "security"].forEach((kind, i) => {
       const c = cells[i];
       if (c) plan[c[1]][c[0]] = kind;
     });
     return plan;
   };
-  C.newFloor = function () { C.G.plan = C.newFloorPlan(); };
+
+  // Floor mutators: one per floor, always visible in the HUD. They are
+  // hooks read by machine payouts, guard stats and wave pacing.
+  C.MUTATORS = [
+    { id: "audit", label: "Audit night", desc: "+1 guard per room", bad: true, guards: 1 },
+    { id: "loose", label: "Loose slots", desc: "Slot coin payouts +20%", good: true, coinMult: 1.2 },
+    { id: "rush", label: "Rush hour", desc: "Waves arrive 25% sooner", bad: true, waveMult: 0.75 },
+    { id: "comp", label: "Comp night", desc: "Jackpots twice as likely", good: true, jackpot: 0.01 },
+    { id: "lockdown", label: "Lockdown drill", desc: "Guards move 20% faster", bad: true, guardSpeed: 1.2 },
+    { id: "quiet", label: "Quiet floor", desc: "Guards move 15% slower", good: true, guardSpeed: 0.85 },
+    { id: "highlimit", label: "High-limit night", desc: "Slot tickets one tier richer", good: true, ticketPlus: 1 },
+  ];
+  C.newFloor = function () {
+    C.G.plan = C.newFloorPlan();
+    const prev = C.G.mutator && C.G.mutator.id;
+    const opts = C.MUTATORS.filter(m => m.id !== prev);
+    C.G.mutator = opts[Math.floor(Math.random() * opts.length)];
+  };
   C.roomKind = function (x, y) {
     return (C.G.plan && C.G.plan[y] && C.G.plan[y][x]) || "hall";
   };
   C.elevatorPos = () => ({ x: C.W / 2, y: C.H / 2 });
+
+  // The chip cage stocks four distinct offers per shop room. Prices scale
+  // with the floor; stock is rolled once and stays fixed for the room.
+  C.rollShop = function (room) {
+    const depth = room.depth;
+    const tiers = C.allowedTiers(depth);
+    const pickTier = () => tiers[Math.floor(Math.random() * tiers.length)];
+    const pool = [
+      () => ({ kind: "heal", label: "Comped buffet", desc: "Heal 2 HP",
+        price: 18 + depth * 3 }),
+      () => { const t = pickTier(); return { kind: "ticket", arg: t.id,
+        label: "Chip cage", desc: "1× " + t.label + " ticket",
+        price: Math.round(20 + C.tierIdx(t.id) * 25) }; },
+      () => ({ kind: "end", label: "House doctor", desc: "+2 END (max HP)",
+        price: 45 + depth * 6 }),
+      () => { const st = C.STAT_NAMES[Math.floor(Math.random() * C.STAT_NAMES.length)];
+        return { kind: "stat", arg: st, label: "Table coach", desc: "+1 " + st,
+          price: 35 + depth * 4 }; },
+      () => ({ kind: "parts", label: "Maintenance bay", desc: "+6 🧩 parts",
+        price: 24 }),
+      () => ({ kind: "consumable", label: "Vending machine",
+        desc: "a random satchel item", price: 20 }),
+      () => ({ kind: "survey", label: "Pit boss tip sheet",
+        desc: "60s of door intel", price: 22 }),
+      () => ({ kind: "bribe", label: "Bribe the pit boss",
+        desc: "Threat -1", price: 60 }),
+      () => ({ kind: "pet", label: "Adoption corner", desc: "a familiar",
+        price: 120 }),
+    ];
+    for (let i = pool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = pool[i]; pool[i] = pool[j]; pool[j] = t;
+    }
+    return pool.slice(0, 4).map(make => Object.assign(make(), { bought: false }));
+  };
+
+  C.useConsole = function (room) {
+    if (room.consoleUsed) {
+      C.showCard("Console dark", "The security desk is already picked clean.", "", 1800);
+      return;
+    }
+    room.consoleUsed = true;
+    C.G.threat = Math.max(0, C.G.threat - 1);
+    C.G.p.surveyT = Math.max(C.G.p.surveyT || 0, 60);
+    C.G.p.tickets.silver++;
+    C.G.p.coins += 20;
+    C.showCard("👁 Security files",
+      "Cameras looped: 60s of door intel, Threat -1, +1 silver ticket, +20 coins.",
+      "", 3200);
+    C.updateHud();
+  };
+
+  // Center-stage props: shop counter, security console. Returns true when
+  // the press was spent on a prop (so no machine pull starts).
+  C.trySpecial = function () {
+    const room = C.curRoom(), p = C.G.p;
+    const near = (x, y, r) => Math.hypot(p.x - x, p.y - y) <= (r || 72);
+    if (room.kind === "shop" && near(C.W / 2, C.H / 2)) {
+      C.openDraft({ kind: "shop", room });
+      return true;
+    }
+    if (room.kind === "security" && near(C.W / 2, C.H / 2)) {
+      C.useConsole(room);
+      return true;
+    }
+    return false;
+  };
   C.exitBossAlive = function (room) {
     return (room.guards || []).some(g => g.type === "collector" || g.type === "roller");
   };
@@ -263,6 +347,7 @@
       entry: { n: 6, gacha: 2 }, hall: { n: 12, gacha: 4 },
       gacha: { n: 12, gacha: 9 }, vault: { n: 12, gacha: 4 },
       exit: { n: 8, gacha: 3 }, lounge: { n: 2, gacha: 1 },
+      shop: { n: 0, gacha: 0 }, security: { n: 0, gacha: 0 },
     }[kind] || { n: 12, gacha: 4 };
     const pool = C.allowedTiers(depth);
     const tierPool = kind === "vault" && pool.length > 2 ? pool.slice(-2) : pool;
@@ -298,10 +383,12 @@
     });
     // Guards by room type: entry and lounges are calm, vaults run a skeleton
     // crew, exits hold a gatekeeper (the boss joins on first entry at F2+).
-    const nGuards = kind === "entry" || kind === "lounge" ? 0
+    const mutGuards = (C.G.mutator && C.G.mutator.guards) || 0;
+    const nGuards = kind === "entry" || kind === "lounge" || kind === "shop" ? 0
+      : kind === "security" ? 2
       : kind === "vault" ? 1
       : kind === "exit" ? 1
-      : Math.min(6, 1 + Math.floor(danger / 1.6) + (C.G.guardBonus || 0));
+      : Math.min(6, 1 + Math.floor(danger / 1.6) + (C.G.guardBonus || 0) + mutGuards);
     let placed = 0, guardTries = 0;
     while (placed < nGuards && guardTries++ < 40) {
       const gd = C.makeGuard(room, danger);
@@ -309,6 +396,7 @@
       room.guards.push(gd);
       placed++;
     }
+    if (kind === "shop") room.shop = C.rollShop(room);
     C.rooms.set(k, room);
     return room;
   };
@@ -461,7 +549,8 @@
       x: C.WALL + 60 + Math.random() * (C.W - C.WALL * 2 - 120),
       y: C.WALL + 110 + Math.random() * (C.H - C.WALL * 2 - 220),
       hp, maxHp: hp,
-      speed: kit.spd + danger * 6 + th * 7,
+      speed: (kit.spd + danger * 6 + th * 7) *
+        (((C.G && C.G.mutator && C.G.mutator.guardSpeed) || 1)),
       sight: kit.sight + danger * 8, atkCd: 0, chase: false,
       ranged: !!kit.ranged, type,
       touchDmg: kit.touch, size: kit.size || 1,
@@ -502,12 +591,15 @@
     if (!room._seen) {
       room._seen = true;
       const KINDS = { entry: "Lobby", hall: "Slots hall", gacha: "Gacha lounge",
-        vault: "★ VAULT ★", exit: "⬆ ELEVATOR", lounge: "Lounge" };
+        vault: "★ VAULT ★", exit: "⬆ ELEVATOR", lounge: "Lounge",
+        shop: "🛒 Chip cage", security: "👁 Security office" };
       const tiers = [...new Set(room.machines.map(m => m.tier))].join(", ");
       C.showCard("F" + C.G.floor + " · " + (KINDS[room.kind] || "Casino") +
         " · depth " + room.depth + " · danger " + room.danger.toFixed(1),
         room.kind === "exit"
           ? "The way up. " + (C.exitBossAlive(room) ? "The boss holds the key." : "Step on the gold pad, press E.")
+          : room.kind === "shop" ? "Four offers, cash only. Press E at the counter."
+          : room.kind === "security" ? "Console at the centre: one free score per floor."
           : room.vault ? "Top-tier machines, skeleton crew. Grab it all, loudly."
           : room.machines.length + " machines (" + tiers + "). " + room.guards.length + " guards on floor.",
         room.depth >= 4 ? "Platinum+ country. Watch the timer." : "", 2600);
@@ -544,9 +636,11 @@
     G.p.inv = Math.max(G.p.inv, 1.2);
     C.projs.length = 0;
     C.onEnterRoom();
+    const mut = G.mutator;
     C.showCard("⬆ Floor " + G.floor + (G.floor === C.FLOORS ? " · PENTHOUSE" : ""),
       "A fresh board. " + (G.floor >= 2
-        ? "The elevator is guarded now." : "Find the gold elevator in the far corner."),
+        ? "The elevator is guarded now." : "Find the gold elevator in the far corner.") +
+      (mut ? " " + (mut.good ? "★ " : "⚠ ") + mut.label + ": " + mut.desc + "." : ""),
       "+" + coins + " coins, " + tickets.join(" + ") + " tickets, +1 HP.", 4000);
     C.updateHud();
   };

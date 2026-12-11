@@ -9,6 +9,7 @@
   C.rollSlotPayout = function (t) {
     const luck = (C.G && C.luck && C.luck()) || 0;
     const cm = (C.coinMult && C.coinMult()) || 1;
+    const mut = (C.G && C.G.mutator) || {};
     const r = Math.random();
     const idx = C.TIERS.indexOf(t);
     const up = C.TIERS[Math.min(C.TIERS.length - 1, idx + 1)];
@@ -17,17 +18,23 @@
       if (rr < 0.9 && idx > 0) return C.TIERS[idx - 1].id;
       return up.id;
     };
-    if (r < 0.01 + 0.005 * luck) return { kind: "jackpot", coins: Math.round(t.cost * 10 * cm), ticket: t.id };
+    if (r < 0.01 + 0.005 * luck + (mut.jackpot || 0)) {
+      return { kind: "jackpot", coins: Math.round(t.cost * 10 * cm), ticket: t.id };
+    }
     if (r < 0.31) {
       let tk = ticketFor(Math.random());
-      // Luck can bump the ticket up one tier.
-      if (luck > 0 && Math.random() < 0.05 * luck) {
+      // Luck can bump the ticket up one tier; comp night always does.
+      if ((luck > 0 && Math.random() < 0.05 * luck) || mut.ticketPlus) {
         const i = C.TIERS.findIndex(x => x.id === tk);
-        tk = C.TIERS[Math.min(C.TIERS.length - 1, i + 1)].id;
+        const bump = mut.ticketPlus || 1;
+        tk = C.TIERS[Math.min(C.TIERS.length - 1, i + bump)].id;
       }
       return { kind: "ticket", ticket: tk };
     }
-    if (r < 0.86) return { kind: "coins", coins: Math.round(t.cost * (0.6 + Math.random() * 1.6) * cm) };
+    if (r < 0.86) {
+      return { kind: "coins", coins: Math.round(
+        t.cost * (0.6 + Math.random() * 1.6) * cm * (mut.coinMult || 1)) };
+    }
     return { kind: "nothing" };
   };
 

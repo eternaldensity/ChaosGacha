@@ -562,6 +562,36 @@
     ctx.textBaseline = "alphabetic";
   }
 
+  // Center-stage props: the chip cage counter and the security console.
+  function drawRoomProps(room) {
+    const ctx = C.ctx, x = C.W / 2, y = C.H / 2;
+    if (room.kind === "shop") {
+      ctx.fillStyle = "#241a10";
+      ctx.fillRect(x - 62, y - 26, 124, 52);
+      ctx.strokeStyle = "#ffe066"; ctx.lineWidth = 3;
+      ctx.strokeRect(x - 62, y - 26, 124, 52);
+      ctx.fillStyle = "#ffe066"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.font = "bold 20px monospace";
+      ctx.fillText("🛒", x - 30, y + 1);
+      ctx.font = "bold 10px monospace";
+      ctx.fillText("CHIP CAGE (E)", x + 18, y + 1);
+      ctx.textBaseline = "alphabetic";
+    } else if (room.kind === "security") {
+      ctx.fillStyle = "#101820";
+      ctx.fillRect(x - 54, y - 24, 108, 48);
+      ctx.strokeStyle = room.consoleUsed ? "#333a47" : "#7df9ff";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(x - 54, y - 24, 108, 48);
+      ctx.fillStyle = room.consoleUsed ? "#333a47" : "#7df9ff";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.font = "bold 18px monospace";
+      ctx.fillText("👁", x - 26, y + 1);
+      ctx.font = "bold 10px monospace";
+      ctx.fillText(room.consoleUsed ? "CONSOLE DARK" : "CONSOLE (E)", x + 20, y + 1);
+      ctx.textBaseline = "alphabetic";
+    }
+  }
+
   // Elevator pad in the exit room: warded (red) while its floor boss lives.
   function drawElevator(room) {
     if (room.kind !== "exit") return;
@@ -687,6 +717,7 @@
     ctx.globalAlpha = 1;
     drawMachines(room, C.nearestMachine(false));
     drawElevator(room);
+    drawRoomProps(room);
     drawPickups(room);
     drawPlaced(room);
     drawGuards(room);

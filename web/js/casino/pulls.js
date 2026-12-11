@@ -18,6 +18,8 @@
     if (C.G.over || C.G.title) return;
     // The elevator pad is the way up, not a machine.
     if (C.tryElevator && C.tryElevator()) return;
+    // Shop counters and security consoles are props, not machines.
+    if (C.trySpecial && C.trySpecial()) return;
     const m = C.nearestMachine(true);
     if (!m) return;
     const t = C.tierById(m.tier);

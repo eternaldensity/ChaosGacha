@@ -8,6 +8,15 @@
     C.el("hHp").textContent = "❤ " + Math.max(0, p.hp) + "/" + p.maxHp;
     C.el("hThreat").textContent = "★ Threat " + C.G.threat;
     C.el("hFloor").textContent = "🏢 Floor " + C.G.floor + "/" + C.FLOORS;
+    const mut = C.G.mutator;
+    if (mut) {
+      const mutEl = C.el("hMut");
+      if (mutEl) {
+        mutEl.textContent = (mut.good ? "★ " : "⚠ ") + mut.label;
+        mutEl.title = mut.desc;
+        mutEl.style.borderColor = mut.good ? "#11d939" : "#ff8c00";
+      }
+    }
     C.el("hDepth").textContent = "🚪 Depth " + room.depth + " · Danger " + room.danger.toFixed(1);
     C.el("hTime").textContent = "⏱ " + C.fmtTime(C.G.t) + " · ☠" + C.G.kills + " · 🎰" + C.G.pulls;
     const prim = p.slots[0] ? "[" + C.SLOT_KEYS[0] + "] " + p.slots[0].name : null;

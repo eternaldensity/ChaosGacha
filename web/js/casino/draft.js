@@ -108,6 +108,47 @@
     render();
   };
 
+  // Shop purchases: spend coins, apply the offer, mark it sold. The stock
+  // itself is rolled when the room is first generated (state.rollShop).
+  C.shopBuy = function (i) {
+    const G = C.G, mode = G.draft;
+    if (!mode || mode.kind !== "shop") return;
+    const o = mode.room.shop[i];
+    if (!o || o.bought || G.p.coins < o.price) return;
+    G.p.coins -= o.price;
+    o.bought = true;
+    const p = G.p, at = (txt, col) => C.floater(p.x, p.y - 24, txt, col);
+    if (o.kind === "heal") {
+      p.hp = Math.min(p.maxHp, p.hp + 2); at("+2 HP", "#11d939");
+    } else if (o.kind === "ticket") {
+      p.tickets[o.arg] = (p.tickets[o.arg] || 0) + 1; at("+1 🎟 " + o.arg, "#aed1d1");
+    } else if (o.kind === "end") {
+      C.modStat("END", 2);
+    } else if (o.kind === "stat") {
+      C.modStat(o.arg, 1);
+    } else if (o.kind === "parts") {
+      p.parts += 6; at("+6 🧩", "#ffe066");
+    } else if (o.kind === "consumable") {
+      const kinds = ["bomb", "potion", "decoy"];
+      const k = kinds[Math.floor(Math.random() * kinds.length)];
+      C.satAdd(k, 2 + G.floor); at(k + " stocked", "#ffe066");
+    } else if (o.kind === "survey") {
+      p.surveyT = Math.max(p.surveyT || 0, 60); at("doors tagged 60s", "#7df9ff");
+    } else if (o.kind === "bribe") {
+      G.threat = Math.max(0, G.threat - 1); at("Threat -1", "#11d939");
+    } else if (o.kind === "pet") {
+      try {
+        const res = window.ChaosGacha.roll(C.entries(), null, "familiar",
+          Math.max(0.1, G.floor * 0.8), G.floor + 1, G.floor + 2,
+          { hideNsfw: true, hideNoncon: true }, Math.random);
+        C.applyFamiliar(res);
+      } catch (e) { C.modStat("CHA", 2); }
+    }
+    C.audio.build();
+    C.updateHud();
+    render();
+  };
+
   function render() {
     const G = C.G, mode = G.draft;
     const box = C.ui.draftList;
@@ -118,7 +159,22 @@
       if (cls) d.className = cls;
       return d;
     };
-    if (mode.kind === "build") {
+    if (mode.kind === "shop") {
+      const room = mode.room;
+      box.appendChild(el("p", "🛒 The chip cage. You have " + C.G.p.coins +
+        "🪙. Each offer sells once.", "small"));
+      room.shop.forEach((o, i) => {
+        const afford = !o.bought && C.G.p.coins >= o.price;
+        const b = el("button", (o.bought ? "SOLD: " : "Buy ") + o.label + ": " +
+          o.desc + (o.bought ? "" : " (" + o.price + "🪙)"),
+          "draftBtn" + (afford ? "" : " dim"));
+        if (afford) b.addEventListener("click", () => C.shopBuy(i));
+        box.appendChild(b);
+      });
+      const done = el("button", "Leave (Esc)", "draftBtn dim");
+      done.addEventListener("click", () => C.closeDraft());
+      box.appendChild(done);
+    } else if (mode.kind === "build") {
       box.appendChild(el("p", "🔧 " + mode.ab.name + ": parts: " + C.G.p.parts +
         "🧩. Builds up to " + mode.ab.power + ". Placed in front of you."));
       C.buildOptions(mode.ab).forEach((o, i) => {
@@ -167,7 +223,8 @@
       done.addEventListener("click", () => C.closeDraft());
       box.appendChild(done);
     }
-    C.ui.draftTitle.textContent = mode.kind === "build" ? "🔧 Tinker bench"
+    C.ui.draftTitle.textContent = mode.kind === "shop" ? "🛒 Chip cage"
+      : mode.kind === "build" ? "🔧 Tinker bench"
       : mode.kind === "new" ? "🎰 Slots full: draft!" : "🎒 Stash manager";
   }
 })(window.Casino);

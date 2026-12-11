@@ -185,6 +185,71 @@ function boot() {
         G.p.hp === Math.min(G.p.maxHp, before + 1), `hp ${G.p.hp}`);
     }
 
+    // ---- floor mutators ---------------------------------------------------
+    dbg.newRun(false);
+    G = dbg.G();
+    ok("casino: every floor has a mutator",
+      !!G.mutator && C.MUTATORS.some(m => m.id === G.mutator.id),
+      G.mutator && G.mutator.label);
+    const bronze = C.TIERS[0];
+    const avgCoins = (mut, n) => {
+      G.mutator = mut;
+      let tot = 0;
+      for (let i = 0; i < n; i++) {
+        const pay = C.rollSlotPayout(bronze);
+        tot += pay.coins || 0;
+      }
+      return tot / n;
+    };
+    const base = avgCoins({}, 4000), boosted = avgCoins({ coinMult: 2 }, 4000);
+    ok("casino: mutators can multiply slot coin payouts",
+      boosted > base * 1.7 && boosted < base * 2.3,
+      `${base.toFixed(1)} -> ${boosted.toFixed(1)}`);
+
+    // ---- shop + security rooms --------------------------------------------
+    let shopAt = null, secAt = null;
+    for (let t = 0; t < 80 && (!shopAt || !secAt); t++) {
+      G.floor = 40 + t; C.newFloor();
+      for (let y = 0; y < C.GRID; y++) for (let x = 0; x < C.GRID; x++) {
+        const k = C.roomKind(x, y);
+        if (k === "shop" && !shopAt) shopAt = { x, y };
+        if (k === "security" && !secAt) secAt = { x, y };
+      }
+    }
+    ok("casino: boards stock a shop and a security office", !!shopAt && !!secAt);
+
+    G.p.coins = 1000;
+    G.roomX = shopAt.x; G.roomY = shopAt.y;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 40;
+    C.onEnterRoom();
+    const shopRoom = C.curRoom();
+    ok("casino: a shop stocks four offers", shopRoom.shop.length === 4);
+    dbg.tap("e");
+    ok("casino: E at the counter opens the chip cage",
+      !!G.draft && G.draft.kind === "shop", G.draft && G.draft.kind);
+    const buyBtn = [...d.querySelectorAll("#draftList button")]
+      .find(b => /^Buy /.test(b.textContent));
+    const coinsBefore = G.p.coins;
+    if (buyBtn) buyBtn.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+    ok("casino: buying an offer spends coins and marks it sold",
+      shopRoom.shop.some(o => o.bought) && G.p.coins < coinsBefore,
+      `coins ${coinsBefore} -> ${G.p.coins}`);
+    C.closeDraft();
+
+    G.threat = 2;
+    G.p.surveyT = 0;
+    const silverBefore = G.p.tickets.silver;
+    G.roomX = secAt.x; G.roomY = secAt.y;
+    G.p.x = C.W / 2; G.p.y = C.H / 2 + 40;
+    C.onEnterRoom();
+    dbg.tap("e");
+    ok("casino: the security console scores intel, threat and a ticket",
+      G.threat === 1 && G.p.surveyT > 50 && G.p.tickets.silver === silverBefore + 1,
+      `threat ${G.threat} survey ${G.p.surveyT} silver ${G.p.tickets.silver}`);
+    const silverAfter = G.p.tickets.silver;
+    dbg.tap("e");
+    ok("casino: the console only pays once", G.p.tickets.silver === silverAfter);
+
     dom.window.close();
   } finally {
     server.kill();
