@@ -2,8 +2,15 @@
 /* Payout tables: slot odds/symbols + gacha rolls via the shared engine.
  * Depends on: config, state (runtime G). */
 (function (C) {
+  // Stake sizes: a bigger bet costs more, pays more and feeds the room's
+  // jackpot faster. Z cycles it.
+  C.BETS = [1, 3, 5];
+  C.betMult = function () {
+    return C.BETS[(C.G && C.G.p.betIdx) || 0] || 1;
+  };
   C.slotCost = function (t) {
-    return Math.max(1, Math.round(t.cost * (1 - C.G.p.discount) * (C.G.costMult || 1)));
+    return Math.max(1, Math.round(t.cost * (1 - C.G.p.discount) *
+      (C.G.costMult || 1) * C.betMult()));
   };
 
   C.rollSlotPayout = function (t) {

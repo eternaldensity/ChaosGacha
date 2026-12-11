@@ -296,6 +296,17 @@
           ctx.fillStyle = m.pull.fin != null ? "#11d939" : t.color;
           ctx.fillRect(m.x - hw + 7, m.y - hh - 10, (C.MW - 14) * f, 5);
         }
+        // Timing game: gold zone with a sweeping marker (E to stop it).
+        if (m.pull && m.pull.timing) {
+          const tm = m.pull.timing;
+          const bw = C.MW - 20, bx = m.x - bw / 2, by = m.y - hh - 24;
+          ctx.fillStyle = "#000"; ctx.fillRect(bx, by, bw, 6);
+          ctx.fillStyle = tm.used ? (tm.hit ? "#11d939" : "#3a3f4a")
+            : "rgba(255,224,102,.35)";
+          ctx.fillRect(bx + bw * 0.40, by, bw * 0.20, 6);
+          ctx.fillStyle = tm.used ? (tm.hit ? "#11d939" : "#8b93a3") : "#fff";
+          ctx.fillRect(bx + bw * tm.pos - 1.5, by - 2, 3, 10);
+        }
       }
     }
   }
@@ -473,6 +484,24 @@
     const pre = ctx.measureText("F" + C.G.floor + " · DEPTH " + room.depth + " · ").width;
     ctx.fillStyle = dangerColor(room.danger);
     ctx.fillText("DANGER " + room.danger.toFixed(1), x + 10 + pre, y + 13);
+    ctx.textBaseline = "alphabetic";
+  }
+
+  // Room jackpot pot: fed by every stake, paid on 7-7-7.
+  function drawJackpot(room) {
+    const ctx = C.ctx;
+    const pot = room.jackpot || 0;
+    const label = "🎰 JACKPOT " + pot;
+    ctx.font = "bold 11px monospace";
+    const w = ctx.measureText(label).width + 18;
+    const x = C.WALL + 8, y = 36;
+    ctx.fillStyle = "rgba(5,6,10,.88)";
+    rr(x, y, w, 22, 11); ctx.fill();
+    ctx.strokeStyle = pot > 0 ? "#ffe066" : "#333a47";
+    ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = pot > 0 ? "#ffe066" : "#8b93a3";
+    ctx.textAlign = "left"; ctx.textBaseline = "middle";
+    ctx.fillText(label, x + 9, y + 12);
     ctx.textBaseline = "alphabetic";
   }
 
@@ -704,6 +733,7 @@
     ctx.fillRect(0, 0, C.WALL, C.H); ctx.fillRect(C.W - C.WALL, 0, C.WALL, C.H);
     drawDoors();
     drawDepthPill(room);
+    drawJackpot(room);
 
     drawWalls(room);
     // Scorch marks where machines died.

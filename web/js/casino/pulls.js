@@ -35,11 +35,19 @@
       } else {
         C.G.p.coins -= c;
       }
+      const bet = C.betMult();
+      const rm = C.curRoom();
+      // Part of every stake feeds the room's jackpot: hot machines pay big.
+      rm.jackpot = (rm.jackpot || 0) + Math.round(c * 0.4);
       const pay = C.rollSlotPayout(t);
+      if (pay.coins) pay.coins = Math.round(pay.coins * bet);
       const syms = C.symbolsFor(pay);
       const total = C.SYMS.length * C.REEL_H;
       m.pull = {
         t: 0, dur: t.pull * C.pullMul() * (C.G.p.pullMul || 1), pay, syms, fin: null,
+        // Stop-the-marker timing game: land in the gold zone to upgrade.
+        timing: { pos: Math.random(), dir: 1, speed: 0.55 + Math.random() * 0.2,
+          used: false, hit: false },
         // Each reel scrolls a wrapping symbol tape, then lands on its target.
         reels: syms.map((s, i) => ({
           pos: Math.random() * total, vel: 300 + i * 40,
@@ -72,6 +80,26 @@
     C.updateHud();
   };
 
+  // Press E again mid-spin to stop the marker in the gold zone: upgrades the
+  // payout one step. One attempt per pull; walking away forfeits it.
+  C.tryTimeBonus = function () {
+    const p = C.G.p;
+    let best = null, bd = C.INTERACT_R;
+    for (const m of C.curRoom().machines) {
+      if (!m.pull || !m.pull.timing || m.pull.timing.used) continue;
+      const d = Math.hypot(m.x - p.x, m.y - p.y);
+      if (d < bd) { bd = d; best = m; }
+    }
+    if (!best) return false;
+    const tm = best.pull.timing;
+    tm.used = true;
+    tm.hit = tm.pos >= 0.40 && tm.pos <= 0.60;
+    C.floater(best.x, best.y - C.MH / 2 - 16,
+      tm.hit ? "PERFECT!" : "mistimed", tm.hit ? "#ffe066" : "#8b93a3");
+    if (tm.hit) C.audio.jackpot(); else C.audio.dry();
+    return true;
+  };
+
   function dropSpot(room, m) {
     const front = m.y < C.H / 2 ? 1 : -1;
     return {
@@ -93,7 +121,26 @@
     else m.lastPrize = { name: pull.gacha.res.name, rarity: pull.gacha.res.rarity };
     C.G.pulls++;
     if (m.kind === "slot") {
-      const pay = pull.pay, at = { x: m.x, y: m.y };
+      let pay = pull.pay;
+      const at = { x: m.x, y: m.y };
+      // Timing hit: coins become a ticket, tickets climb a tier, jackpots double.
+      if (pull.timing && pull.timing.hit) {
+        const idx = C.tierIdx(t.id);
+        if (pay.kind === "coins") pay = { kind: "ticket", ticket: t.id };
+        else if (pay.kind === "ticket") {
+          pay = { kind: "ticket",
+            ticket: C.TIERS[Math.min(C.TIERS.length - 1, idx + 1)].id };
+        } else if (pay.kind === "jackpot") {
+          pay = Object.assign({}, pay, { coins: pay.coins * 2 });
+        } else pay = { kind: "ticket", ticket: t.id };
+        C.floater(at.x, at.y - 66, "TIMING BONUS", "#ffe066");
+      }
+      // The room's pot rides any 7-7-7.
+      if (pay.kind === "jackpot") {
+        const pot = room.jackpot || 0;
+        room.jackpot = 0;
+        if (pot) pay = Object.assign({}, pay, { coins: pay.coins + pot });
+      }
       if (pay.kind === "jackpot") {
         C.audio.jackpot();
         C.spawnP(m.x, m.y - 20, 50,
@@ -181,6 +228,12 @@
     const frac = Math.min(1, pull.t / pull.dur);
     var settled;
     if (m.kind === "slot") {
+      const tm = pull.timing;
+      if (tm) {
+        tm.pos += tm.dir * tm.speed * dt;
+        if (tm.pos >= 1) { tm.pos = 1; tm.dir = -1; }
+        if (tm.pos <= 0) { tm.pos = 0; tm.dir = 1; }
+      }
       pull.reels.forEach((reel, i) => tickSlotReel(reel, dt, frac >= REEL_LOCKS[i], pull.t));
       settled = pull.reels.every(r => r.state === "locked");
     } else {

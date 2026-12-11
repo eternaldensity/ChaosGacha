@@ -8,12 +8,13 @@
   let prevB = false;
   let prevQ = false;
   let prevC = false;
+  let prevZ = false;
 
   // Edge-trigger state can't settle while a modal pauses the sim (an E press
   // that opened the victory overlay stays "held"). Reset it whenever the sim
   // resumes so the next press always registers.
   C.resetInputEdges = function () {
-    prevE = prevP = prevB = prevQ = prevC = false;
+    prevE = prevP = prevB = prevQ = prevC = prevZ = false;
   };
 
   C.frame = function (ts) {
@@ -217,8 +218,18 @@
 
     // Edge-triggered E: one press starts one pull, then walk away.
     const eDown = !!C.keys["e"];
-    if (eDown && !prevE) C.tryStartPull();
+    if (eDown && !prevE) {
+      if (!(C.tryTimeBonus && C.tryTimeBonus())) C.tryStartPull();
+    }
     prevE = eDown;
+    // Z cycles the stake size for slot pulls (1x / 3x / 5x).
+    const zDown = !!C.keys["z"];
+    if (zDown && !prevZ) {
+      p.betIdx = ((p.betIdx || 0) + 1) % C.BETS.length;
+      C.floater(p.x, p.y - 26, "bet ×" + C.BETS[p.betIdx], "#ffe066");
+      C.updateHud();
+    }
+    prevZ = zDown;
     const pDown = !!C.keys["p"];
     if (pDown && !prevP) C.rotatePets();
     prevP = pDown;

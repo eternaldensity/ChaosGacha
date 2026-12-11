@@ -255,6 +255,48 @@ function boot(seed) {
     dbg.tap("e");
     ok("casino: the console only pays once", G.p.tickets.silver === silverAfter);
 
+    // ---- stake, timing bonus, jackpot pot ---------------------------------
+    dbg.newRun(false);
+    G = dbg.G();
+    const sroom = C.curRoom();
+    const sm = sroom.machines.find(x => x.kind === "slot");
+    G.p.x = sm.x; G.p.y = sm.y + 60;
+    const baseCost = C.slotCost(C.tierById(sm.tier));
+    dbg.tap("z");
+    ok("casino: Z cycles the stake",
+      G.p.betIdx === 1 && C.slotCost(C.tierById(sm.tier)) === baseCost * 3,
+      `bet ${G.p.betIdx}, cost ${C.slotCost(C.tierById(sm.tier))}`);
+    const coins0 = G.p.coins;
+    const realRandom3 = w.Math.random;
+    w.Math.random = () => 0.5;
+    dbg.tap("e");
+    ok("casino: a bigger stake costs more",
+      G.p.coins === coins0 - baseCost * 3, `${coins0} -> ${G.p.coins}`);
+    ok("casino: stakes feed the room jackpot", (sroom.jackpot || 0) > 0,
+      String(sroom.jackpot));
+    sm.pull.timing.pos = 0.5;
+    dbg.tap("e");
+    ok("casino: a mid-spin E lands the timing bonus",
+      !!sm.pull && sm.pull.timing.used && sm.pull.timing.hit);
+    G.p.x = C.W / 2; G.p.y = C.H / 2;
+    for (let i = 0; i < 300 && sm.pull; i++) dbg.update(1 / 60);
+    w.Math.random = realRandom3;
+    ok("casino: a timing hit upgrades the payout to a ticket",
+      sroom.pickups.some(k => k.kind === "ticket"),
+      sroom.pickups.map(k => k.kind).join(","));
+
+    sroom.jackpot = 500;
+    w.Math.random = () => 0.005; // force 7-7-7
+    G.p.x = sm.x; G.p.y = sm.y + 60;
+    dbg.tap("e");
+    G.p.x = C.W / 2; G.p.y = C.H / 2;
+    for (let i = 0; i < 300 && sm.pull; i++) dbg.update(1 / 60);
+    w.Math.random = realRandom3;
+    const potPick = sroom.pickups.filter(k => k.kind === "coins").pop();
+    ok("casino: a jackpot pays the room pot and resets it",
+      sroom.jackpot === 0 && !!potPick && potPick.amount >= 500,
+      `pot ${sroom.jackpot}, paid ${potPick && potPick.amount}`);
+
     // ---- prize families ---------------------------------------------------
     dbg.newRun(false);
     G = dbg.G();

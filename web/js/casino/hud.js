@@ -40,7 +40,8 @@
     C.el("stats").innerHTML = C.STAT_NAMES.map(statChip).join("") +
       "<span class='tick' title='mana pool'>⚡" + Math.floor(p.mana) + "/" + C.manaMax() + "</span>" +
       "<span class='tick'>move " + Math.round(C.moveSpeed()) + " · pull ×" +
-      C.pullMul().toFixed(2) + " · sat " + C.satCap() + "</span>";
+      C.pullMul().toFixed(2) + " · sat " + C.satCap() +
+      " · bet ×" + C.betMult() + " (Z)</span>";
     const mf = Math.max(0, Math.min(1, p.mana / C.manaMax()));
     const mb = C.el("manabar").firstChild;
     if (mb) mb.style.width = (mf * 100).toFixed(1) + "%";
