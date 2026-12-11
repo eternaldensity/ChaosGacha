@@ -70,5 +70,6 @@
   };
 
   C.newRun(true);
+  C.renderComp();
   requestAnimationFrame(C.frame);
 })(window.Casino);

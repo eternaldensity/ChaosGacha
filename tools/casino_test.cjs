@@ -151,11 +151,15 @@ function boot(seed) {
     const room = C.curRoom();
     const m = room.machines.find(mm => mm.kind === "slot");
     G.p.x = m.x; G.p.y = m.y + 60;
+    // Fix the payout roll at a coin win so the drop is deterministic.
+    const realRandom = w.Math.random;
+    w.Math.random = () => 0.5;
     dbg.tap("e");
     ok("casino: E starts a machine pull", !!m.pull);
     // Step away so the loot magnet doesn't scoop the drop mid-test.
     G.p.x = C.W / 2; G.p.y = C.H / 2;
     for (let i = 0; i < 300 && m.pull; i++) dbg.update(1 / 60);
+    w.Math.random = realRandom;
     ok("casino: a pull finishes and drops loot",
       !m.pull && room.pickups.length > 0,
       room.pickups.map(k => k.kind).join(","));
@@ -292,6 +296,37 @@ function boot(seed) {
       G2.p.coins === 4242 && G2.roomX === 1 && G2.floor === floorBefore,
       `${G2.p.coins} coins, room ${G2.roomX},${G2.roomY}`);
     dom2.window.close();
+
+    // ---- comp track -------------------------------------------------------
+    w.localStorage.removeItem("chaosCasinoMeta.v1");
+    const meta0 = C.getMeta();
+    ok("casino: comp track starts empty", meta0.chips === 0 && !meta0.unlocked.ticket);
+    C.saveMeta({ chips: 20, unlocked: {} });
+    ok("casino: buying an unlock spends chips",
+      C.buyMeta("ticket") === true && C.getMeta().chips === 17 &&
+      C.getMeta().unlocked.ticket === true);
+    ok("casino: an unlock cannot be bought twice", C.buyMeta("ticket") === false);
+    C.saveMeta({ chips: 100, unlocked: {
+      ticket: true, parts: true, coins: true, luck: true, insurance: true, hp: true, pet: true } });
+    dbg.newRun(false);
+    G = dbg.G();
+    ok("casino: comp unlocks seed a fresh run",
+      G.p.tickets.silver === 1 && G.p.parts === 4 && G.p.coins === 150 &&
+      G.p.stats.LCK === 11 && G.p.maxHp === 4 && G.p.freePull === true &&
+      G.p.pets.length === 1,
+      `coins ${G.p.coins} hp ${G.p.maxHp} pets ${G.p.pets.length}`);
+    const insuranceRoom = C.curRoom();
+    const insMachine = insuranceRoom.machines.find(m => m.kind === "slot");
+    G.p.x = insMachine.x; G.p.y = insMachine.y + 60;
+    const insCoins = G.p.coins;
+    dbg.tap("e");
+    ok("casino: the insured pull is free",
+      !!insMachine.pull && G.p.coins === insCoins && G.p.freePull === false,
+      `${insCoins} -> ${G.p.coins}`);
+    const banked = C.getMeta().chips;
+    const earned = C.grantChips();
+    ok("casino: ending a run banks comp chips",
+      earned > 0 && C.getMeta().chips === banked + earned, String(earned));
 
     dom.window.close();
   } finally {

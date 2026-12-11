@@ -25,11 +25,16 @@
     const t = C.tierById(m.tier);
     if (m.kind === "slot") {
       const c = C.slotCost(t);
-      if (C.G.p.coins < c) {
+      if (!C.G.p.freePull && C.G.p.coins < c) {
         C.showCard("Not enough coins", t.label + " slot costs " + c + ".", "", 1800);
         return;
       }
-      C.G.p.coins -= c;
+      if (C.G.p.freePull) {
+        C.G.p.freePull = false;
+        C.floater(C.G.p.x, C.G.p.y - 30, "insured pull!", "#11d939");
+      } else {
+        C.G.p.coins -= c;
+      }
       const pay = C.rollSlotPayout(t);
       const syms = C.symbolsFor(pay);
       const total = C.SYMS.length * C.REEL_H;

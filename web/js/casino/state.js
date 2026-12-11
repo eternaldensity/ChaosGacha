@@ -92,6 +92,9 @@
     C.newFloor();
     if (C.resetInputEdges) C.resetInputEdges();
     C.getRoom(0, 0);
+    // Permanent comp unlocks apply once the room cache is primed (stat
+    // helpers refresh the HUD, which reads the current room).
+    if (C.applyMeta) C.applyMeta(C.G.p);
     C.hideDeath();
     C.updateHud();
     C.renderCurseList();

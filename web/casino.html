@@ -74,6 +74,8 @@
     background:#2a3342; color:#fff; border:2px solid var(--accent); border-radius:10px; cursor:pointer; }
   #startBtn:hover { background:#354052; }
   #curseBox { margin-top:12px; font-size:.85rem; }
+  #compBox, #deathCompBox { margin-top:12px; font-size:.85rem; }
+  #compBox div, #deathCompBox div { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
   #curseBox .small { opacity:.8; }
   #curseBtn { margin:6px 0; padding:8px 14px; background:#2a1a2a; color:#fff;
     border:2px solid #a06; border-radius:10px; cursor:pointer; }
@@ -185,6 +187,10 @@
           <li>Death brings the <b>Soul Slot</b>: tier follows your depth, pulls follow your time: tickets, coins and spoils for next run.</li>
         </ul>
       </div></div>
+      <div id="compBox">
+        <b>🏅 Comp track</b> <span class="small" data-comp-chips></span>
+        <div class="compList" data-comp-list></div>
+      </div>
       <div id="curseBox">
         <b>🎲 Curse Roulette</b> <span class="small">Take up to 3 curses for upfront tickets. Reach depth 3 to resolve them.</span><br>
         <button id="curseBtn" tabindex="-1">Roll d20 for a curse</button>
@@ -234,6 +240,10 @@
       </div>
       <button id="againBtn" class="pick" tabindex="-1">Respawn with spoils (R)</button>
       <button id="freshBtn" class="pick" tabindex="-1">Fresh start: forfeit spoils (T)</button>
+      <div id="deathCompBox">
+        <b>🏅 Comp track</b> <span class="small" data-comp-chips></span>
+        <div data-comp-list></div>
+      </div>
       <div id="deathCurseRow">
         <button id="curseNextBtn" class="pick" tabindex="-1">🎲 Curse for next run (max 3)</button>
         <p id="deathCurses"></p>

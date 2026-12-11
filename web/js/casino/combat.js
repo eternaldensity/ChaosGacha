@@ -675,11 +675,14 @@
     const dreRoom = C.curRoom();
     const best = C.saveBest(dreRoom.depth, C.G.t, C.G.kills);
     const bestTag = best ? " ★ NEW BEST" : "";
+    const chips = C.grantChips ? C.grantChips() : 0;
+    const chipTag = chips ? " · +" + chips + " 🏅" : "";
+    if (C.renderComp) C.renderComp();
     // Too fast to impress the house: no legacy pull under 10 seconds.
     if (C.G.t < 10) {
       const room = C.curRoom();
       C.ui.deathStats.textContent = "Survived " + C.fmtTime(C.G.t) + " · depth " + room.depth +
-        " · " + C.G.kills + " kills · " + C.G.pulls + " pulls." + bestTag;
+        " · " + C.G.kills + " kills · " + C.G.pulls + " pulls." + bestTag + chipTag;
       C.ui.deathLegacy.textContent = "Gone in " + Math.floor(C.G.t) +
         "s: too fast for a legacy pull. Survive 10s+ to earn one.";
       C.ui.deathLegacy.style.color = "#878d96";
@@ -690,7 +693,8 @@
     C.armDeathMachine();
     const room = C.curRoom();
     C.ui.deathStats.textContent = "Survived " + C.fmtTime(C.G.t) + " · depth " + room.depth +
-      " · " + C.G.kills + " kills · " + C.G.pulls + " pulls · Threat ★" + C.G.threat + "." + bestTag;
+      " · " + C.G.kills + " kills · " + C.G.pulls + " pulls · Threat ★" + C.G.threat + "." +
+      bestTag + chipTag;
     C.ui.deathLegacy.textContent = "";
     C.renderPendingList();
     C.ui.deathBox.classList.add("show");
