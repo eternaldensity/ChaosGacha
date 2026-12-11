@@ -18,7 +18,8 @@
       if (rr < 0.9 && idx > 0) return C.TIERS[idx - 1].id;
       return up.id;
     };
-    if (r < 0.01 + 0.005 * luck + (mut.jackpot || 0)) {
+    const hot = (C.G && C.G.p.jackpotBonus) || 0;
+    if (r < 0.01 + 0.005 * luck + (mut.jackpot || 0) + hot) {
       return { kind: "jackpot", coins: Math.round(t.cost * 10 * cm), ticket: t.id };
     }
     if (r < 0.31) {

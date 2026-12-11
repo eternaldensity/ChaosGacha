@@ -255,6 +255,50 @@ function boot(seed) {
     dbg.tap("e");
     ok("casino: the console only pays once", G.p.tickets.silver === silverAfter);
 
+    // ---- prize families ---------------------------------------------------
+    dbg.newRun(false);
+    G = dbg.G();
+    const thornsRes = { category: "trait", name: "Thorns", description: "", rarity: 3, tags: [] };
+    C.applyPrize(thornsRes);
+    C.applyPrize(thornsRes);
+    ok("casino: duplicate prizes upgrade a family",
+      G.p.families.thorns === 2 && G.p.thorns === 2,
+      `lv ${G.p.families.thorns}, thorns ${G.p.thorns}`);
+    C.applyPrize({ category: "trait", name: "Thorns", description: "", rarity: 7, tags: [] });
+    ok("casino: high rarity grants an extra family level",
+      G.p.families.thorns === 3, String(G.p.families.thorns));
+    for (const k of Object.keys(C.FAMILIES)) G.p.families[k] = 3;
+    const coinsBeforeFam = G.p.coins;
+    const maxNote = C.applyPrize({ category: "trait", name: "Plain", description: "", rarity: 4, tags: [] });
+    ok("casino: a maxed collection pays coins",
+      G.p.coins > coinsBeforeFam && /collection complete/.test(maxNote), maxNote);
+
+    G.p.thorns = 3; G.p.armorPct = 0; G.p.mount = null; G.p.inv = 0;
+    G.p.hp = G.p.maxHp;
+    const gg = C.makeGuard(C.curRoom(), 1);
+    gg.x = G.p.x + 6; gg.y = G.p.y; gg.hp = 9; gg.maxHp = 9; gg.shield = 0;
+    C.curRoom().guards.push(gg);
+    const gh0 = gg.hp;
+    C.hurtPlayer(1, null);
+    ok("casino: thorns damages the nearest guard", gg.hp < gh0, `${gh0} -> ${gg.hp}`);
+
+    // Every fallback prize still does something: no bare stat essence.
+    dbg.newRun(false);
+    G = dbg.G();
+    const pool = w.CHAOS_DATA.entries.filter(e => e.t !== "tree");
+    let essence = 0;
+    for (let i = 0; i < 300; i++) {
+      const e = pool[Math.floor(Math.random() * pool.length)];
+      const note = C.applyPrize({ category: e.f, name: e.name, description: e.d,
+        rarity: e.r, tags: e.tags || [], meta: e.m || [], source: e.s }) || "";
+      if (/^Prize essence/.test(note)) essence++;
+    }
+    ok("casino: no prize falls back to bare stat essence", essence === 0, String(essence));
+    ok("casino: a run accumulates families",
+      Object.keys(G.p.families || {}).length >= 8,
+      Object.keys(G.p.families || {}).length + " families");
+    C.closeDraft();
+
     // ---- save / resume ----------------------------------------------------
     dbg.newRun(false);
     G = dbg.G();

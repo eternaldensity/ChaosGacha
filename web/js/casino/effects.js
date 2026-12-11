@@ -101,7 +101,7 @@
   };
 
   C.ticketDropChance = function () {
-    return C.activeRole("scout") ? 0.45 : 0.3;
+    return (C.activeRole("scout") ? 0.45 : 0.3) + ((C.G && C.G.p.ticketBonus) || 0);
   };
 
   // Piercing weapons ignore shields (armor-piercing rounds, phase edges...).

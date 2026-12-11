@@ -80,6 +80,25 @@
     if (p.presence > 0) bits.push("<span class='bchip'>🎭 presence " + Math.round(p.presence * 100) + "%</span>");
     (C.G.curses || []).forEach(c => bits.push("<span class='bchip'>🎲 " +
       esc(c.label) + " (" + c.tier + (c.edge ? ": " + esc(c.edge) : "") + (c.resolved ? ", ✓" : "") + ")</span>"));
+    for (const id of Object.keys(p.families || {})) {
+      const fam = (C.FAMILIES || {})[id];
+      if (!fam) continue;
+      const lv = p.families[id];
+      bits.push("<span class='bchip' title='" + esc(fam.blurb(lv)) + "'>" +
+        fam.icon + " " + esc(fam.label) + (lv > 1 ? " " + lv : "") + "</span>");
+    }
+    // Tag set progress: what is close to its next elemental bonus.
+    if (C.TAG_SETS && C.G.prizeLog) {
+      const counts = {};
+      for (const e of C.G.prizeLog) for (const t of (e.tags || [])) counts[t] = (counts[t] || 0) + 1;
+      for (const [tag, el, need] of C.TAG_SETS) {
+        const n = counts[tag] || 0;
+        if (n > 0 && n < need) {
+          bits.push("<span class='bchip' title='3-piece grants +25% " + el + "'>🏷 " +
+            esc(tag) + " " + n + "/" + need + "</span>");
+        }
+      }
+    }
     p.buildLog.forEach(b => bits.push("<span class='bchip " + b.cls + "'>" + esc(b.txt) + "</span>"));
     C.el("build").innerHTML = bits.join("") || "<span class='bchip'>No prizes yet: pull a gacha.</span>";
 

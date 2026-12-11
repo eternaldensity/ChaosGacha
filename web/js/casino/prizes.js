@@ -91,6 +91,140 @@ C.wealthyFamiliar = function (res) {
   return /spelunker fairy|lucky slime|gold slime|wealth|treasures?|newbucks|plorts?.*gold|solid-gold egg|gold bars?|free market|stock speculation|\bgreed|hoard|fortune|money|payday|\bprofit\b/i.test(s);
 };
 
+  // ---- mechanic families ------------------------------------------------
+  // Prizes without a dedicated branch used to collapse into "+1 stat". Now
+  // they land in a named family with 3 levels: duplicates upgrade it, high
+  // rarity can grant a level ahead, and the build bar tracks it like a
+  // collection. Each level calls apply() once with its increment.
+  const FAMILIES = {
+    thorns: { label: "Thorns", icon: "🌵",
+      apply(p) { p.thorns = (p.thorns || 0) + 1; },
+      blurb: lv => "reflects " + lv + " damage when hit" },
+    lifesteal: { label: "Lifesteal", icon: "🩸",
+      apply(p) { p.lifesteal = (p.lifesteal || 0) + 1; },
+      blurb: lv => "heals " + lv + " HP per kill" },
+    crit: { label: "Killer instinct", icon: "🎯",
+      apply(p) { p.crit = (p.crit || 0) + 0.08; },
+      blurb: lv => Math.round(lv * 8) + "% chance to double damage" },
+    explode: { label: "Powder keg", icon: "💥",
+      apply(p) { p.explodeKill = (p.explodeKill || 0) + 1; },
+      blurb: lv => "kills burst for " + lv + " damage" },
+    might: { label: "Might", icon: "💪",
+      apply() { C.modStat("PWR", 1); }, blurb: lv => "+" + lv + " PWR" },
+    swift: { label: "Swiftness", icon: "💨",
+      apply() { C.modStat("SPD", 1); }, blurb: lv => "+" + lv + " SPD" },
+    vigor: { label: "Vigor", icon: "❤",
+      apply() { C.modStat("END", 1); }, blurb: lv => "+" + lv + " END (max HP)" },
+    insight: { label: "Insight", icon: "🍀",
+      apply() { C.modStat("LCK", 1); }, blurb: lv => "+" + lv + " LCK" },
+    focus: { label: "Focus", icon: "🧘",
+      apply() { C.modStat("FOC", 1); }, blurb: lv => "+" + lv + " FOC" },
+    charm: { label: "Charm", icon: "🎭",
+      apply() { C.modStat("CHA", 1); }, blurb: lv => "+" + lv + " CHA" },
+    fortune: { label: "Fortune", icon: "🪙",
+      apply(p) { p.coinBonus = Math.min(1, (p.coinBonus || 0) + 0.08); },
+      blurb: lv => "+" + Math.round(lv * 8) + "% coin earnings" },
+    magnet: { label: "Loot magnet", icon: "🧲",
+      apply(p) { p.pickupBonus = Math.min(80, (p.pickupBonus || 0) + 8); },
+      blurb: lv => "+" + lv * 8 + " pickup radius" },
+    temporal: { label: "Temporal drag", icon: "⏳",
+      apply(p) { p.timeBonus = Math.min(0.30, (p.timeBonus || 0) + 0.05); },
+      blurb: lv => "foes slowed +" + Math.round(lv * 5) + "%" },
+    mend: { label: "Mending", icon: "🧪",
+      apply(p) { p.healBonus = (p.healBonus || 0) + 1; },
+      blurb: lv => "+" + lv + " healing received" },
+    pack: { label: "Pack bond", icon: "🐾",
+      apply(p) {
+        p.petBonus = (p.petBonus || 0) + 1;
+        for (const pt of p.pets) pt.dmg += 1;
+      }, blurb: lv => "familiars hit +" + lv },
+    jackpot: { label: "Hot streak", icon: "🎰",
+      apply(p) { p.jackpotBonus = (p.jackpotBonus || 0) + 0.005; },
+      blurb: lv => "+" + (lv * 0.5) + "% jackpot odds" },
+    comp: { label: "Comps", icon: "🎟",
+      apply(p) { p.ticketBonus = (p.ticketBonus || 0) + 0.08; },
+      blurb: lv => "+" + Math.round(lv * 8) + "% ticket drops" },
+    dodge: { label: "Footwork", icon: "🥾",
+      apply(p) { p.rollCdMax = Math.max(2, (p.rollCdMax || 5) - 0.7); },
+      blurb: lv => "dodge recharges " + (lv * 0.7).toFixed(1) + "s faster" },
+    guard: { label: "Guard", icon: "🛡",
+      apply(p) { p.armorPct = Math.min(0.5, (p.armorPct || 0) + 0.05); },
+      blurb: lv => Math.round(lv * 5) + "% chance to block" },
+  };
+  C.FAMILIES = FAMILIES;
+
+  // Keyword matcher, first match wins (specific before broad).
+  const FAM_MATCH = [
+    [/thorn|spike|barb|bramble|reflect|retaliat/i, "thorns"],
+    [/life.?steal|vampir|blood.?drink|leech|siphon|drain life/i, "lifesteal"],
+    [/crit|precision|weak.?point|decapitat|lethal blow/i, "crit"],
+    [/explos|detonat|volatile|powder|bomb|grenade|blast/i, "explode"],
+    [/magnet|attract|vacuum|loot|treasure finder|pull things/i, "magnet"],
+    [/jackpot|hot streak|slot|gambl|machine|casino/i, "jackpot"],
+    [/ticket|comp(ed|s)?\b|voucher|coupon/i, "comp"],
+    [/luck|fortune|chance|serendip|fated/i, "insight"],
+    [/coin|gold|wealth|greed|profit|payday|money|purse|hoard/i, "fortune"],
+    [/time|chrono|temporal|hourglass|clock/i, "temporal"],
+    [/heal|regen|restore|mend|vital|recover/i, "mend"],
+    [/pet|familiar|beast|companion|pack|hound|summon/i, "pack"],
+    [/dodge|evas|reflex|agil|acrobat/i, "dodge"],
+    [/armor|shield|plate|aegis|guard|barrier|carapace/i, "guard"],
+    [/strength|power|might|force|physique|brawn|muscle/i, "might"],
+    [/speed|swift|quick|haste|sprint/i, "swift"],
+    [/charm|charisma|social|friend|love|leader|persua/i, "charm"],
+    [/mind|mental|focus|spirit|magic|arcane|psychic|will/i, "focus"],
+    [/tough|endur|health|constitution|hardy|resilien/i, "vigor"],
+  ];
+  // Tag fallbacks for entries whose names are opaque.
+  const FAM_TAGS = {
+    healing: "mend", mental: "focus", bio: "vigor", time: "temporal",
+    wealth: "fortune", social: "charm", pet: "pack", beast: "pack",
+    holy: "guard", infernal: "explode", draconic: "might", spirit: "temporal",
+  };
+
+  // Pick a family for a prize: keywords, then tags, then a category default.
+  C.famFor = function (res) {
+    const nm = (res.name + " " + (res.description || "")).toLowerCase();
+    for (const [re, id] of FAM_MATCH) if (re.test(nm)) return id;
+    for (const t of (res.tags || []).map(x => String(x).toLowerCase())) {
+      if (FAM_TAGS[t]) return FAM_TAGS[t];
+    }
+    const defaults = {
+      trait: ["vigor", "swift", "insight", "might", "charm"],
+      skill: ["focus", "dodge", "fortune", "magnet"],
+      ability: ["focus", "might", "temporal"],
+      item: ["magnet", "fortune", "guard"],
+      familiar: ["pack", "charm"],
+    }[res.category] || ["might", "swift"];
+    return defaults[Math.floor(Math.random() * defaults.length)];
+  };
+
+  // Grant (or upgrade) a family for a prize and describe it.
+  C.grantFamily = function (res) {
+    const p = C.G.p, r = res.rarity || 1;
+    p.families = p.families || {};
+    let id = C.famFor(res);
+    const open = Object.keys(FAMILIES).filter(k => (p.families[k] || 0) < 3);
+    if ((p.families[id] || 0) >= 3 && open.length) {
+      id = open[Math.floor(Math.random() * open.length)];
+    }
+    const fam = FAMILIES[id];
+    const before = p.families[id] || 0;
+    const after = Math.min(3, before + 1 + (r >= 6.5 ? 1 : 0));
+    if (after === before) {
+      const coins = Math.round(15 * r * C.coinMult());
+      p.coins += coins;
+      return "collection complete: the house pays out " + coins + " coins instead.";
+    }
+    for (let lv = before + 1; lv <= after; lv++) fam.apply(p, lv);
+    p.families[id] = after;
+    C.noteBuild(fam.icon + " " + fam.label + " " + after, "pass");
+    C.floater(p.x, p.y - 24, fam.icon + " " + fam.label +
+      (after > 1 ? " " + after : ""), "#ffe066");
+    C.updateHud();
+    return fam.label + (after > 1 ? " " + after : "") + ": " + fam.blurb(after) + ".";
+  };
+
   C.applyPrize = function (res) {
     const p = C.G.p, cat = res.category;
     for (const mt of (res.meta || [])) {
@@ -374,9 +508,7 @@ C.wealthyFamiliar = function (res) {
         C.noteBuild(res.name.slice(0, 18) + ": seer (door intel + luck)", "pass");
         return "Trait: seer: doors show guards and best machines, +1 LCK.";
       }
-      C.modStat("SPD", 1);
-      C.noteBuild(res.name.slice(0, 18) + ": SPD " + p.stats.SPD, "pass");
-      return "Trait: small all-round edge (rarity " + r.toFixed(1) + ").";
+      return "Trait: " + C.grantFamily(res);
     }
     // Animal handling tames a live familiar at roughly the skill's rarity.
     if (cat === "skill" && /animal|beast|fauna|taming|veterinary|zoolog|xenobiolog|biolog|ecolog|husbandry|wilderness|survival|ranger|beastmaster|wildlife/i.test(nm)) {
@@ -470,9 +602,7 @@ C.wealthyFamiliar = function (res) {
         C.noteBuild(res.name.slice(0, 18) + ": slots -" + Math.round(p.discount * 100) + "%", "pass");
         return "Skill: slot costs -8% (total -" + Math.round(p.discount * 100) + "%).";
       }
-      C.modStat("DEX", 1);
-      C.noteBuild(res.name.slice(0, 18) + ": DEX " + p.stats.DEX, "pass");
-      return "Skill: pulls 10% faster (DEX " + p.stats.DEX + ").";
+      return "Skill: " + C.grantFamily(res);
     }
     // Pack leaders: items that feed your menagerie buff all pets.
     if (cat === "item" && /guardian|companions?|\bpets?\b|familiars?|minions?|pack leader|beastmaster/i.test(nm)) {
@@ -482,15 +612,13 @@ C.wealthyFamiliar = function (res) {
       return "Kept " + res.name + ": your familiars hit +1 (present and future).";
     }
     // Generic fallback scales with rarity so every pull is useful.
-    if (!p.weapon && r >= 3) {
+    if (cat === "item" && !p.weapon && r >= 3) {
       p.weapon = { name: res.name + " (improv)", ranged: false, dmg: Math.max(1, Math.round(r / 2)) };
       p.weapon.pierce = C.weaponPierce(res.name, res.description);
       C.syncDmg();
       return "Prize doubles as weapon: " + res.name + ". You can fight back now.";
     }
-    C.modStat("PWR", 1); C.modStat("SPD", 1);
-    C.noteBuild(res.name.slice(0, 18) + ": PWR/SPD +1", "pass");
-    return "Prize essence: +1 PWR/+1 SPD (rarity " + r.toFixed(1) + " " + C.rarityName(r) + ").";
+    return "Prize: " + C.grantFamily(res);
   };
 
   // Elemental set bonuses: 3+ prizes sharing an elemental tag grant +25%

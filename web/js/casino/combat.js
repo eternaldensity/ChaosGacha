@@ -271,6 +271,7 @@
     let m = (s && s.t > 0) ? s.dmgMult : 1;
     if (element && p.elemBonus[element]) m *= 1 + p.elemBonus[element];
     if (p.dmgDealtMult) m *= p.dmgDealtMult;
+    if (p.crit && Math.random() < p.crit) m *= 2; // killer instinct
     return base * m;
   };
 
@@ -560,6 +561,21 @@
     const room = C.curRoom();
     room.guards = room.guards.filter(g => g !== gd);
     C.G.kills++;
+    // Family on-kill riders: lifesteal mends, powder keg bursts. The burst
+    // never recurses (a chained kill won't detonate again).
+    const kp = C.G.p;
+    if (kp.lifesteal && kp.hp < kp.maxHp) {
+      kp.hp = Math.min(kp.maxHp, kp.hp + kp.lifesteal);
+      C.floater(kp.x, kp.y - 24, "+" + kp.lifesteal + " HP", "#11d939");
+    }
+    if (kp.explodeKill && !C.G._exploding) {
+      C.G._exploding = true;
+      C.rings.push({ x: gd.x, y: gd.y, age: 0, max: 0.25, r: 55 });
+      for (const o of [...room.guards]) {
+        if (Math.hypot(o.x - gd.x, o.y - gd.y) < 55) C.damageGuard(o, kp.explodeKill, null);
+      }
+      C.G._exploding = false;
+    }
     if (gd.type === "warlord") {
       const mk = (data) => room.pickups.push(Object.assign(
         { x: gd.x, y: gd.y, bob: Math.random() * 6, age: 0 }, data));
@@ -655,6 +671,11 @@
       return;
     }
     if (element && p.resist[element]) n *= 1 - Math.min(0.5, p.resist[element]);
+    // Thorns: the nearest guard pays for the hit.
+    if (p.thorns) {
+      const g = C.nearestGuard(150);
+      if (g) C.damageGuard(g, p.thorns, null);
+    }
     if (p.dmgTakenMult && p.dmgTakenMult !== 1 &&
         (!p.dmgTakenElementalOnly || element)) n *= p.dmgTakenMult;
     p.hp -= n; p.inv = 0.9; p.flashT = 0.12; C.G.shake = 0.2; C.audio.hurt();
