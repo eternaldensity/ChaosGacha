@@ -12,7 +12,7 @@
   function abLine(ab) {
     return ab.name + ": " + ab.op +
       (ab.element ? "/" + ab.element : "") + ": " + ab.blurb +
-      " (" + (C.MANA_COSTS[ab.op] || 0) + "⚡)";
+      " (" + (C.manaCostOf ? C.manaCostOf(ab) : (C.MANA_COSTS[ab.op] || 0)) + "⚡)";
   }
 
   C.openDraft = function (mode) {

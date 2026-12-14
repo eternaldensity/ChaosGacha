@@ -54,6 +54,12 @@
     pull: 10,
   };
 
+  // Mana a slotted power costs: per-power override, else the op's base.
+  C.manaCostOf = function (ab) {
+    if (!ab) return 0;
+    return ab.mana != null ? ab.mana : (C.MANA_COSTS[ab.op] || 0);
+  };
+
   // Sync effective damage from weapon + PWR (call on equip or PWR change).
   C.syncDmg = function () {
     const p = C.G.p;

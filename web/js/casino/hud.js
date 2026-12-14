@@ -56,7 +56,7 @@
         abits += "<span class='tick'>[" + C.SLOT_KEYS[i] + "], </span>";
         continue;
       }
-      const cost = C.MANA_COSTS[ab.op] || 0;
+      const cost = C.manaCostOf ? C.manaCostOf(ab) : (C.MANA_COSTS[ab.op] || 0);
       const cooling = ab.cdLeft > 0;
       const broke = p.mana < cost;
       abits += "<span class='tick" + (cooling ? " cool" : "") + "'>[" + C.SLOT_KEYS[i] + "] " +

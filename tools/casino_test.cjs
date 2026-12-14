@@ -443,6 +443,58 @@ function boot(seed) {
       C.compileAbility({ name: "Aegis Ward", description: "", rarity: 5, tags: [] }).op === "shield" &&
       C.compileAbility({ name: "Black Hole", description: "", rarity: 6, tags: [] }).op === "pull" &&
       C.compileAbility({ name: "Orbital Strike", description: "", rarity: 6, tags: [] }).op === "lobbed");
+    // Bolt variants: the same op, different projectiles.
+    const boltOf = n => C.compileAbility({ name: n, description: "", rarity: 6, tags: [] });
+    ok("casino: bolts vary by keywords",
+      boltOf("Fireball Volley").shots > 1 &&
+      boltOf("Homing Missile").homing === 1 &&
+      boltOf("Piercing Lance").pierce === 1 &&
+      boltOf("Ricochet Bolt").bounces === 2 &&
+      boltOf("Cannon Blast").explode > 0 &&
+      boltOf("Rapid Fire Bolt").size < boltOf("Heavy Cannon").size,
+      JSON.stringify([boltOf("Fireball Volley").shots, boltOf("Homing Missile").homing,
+        boltOf("Piercing Lance").pierce, boltOf("Ricochet Bolt").bounces]));
+
+    // A piercing bolt passes through two guards.
+    dbg.newRun(false);
+    G = dbg.G();
+    const pRoom = C.curRoom();
+    pRoom.guards = [];
+    const p1 = C.makeGuard(pRoom, 1), p2 = C.makeGuard(pRoom, 1);
+    p1.x = G.p.x + 40; p1.y = G.p.y; p1.hp = 9; p1.maxHp = 9; p1.shield = 0;
+    p2.x = G.p.x + 80; p2.y = G.p.y; p2.hp = 9; p2.maxHp = 9; p2.shield = 0;
+    pRoom.guards.push(p1, p2);
+    C.projs.push({ x: G.p.x, y: G.p.y, vx: 400, vy: 0, dmg: 2, foe: false,
+      life: 1, element: null, pierce: 1, hits: [] });
+    for (let i = 0; i < 20; i++) C.updateProjectiles(1 / 60);
+    ok("casino: a piercing bolt passes through a guard",
+      p1.hp < 9 && p2.hp < 9, `${p1.hp}/${p2.hp}`);
+
+    // A ricochet survives a wall by flipping direction.
+    const bRoom = C.curRoom();
+    bRoom.walls = [{ x: 300, y: 0, w: 40, h: C.H }];
+    const bolt = { x: 280, y: 270, vx: 400, vy: 0, dmg: 1, foe: false,
+      life: 1, element: null, bounces: 2 };
+    C.projs.push(bolt);
+    for (let i = 0; i < 5; i++) C.updateProjectiles(1 / 60);
+    ok("casino: a ricochet bounces off a wall",
+      C.projs.includes(bolt) && bolt.vx < 0, `vx ${bolt.vx}`);
+
+    // Homing turns toward a guard.
+    const hRoom = C.curRoom();
+    hRoom.walls = [];
+    hRoom.guards = [];
+    const hg = C.makeGuard(hRoom, 1);
+    hg.x = 300; hg.y = 100; hg.hp = 9; hg.shield = 0;
+    hRoom.guards.push(hg);
+    const seek = { x: 200, y: 400, vx: 0, vy: -300, dmg: 1, foe: false,
+      life: 2, element: null, homing: 1 };
+    C.projs.push(seek);
+    for (let i = 0; i < 30; i++) C.updateProjectiles(1 / 60);
+    ok("casino: a homing bolt steers toward a guard",
+      C.projs.includes(seek) ? seek.vx > 5 : true,
+      `vx ${seek.vx && seek.vx.toFixed(1)}`);
+
     ok("casino: new familiar roles",
       C.petRole("Bombardier Beetle", [], "") === "bomber" &&
       C.petRole("Pickpocket Imp", [], "") === "thief",

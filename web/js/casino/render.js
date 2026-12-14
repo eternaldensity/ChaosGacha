@@ -815,16 +815,21 @@
     drawGuards(room);
     drawRings();
 
+    const ELEM_COL = {
+      fire: "#ff8c00", frost: "#7df9ff", bolt: "#ffe066", venom: "#7CFC00",
+      shadow: "#c77dff", light: "#fff2b0", earth: "#c98a4a", water: "#4aa3ff",
+      wind: "#d8fff4", nature: "#2ecc71", arcane: "#ffe066",
+    };
     for (const pr of C.projs) {
-      const col = pr.foe ? "#ff5555" : "#ffe066";
+      const col = pr.foe ? "#ff5555" : (ELEM_COL[pr.element] || "#ffe066");
+      const sz = pr.size || 3;
       ctx.globalAlpha = 0.35;
       ctx.fillStyle = col;
-      ctx.beginPath(); ctx.arc(pr.x, pr.y, 7, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(pr.x, pr.y, sz + 4, 0, Math.PI * 2); ctx.fill();
       ctx.globalAlpha = 1;
-      ctx.fillStyle = col;
-      ctx.beginPath(); ctx.arc(pr.x, pr.y, 3, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(pr.x, pr.y, sz, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = "#fff";
-      ctx.beginPath(); ctx.arc(pr.x, pr.y, 1.5, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(pr.x, pr.y, Math.max(1, sz - 1.5), 0, Math.PI * 2); ctx.fill();
     }
     // Particles.
     for (const q of C.particles) {

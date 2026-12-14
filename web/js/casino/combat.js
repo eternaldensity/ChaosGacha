@@ -67,7 +67,7 @@
   C.runActive = function (i) {
     const p = C.G.p, ab = p.slots[i];
     if (!ab || ab.cdLeft > 0 || C.G.over || C.G.title) return false;
-    let cost = C.MANA_COSTS[ab.op] || 0;
+    let cost = C.manaCostOf ? C.manaCostOf(ab) : (C.MANA_COSTS[ab.op] || 0);
     // Overcharge: a chance the power draws nothing from the mana pool.
     if (cost > 0 && p.refund && Math.random() < p.refund) {
       cost = 0;
@@ -81,14 +81,21 @@
     p.mana -= cost;
     const armed = p.weapon ? 1 : 0;
     if (ab.op === "bolt") {
-      const g = C.nearestGuard(460);
+      const g = C.nearestGuard(520);
       const a = g ? Math.atan2(g.y - p.y, g.x - p.x) : p.facing;
       const dmg = C.playerDmg(ab.power + armed, ab.element);
-      const angs = ab.element === "venom" ? [-0.18, 0, 0.18] : [0];
-      for (const off of angs) {
+      const shots = ab.shots || 1;
+      const spread = ab.spread != null ? ab.spread : 0.16;
+      for (let i = 0; i < shots; i++) {
+        const off = (i - (shots - 1) / 2) * spread;
         C.projs.push({
-          x: p.x, y: p.y, vx: Math.cos(a + off) * 560, vy: Math.sin(a + off) * 560,
+          x: p.x, y: p.y,
+          vx: Math.cos(a + off) * (ab.speed || 560),
+          vy: Math.sin(a + off) * (ab.speed || 560),
           dmg, foe: false, life: 0.9, element: ab.element,
+          homing: ab.homing || 0, bounces: ab.bounces || 0,
+          pierce: ab.pierce || 0, size: ab.size || 3,
+          explode: ab.explode || 0, hits: [],
         });
       }
     } else if (ab.op === "nova") {
@@ -1301,17 +1308,48 @@
   C.updateProjectiles = function (dt) {
     const p = C.G.p, room = C.curRoom();
     for (const pr of [...C.projs]) {
+      const ox = pr.x, oy = pr.y;
+      // Homing: gently steer toward the nearest guard.
+      if (pr.homing && !pr.foe) {
+        const g = C.nearestGuard(320);
+        if (g) {
+          const cur = Math.atan2(pr.vy, pr.vx);
+          let da = Math.atan2(g.y - pr.y, g.x - pr.x) - cur;
+          while (da > Math.PI) da -= Math.PI * 2;
+          while (da < -Math.PI) da += Math.PI * 2;
+          const turn = Math.max(-2.6 * dt, Math.min(2.6 * dt, da));
+          const spd = Math.hypot(pr.vx, pr.vy);
+          pr.vx = Math.cos(cur + turn) * spd;
+          pr.vy = Math.sin(cur + turn) * spd;
+        }
+      }
       pr.x += pr.vx * dt; pr.y += pr.vy * dt; pr.life -= dt;
-      if (pr.life <= 0 || C.pointBlocked(room, pr.x, pr.y) ||
-          (pr.foe && C.pointBlockedTemp(room, pr.x, pr.y))) {
+      if (pr.life <= 0 || (pr.foe && C.pointBlockedTemp(room, pr.x, pr.y))) {
         C.projs.splice(C.projs.indexOf(pr), 1);
         continue;
+      }
+      // Walls stop shots, unless this one bounces (ricochets flip an axis).
+      if (C.pointBlocked(room, pr.x, pr.y)) {
+        if ((pr.bounces || 0) > 0) {
+          pr.bounces--;
+          const bx = C.pointBlocked(room, pr.x, oy);
+          const by = C.pointBlocked(room, ox, pr.y);
+          if (bx && !by) pr.vx = -pr.vx;
+          else if (by && !bx) pr.vy = -pr.vy;
+          else { pr.vx = -pr.vx; pr.vy = -pr.vy; }
+          pr.x = ox; pr.y = oy;
+          C.spawnP(pr.x, pr.y, 2, { col: "#c7ccd6", spd: 70, life: 0.15, size: 2 });
+        } else {
+          C.projs.splice(C.projs.indexOf(pr), 1);
+          continue;
+        }
       }
       if (!pr.muzzled) {
         pr.muzzled = true;
         C.spawnP(pr.x, pr.y, 3, { col: pr.foe ? "#ff5555" : "#ffe066", spd: 60, life: 0.12, size: 3 });
       }
       let hit = false;
+      const hr = 12 + (pr.size || 3) * 0.5;
       if (pr.foe) {
         if (Math.hypot(pr.x - p.x, pr.y - p.y) < 12) {
           C.hurtPlayer(pr.dmg, pr.element);
@@ -1323,7 +1361,8 @@
         }
       } else {
         for (const gd of [...room.guards]) {
-          if (Math.hypot(pr.x - gd.x, pr.y - gd.y) < 14) {
+          if ((pr.hits || []).includes(gd)) continue;
+          if (Math.hypot(pr.x - gd.x, pr.y - gd.y) < hr) {
             C.damageGuard(gd, pr.dmg, pr.element, false, pr.pierce ? { pierce: true } : null);
             // Chain reaction: the hit arcs to nearby foes at reduced power.
             let arcs = pr.chain || C.G.p.chain || 0;
@@ -1340,7 +1379,16 @@
               C.damageGuard(best, pr.dmg * 0.6, pr.element);
               from = best;
             }
-            hit = true;
+            if (pr.explode) {
+              C.detonate(pr.x, pr.y, pr.explode, pr.dmg * 0.6, pr.element);
+              hit = true;
+            } else if ((pr.pierce || 0) > 0) {
+              pr.pierce--;
+              pr.hits = pr.hits || [];
+              pr.hits.push(gd);
+            } else {
+              hit = true;
+            }
             break;
           }
         }

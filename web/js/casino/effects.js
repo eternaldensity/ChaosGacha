@@ -265,7 +265,7 @@
         cd: C.slotCd(15, r), cdLeft: 0, blurb: "pacify a guard for good",
       };
     }
-    if (/chain lightning|chain(ed)? (bolt|blast|reaction)|fork(ed)? (bolt|lightning)|ricochet|multi.?target|arcing/i.test(nm)) {
+    if (/chain lightning|chain(ed)? (bolt|blast|reaction)|fork(ed)? (bolt|lightning)|multi.?target|arcing/i.test(nm)) {
       const power = Math.max(1, Math.round(r / 2));
       return {
         name: res.name, rarity: r, op: "chain", element: el, power,
@@ -274,14 +274,40 @@
       };
     }
     if (/fire|flame|lightning|bolt|projectile|emit|blast|breath|plasma|frost|ice|freeze|shadow.?bolt|holy.?light|acid|poison.?spit|energy.?blast|bullet|spike|shard|lance|arrow|dart|missile|cannon|volley|javelin|spear/i.test(nm)) {
-      const power = Math.max(1, Math.round(r / 2));
       const element = el;
+      // Bolt variants: the projectile itself gains dimensions instead of
+      // every entry firing the same single orb.
+      const shots = /volley|barrage|spread|scatter|multi|storm of|hail of|fan of|shotgun|swarm/i.test(nm)
+        ? (r >= 6 ? 5 : 3)
+        : element === "venom" ? 3 : 1;
+      const pierce = /pierc|lance|rail|spear|javelin|drill|penetrat|phase/i.test(nm) ||
+        element === "light" || element === "shadow" ? 1 : 0;
+      const homing = /homing|seeking|guided|missile|track|lock.?on|smart/i.test(nm) ? 1 : 0;
+      const bounces = /ricochet|bounce|rebound|reflect/i.test(nm) ? 2 : 0;
+      const heavy = /cannon|heavy|boulder|mega|giant|meteor|hammer|sledge|orb\b/i.test(nm);
+      const rapid = /rapid|quick|repeater|machine|gatling|autofire/i.test(nm);
+      const explosive = /blast|explos|detonat|bomb|grenade/i.test(nm);
+      const power = Math.max(1, Math.round(r / 2 / (shots > 1 ? 1.6 : 1)));
+      const bits = [];
+      if (shots > 1) bits.push("×" + shots);
+      if (pierce) bits.push("pierce");
+      if (homing) bits.push("homing");
+      if (bounces) bits.push("bounce");
+      if (explosive) bits.push("blast");
+      if (heavy) bits.push("heavy");
+      if (rapid) bits.push("rapid");
       return {
         name: res.name, rarity: r, op: "bolt", element, power,
-        // Venom fires a 3-way spread: longer cooldown to pay for it.
-        cd: C.slotCd(element === "venom" ? 0.8 : 0.55, r), cdLeft: 0,
-        blurb: element + (element === "venom" ? " spread" : " bolt") +
-          " (" + power + " dmg" + (C.G.p.weapon ? ", +1 armed" : "") + ")",
+        shots, spread: shots > 1 ? 0.22 : 0.16,
+        pierce, homing, bounces,
+        size: heavy ? 6 : rapid ? 2 : 3,
+        speed: heavy ? 380 : rapid ? 780 : 560,
+        explode: explosive ? 36 + r * 4 : 0,
+        // Extra projectiles and blasts cost extra mana.
+        mana: 6 + (shots - 1) * 2 + (explosive ? 2 : 0),
+        cd: C.slotCd(rapid ? 0.4 : 0.55, r), cdLeft: 0,
+        blurb: element + " bolt" + (bits.length ? " (" + bits.join("/") + ")" : "") +
+          " " + power + " dmg" + (C.G.p.weapon ? ", +1 armed" : ""),
       };
     }
     if (/invisib|stealth|unseen|vanish|shadowmeld|chameleon|thermoptic|camouflage|shadow cloak|shade cloak|invisibility cloak|cloak of|fade from sight|undetect/i.test(nm)) {
