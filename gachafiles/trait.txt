@@ -160,8 +160,8 @@
 #(Tag:body)Your body does not need to breathe but still gains all breathing benefits even in airless environments. You can also speak without air.
 81. Urgency, 3.5, Generic
 #"Hurry up or die" the closer to death you are, the faster and more agile you become. In addition, injuries are less likely to be able to hinder your mobility.
-82. Blue Tear, 3.4, Generic
-#(Tag:deleted)Whenever you are near death, your energy output, defense, and resistance increase considerably until you are no longer in danger or are healed.
+82. Stalwart, 3.4, Generic
+#"I can do this all day" the closer to death you are, the greater your physical resilience. In addition, your vital organs are less likely to shut down from injuries.
 83. Magician, 4.1, Generic
 #(Tag:magic)(Tag:talent)You are a natural-born Magician who learns, understands, and develops magic far faster with unique intuition for it.
 84. Pugilist, 4.4, Generic
@@ -770,8 +770,8 @@
 #(Tag:lifestyle)You pay no taxes or rent as the government or collectors waive them. Officials and authority figures may even overlook and pardon your minor crimes or mischief.
 386. Hoarder, 3.7, Generic
 #(Tag:meta)You halve the restock timer and cooldown of all your items.
-387. Avaricious Greed, 7.2, Generic
-#(Tag:meta)More, more, more: you cannot get enough, as the restock timers and cooldown of all your items drop by 100x.
+387. Infinite Avarice, 7.2, Generic
+#(Tag:meta)More. More! MORE!!! You just can't get enough. Restock timers and the cooldown of all Items are reduced by 100x.
 388. Blood Demon, 5.4, Demon Slayer
 #(Tag:blood)(Tag:deleted)(Tag:infernal)You are a demon transformed by Muzan's blood with a superhuman physique and biological immortality. You suffer lethal harm from sunlight and the light attribute, develop your own demon blood art equal to an Uncommon rank ability, and must consume humans or starve to death.
 389. Progenitor Demon, 6.9, Demon Slayer
@@ -1446,12 +1446,10 @@
 #(Tag:social)What? Going into a hospital with a sword or a gun is illegal? Preposterous. You are now allowed to take your weapons anywhere with you, it is legally allowed for you and you specifically. However this license does not cover the consequences of using the weapons.
 724. Technician, 4.2, Generic
 #(Tag:meta)(Tag:power+)The power of your abilities ranked Common and below are greatly empowered.
-725. Sparda, 6.7, Generic
-#(Tag:bloodline)(Tag:infernal)(Tag:infernal+)(Tag:talent)Devil May Cry - The blood of Sparda runs through your veins, marking you as one his Descendants. As a Sparda, your natural potential is massively enhanced and you can naturally convert your energy into Infernal Energy. In addition, with training and the proper awakening, you can further unlock the powers of your bloodline and unlock your very own Devil Trigger(Epic Ability).
+725. Sparda, 6.7, Devil May Cry
+#(Tag:bloodline)(Tag:infernal)(Tag:infernal+)(Tag:talent)The blood of Sparda runs through your veins, marking you as one his Descendants. As a Sparda, your natural potential is massively enhanced and you can naturally convert your energy into Infernal Energy. In addition, with training and the proper awakening, you can further unlock the powers of your bloodline and unlock your very own Devil Trigger(Epic Ability).
 726. Future Fog, 2.7, Generic
 #(Tag:divination-resistance+)You are immune to your future getting seen, as it is obscured by a fog of chaos. All forms of precognition, prophecy and future telling that targets you specifically is denied. The more the future someone is trying to tell involves you, the more unreliable it is.
-727. Stalwart, 3.4, Generic
-#(Tag:defence+)"I can do this all day" the closer to death you are, the greater your physical resilience. In addition, your vital organs are less likely to shut down from injuries.
 729. Seniority, 2.7, Generic
 #(Tag:social)You are their senior. When interacting with someone younger than you, they are more likely to see you as reliable and trustworthy. It is also easier to exert authority over people who are less experienced than you in a particular field.
 730. Equine Equity, 2.0, Generic
@@ -1473,7 +1471,7 @@
 740. Kaiju Commander, 3.4, Generic
 #(Tag:meta)(Tag:summon)"Mr. Gigantomachia" All Large and Titan Size Familiars are empowered and you can command and co-ordinate them better. Large and Titan size familiar can shrink down to weaker and smaller forms.
 741. Friendship is Magic, 4.7, Generic
-#(Tag:growth+)(Tag:maximum-energy+)"The true magic was the friends we made along the way." Whenever you consider someone a geniune friend and they consider you a friend too, or a relationship surpassing that bond, your Maximum Energy Reserves are permamently increased by a small amount.
+#(Tag:growth+)(Tag:maximum-energy+)"The true magic was the friends we made along the way." Whenever you consider someone a genuine friend and they consider you a friend too, or a relationship surpassing that bond, your Maximum Energy Reserves are permanently increased by a small amount.
 742. Sage Time, 2.8, Generic
 #(Tag:mind+)(Tag:nsfw)Whenever you reach climax with a partner during sexual intercourse, the moment you leave sexual intercourse, your mental clarity, memory retention, and mental processing speeds are augmented for one hour.
 743. Voyeur, 2.0, Generic
@@ -1496,3 +1494,33 @@
 #(Tag:martial)Your natural talent with all forms of Ranged Weapons is incredible, allowing you to wield any kind of ranged weapon whether guns, bows, throwing weapons, or improvised projectiles with incredible accuracy and familiarity. In addition, you can naturally enhance any ranged weapon you are wielding with your own energy, increasing the power and speed behind their projectiles.
 752. Thematic Magnetism, 4.2, Generic
 #(Tag:meta)(Gacha) Every entry you can roll is twice as likely per thematic tag it shares with an entry you already own. Only distinct tags count, not how many owned entries carry them. This trait can be toggled.
+753. Lazy Sloth, 2.4, Generic
+#(Tag:meta)(Tag:physical+)"Can't be bothered." Your physical stats are increased proportionally to how many Tickets you have in your possession that you have yet to roll and their rarities.
+754. Patient Wait, 2.7, Generic
+#(Tag:energy-regeneration+)(Tag:meta)"The fruitful wait." If all of your ability slots are empty, your energy recovery speeds are enhanced according to how many ability slots you have.
+755. Tempered Soul, 3.1, Generic
+#(Tag:holy)(Tag:mental-resistance+)(Tag:spirit)"A steadfast soul that rejects temptation." You are naturally more resistant towards all Mental and Command effects, scaling with the power of your Soul and your Holy affinity.
+756. Kind Soul, 2.2, Generic
+#(Tag:recovery+)You are one kind soul, or at least your soul is, which doesn't say anything about your personality actually. Recovery abilities cost less energy when using them on others.
+757. Sedulous, 4.5, Generic
+#(Tag:growth+)"Hard work makes the dream work." The longer you practice or train in something, the better you get at practicing and training at it as long as you don't give up training it for more than a week. The first day of going to the gym compared to the first month will have a substantial difference. Practicing the same more over and over will become easier and easier the more you use it.
+758. Bulletproof, 3.5, Generic
+#(Tag:defence+)Increases the user's resistance to all non-magical or non-esoteric physical projectiles, such as bullets, arrows, thrown weapons, etc. that are launched towards them.
+759. Repentance, 4.4, Generic
+#(Tag:holy)(Tag:holy+)(Tag:meta)Converts any Infernal ability and trait the user has or rolls into the Holy attribute instead. Slightly boosts the potency of Holy abilities. Can be rerolled for free if it has not yet been activated.
+760. Apostasy, 4.4, Generic
+#(Tag:infernal)(Tag:infernal+)(Tag:meta)Converts all Holy abilities and traits of the user into the Infernal attribute instead. Slightly boosts the potency of Infernal abilities. Can be rerolled for free if it has not yet been activated.
+761. Royal Authority, 5.0, Generic
+#(Tag:meta)(Tag:rule)(Tag:social)(Tag:summon+)"The right of the ruler." Whenever someone willingly swears fealty to you, they receive the same benefits as your familiars as though they were your familiars other than the Familiar Space and Enforced Loyalty & Obedience. And all effects and abilities that affect familiars apply to them too.
+762. Within Comprehension, 3.7, Generic
+#(Tag:meta-resistance+)(Tag:mind)"Yeah, I think I get it." You are immune to cognitohazards and are fully able to comprehend entities and horrors that would normally be beyond your comprehension such as being shown the true form of a god, meeting Yog-Sothoth and otherwise mind breaking information that would drive people insane is legible to you.
+763. Incomprehension, 2.5, Generic
+#(Tag:meta-resistance+)(Tag:mind)"I don't get it." You are resistant to cognitohazards because when you try to comprehend some entity or horror that would normally be beyond your comprehension, such as being shown the true form of a god, meeting Yog-Sothoth, and otherwise mind-breaking information that would drive people insane, your brain and mind will instinctively shut out, preventing even an attempt at understanding them and rendering them a blind spot in your perception, protecting you from most Cognitohazards. This trait is rerolled if the user acquires Adept level comprehension or higher or Within Comprehension.
+764. Explosion Mechanic, 2.1, Generic
+#(Tag:fire)(Tag:rule)(Tag:tech)"What do you mean most machines don't explode when destroyed?" That is no longer true! At least when it comes to you, any sufficiently advanced machine that you destroy, whether it be a car, an atm, or even a smartphone, will detonate into a fiery explosion. The scale of the explosion scales with how powerful the item was and its mass.
+765. Indignation, 4.6, Generic
+#(Tag:enhancer)(Tag:meta)(Tag:rule)Whenever a part of your capabilities gets weakened, disabled or otherwise crippled, another part of your capabilities gets proportionally enhanced to compensate. If you lose your eyes, your other senses will improve to compensate; a curse that weakens your muscles will also make you faster or more resilient, if you lose an arm the rest of your body will become stronger. But beware, the greater the enhancements Indignation provides, the faster you expend energy.
+766. Jolly Cooperation, 3.5, Generic
+#(Tag:rule)(Tag:social)"Time to engage in some Jolly Cooperation." You are supernaturally good at cooperating with others, whether that is performing a combo with them without ever practicing beforehand, vaguely grasping their intentions instinctively, understanding them and getting more easily understood etc.
+767. High Human, 5.5, Generic
+#(Tag:health-regeneration+)(Tag:meta)(Tag:physical+)(Tag:race-change)(Tag:talent)The natural evolution of the human race, the ace of all trades of all races. As a High Human, you get increased physical abilities and a naturally weak healing factor, as well as a special adaptability unique to High Humans, granting you the ability to develop your physical abilities without limits(but not any faster) and bypass racial restrictions. High Human race overrules other race changes.

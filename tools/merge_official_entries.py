@@ -52,7 +52,7 @@ EXTRA_TAGS = {"large-size", "mechanical", "machine", "passive", "anti-draconic",
               "instance-familiar"}
 # Franchises the live feed cites that have no entry in our source column yet.
 EXTRA_SOURCES = {"My Little Pony", "YuYu Hakusho", "Tsugumomo", "Image Comics",
-                 "Darksiders"}
+                 "Darksiders", "Chained Soldier", "Deadlock"}
 # Site spellings that map onto a source name the fork already uses.
 SOURCE_ALIASES = {
     "devi may cry": "Devil May Cry",
@@ -62,6 +62,8 @@ SOURCE_ALIASES = {
     "legend of zelda": "The Legend of Zelda",
     "overlord the game": "Overlord",
     "warhammer": "Warhammer 40k",
+    "cyberpunk": "Cyberpunk 2077",
+    "detective comics": "DC",
 }
 
 # Known upstream rename families the similarity score cannot see on its own
@@ -108,6 +110,19 @@ RENAME_HINTS = {
     ("item", "Holy Antidote"): "Universal Antidote",
     ("item", "Sand Cloak"): "Desperado Coat",
     ("item", "Gene Seed Ticket"): "Adeptus Astartes Procedure Ticket",
+    # reviewed against entry text (2026-12): same entry, reworded upstream
+    ("trait", "Avaricious Greed"): "Infinite Avarice",
+    ("ability", "Tinker - One Punch Man"): "Tinker - Metal Knight",
+    ("ability", "Devil Control"): "Conquest",
+    ("ability", "Thousand Arrows"): "Earthen Artillery",
+    ("trait", "Blue Tear"): "Stalwart",
+    ("ability", "Trace On"): "Projection",
+    ("ability", "Whirlwind"): "Tornado",
+    ("item", "Angel Ring"): "Ring of Flight",
+    ("ability", "Archangel Form"): "Sacred Angel Spark",
+    ("ability", "Shadow Beast Form"): "Beast In Darkness",
+    ("ability", "Sandstream"): "Desperado's Cloak",
+    ("ability", "Hook & Line"): "Threadmaker",
 }
 
 
@@ -429,16 +444,51 @@ DESC_FIXES = [
     (r"\bpin point\b", "pinpoint"),
     (r"\bassasins\b", "assassins"),
     (r"\bproffesional\b", "professional"),
+    (r"\bgeniuenly\b", "genuinely"),
+    (r"\brestfull\b", "restful"),
+    (r"\bpermament(ly)?\b", r"permanent\1"),
+    (r"\bsacrifcing\b", "sacrificing"),
+    (r"\bsubtantial\b", "substantial"),
+    (r"\bimmesurably\b", "immeasurably"),
+    (r"\bnoticable\b", "noticeable"),
+    (r"\bstrile\b", "strike"),
+    (r"\bhumiliity\b", "humility"),
+    (r"\bcivillian\b", "civilian"),
+    (r"\bdiscernable\b", "discernible"),
+    (r"\bimcompatible\b", "incompatible"),
+    (r"\bcomptatible\b", "compatible"),
+    (r"\bto witdrawn\b", "to withdraw"),
+    (r"\binstantenously\b", "instantaneously"),
+    (r"\binstantenous\b", "instantaneous"),
+    (r"\brepayed\b", "repaid"),
+    (r"\bknowledgable\b", "knowledgeable"),
+    (r"\bposession\b", "possession"),
+    (r"\bIngdignation\b", "Indignation"),
+    (r"\bintinctivel(y)?\b", "instinctively"),
+    (r"\bChasis\b", "Chassis"),
+    (r"\bItem's inside\b", "Items inside"),
+    (r"\bgeniune\b", "genuine"),
+    (r"\bNil humility\b", "Nil Humility"),
+    (r"\bRevengence\b", "Revengeance"),
+    (r"\bHumble Humility\b", "Humbleness"),
+    (r"\buntouches\b", "untouched"),
+    (r"\bmultiple peaces\b", "multiple peaches"),
+    (r"\bbeing- esque\b", "being-esque"),
+    (r"\bDecorum let's\b", "Decorum lets"),
 ]
 
 # Site spellings that are outright wrong and safe to correct everywhere.
-SITE_NAME_FIXES = {"diance": "Diancie"}
+SITE_NAME_FIXES = {"diance": "Diancie", "v1 chasis": "V1 Chassis",
+                   "revengence": "Revengeance"}
 
 
 def polish_text(text):
     text = re.sub(r"\b([Tt])he they expend\b",
                   lambda m: m.group(1) + "he more they expend", text)
-    text = re.sub(r"\b([A-Za-z]+)(\s+\1)\b", r"\1", text, flags=re.I)
+    prev = None
+    while prev != text:      # "please please please" needs more than one pass
+        prev = text
+        text = re.sub(r"\b([A-Za-z]+)(\s+\1)\b", r"\1", text, flags=re.I)
     for pat, rep in DESC_FIXES:
         text = re.sub(pat, rep, text, flags=re.I)
     return re.sub(r"\s+", " ", text).strip()
@@ -524,8 +574,9 @@ def apply_tag(lines, header_idx, add=None, remove=None):
         j += 1
 
 
-def plan_category(category, baseline, ours, site, known, hints):
-    sources = known_sources(baseline, ours)
+def plan_category(category, baseline, ours, site, known, hints, sources=None):
+    if sources is None:
+        sources = known_sources(baseline, ours)
     ours_by_id = {e["id"]: e for e in ours}
     pairs, new_idx, dropped_idx, suggestions = align(baseline, site)
     apply_hints(baseline, site, pairs, set(pairs.values()), category, hints)
@@ -814,11 +865,17 @@ def main():
         for cat, mapping in extra.items():
             for old, new in mapping.items():
                 hints[(cat, old)] = new
+    lists = {cat: (read_baseline(args.baseline_ref, cat), read_ours(cat))
+             for cat in ["ability", "item", "skill", "trait", "familiar"]}
+    # A franchise can first appear in any category; recognise its "- " prefix
+    # everywhere so imports do not keep "Bleach - " in their visible text.
+    all_sources = set()
+    for baseline, ours in lists.values():
+        all_sources |= known_sources(baseline, ours)
     plan = {}
-    for cat in ["ability", "item", "skill", "trait", "familiar"]:
-        baseline = read_baseline(args.baseline_ref, cat)
-        ours = read_ours(cat)
-        plan[cat] = plan_category(cat, baseline, ours, site[cat], known, hints)
+    for cat, (baseline, ours) in lists.items():
+        plan[cat] = plan_category(cat, baseline, ours, site[cat], known,
+                                  hints, all_sources)
 
     total_new = sum(len(p["new"]) for p in plan.values())
     total_ren = sum(len(p["renames"]) for p in plan.values())
@@ -869,14 +926,9 @@ def main():
             m = gt.HEADER_RE.match(lines[idx])
             lines[idx] = entry_header(o["id"], new, float(m.group(3)),
                                       (m.group(4) or "").strip())
-        for o in p["tag_deleted"]:
-            if o["id"] in drop_ids:
-                continue
-            apply_tag(lines, by_id[o["id"]], add=DELETED_TAG)
-        for o in p["untag_deleted"]:
-            if o["id"] in drop_ids:
-                continue
-            apply_tag(lines, by_id[o["id"]], remove=DELETED_TAG)
+        # Description rewrites reuse the entry's original tag line, so they
+        # must run before the tag changes or they undo them (a rename's
+        # (Tag:deleted) removal would be re-added by the prose refresh).
         for o, new_line in p["desc_updates"]:
             if o["id"] in drop_ids:
                 continue
@@ -887,6 +939,14 @@ def main():
                     lines[j] = new_line
                     break
                 j += 1
+        for o in p["tag_deleted"]:
+            if o["id"] in drop_ids:
+                continue
+            apply_tag(lines, by_id[o["id"]], add=DELETED_TAG)
+        for o in p["untag_deleted"]:
+            if o["id"] in drop_ids:
+                continue
+            apply_tag(lines, by_id[o["id"]], remove=DELETED_TAG)
         for n in p["new"]:
             lines.append(entry_header(n["id"], n["name"], n["rarity"],
                                       n["source"]))

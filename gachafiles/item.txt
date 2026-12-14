@@ -72,8 +72,8 @@
 #(Tag:machine)(Tag:production)(Tag:tech) Room-sized machine that disassembles any item into its most basic components, down to snowflake size. Can reassemble them into ingots, materials, or finished items given a blueprint.
 37. Bar of Vibranium, 5.1, Marvel
 #(Tag:resource)Bar of pure refined Wakandan Vibranium, ready to process. Absorbs kinetic energy and vibrations, making it nigh unbreakable conventionally. Restock Timer: 168 hours.
-38. Angel Ring, 4.7, Minecraft
-#(Tag:deleted)(Tag:holy)Ornate gold ring granting flight at the wearer's running speed.
+38. Ring of Flight, 4.7, Minecraft
+#(Tag:holy)An ornate gold ring engraved with platinum wings, when worn, it allows the user to fly through the air at the same speed they can move on the ground.
 39. Black Barrel, 7.4, Fate
 #(Tag:deleted)Gun imposing limited life on anything it hits; even absolute immortals become mortal.
 40. Black Key Rites, 4.2, Fate
@@ -2256,8 +2256,6 @@
 #(Tag:anti-holy)(Tag:blade)(Tag:infernal)(Tag:weapon)A colossal blade quenched in profane flame, so heavy it has to be dragged into its own swing. Its fire burns angels, paladins, and anything sanctified as readily as flesh, snuffs out holy wards on contact, and leaves wounds that do not close.
 1129. Replicating Nanobot, 1.8, Q-UP
 #(Tag:growing)(Tag:resource)(Tag:tech)A palm-sized swarm of self-copying nanobots. Once a day you give each bot one of two orders: split in two, or mint a single gold coin. Splitting doubles the swarm, so a batch told to replicate gives up today's income for a much larger one later, and the same swarm told to mint produces coins in proportion to its size. They never wear out and never stop following orders.
-1130. Ring of Flight, 3.4, Generic
-#(Tag:accessory)(Tag:movement)An ornate gold ring engraved with platinum wings, when worn, it allows the user to fly through the air at the same speed they can move on the ground.
 1133. Flying Ship, 2.4, Generic
 #(Tag:vehicle)A giant Galleon pirate ship that can fly through the air as well as it can sail, armed with canons and a crew of Ghosts who constantly maintain the ship and arm the canons but do little else.
 1134. Lasgun, 2.5, Warhammer 40k
@@ -2342,3 +2340,93 @@
 #(Tag:armor)(Tag:infernal+)(Tag:space+)The iconic jacket of Vergil Sparda, wearing this jacket increases the power of the user's Infernal and Space abilities, and further increases them if they are an Infernal race. It also makes the user far more effective at avoiding any blood related children they have.
 1176. Zora Armor, 2.2, The Legend of Zelda
 #(Tag:armor)(Tag:movement)(Tag:water)An armor made of hide and dragon scales by the princess of the Zora for her future husband. Wearing this armor provides considerable protection due to its great construction and allows the user to move in water extremely fast as if they were aquatic themselves.
+1177. Spear of Envy, 3.4, Generic
+#(Tag:infernal+)(Tag:meta)(Tag:polearm)(Tag:weapon)"The most indignant weapon." The spear of envy by itself is about as strong as a regular spear, however, when up against another weapon that is more powerful than itself, the Spear of Envy becomes stronger the better it is than the base spear, and it also boosts the users Infernal abilities proportionally when boosted by its indignity.
+1178. Two in One Deal, 3.3, Generic
+#(Tag:meta)(Tag:tool)What's better than two items? One item that is practically two items. This 2x2x2m box has the miraculous ability to combine two non consumable physical items from the gacha inserted inside into it into one item, the result of this fusion depends on the compatibility of the items put inside. If you put two totally incompatible items inside, the result may be worse than both, but if they are compatible the result may even be better than the sum of their parts. Items inside take 24 hours to combine.
+1179. Supremacy, 6.7, Generic
+#(Tag:infernal)(Tag:meta)(Tag:weapon)"The most prideful weapon." Supremacy is the ultimate weapon of Pride, a formless weapon that turns into the weapon your opponent is wielding and boosts itself to further improve upon the capabilities of the opponents weapon. However, Supremacy is linked to the user and it drains their energy reserves to transform, the greater Supremacy becomes, the more energy it consumes and will not detransform even if you order it to when it is faced with another weapon. Supremacy returns to dormant state after the combat ends. Be careful what battle you bring it to.
+1180. Armor of Gluttony, 5.2, Generic
+#(Tag:armor)(Tag:bio)(Tag:growing)(Tag:meta)"It hungers." This living armor embodies Gluttony, by base it is only as durable as Iron, but this armor can shapeshift and sprout mouths and maws on itself that it can use to eat. It can eat metal in order to grow tougher, more resilient and even gain new traits based on the minerals it consumes, and it can eat organic materials to fuel itself. If the armor is in use and not fed properly, it will gnaw on the users flesh to fuel itself.
+1181. Matter to Energy Propulsion System, 3.5, Ultrakill
+#(Tag:implant)(Tag:movement)(Tag:tech)M.E.P.S is a back mounted implant that takes on the form of eight wing like attachments made of light which allows for the user to jump great distances, briefly horizontally propel themselves instantaneously, and allows them to store physical inanimate objects inside the wings by converting their matter to energy and allows them to withdraw at any time. However, keeping the M.E.P.S system active requires blood to be supplied to it, whether from the user or from outside sources.
+1182. V1 Chassis, 6.3, Ultrakill
+#(Tag:armor)(Tag:kinetic)(Tag:movement)(Tag:tech)The Chassis of the perfect murder machine that is V1 modified into an armor compatible with most living beings. While not especially durable, this armor contains a Matter to Energy storage system allowing for inanimate objects to be converted into energy and stored in the wings, Propulsion Systems for long jumps and instantaneous movements, a Vector Redirection System in the form of the Feedbacker that allows one to parry and launch back physical attacks and more. However, this armor is fueled by and repaired with blood, which leads it to constantly drain blood from the wearer if not properly fed and fueled by outside sources of blood, and tech this advanced requires a LOT of blood.
+1183. Robes of Humility, 3.1, Generic
+#(Tag:armor)(Tag:enhancer)(Tag:holy)(Tag:holy+)(Tag:meta)"The only armor I need if my faith." A simple brown travelers robes that amplify the users physical abilities and holy abilities as long as they are not using any other supernatural items or weapons.
+1184. Naruto's Swing, 0.6, Naruto
+#(Tag:tool)The swing often used by the legendary Shinobi, tying this iconic swing to a tree and sitting on it will automatically play melodramatic and sad music.
+1185. Bag of Charity, 1.2, Generic
+#(Tag:tool)"The Almighty's gift to the flock" An unremarkable leather pouch from which the user can withdraw up to 50 gold coins a day. However, the gold coins that are pulled out can only be used with the intent to give them out to others without expectations of being repaid or benefiting from it. Trying to withdraw money from the bag without charitable intentions will cause the user to be struck by Holy Lightning.
+1186. Freezeframe, 4.2, Generic
+#(Tag:time)(Tag:tool)A simple looking polaroid camera that has the ability to temporarily freeze everything caught in its flash in time, the amount of time targets are frozen for scales with the amount of energy expended by the user and the power level of the targets compared to them, ranging for less than an instant to minutes. It actually functions as a camera.
+1187. Gauntlets of Diligence, 4.1, Generic
+#(Tag:armor)(Tag:weapon)"Faith and Diligence opens many doors, or at least breaks open their locks." These silver gauntlets augment the power of the wearers punches and suffuses them with holy energy, and they possess the unique attribute of becoming stronger and increasing the amount of holy energy they contain the more they are used and the more enemies they are used to defeat enemies with.
+1188. Item Ticket, 5.4, Generic
+#(Tag:meta)(Tag:ticket)A ticket that acts as a 6x Advantage Platinum Item Gacha Ticket
+1189. Lahat Ha-Cherev, 6.5, Generic
+#(Tag:blade)(Tag:divine)(Tag:fire)(Tag:holy)(Tag:tool)(Tag:weapon)The Turning Flaming Sword that separates paradise. This sword is a barrier of sanctified flame that can condense into the form of a blade and back at will. The barrier has the ability to separate "Paradise" from the rest of the world, it can be summoned over an area to create a nigh-impenetrable barrier of intense holy flame that resists all forms of intrusion. In the sword form, it has immense cutting power and is constantly wreathed in the same flames. However, the blade cannot be wielded by anyone with Infernal attributes.
+1190. Siren's Lament, 4.5, Generic
+#(Tag:curse)(Tag:flexible)(Tag:infernal)(Tag:water)(Tag:weapon)The Siren's Lament is a demonic whip made of ever-flowing cursed water that weighs as much as iron, and the cuts it leaves on flesh start hemorrhaging profusely. In addition, when under rainfall, the whip part of the weapon moves six times faster.
+1191. Efreet's Avarice, 3.9, Generic
+#(Tag:fire)(Tag:gun)(Tag:infernal)(Tag:weapon)A large rifle made of charred black steel that has the ability to shoot out bursts of powerful, high-velocity streams of Demonic Flames that explode on contact, with enough power to blow through a castle wall and melt through steel. However, instead of being loaded with bullets, the gun must be loaded with a solid gold coin for each shot.
+1192. Djinn's Deception, 4.6, Generic
+#(Tag:polearm)(Tag:stealth)(Tag:weapon)The Djinn's Deception is a demonic spear that can only be seen by the user yet hidden from all five senses of any other living being. In addition, wounds inflicted by this spear do not cause any pain or sensation.
+1193. Gallu's Snare, 3.1, Generic
+#(Tag:flexible)(Tag:infernal)(Tag:weapon)The Gallu's Snare is a demonic chain and hook with supernatural durability that has the ability to summon chains from the earth to bind and restrain any opponent cut or hooked by the sickle-like hook at the end of the chain.
+1194. Shikai - Senbonzakura, 5.1, Bleach
+#(Tag:blade)(Tag:bound)(Tag:growing)(Tag:spirit)(Tag:weapon)Senbonzakura is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, Senbonzakura's blade scatters into up to a thousand tiny blades that resemble cherry blossom petals, which the user can telekinetically control to shred targets. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+1195. Bankai - Senbonzakura, 6.4, Bleach
+#(Tag:blade)(Tag:bound)(Tag:spirit)(Tag:weapon)Senbonzakura is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows Senbonzakura's blade to scatter into up to a thousand tiny blades that resemble cherry blossom petals, which the user can telekinetically control to shred targets. Bankai: The Bankai of Senbonzakura allows the user to drop the sword into the ground and manifest dozens to hundreds of giant blades, which individually scatter into thousands of tiny blades that the user can control with great precision and power. (A/N: Does not give spiritual energy)
+1196. Shikai - Hyōrinmaru, 4.7, Bleach
+#(Tag:blade)(Tag:bound)(Tag:growing)(Tag:ice)(Tag:spirit)(Tag:weapon)Hyōrinmaru is a Zanpakuto, a spiritual armament bound to the soul in the shape of a nodachi. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, the user is capable of manipulating the water in the atmosphere and freezing it, allowing them to create ice from air and control it with great finesse while also boosting the potency of Ice abilities while active. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+1197. Bankai - Hyōrinmaru, 7.1, Bleach
+#(Tag:blade)(Tag:bound)(Tag:ice)(Tag:spirit)(Tag:weapon)Hyōrinmaru is a Zanpakuto, a spiritual armament bound to the soul in the shape of a nodachi. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows the user to control moisture in the air and freeze it at will to manipulate it as ice while also boosting the potency of Ice abilities. Bankai: The Bankai of this blade enhances the Cryokinetic abilities of it greatly, and allows the user to freeze targets down to the conceptual level by surrounding them in the ice it creates, nullifying their abilities and functions for as long as they are frozen. (A/N: Does not give spiritual energy)
+1198. Shikai - Tenken, 3.9, Bleach
+#(Tag:blade)(Tag:bound)(Tag:growing)(Tag:spirit)(Tag:summon)(Tag:weapon)Tenken is a Zanpakuto, a spiritual armament bound to the soul in the shape of a Katana. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, the user is capable of conjuring a giant spectral armor that mimics their movements and whose power scales with the power of the Zanpakuto. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+1199. Bankai - Tenken, 5.4, Bleach
+#(Tag:blade)(Tag:bound)(Tag:spirit)(Tag:summon)(Tag:weapon)Tenken is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows the user to conjure parts of a giant armor that mimics their movements and attacks. Bankai: The Bankai of this blade allows the user to conjure the full giant, a titan standing a hundred meters tall clad in armor and wielding a similarly massive weapon. And the armor of the giant can be released to empower it even further at the cost of a great energy drain. (A/N: Does not give spiritual energy)
+1200. Bakudo Manual, 4.9, Bleach
+#(Tag:grimoire)(Tag:illusion)(Tag:magic)(Tag:spirit)A training Manual that depicts various Bakudo spells, specializing in restraining targets, tracking them, befuddling them, or focusing on defense. By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Bakudō_Spells
+1201. Hado Manual, 5.1, Bleach
+#(Tag:grimoire)(Tag:magic)(Tag:spirit)A training Manual that depicts various Hado spells, specializing in straightforward energy manipulation to unleash offensive attacks. By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Hadō_Spells
+1202. Kido Barrier Manual, 6.5, Bleach
+#(Tag:grimoire)(Tag:magic)(Tag:spirit)A training Manual that depicts various Hado spells, specializing in creating barriers and boundaries made of energy(Some techniques may be useless due to relying on the physiology of beings native to the world which the manual originated from). By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Kidō_Barriers_&_Seals
+1203. Pot of Greed, 3.3, Yugioh
+#(Tag:meta)"How lucky." If you roll the Pot of Greed, you get to roll the ticket you rolled it with twice more. You get to keep the pot, but it doesn't have any further effects beyond being a creepy pot.
+1204. Vial of Rainfall, 1.8, Generic
+#(Tag:tool)(Tag:water)An ornate dark blue vial of water that, when turned and poured on the ground, almost instantly starts natural rainfall on the local region that lasts around 1 - 8 hours. Restock timer: 72 Hours
+1205. Dreamcaster, 1.2, Generic
+#(Tag:tool)A handheld device that can display any movie or show the user has personally watched; it can also be linked to other objects to make them project the same thing.
+1206. Night Reflection, 6.0, Highschool DxD
+#(Tag:bound)(Tag:dark)Night Reflection is a Sacred Gear created by the Heavenly God, which fuses with the user's soul and grants them its abilities. The Night Reflection allows the user to manipulate and manifest their shadow and use it to reflect energy-based attacks. As a Sacred Gear, the abilities of this item are influenced by the user's growth and desires. This item manifests as a marble that bonds with whoever swallows it.
+1207. Forty Cakes, 0.4, DC
+#(Tag:consumable)Perhaps the worst crime ever committed by Lex Luthor: these are the Forty Cakes he stole; that's as many as four tens, and that is horrible.
+1208. Spell Card: Mystical Space Typhoon, 3.5, Yugioh
+#(Tag:card)(Tag:magic)A spell card that, when imbued with sufficient energy, allows the user to unleash a tornado of mystical energy that does not harm living beings but is exceptionally effective against energy constructs, spells, and the effects of abilities, tearing apart their structure and dispelling them. Cooldown: 24 Hours
+1209. Spell Card: Raigeki, 4.1, Yugioh
+#(Tag:card)(Tag:electric)A spell card that, when imbued with sufficient energy, allows the user to summon a bolt of powerful heavenly lightning from the skies to strike down where they command and cause immense destruction. This card is incredibly energy-intensive, and its effectiveness scales with the user's energy output. Cooldown: 24 Hours
+1210. Spell Card: Call of the Haunted, 5.0, Yugioh
+#(Tag:card)(Tag:health-recovery)(Tag:necro)(Tag:spirit)A spell card that, when imbued with sufficient energy, allows the user to revive a corpse under their command for as long as it remains active; the stronger the revived corpse, the more energy Call of the Haunted consumes to stay active. Cooldown: 72 Hours
+1211. Spell Card: Reload, 1.3, Yugioh
+#(Tag:card)(Tag:meta)A spell card that, when imbued with sufficient energy, instantly replaces their current ability slots with other abilities in their arsenal while bypassing ability slot cooldown. Cooldown: 8 Hours
+1212. Spell Card: Solemn Judgement, 5.7, Yugioh
+#(Tag:alter)(Tag:card)A spell card that, when activated, allows the user to negate any one instance of an effect, such as the effect of a punch, activation of a machine, casting of a spell, etc., at the cost of grievous harm to themselves. Cooldown: 72 Hours
+1213. Spell Card: Metamorphosis, 5.3, Yugioh
+#(Tag:card)(Tag:meta)A spell card that, when activated, allows the user to transform any one Ability, Trait, or Familiar into a random one of the exact same rarity. (A/N: Roll the Gacha with the range of only the rarity of the chosen entry) Cooldown: 720 Hours
+1214. Spell Card: Limiter Removal, 3.8, Yugioh
+#(Tag:card)(Tag:tech)(Tag:tech+)A spell card that, when activated, allows the user to temporarily force any one mechanical object or machine to perform beyond their limits, increasing their power by a full rank for its duration, but permanently destroying it without any hope of repair afterwards. Cooldown: 72 Hours
+1215. Spell Card: Dragon's Mirror, 4.8, Yugioh
+#(Tag:card)(Tag:draconic)(Tag:meta)(Tag:summon)A spell card that, when activated, allows the user to temporarily disable their ability slots to summon a Dragon familiar from the familiar gacha that acts as their familiar for 8 hours. 1 Ability Slot: Rare Dragon. 2 Ability Slot: Elite Dragon. 3 Ability Slot(Max)t: Epic Dragon. If a non-gacha user uses this card, the dragon they summon is instead based on how strong the ability they disable is. Cooldown: 24 Hours.
+1216. Spell Card: Soul Exchange, 3.6, Yugioh
+#(Tag:card)(Tag:meta)(Tag:spirit)(Tag:summon)A spell card that, when activated on a sufficiently powerful defeated or unresisting opponent, sacrifices their soul in order to grant the user a random Rare Familiar from the gacha. Cooldown: 720 Hours
+1217. Spell Card: Raimei, 2.1, Yugioh
+#(Tag:card)(Tag:electric)A spell card that, when activated, summons a powerful bolt of lightning from the sky on a location in the user's line of sight. The power of the spell scales with the user's power level. Cooldown: 8 Hours
+1218. Spell Card: Hinotama, 2.3, Yugioh
+#(Tag:card)(Tag:fire)A spell card that, when activated, summons a large ball of blazing fire that gets launched in the direction the user directs it to. The power of the spell scales with the user's power level. Cooldown: 8 Hours
+1219. Spell Card: Rain of Mercy, 3.4, Yugioh
+#(Tag:card)(Tag:health-recovery)A spell card that, when imbued with sufficient energy, summons a rain cloud from the sky that heals those who stand under its rainfall. The healing effects scale with the power level of the user. Cooldown: 72 Hours
+1220. Spell Card: Torrential Tribute, 3.2, Yugioh
+#(Tag:card)(Tag:water)A spell card that, when imbued with sufficient energy, creates an extremely destructive torrential flood of water, sweeping and damaging everything in a large radius, but the user is not immune to its effects. Cooldown: 72 Hours
+1221. Mato Peach, 5.3, Chained Soldier
+#(Tag:consumable)(Tag:elixir)(Tag:meta)A Mato Peach, a special fruit grown in the demonic Mato dimension with the extraordinary ability to awaken a powerful ability in a female who consumes it, based on her desires, personality, and disposition, ranging from Uncommon to Legendary rank at the highest. Consuming multiple peaches has no effect. Restock Timer: 2400 Hours

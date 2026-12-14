@@ -768,3 +768,13 @@
 #(Tag:martial)(Tag:weapon)You have entered the Saint with flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. your innate skill with the weapons allowing you to interact with even the intagible with your whips, you could cut through a ghost with a whip without any abilities, and apply the principle of Flexibility to the world around you, grabbing a stream of water and imbuing it with your energy to wield that as a whip.
 385. Divine Flexible Weapon Mastery, 7.3, Generic
 #(Tag:martial)(Tag:weapon)You have reached the level of True Wielder with whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. being able to wield any flexible weapon as an extension of your very existence and able to wield even the world even the world around yourself as your weapon with the principle of wielding a weapon of flow, being able to grab the wind around you and redirecting the streams of air, redirecting the stream of starlight into a razor whip that cuts across the world, etc. however, due to the sheer scale of knowledge and skill, your body and mind will need time and training to adapt to it.
+386. Herbalism, 2.2, Generic
+#(Tag:expertise)You are quite knowledgeable about the flora of your native world and their properties and their medicinal uses, making you quite proficient in the field.
+387. Frontflipping, 0.3, Generic
+#(Tag:movement)(Tag:technique)You are skilled in performing and landing gnarly frontflips.However, this does not include the skill to do backflips.
+388. Self Temperance, 2.7, Generic
+#(Tag:expertise)You are very good at self control when it comes to matters of addiction and indulgence, such as refraining from alcohol, crime, lewd acts, etc. but just because you can refrain, doesn't mean you have to.
+389. Decorum, 1.7, Generic
+#(Tag:expertise)Decorum lets you have intimate knowledge of dignified propriety, good manners, and polite behavior according to the society you are a part of. Whether you are the type of person that obeys those decorums, however, depends on you.
+390. Sparing, 2.1, Generic
+#(Tag:expertise)You are very skilled in the art of subduing or defeating opponents without causing lethal injury, such as instinctively aiming for non-lethal hits.

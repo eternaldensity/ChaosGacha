@@ -250,8 +250,8 @@
 #(Tag:air)Create air jets of powerful air currents.
 126. Wind Cloak, 3.2, Generic
 #(Tag:air)(Tag:buff)(Tag:movement)Cloak yourself in powerful winds that assist movement, letting you move faster, dash and float.
-127. Whirlwind, 4.0, MHA
-#(Tag:air)(Tag:deleted)Create and control powerful whirlwinds and air currents, though control is imprecise.
+127. Tornado, 4.0, MHA
+#(Tag:air)Allows the user to conjure and control Tornadoes, violent rotating columns of air that they can use to send foes flying, decimate areas or just generally toss targets around. The power and scale of their tornadoes scales with the amount of energy they expend.
 128. Vacuum, 4.3, Generic
 #(Tag:air)Create and control vacuums in your sensory range to pull things in and cause implosions. Stronger vacuums expend more energy.
 129. Louden, 0.9, Generic
@@ -398,8 +398,8 @@
 #(Tag:earth)Conjure and launch a handful of sand from your hands. Shouting "pocket sand!" while doing so might make it stronger.
 200. Sandshot, 1.1, Generic
 #(Tag:earth)Conjure and launch sand from your fingers at non-lethal but painful speeds.
-201. Sandstream, 2.2, Generic
-#(Tag:deleted)Launch powerful sand streams from your body to hinder vision and injure enemies like sandblasting.
+201. Desperado's Cloak, 2.2, Generic
+#Allows the user to summon a cloud of blinding sand around the user that they can see through. The more energy they expend, the larger the cloud and the longer it lasts.
 202. Sandblast, 2.6, Generic
 #(Tag:earth)Launch blasts of high-velocity sand clouds that rend and shred metals and especially flesh.
 203. Death Valley Duster, 3.8, Generic
@@ -426,8 +426,8 @@
 #(Tag:construct)(Tag:earth)(Tag:enhancer)Create a golem around yourself from ground beneath your feet or materials you touch, acting as armour that enhances physical stats.
 214. Earth Burst, 2.6, Generic
 #(Tag:earth)Allows the user to explode the earth around them by striking the ground, creating explosions and generating shrapnel to maim opponents. The harder they strike the ground, the greater theiy can burst the earth.
-215. Thousand Arrows, 4.2, Pokemon
-#(Tag:deleted)Create and launch spears or arrows of surrounding ground as artillery, traps or projectile bombardment.
+215. Earthen Artillery, 4.2, Pokemon
+#Allows the user to transmute the earth around them into spears, arrows, and spikes alongside a variety of shaped projectiles that shoot upwards and act as bombardments, dealing extra damage to flying opponents. The more energy they expend, the more bombardments they can unleash with greater power.
 216. Metalshape, 4.2, MHA
 #(Tag:earth)(Tag:kinesis)Allows the user to move and alter the shape of metals they are in contact with, making rebar act like a whip, a metal wall turn into a statue, turning your armor into a sword etc. the greater a mass they are trying to change the more energy they expend.
 217. Mud Manipulation, 3.4, Generic
@@ -554,8 +554,8 @@
 #(Tag:dark)(Tag:deleted)Create, control, and turn into Darkness at will. It can absorb and store anything but amplifies your sense of pain.
 278. Shadow Eyes, 3.0, Generic
 #(Tag:dark)(Tag:summon)Conjure small eye-shaped shadow familiars that autonomously observe and relay information. They have no combat ability but hide potently.
-279. Shadow Beast Form, 4.8, Generic
-#(Tag:dark)(Tag:deleted)Turn into a giant amorphous shadow monster like Dark Shadow from MHA. Greatly vulnerable to holy and light effects.
+279. Beast In Darkness, 4.8, Generic
+#(Tag:dark)Allows the user to transform into a large amorphous monster made of shadows when in darkness, greatly augmenting their physical prowess, making them able to shift their body into weapons and increasing their regenerative abilities. But in exchange, they take lethal damage from light which will turn any exposed part into ash and all wounds received in this form reflext on the real body.
 280. Shadow Armor, 4.2, Generic
 #(Tag:dark)(Tag:enhancer)Create lightweight, very durable shadow armor with freely alterable shape. While active, it boosts physical abilities and darkness abilities.
 281. Umbrakinesis, 4.8, Generic
@@ -842,7 +842,7 @@
 #(Tag:enhancer)(Tag:fire)(Tag:holy)Blessed by the sun: under sunlight, massively increase stats and energy and create intense flames. At noon for one minute, enter "The One" for even greater stats, flames, and near-invulnerability.
 422. Draconic Escalation, 4.0, Worm
 #(Tag:bio)(Tag:draconic)(Tag:fire)(Tag:transformation)Under danger or combat, assume a draconic form that strengthens with time and danger, and recedes without it. Higher escalation grants basic pyrokinesis, regeneration, and enhanced physical stats.
-423. Revengence, 3.5, Generic
+423. Revengeance, 3.5, Generic
 #(Tag:alter)(Tag:enhancer)(Tag:meta)Build up energy as you are hurt, then charge any ability or spell with it for a devastating effect. Each 10% health lost adds 2x power, reaching 10x at 10% health remaining; 8-hour cooldown.
 424. Metallica, 4.8, Generic
 #(Tag:bio)(Tag:earth)(Tag:kinesis)Precisely manipulate and sense all iron in a 10-meter radius, forming elaborate constructs or blades from a target's blood. Can control blood inside living beings.
@@ -890,8 +890,8 @@
 #(Tag:life)(Tag:recovery)Drain a target's vitality on touch to heal yourself. Stronger targets yield less drain.
 446. Blood Tax, 3.8, Generic
 #(Tag:blood)(Tag:passive)(Tag:recovery)Whenever someone injures you, they lose a portion of energy or stamina to you, letting you recover even while damaged.
-447. Hook & Line, 3.4, Generic
-#(Tag:deleted)Conjure an energy hook-and-line usable as a weapon. Wounding someone with the hook lets you reel them to you, one target at a time.
+447. Threadmaker, 3.4, Generic
+#Allows the user to conjure and control threads and strings made of energy they can use to slice, retrains and weave at will. The length and strength of the strings scales with the amount of energy the user expends. Once strings lose contact with the users body, they slowly dissipate.
 448. Minefield, 4.1, Unordinary
 #(Tag:neutral)Conjure a grid pattern along terrain and detonate sections of it through the grid.
 449. Density Manipulation, 4.8, Generic
@@ -1136,8 +1136,8 @@
 #(Tag:sense)(Tag:sound)Provides a sonar to detect your surroundings.
 569. Life Radar, 2.8, Generic
 #(Tag:life)(Tag:sense)Detects all lifeforms and shapes within a 100-meter radius, expandable with training.
-570. Devil Control, 8.3, Generic
-#(Tag:deleted)(Tag:infernal)Completely and absolutely controls any lesser being, but you must first prove they are lesser.
+570. Conquest, 8.3, Generic
+#(Tag:infernal)Allows the user to completely and utterly control any being that is "lesser" than them by asserting themselves as absolutely "superior" through dominating them, whether through combat, mental domination or getting them to admit their inferiority to you. Once you establish absolute dominance over them, you can register them as your familiar and bind them to your will fully, even if they were to die, you could still manipulate their corpses.
 571. Arbor, 4.6, MHA
 #(Tag:nature)Creates and extends controllable, reinforceable wood constructs from your body.
 572. Contractual Recreation, 4.0, Jujutsu Kaisen
@@ -1204,10 +1204,10 @@
 #(Tag:alter)Lets you automatically assemble accessible parts into any item you have built before or know how to make. Subpar materials produce lesser versions.
 603. Pearl Jam, 3.9, Generic
 #(Tag:alter)(Tag:recovery)Lets you imbue Pearl Jam into your cooking to drastically improve it. Based on food quality, ingredients, and your power, it gains effects like healing and curing illness.
-604. Trace On, 3.8, Generic
-#(Tag:deleted)Lets you create weapons from magical energy as long as you know their construction. Stronger weapons cost more energy.
-605. Structural Grasping, 3.1, Fate
-#(Tag:sense)Type Moon - Allows the user to enact Structural Grasping, letting them run through energy through an object or an item to acquire a detailed breakdown of their structure and design as if they were viewing its blueprint.
+604. Projection, 3.8, Type Moon
+#Allows the user to wield the power of Projection Magic, letting them to construct the shape and form of an item that they are intimately and fully familiar with out of their Magical Energy, letting them create near replicas in the form of 'Phantasms' that start fading out of existence over time. The more powerful and complex an object is, the more energy is needed to project it.
+605. Structural Grasping, 3.1, Type Moon
+#(Tag:sense)Allows the user to enact Structural Grasping, letting them run through energy through an object or an item to acquire a detailed breakdown of their structure and design as if they were viewing its blueprint.
 606. Hound Nose, 2.6, Generic
 #(Tag:passive)(Tag:sense)Passively boosts your smell to supernatural levels, letting you pick out one scent in a hundred and track week-old scents across a city. Can be further augmented with energy.
 607. Hawk Eyes, 2.8, Generic
@@ -1244,8 +1244,8 @@
 #(Tag:enhancer)(Tag:infernal)(Tag:transformation)Lets you ascend your Devil form to its apotheosis, massively boosting power and physical abilities and wielding pure demonic power to boost existing abilities. Burns stamina and health extremely quickly; a wall-breaking fireball could annihilate city blocks.
 623. Angel Spark, 4.7, Generic
 #(Tag:holy)Allows the user to tune into their inner Angelic Power, letting them take on the form of an angelic entity. In this form, they gain increased physical prowess, wings, and a boost to their energy output that is even further augmented when it comes to Light and Holy abilities. In addition, they possess increased magical resistance and the ability to naturally use [Smite](Rare) at will without using up an ability slot. Angel Spark can be supplemented by using Items during the transformation in order to temporarily turn them into a Holy Armament which grants them the holy element and bolsters their capabilities.
-624. Archangel Form, 7.4, Generic
-#(Tag:deleted)(Tag:holy)Lets you transform into an archangel or archangel hybrid, massively boosting physical stats. Lets you infuse abilities and items with pure holy energy and intuitively use blessings, healing, protection, and all Holy Abilities below Elite Rank.
+624. Sacred Angel Spark, 7.4, Generic
+#(Tag:holy)Allows the user to tune into their inner Angelic Power and push it to its limits, letting them take on the form of a Sacred Angelic being. In this form, they gain massively increased physical prowess and energy output as well as the ability to fly freely. Their true ability in this form is the ability to invoke Sacred Authority which allows them to slot in any Holy Ability Epic Rank and below into their ability slots while it is active. Sacred Angel Spark can be supplemented by using Items during the transformation in order to temporarily turn them into a Sacred Armament which grants them the holy element and greatly bolsters their capabilities.
 625. New Order, 7.4, MHA
 #(Tag:alter)Lets you place RULES on the world or objects, only as strong as you are. Examples include strengthening an object or granting yourself "Can grab lightning." Requires knowing a target's self-associated name, except for objects. Limited to 2 orders at once, increasable with training; stronger orders cost more energy.
 626. Word Magic, 6.4, Generic
@@ -2134,8 +2134,8 @@
 #(Tag:gravity)(Tag:tech)(Tag:tinker) Allows you to build gravity-manipulation technology like anti-gravity thrusters, Zero-G fields, gravity anchors, and weight training rooms. At this low rank, don't expect black hole projectors or gravitron crushers.
 1071. The Tinkerer, 9.4, Worm
 #(Tag:tech)(Tag:tinker) Allows you to build Entity technology such as Doomsday Drivers, Multiversal Travel, Time Bombs, and any Tinker specialisation from their universe.
-1072. Tinker - One Punch Man, 7.7, One Punch Man
-#(Tag:deleted)(Tag:kinetic)(Tag:tech) Allows you to build and replicate Metal Knight's technology like mass-produced weapons, Drone Bodies, giant mechs, and large-scale drones, including Dragon Class Mechs with enough time.
+1072. Tinker - Metal Knight, 7.7, One Punch Man
+#(Tag:kinetic)(Tag:tech)Allows the user to design, modify and build technological constructs or contraptions by drawing inspiration from the technology of Metal Knight from One Punch Man and directly replicate his work. Such as mass producing weapons, Drone Bodies, giant mechs, large-scale drones and much, much more. You can even build Dragon Class Mechs if given enough time. Tinker abilities work as tech trees whose effectiveness and range scale with the users experience and skills, and they can also draw inspiration from the users other abilities and traits to incorporate into their tech trees.
 1073. Tinker - Scraps, 3.0, Generic
 #(Tag:tech)(Tag:tinker) - Allows you to build far more functional technology from scraps and easily jury-rig existing tech from subpar materials.
 1074. Tinker - Big MT, 6.7, Fallout
@@ -3022,18 +3022,12 @@
 #(Tag:ice)Allows the user to strike or stab the ground in order make ice blades and constructs of ice violently burst out of the ground, the power of the ice burst they unleash scales with the amount of power they struck the ground with.
 1515. Big Brother, 5.0, Generic
 #(Tag:divination)(Tag:mental)(Tag:sense)"He is watching” when activated, allows the user to sense all targets in a massive radius and allows them to see through the eyes of all sapient beings in their range. The default range is 500m which increases depending on the level of the users Management and Leadership Skills.
-1517. Tornado, 3.8, Generic
-#(Tag:air)Allows the user to conjure and control Tornadoes, violent rotating columns of air that they can use to send foes flying, decimate areas or just generally toss targets around. The power and scale of their tornadoes scales with the amount of energy they expend.
 1518. Electrify, 3.0, Generic
 #(Tag:buff)(Tag:electric)(Tag:martial)Allows the user to channel violent currents of electricity and lightning though their weapon, enhancing their destructive power and allowing them to electrocute targets on contact. This current conforms to the weapon it is channeled through, appearing sharp in bladed weapons while appearing blunt and heavy with bludgeons. The more energy they expend, the greater the amplification and current.
 1519. Surge, 4.8, Generic
 #(Tag:electric)Allows you to create and control powerful surges of electricity and lightning, allowing you shoot bolts of lightning, unleash currents of electricity like a certain sith lord, electrocute opponents on contact, etc. With training you can improve your control and accuracy.
 1522. Pitfall, 2.6, Generic
 #(Tag:earth)Allows the user to stomp on the ground to create pitfalls on the ground of anywhere within sensory range. The pitfalls are temporary and slowly close themselves.
-1523. Desperado's Cloak, 2.2, Generic
-#(Tag:earth)Allows the user to summon a cloud of blinding sand around the user that they can see through. The more energy they expend, the larger the cloud and the longer it lasts.
-1525. Earthen Artillery, 4.2, Generic
-#(Tag:earth)Allows the user to transmute the earth around them into spears, arrows, and spikes alongside a variety of shaped projectiles that shoot upwards and act as bombardments, dealing extra damage to flying opponents. The more energy they expend, the more bombardments they can unleash with greater power.
 1527. Ground Grasp, 2.4, Generic
 #(Tag:earth)Allows the user to unleash hands and arms from the earth that can burst out and grab, crush and strike their targets. The more energy they expend, the larger and stronger the hands are.
 1528. Sand of Stagnation, 5.2, Generic
@@ -3046,22 +3040,12 @@
 #(Tag:buff)(Tag:dark)(Tag:martial)Allows the user to wreathe their weapon or fists in the Abyss, while this does not increase the destructive power of the weapon, Abyss has the ability to continously exhaust and drain energy on contact, allowing their weapons and equipment to more effectivelly cut through or defend against attacks while exhausting the Energy and Vitality of enemies upon contact. The more energy the user expends, the faster they exhaust.
 1533. Shadow Crush, 2.0, Generic
 #(Tag:dark)(Tag:gravity)Allows the user to summon crushing attractive force through shadows and darkened surfaces they are in contact with, forcing the shadows to exert a powerful attractive force that crushes objects that contact with them and stops them from moving. The more energy they expend, the stronger the force.
-1534. Beast In Darkness, 4.8, Generic
-#(Tag:dark)(Tag:enhancer)(Tag:transformation)Allows the user to transform into a large amorphous monster made of shadows when in darkness, greatly augmenting their physical prowess, making them able to shift their body into weapons and increasing their regenerative abilities. But in exchange, they take lethal damage from light which will turn any exposed part into ash and all wounds received in this form reflext on the real body.
 1537. Greater Shapeshifting, 5.5, Generic
 #(Tag:bio)(Tag:transformation)Allows the user to freely alter and morph their flesh to change their form and appearance at will, such as turning their arms into armored blades, changing their appearance completely, and shifting and altering their organs. At this level, the user can alter their body down to the cellular level(Not DNA), being able to freely shape their body to their will, granted that form that still maintain their vital functions and does not break the conservation of mass. Shapeshifted form can be maintained at a constant small energy cost or be made into their 'true' form by expending great amounts of energy.
-1538. Threadmaker, 3.8, Generic
-#(Tag:neutral)Allows the user to conjure and control threads and strings made of energy they can use to slice, retrains and weave at will. The length and strength of the strings scales with the amount of energy the user expends. Once strings lose contact with the users body, they slowly dissipate.
 1539. Blood Stain, 1.8, Generic
 #(Tag:divination)(Tag:life)While this ability is active, you are able to accurately sense and locate your blood anywhere, allowing you to do things such as mark something with your blood to track it, or find an enemy during the fight with your blood that they spilled on themselves.
-1540. Conquest, 8.3, Chainsaw Man
-#(Tag:alter)(Tag:summon)Allows the user to completely and utterly control any being that is "lesser" than them by asserting themselves as absolutely "superior" through dominating them, whether through combat, mental domination or getting them to admit their inferiority to you. Once you establish absolute dominance over them, you can register them as your familiar and bind them to your will fully, even if they were to die, you could still manipulate their corpses.
 1541. Snake Form, 2.7, Generic
 #(Tag:enhancer)(Tag:poison)(Tag:transformation)Allows the user to transform into a Snake or a Snake hybrid at will, granting them increased physical abilities, unnatural flexibility, cold blood, and the ability to generate their own venom that they can inject through their bite whose potency scales with their physical stats.
-1542. Projection, 3.8, Generic
-#(Tag:neutral)Type Moon - Allows the user to wield the power of Projection Magic, letting them to construct the shape and form of an item that they are intimitely and fully familiar with out of their Magical Energy, letting them create near replicas in the form of 'Phantasms' that start fading out of existence over time. The more powerful and complex an object is, the more energy is needed to project it.
-1543. Sacred Angel Spark, 7.4, Generic
-#(Tag:holy)(Tag:light)(Tag:transformation)Allows the user to tune into their inner Angelic Power and push it to its limits, letting them take on the form of a Sacred Angelic being. In this form, they gain massively increased physical prowess and energy output as well as the ability to fly freely. Their true ability in this form is the ability to invoke Sacred Authority which allows them to slot in any Holy Ability Epic Rank and below into their ability slots while it is active. Sacred Angel Spark can be supplemented by using Items during the transformation in order to temporarily turn them into a Sacred Armament which grants them the holy element and greatly bolsters their capabilities.
 1545. Horse Form, 1.5, Generic
 #(Tag:enhancer)(Tag:transformation)Allows the user to transform into a horse or a horse hybrid at will, while transformed they have greater stamina and strength as well leg strength.
 1546. Retrocognition, 4.2, Generic
@@ -3082,8 +3066,6 @@
 #(Tag:alter)Allows you conjure a blade of pure energy that is capable of absorbing elemental effects and assuming their characteristics and charging itself by absorbing them. It can slice a fireball in half and be charged with the fire element. Or break a sealing spell and temporarily gain sealing properties.
 1555. Sense Weapon, 2.1, Generic
 #(Tag:martial)(Tag:sense)Allows the user to sense nearby weapons through walls and any obstacles like a rader, a weapon being an object that was created with the purpose of being used in combat or hurting. The more the user trains and the greater experience they have, the greater their range.
-1556. Tinker - Metal Knight, 7.7, One Punch Man
-#(Tag:tech)(Tag:tinker)Allows the user to design, modify and build technological constructs or contraptions by drawing inspiration from the technology of Metal Knight from One Punch Man and directly replicate his work. Such as mass producing weapons, Drone Bodies, giant mechs, large-scale drones and much, much more. You can even build Dragon Class Mechs if given enough time. Tinker abilities work as tech trees whose effectiveness and range scale with the users experience and skills, and they can also draw inspiration from the users other abilities and traits to incorporate into their tech trees.
 1558. Shufle, 1.7, Generic
 #(Tag:movement)Allows the user to swap their location with any living target they lay their eyes on, the stronger the opponent and the greater the distance, the more energy is consumed.
 1559. Violent Repairs, 3.5, Generic
@@ -3162,3 +3144,121 @@
 #(Tag:holy)(Tag:light)(Tag:recovery)Allows the user to heal a target by bathing them in Divine Healing Light, capable of healing any wound on any being that still breathes life. Effectiveness scales with the amount of energy expended and the stronger a target is compared to the user, the more energy they will need to heal them.
 1596. Divine Blessing, 7.7, Generic
 #(Tag:buff)(Tag:holy)Allows the user to grant a Divine Blessing to a target by making contact and suffusing them with Holy Energy, however only one blessing may be applied to a target at a time and the duration of the blessing depends on the amount of energy the user expends. The blessings they can give are: Blessing of Micheal: Massively amplifies the physical prowess and combat ability of the target. Blessing of Uriel: Massively amplifies the Energy Output and Energy Regeneration of the target. Blessing of Gabriel: Massively amplifies the targets mental prowess and heals and protects their mind. Blessing of Raphael: Constantly applies Epic level Purification and Healing on the target. Blessing of Remiel: While this blessing is applied, if the target dies, they will be revived with most of their wounds healed. Cannot be applied on corpses. Blessing of Ascendance: Temporary transforms the race of the target into an Dominion(Epic) and grants them all related benefits for the duration.
+1597. Fists of Wrath, 3.5, Generic
+#(Tag:infernal)(Tag:martial)"Anger itself cloaks your hands" allows you to cloak your hands in pure Infernal energy to boost their destructive power. The more an enemy has hurt or damaged you, the more powerful the Fists of Wrath are against them. This buff against such targets fades over time.
+1598. Wrath Blast, 4.5, Generic
+#(Tag:infernal)"A surge of impossible rage." Allows the user to unleash a blast of pure destructive Infernal energy from their hands or mouth. But instead of being charged with energy regularly, Wrath Blast builds up charge the more damage you take from enemies, the more damage you take, the more powerful the blast is. Wrath charge depletes over time.
+1599. Wrathful Asura, 5.6, Generic
+#(Tag:buff)(Tag:enhancer)(Tag:infernal)(Tag:recovery)"Too angry to die." The more damage you take without dying, the harder it is to kill you. Whenever you take damage, your Health Regeneration and Resilience increases, and this buff still remains even if you manage to heal yourself. But the damage you take has to come from an enemy that intends to kill you or cause grave harm. The maximum buff you can receive from Wrathful Asura scales with your physical abilities. This buff fades over time.
+1600. Instrument of Wrath, 4.2, Generic
+#(Tag:infernal)(Tag:summon)"Revengeance." Allows you to summon an Instrument of Wrath onto your hands which is a unique armament in the shape and form of a weapon that suits you and your masteries. However, the instrument of Wrath can only be summoned against an enemy you genuinely wish to kill or maim. The power of the Instrument is proportional to the Hatred and Rage you feel towards that target, and the weapon can only be used to harm that target and no others. Depending on the intensity of your wrath, the summoned weapon may be as weak as a common item and as strong as an Epic one. The weapon vanishes when you leave combat and can weaken or strengthen depending on your emotions.
+1601. Undying Wrath, 6.5, Generic
+#(Tag:enhancer)(Tag:infernal)(Tag:recovery)"Unfinished business." When you are killed, you are revived at peak health with a temporary great boost to your physical abilities for 1 hour, after which you will return to being dead. Unless you manage to kill the one who killed you that is, if you manage to successfully to kill the one who killed you in that frame of time, you are revived for real.
+1602. Sloth's Rest, 2.7, Generic
+#(Tag:recovery)"Sleep is the cure for all." Allows you to instantly fall asleep into an incredibly restful slumber that greatly amplifies your Health and Energy recovery, but you won't wake up from this sleep no matter what, even if you are stabbed until your Health and Energy are full or have slept for a maximum of 8 hours.
+1603. Idle Recovery, 4.2, Generic
+#(Tag:passive)(Tag:recovery)While not engaged in combat or using any abilities, your Health and Energy Regeneration speeds are greatly increased.
+1604. Sloth's Immovable Apathy, 5.2, Generic
+#(Tag:meta)(Tag:time)"Nobody can do anything." While standing still and not using any other abilities, a barrier is erected around you that slows down enemies and attacks the closer they get to you, but the moment you make any significant movement or use an ability, the effect vanishes.
+1605. Shackles of Envy, 3.4, Generic
+#(Tag:curse)(Tag:debuff)(Tag:infernal)"Drag them down to your own level." Allows you to inflict the curse of Envy to your target, the stronger the target is compared to you, the greater the effect the Curse has, which reduces their maximum energy output and by proxy decreasing the maximum amount of power they can exert with their abilities. Maintaining shackles costs energy.
+1606. Indignant Envy, 4.6, Generic
+#(Tag:buff)(Tag:meta)"Can't stand the superiority." When against an opponent stronger than you, all abilities that you use which match the elements of the abilities they use are empowered greatly and cost less energy to use.
+1607. Ruinous Envy, 5.0, Generic
+#(Tag:curse)(Tag:debuff)(Tag:infernal)(Tag:meta)"Anything to see them fall." Allows you target an enemy in your line of sight that is stronger than you, by permanently sacrificing abilities and traits, you are able to inflict permanent curses onto them that decreases their physical powers and even seals off some of their abilities. The greater the rarity of the abilities and traits you sacrifice, the greater curses you can inflict. However, the stronger an opponent, the greater sacrifice you need to make to weaken them.
+1608. Blood Manipulation, 2.1, Generic
+#(Tag:bio)(Tag:kinesis)(Tag:life)Allows the you to telekinetically control their own blood, however if you have no way to replenish the blood you've lost, you should probably be careful with this ability.
+1609. Rage Rush, 3.1, Generic
+#(Tag:martial)"Ora! Ora! Ora!" Instead of taking energy to fuel this ability, the damage you take while it is active get stored as charge for this ability. By unleashing its charge, you receive a substantial boost to the speed and power of your punches proportional to the damage you received, allowing you to unleash a barrage of powerful strikes against your opponents. The charge fades over time if not taking damage from a real enemy.
+1610. Mighty Envy, 4.2, Generic
+#(Tag:curse)(Tag:debuff)(Tag:infernal)"Muscles like yours." Allows you to inflict the curse of Envied Might onto targets in your line of sight, the stronger the physical abilities of a target in relation to you, the greater the reduction to their physical abilities the curse of envy inflicts. However, the curse also increases in energy expenditure the stronger they are.
+1611. Envy Complex, 3.5, Generic
+#(Tag:growth)(Tag:passive)"Catch up, or fall behind." While Envy Complex is active, your training growth and development is amplified when training with people stronger than you are, capping out at 10x faster when training with someone immeasurably stronger than you are.
+1612. Perfectionist Pride, 4.6, Generic
+#(Tag:buff)(Tag:enhancer)(Tag:passive)"Untouched brilliance." While you remain undamaged while actively engaged against an opponent, your physical abilities and energy output are greatly enhanced, but these buffs vanish the moment you take damage and this ability goes on a 24 hour cooldown.
+1613. Triumphant Pride, 4.3, Generic
+#(Tag:passive)(Tag:recovery)Whenever you defeat an enemy, whether that is killing or incapacitating them, you regain a portion of your energy and health depending on how strong they were compared to you. With providing a full refill if the opponent was considerably stronger than you.
+1614. Royal Pride, 3.8, Generic
+#(Tag:buff)(Tag:command)(Tag:enhancer)"Undefeatable army for an undefeatable king." While active, all soldiers and people who serve under you and consider you their superior in your sensory range, their Physical Abilities and Energy Output are raised by an amount proportionally your own abilities. However, participating in the fight yourself or using any other ability will disable this effect.
+1615. Light of Pride, 5.3, Generic
+#(Tag:infernal)(Tag:light)(Tag:meta)"The brightest star outshines them all" while active, the Light of Pride allows you to create and control searing infernal light energy that you can shape into blitzing attacks, barriers, weapons, wings, etc. however, while Light of Pride is in an active ability slot, no other ability can be used.
+1616. Sensual Whisper, 4.1, Generic
+#(Tag:command)(Tag:infernal)(Tag:mental)"Speak to their inner wishes" allows you to imbue your words infernal enchanting energy, letting you influence those who hear your words and making them more susceptible to your commands the longer they hear you talk. The efficiency of this ability scales with your sexual appeal, the mental state of the target and your own charisma.
+1617. Traitorous Lust, 5.2, Generic
+#(Tag:command)(Tag:infernal)(Tag:mental)"The most dangerous feeling." Allows you to immobilize, paralyze or hinder a target's body depending on how sexually attracted to you they are. However, the effects may be lessened on stronger targets.
+1618. Irresistible Lust, 4.7, Generic
+#(Tag:command)(Tag:infernal)(Tag:mental)"Can you bear to hurt me?" Allows you to amplify your sexual appeal and attractiveness in an aura around you, causing others to get infatuated or distracted. However, this effect is very noticeable.
+1619. Inescapable Lust, 4.4, Generic
+#(Tag:command)(Tag:infernal)(Tag:mental)(Tag:nsfw)"Slave to the flesh." By having sexual intercourse with someone which ends in mutual sexual climax, you are able to brand them with the Mark of Lust, rendering them to be unable to refuse your orders.
+1620. Gnawing Gluttony, 2.4, Generic
+#(Tag:enhancer)(Tag:martial)(Tag:recovery)"Take a bite." Allows you to enhance your teeth and jaws greatly in order to bite down on your opponents, eating the flesh of living creatures while Gnawing Gluttony is active restores your Energy Reserves proportional to how powerful the target was.
+1621. Gluttonous Appetite, 3.5, Generic
+#(Tag:recovery)"Can't resist taking a bite out of everything." While Gluttonous Appetite is active, you are able to swallow and digest energy, Whether that is sucking on a power line to drink the electricity, catching an energy attack with your mouth, or huffing magical gas like a drug. Whatever energy you digest with this active restores your own energy reserves.
+1622. Gluttonous Response, 4.5, Generic
+#(Tag:infernal)(Tag:passive)(Tag:recovery)(Tag:spirit)"Flesh for Flesh" While Gluttony Response is active, any target that lands a physical attack on you will be bitten by spectral jaws on the limb they used to strike you with, the strength of the bite scales with your own physical abilities. If the jaws manage to swallow their flesh with the bite, the wound inflicted by the target will vanish.
+1623. Ravenous Revenant, 5.1, Generic
+#(Tag:infernal)(Tag:spirit)(Tag:summon)"The ghosts of the starved." Allows you to summon and invoke powerful revenants made of countless maws and claws that will chase down your prey to tear them apart and devour them whole. But summoning Revenants consumes your hunger, starving the more powerful revenants you summon, and if you do not have enough satiety to supply the Revenants, they will gnaw on your insides as you summon them.
+1624. Staunch Patience, 4.4, Generic
+#(Tag:enhancer)(Tag:passive)"Turn the other cheek." While Patience is active, you cannot launch any attacks or retaliate against any attack, but in exchange, all your Defences and Resistances are massively enhanced. If you have attacked or knowingly inflicted harm in the last 24 hours, you cannot activate Patience.
+1625. Patient Strike, 3.1, Generic
+#(Tag:enhancer)(Tag:holy)(Tag:martial)"A patient fist is a sure one." Using Patient Strike, you can enhance your next strike by charging Patient Strike, but while charging, you cannot use any other ability. Landing a physical strike after charging Patient Strike will imbue the strike with radiant holy energy that boosts its power. The longer you charge for, the more powerful the strike is, reaching maximum charge at 10 seconds. This ability does not consume energy.
+1626. Immovable Patience, 5.6, Generic
+#(Tag:enhancer)"The patience to see through any hardship." While active, the user is immobilized, but in exchange, their resilience is massively amplified, to the point where an attack that might have torn off their arm previously may only end up as a shallow cut. But in order to activate the ability, the user must have a calm and grounded mind.
+1627. Tardy Sloth, 3.5, Generic
+#(Tag:passive)(Tag:time)"The power to be lazy." while this ability is active, laying down and doing nothing slows down the world around you, allowing you to rest longer while wasting less time. Could also be used for planning but using any other ability while this ability is active makes it unusable.
+1628. Unsung Humility, 4.6, Generic
+#(Tag:enhancer)(Tag:passive)(Tag:stealth)"The might of the unsung hero." While no one can see you with Unsung Humility is active, all of your physical abilities are enhanced and the potency of all Stealth abilities and traits are amplified.
+1629. Unknown Humility, 3.7, Generic
+#(Tag:stealth)"Not every hero needs to be known." While active, Unknown Humility completely conceals your presences and energy signature, making you practically blend into the enviroment but does not do anything to make your invisible to imperceptible.
+1630. Nil Humility, 2.0, Generic
+#(Tag:meta)(Tag:stealth)"There is nothing to you." While Nil Humility is active, your energy is completely sealed, making you functionally identical to a rock or nothing when it comes to sensing energy or energy based targeting.
+1631. Humbleness, 2.6, Generic
+#(Tag:mental)(Tag:stealth)"A humble traveler without anything." While Humbleness is active, your presence is transformed into "Nothing Special", like a civilian or an unremarkable person, making it harder for others to point you out or recognize anything exceptional about you, that is until you do something exceptional like visibly using an ability or attacking someone.
+1632. Serene Temper, 3.4, Generic
+#(Tag:holy)(Tag:mental)(Tag:recovery)"Like a steady river stream." While active, Serene Temper creates a holy aura centered around yourself that has the effect of shielding from and cleansing negative mental effects and interferences while promoting calm and mental stability for those inside it. The more energy you imbue into the ability, the more potent the aura is.
+1633. Untouchable Temperance, 4.2, Generic
+#(Tag:holy)(Tag:mental)"The power to resist all temptation." While Untouchable Temperance is active, the user is able to overpower all forms of Control and Compulsion trying to affect them or anyone they are targeting with this ability.
+1634. Temple of Benignitas, 4.5, Generic
+#(Tag:command)(Tag:holy)"The kindness of mercy." Allows the user to create a zone centered on themselves that prevents any inside from engaging in attacks or actions with the intent to harm others. The zone takes energy to maintain, the larger the zone and the more people it affects, the more energy is needed to maintain it.
+1635. Beneficence, 2.9, Generic
+#(Tag:holy)(Tag:recovery)While Considerate Kindness is active, the user emanates a holy aura around them that slowly heals and restores the health and energy of those in the aura's range, whether they are friend or foe.
+1636. Magnanimity, 3.6, Generic
+#(Tag:holy)(Tag:meta)"Fight not with violence but through conviction." While Magnanimity is active, all damage you would deal to a target instead saps their willpower and energy, pacifying them instead of inflicting any injuries onto them proportional to the damage the attack would have done to them without Mercy activated.
+1637. Caritas, 3.8, Generic
+#(Tag:holy)(Tag:meta)"A flame that burns itself to warm others." While Sympathetic Charity is an ability slot, all abilities below Rare rank in rarity are amplified to Rare level. The more abilities are affected, the more energy Charity consumes.
+1638. Altruism, 3.1, Generic
+#(Tag:buff)(Tag:holy)(Tag:recovery)"Charity at the cost of yourself." While active, you are able to unleash a holy aura around yourself that boosts the abilities and health regeneration of all allies affected by it, but the longer you keep it active, the weaker you become. The weakness caused by Sacrificial Charity can only can only be recovered over time through natural regeneration.
+1639. Blood Donation, 5.5, Generic
+#(Tag:holy)(Tag:life)(Tag:recovery)"To part with even one's own flesh." Allows you to sacrifice your own vitality and health in order to heal others and purge them of their ailments, any wound and affliction short of death itself can be cured as long as you have enough health to sacrifice. The effectiveness of Sacrificial Charity scales with the amount of vitality you expend and the power level of the target and the complexity of the injury or ailment.
+1640. Due Diligence, 1.7, Generic
+#(Tag:buff)(Tag:mental)When activated, you are able to completely and utterly focus on and devote your attention into action, subject or topic. Allowing you commit to that subject such as studying for hours straight, getting into a fighting mindset etc.
+1641. Tenacity, 3.6, Generic
+#(Tag:buff)(Tag:enhancer)(Tag:mental)"In the face of hardship, diligence shall carry you forward." When Tenacity is slotted in, the more damaged and injured you are, the greater your defences and natural regeneration is. The effectiveness of this ability scales with your willpower and mental resilience.
+1642. Chaste Purity, 4.2, Generic
+#(Tag:holy)(Tag:recovery)"Pure, untouched, untainted." While active, Chaste Purity suffuses the users body with powerful holy energy that purges their body of all foreign agents such as curses, buffs, mental control, foreign energy, toxins, etc. the effectiveness of this ability scales with the users energy output. The stronger an influence the ability has to purge, the more energy it consumes.
+1643. Inviolable Virtue, 3.8, Generic
+#(Tag:holy)(Tag:meta)"Abstinence at its purest." Inviolable Virtue allows the user to create an immensely powerful and durable barrier of holy energy centered around themselves, but while this ability is active, the user cannot use any abilities or spells.
+1644. Sanctify, 4.0, Generic
+#(Tag:buff)(Tag:holy)(Tag:meta)Adds the Holy attribute to all of the user's abilities and alters their effects slightly according to the Holy attribute for as long as it is active. Infernal abilities are instead replaced entirely with holy variants.
+1645. Cero, 4.0, Bleach
+#(Tag:dark)(Tag:spirit)Allows the user to condense their energy and spiritual energy together into a blast of energy that they can charge up and unleash as a powerful, destructive blast or beam. The power of the Cero they unleash scales with the amount of energy they expend and the longer they charge for.
+1646. Hollowing, 6.3, Bleach
+#(Tag:dark)(Tag:necro)(Tag:spirit)(Tag:summon)Allows the user to corrupt the souls of those they kill and turn them into Hollows, ravenous evil spirits who become more powerful by eating humans and each other, with the potential to evolve and develop powerful abilities. Created Hollows are under the user's command but are not registered as familiars unless they reach the level of a Vasto Lorde.
+1647. Prayer of Blessing, 4.2, Generic
+#(Tag:buff)(Tag:holy)(Tag:meta)"God, please give my sword a good blessing." Allows you to ask the God of the Heavenly Realm beyond the veil of reality to bless any item you want, but how the item gets blessed, what effects it gets, and how strong it will be depend on the Heavenly God, though if you are tight enough with the big G, maybe they'll listen to your request exactly, maybe throw in something a little more. The effect of this ability depends on your affinity with the Heavenly Realm(Holy affinity), your affinity with the Heavenly God, your actions, how often you keep asking for assistance, and your behavior. You should probably start praying regularly to make the most of it. Trying to abuse this ability may result in punishment.
+1648. Human Form, 1.3, Generic
+#(Tag:transformation)Allows the user to transform into a mundane Human or a Human Hybrid at will. Humans have no discernible advantage other than being Human.
+1649. Lightning Logia, 7.8, One Piece
+#(Tag:electric)(Tag:transformation)Allows the user to freely conjure, control and transform into Lightning by expending energy while adopting the same weaknesses and vulnerabilities that electricity possesses, temporarily turning them into a Lightning Human. This power can also be used through and amplified by storm clouds.(A/N: Does not give the ability to control Electromagnetism)
+1650. Mega Evolution, 4.6, Pokemon
+#(Tag:enhancer)(Tag:summon)(Tag:transformation)Allows the user to expend their energy to grant the target Familiar a surge of energy that allows them to temporarily go beyond their regular limits and evolve into a(usually) more powerful form for as long as the user keeps supplying them energy.
+1651. Miracle Care, 5.0, Chained Soldier
+#(Tag:recovery)Allows the user to expend their own energy in order to encase unresisting targets in cocoons that heal them over time and restore their vitality. The stronger a target is, the more energy Miracle Care takes, and the longer it takes to recover them.
+1652. Golden Hour, 6.2, Chained Soldier
+#(Tag:time)Allows the user to strike a rather boisterous and excessive pose in order to pause time for 5 seconds or rewind it by 5 seconds. However, using this ability places immense strain on the body and consumes great amounts of energy.
+1653. Ephemeral, 6.4, Chained Soldier
+#(Tag:life)(Tag:recovery)Allows the user to drain the vitality of living beings such as plants, animals, and people within a short range and store it inside themselves, allowing them to use the stored vitality to heal others or themselves. The rate of drain scales with the user's energy output.
+1654. Chained Soldier Form, 5.4, Chained Soldier
+#(Tag:enhancer)(Tag:meta)(Tag:transformation)Allows the user to transform into an empowered monstrous form by submitting a willing "Master" and borrowing their energy. In this form, all of their physical abilities are enhanced, and they gain an extra ability based on the ability of their "Master" that is between Uncommon and Elite rarity. Maintaining this form strains the user's body and consumes their stamina greatly. Once the transformation is dispelled, the "Master" is compelled to reward the User according to their inner desires, proportional to the service they rendered to them.
+1655. Eternal Chains, 5.7, Chained Soldier
+#(Tag:buff)(Tag:enhancer)(Tag:summon)(Tag:transformation)Allows the user to transform a defeated or submitted target into their "Slave", which is done by the target performing an act of submission. The slave will gain a great boost to their physical abilities when under the command of the User, but whenever the Slave fulfills an order or mission, the User must reward them proportionally to their service. If this ability is used on a humanoid, the target will transform into an empowered version of themselves and will be under the same stipulations as above, but their transformation is temporary and consumes the User's energy to stay active and fuel their abilities. A slave can only be released in death.
