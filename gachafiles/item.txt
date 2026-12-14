@@ -1749,9 +1749,9 @@
 875. Gas Mask, 2.2, Satisfactory
 #(Tag:accessory)Breathe easy in poison-pillared zones while the filter holds out.
 876. Mercer Sphere, 5.4, Satisfactory
-#A humming alien artifact. Research it in the MAM to unlock alien technology, starting with extra personal inventory slots.
+#A humming alien artifact. Study to unlock alien technology that uses it for mass dimensional uploading, storage, and retrieval of items. Restock Timer: 168 hours.
 877. Somersloop, 5.6, Satisfactory
-#An impossible looping doodad; slot it into a machine to double that machine's output.
+#An impossible looping alien doodad; slot it into a machine to increase that machine's output from the same ingredients using more power. At maximum, double the output for 4x the power. The number of Somersloops needed to reach this maximum depends on recipe complexity. Restock Timer: 720 hours.
 878. Analysis Visor, 2.6, No Man's Sky
 #(Tag:accessory)Tag flora, fauna, and minerals through your visor; uploads pay out in Nanites.
 879. Terrain Manipulator, 3.4, No Man's Sky
