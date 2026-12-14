@@ -138,6 +138,7 @@
     }
     for (const s of p.slots) if (s.cdLeft > 0) s.cdLeft -= dt;
     if (C.G.shake > 0) C.G.shake -= dt;
+    if (C.G.flash > 0) C.G.flash = Math.max(0, C.G.flash - dt * 1.4);
     room.alert = Math.max(0, room.alert - dt);
 
     // Player statuses: burn seeps through invulnerability, slow drags movement.

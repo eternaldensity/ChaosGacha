@@ -836,7 +836,7 @@
         room.camCd = 3;
         room.alert = 5;
         C.floater(p.x, p.y - 30, "📷 SPOTTED!", "#ff5555");
-        if (C.audio.wave) C.audio.wave();
+        if (C.audio.alarm) C.audio.alarm(); else if (C.audio.wave) C.audio.wave();
         for (const gd of room.guards) {
           if (gd.pacified) continue;
           setGuardState(gd, "chase");

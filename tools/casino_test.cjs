@@ -393,6 +393,32 @@ function boot(seed) {
       `gold ${G.p.tickets.gold}, platinum ${G.p.tickets.platinum}`);
     C.closeDraft();
 
+    // ---- juice: rare prize reveal + floor transition flash ----------------
+    dbg.newRun(false);
+    G = dbg.G();
+    const revBox = d.getElementById("reveal");
+    revBox.classList.add("hide");
+    const mkPrize = e => ({ kind: "prize", tier: "gold", bob: 0, age: 0,
+      x: G.p.x, y: G.p.y, res: { name: e.name, rarity: e.r, category: e.f,
+        source: e.s, description: e.d, tags: e.tags || [], meta: e.m || [], odds: 1 } });
+    const rareItem = w.CHAOS_DATA.entries.find(e =>
+      e.f === "item" && e.r >= 8 && !e.nsfw && !e.noncon);
+    C.curRoom().pickups.push(mkPrize(rareItem));
+    dbg.update(1 / 60);
+    ok("casino: a rare prize pops a reveal",
+      !revBox.classList.contains("hide") &&
+      d.getElementById("revName").textContent === rareItem.name,
+      rareItem.name);
+    revBox.classList.add("hide");
+    const junkItem = w.CHAOS_DATA.entries.find(e =>
+      e.f === "item" && e.r < 2 && !e.nsfw && !e.noncon);
+    C.curRoom().pickups.push(mkPrize(junkItem));
+    dbg.update(1 / 60);
+    ok("casino: a common prize stays quiet", revBox.classList.contains("hide"),
+      junkItem.name);
+    C.takeElevator();
+    ok("casino: changing floors flashes the screen", G.flash > 0, String(G.flash));
+
     // ---- pause menu, settings, touch controls -----------------------------
     dbg.newRun(false);
     G = dbg.G();

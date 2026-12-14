@@ -780,6 +780,8 @@
     G.p.coins += coins;
     for (const tk of tickets) G.p.tickets[tk] = (G.p.tickets[tk] || 0) + 1;
     G.p.hp = Math.min(G.p.maxHp, G.p.hp + 1);
+    G.flash = 0.5; // transition flash
+    if (C.audio.elevator) C.audio.elevator();
     G.floor++;
     C.newFloor();
     G.roomX = 0; G.roomY = 0;

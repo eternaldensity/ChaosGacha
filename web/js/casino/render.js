@@ -894,6 +894,10 @@
     ctx.restore();
     drawMinimap(room);
     drawVignette();
+    if (C.G.flash > 0) {
+      ctx.fillStyle = "rgba(255,224,102," + Math.min(0.5, C.G.flash).toFixed(2) + ")";
+      ctx.fillRect(0, 0, C.W, C.H);
+    }
   };
 
   let vigCache = null;

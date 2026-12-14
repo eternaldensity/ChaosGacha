@@ -133,6 +133,21 @@
   #dmResults .dm-jackpot { color:#f7d40a; font-weight:bold; }
   #dmBanked { font-size:.9rem; margin:6px 0 0; color:#ffe066; }
   #help { font-size:.85rem; opacity:.9; }
+  #reveal { position:absolute; inset:0; z-index:5; display:flex; align-items:flex-start;
+    justify-content:center; padding:64px 20px 0; pointer-events:none; }
+  #reveal.hide { display:none; }
+  #reveal .rbox { max-width:560px; min-width:min(420px,92%); text-align:center;
+    background:rgba(12,14,20,.95); border:3px solid #fff; border-radius:14px;
+    padding:12px 18px; animation: revealIn .34s ease-out; }
+  @keyframes revealIn {
+    from { transform: translateY(-16px) scale(.86); opacity:0; }
+    to { transform: none; opacity:1; }
+  }
+  #revRarity { font-size:.78rem; letter-spacing:.1em; text-transform:uppercase; }
+  #revName { margin:4px 0; font-size:1.15rem; }
+  #revTags { font-size:.8rem; opacity:.85; }
+  #revNote { margin:6px 0 0; font-size:.85rem; }
+  #victory .vbox, #death .deadbox { animation: revealIn .4s ease-out; }
   .hlabel { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em;
     opacity:.55; margin:6px 0 2px; }
   #touch { position:absolute; inset:0; z-index:6; pointer-events:none; }
@@ -239,6 +254,12 @@
       </div></div>
       <button id="continueBtn" tabindex="-1" style="display:none">Continue saved run</button>
       <button id="startBtn" tabindex="-1">Take the coins (fresh run)</button>
+    </div></div>
+    <div id="reveal" class="hide"><div class="rbox">
+      <div id="revRarity"></div>
+      <h2 id="revName"></h2>
+      <div id="revTags"></div>
+      <p id="revNote"></p>
     </div></div>
     <div id="touch" class="hide">
       <div id="stick"><div id="knob"></div></div>

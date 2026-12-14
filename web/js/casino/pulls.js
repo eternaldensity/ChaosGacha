@@ -175,6 +175,7 @@
       }
       if (pay.kind === "jackpot") {
         C.audio.jackpot();
+        C.G.flash = 0.45;
         C.spawnP(m.x, m.y - 20, 50,
           { col: ["#f7d40a", "#ffe066", "#ff8c00", "#ffffff"], spd: 260, life: 0.9, size: 3, grav: 300 });
         spawnPickup(room, m, { kind: "coins", amount: pay.coins });
@@ -341,6 +342,7 @@
           source: res.source || "", description: res.description || "", odds: res.odds || 0, tags });
         const note = C.applyPrize(res);
         C.checkTagSets();
+        if (C.reveal) C.reveal(res, note);
         const flav = C.flavorShort(res.description);
         C.showCard("[" + C.rarityName(res.rarity) + " " + res.category + "] " + res.name +
           " (" + res.rarity.toFixed(1) + ")" + (tags.length ? " #" + tags.join(" #") : ""),
