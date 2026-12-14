@@ -393,6 +393,59 @@ function boot(seed) {
       `gold ${G.p.tickets.gold}, platinum ${G.p.tickets.platinum}`);
     C.closeDraft();
 
+    // ---- new mechanics: shield, revive, chain, orbit, shatter, ops -------
+    dbg.newRun(false);
+    G = dbg.G();
+    G.p.armorPct = 0; G.p.mount = null; G.p.inv = 0; G.p.hp = G.p.maxHp;
+    G.p.shieldMax = 4; G.p.shield = 4;
+    C.hurtPlayer(2, null);
+    ok("casino: aegis shield absorbs before HP",
+      G.p.hp === G.p.maxHp && G.p.shield === 2 && G.p.shieldT > 0,
+      `hp ${G.p.hp}, shield ${G.p.shield}`);
+    G.p.revive = 1; G.p.hp = 1; G.p.inv = 0; G.p.shield = 0;
+    C.hurtPlayer(5, null);
+    ok("casino: second wind revives instead of dying",
+      G.G === undefined && G.p.revive === 0 && G.p.hp > 0 && G.over === false,
+      `hp ${G.p.hp}, over ${G.over}`);
+
+    G = dbg.G();
+    const roomA = C.curRoom();
+    roomA.guards = [];
+    const ga = C.makeGuard(roomA, 1), gb = C.makeGuard(roomA, 1);
+    ga.x = 300; ga.y = 270; ga.hp = 9; ga.maxHp = 9; ga.shield = 0;
+    gb.x = 360; gb.y = 270; gb.hp = 9; gb.maxHp = 9; gb.shield = 0;
+    roomA.guards.push(ga, gb);
+    G.p.chain = 1;
+    C.projs.push({ x: 299, y: 270, vx: 0, vy: 0, dmg: 2, foe: false, life: 1, element: null });
+    C.updateProjectiles(1 / 60);
+    ok("casino: chain arcs a hit to another guard", gb.hp < 9, `gb ${gb.hp}`);
+
+    const gOrb = C.makeGuard(roomA, 1);
+    gOrb.x = G.p.x + 30; gOrb.y = G.p.y; gOrb.hp = 9; gOrb.maxHp = 9; gOrb.shield = 0;
+    roomA.guards.push(gOrb);
+    G.p.orbits = 1;
+    C.updateOrbits(1 / 60);
+    ok("casino: orbiting blades cut nearby guards", gOrb.hp < 9, `hp ${gOrb.hp}`);
+
+    const gSh = C.makeGuard(roomA, 1);
+    gSh.x = 300; gSh.y = 300; gSh.hp = 20; gSh.maxHp = 20; gSh.shield = 0;
+    G.p.shatter = 0.5;
+    C.damageGuard(gSh, 4, null);
+    const plainHit = 20 - gSh.hp;
+    gSh.hp = 20; C.applyStatus(gSh, "slow", 3, 0.5);
+    C.damageGuard(gSh, 4, null);
+    ok("casino: shatter rewards debuffed targets", 20 - gSh.hp > plainHit,
+      `${plainHit} vs ${20 - gSh.hp}`);
+
+    ok("casino: new ops compile from their keywords",
+      C.compileAbility({ name: "Chain Lightning", description: "", rarity: 5, tags: [] }).op === "chain" &&
+      C.compileAbility({ name: "Orbital Swords", description: "", rarity: 5, tags: [] }).op === "orbit" &&
+      C.compileAbility({ name: "Aegis Ward", description: "", rarity: 5, tags: [] }).op === "shield");
+    ok("casino: new familiar roles",
+      C.petRole("Bombardier Beetle", [], "") === "bomber" &&
+      C.petRole("Pickpocket Imp", [], "") === "thief",
+      C.petRole("Bombardier Beetle", [], "") + "/" + C.petRole("Pickpocket Imp", [], ""));
+
     // ---- juice: rare prize reveal + floor transition flash ----------------
     dbg.newRun(false);
     G = dbg.G();

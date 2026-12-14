@@ -859,6 +859,23 @@
       ctx.fillStyle = "#fff"; ctx.font = "bold 10px monospace"; ctx.textAlign = "center";
       ctx.fillText(p.mount.glyph || "?", p.x, p.y + 7);
     }
+    // Aegis shield ring + orbiting blades.
+    if (p.shield > 0) {
+      ctx.strokeStyle = "rgba(125,249,255,.55)"; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.arc(p.x, p.y, 20, 0, Math.PI * 2); ctx.stroke();
+    }
+    {
+      const orbN = (p.orbits || 0) + (p.orbitT > 0 ? (p.orbitCount || 0) : 0);
+      for (let i = 0; i < orbN; i++) {
+        const a = C.G.t * 2.4 + i * (Math.PI * 2 / Math.max(1, orbN));
+        const ox = p.x + Math.cos(a) * (34 + orbN), oy = p.y + Math.sin(a) * (34 + orbN);
+        ctx.save();
+        ctx.translate(ox, oy); ctx.rotate(a + Math.PI / 2);
+        ctx.fillStyle = "#7df9ff";
+        ctx.fillRect(-2, -6, 4, 12);
+        ctx.restore();
+      }
+    }
     // Player (blinks while invulnerable; soul glow dims with HP; cloaked = ghost).
     const cloakA = p.cloakT > 0 ? 0.45 : 1;
     if (p.surge && p.surge.t > 0) {

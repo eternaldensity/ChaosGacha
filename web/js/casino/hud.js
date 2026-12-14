@@ -5,7 +5,9 @@
     const p = C.G.p, room = C.curRoom();
     C.el("hCoins").textContent = "🪙 " + p.coins;
     C.el("hParts").textContent = "🧩 " + (p.parts || 0);
-    C.el("hHp").textContent = "❤ " + Math.max(0, p.hp) + "/" + p.maxHp;
+    C.el("hHp").textContent = "❤ " + Math.max(0, p.hp) + "/" + p.maxHp +
+      (p.shieldMax ? " 🔰" + Math.floor(p.shield || 0) : "") +
+      (p.revive ? " 🕯" + p.revive : "");
     C.el("hThreat").textContent = "★ Threat " + C.G.threat;
     C.el("hFloor").textContent = "🏢 Floor " + C.G.floor + "/" + C.FLOORS;
     const mut = C.G.mutator;

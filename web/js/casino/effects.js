@@ -56,6 +56,9 @@
     if (/guard|bully|brawler|tank|defend|protector|bodyguard/i.test(nm)) return "bully";
     if (/heal|medic|cleric|nurse|doctor|mend/i.test(nm)) return "medic";
     if (/mule|pack|merchant|greed|luck|hoard|storage|gathering swarm|lizard doggo|simulacrum|\bcrow\b|\bwisp\b|\bpeon\b|\bharvest\b/i.test(nm)) return "mule";
+    // Explosive and larcenous familiars get their own jobs.
+    if (/bomb|explos|grenade|artillery|missile|rocket|mortar|\bmine\b/i.test(nm + " " + String(desc || "").toLowerCase())) return "bomber";
+    if (/thief|rogue|pickpocket|scavenger|magpie|gremlin|\bimp\b|looter|hoarder/i.test(nm)) return "thief";
     if (desc && /wealth|treasures?|newbucks|plorts?.*gold|solid-gold egg|gold bars?|free market|stock speculation|money|payday|gather(?! information)|fetch|lifted wallets|stripped corpses|digs up surprises/i.test(String(desc).toLowerCase())) return "mule";
     if (/scout|eye|watcher|guide|spy|sensor/i.test(nm)) return "scout";
     if (/spelunker fairy|gold slime/i.test(nm)) return "mule";
@@ -140,6 +143,14 @@
         blurb: "nova: " + power + " dmg around you",
       };
     }
+    if (/personal (shield|barrier|ward)|energy shield|shield bubble|aegis|protective (ward|bubble)|sanctuary|force.?field around|defensive bubble/i.test(nm)) {
+      const power = 2 + Math.floor(r / 2);
+      return {
+        name: res.name, rarity: r, op: "shield", power,
+        cd: C.slotCd(14, r), cdLeft: 0,
+        blurb: "shield " + power + " that soaks hits",
+      };
+    }
     if (/\bwall\b|barrier|rampart|bulwark|fortress|force.?field|\bcover\b|bastion/i.test(nm)) {
       return {
         name: res.name, rarity: r, op: "wall", power: 8 + r * 0.5,
@@ -184,6 +195,16 @@
         name: res.name, rarity: r, op: "beam", element: el, power,
         cd: C.slotCd(4, r), cdLeft: 0,
         blurb: "piercing beam (" + power + " dmg in a line)",
+      };
+    }
+    // Orbiting blades beat "orbital" artillery: match the noun, not the word.
+    if (/orbiting|orbit\b|orbital (swords?|blades?|orbs?|rings?|shield)|satellites?|floating (blades|swords|orbs)|swords around|circling blades|danmaku/i.test(nm)) {
+      const dur = 8 + r;
+      return {
+        name: res.name, rarity: r, op: "orbit", element: el,
+        power: Math.max(1, Math.round(r / 2)), dur,
+        cd: C.slotCd(12, r), cdLeft: 0,
+        blurb: "orbiting blades for " + Math.round(dur) + "s",
       };
     }
     if (/mortar|grenade|bombard|catapult|trebuchet|artillery|airstrike|meteor|comet|boulder|landslide|avalanche|siege|orbital/i.test(nm)) {
@@ -234,6 +255,14 @@
       return {
         name: res.name, rarity: r, op: "pacify",
         cd: C.slotCd(15, r), cdLeft: 0, blurb: "pacify a guard for good",
+      };
+    }
+    if (/chain lightning|chain(ed)? (bolt|blast|reaction)|fork(ed)? (bolt|lightning)|ricochet|multi.?target|arcing/i.test(nm)) {
+      const power = Math.max(1, Math.round(r / 2));
+      return {
+        name: res.name, rarity: r, op: "chain", element: el, power,
+        cd: C.slotCd(6, r), cdLeft: 0,
+        blurb: "bolt that arcs between foes (" + power + " dmg)",
       };
     }
     if (/fire|flame|lightning|bolt|projectile|emit|blast|breath|plasma|frost|ice|freeze|shadow.?bolt|holy.?light|acid|poison.?spit|energy.?blast|bullet|spike|shard|lance|arrow|dart|missile|cannon|volley|javelin|spear/i.test(nm)) {

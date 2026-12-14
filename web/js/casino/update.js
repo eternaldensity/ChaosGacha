@@ -195,6 +195,11 @@
       p.facing = Math.atan2(my, mx);
     }
     if (C.keys[" "] && p.rollCd <= 0 && (mx || my)) { p.rollT = 0.32; p.rollCd = p.rollCdMax || 5; }
+    // Aegis recharge: after 8s without a hit, refill half a point a second.
+    if (p.shieldMax && p.shield < p.shieldMax) {
+      p.shieldT = Math.max(0, (p.shieldT || 0) - dt);
+      if (p.shieldT <= 0) p.shield = Math.min(p.shieldMax, (p.shield || 0) + dt * 0.5);
+    }
     if (p.regen && !p.regenOff && p.hp < p.maxHp) {
       p.regenT += dt;
       if (p.regenT >= 30) {
@@ -282,6 +287,7 @@
     C.updateGuards(dt);
     C.updateRam(dt);
     C.updatePets(dt);
+    C.updateOrbits(dt);
     C.updateProjectiles(dt);
     C.updateFx(dt);
     C.updateTempWalls(dt);

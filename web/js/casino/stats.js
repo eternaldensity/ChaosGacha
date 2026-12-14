@@ -50,7 +50,7 @@
   C.MANA_COSTS = {
     bolt: 6, dash: 8, heal: 14, wave: 12, beam: 14, nova: 20, lobbed: 18,
     wall: 16, summon: 22, survey: 8, betray: 14, taunt: 4, pacify: 10,
-    salvage: 4, tinker: 0, surge: 18, chrono: 26,
+    salvage: 4, tinker: 0, surge: 18, chrono: 26, shield: 12, chain: 8, orbit: 16,
   };
 
   // Sync effective damage from weapon + PWR (call on equip or PWR change).

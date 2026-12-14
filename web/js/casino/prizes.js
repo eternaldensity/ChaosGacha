@@ -38,7 +38,8 @@ C.applyFamiliar = function (res) {
         "% (total +" + Math.round(p.timeBonus * 100) + "%).";
     }
     const roleBlurb = { bully: "brawls on contact", medic: "heals you",
-      mule: "loot magnet", scout: "ticket luck", gunner: "auto-attacks" }[role];
+      mule: "loot magnet", scout: "ticket luck", gunner: "auto-attacks",
+      bomber: "lobs bombs", thief: "lifts coins" }[role];
     if (p.pets.length < 2) {
       p.pets.push(pet);
       C.noteBuild("🐾 " + res.name + " (" + role + ")", "pet");
@@ -150,6 +151,29 @@ C.wealthyFamiliar = function (res) {
     guard: { label: "Guard", icon: "🛡",
       apply(p) { p.armorPct = Math.min(0.5, (p.armorPct || 0) + 0.05); },
       blurb: lv => Math.round(lv * 5) + "% chance to block" },
+    ward: { label: "Aegis", icon: "🔰",
+      apply(p) {
+        p.shieldMax = (p.shieldMax || 0) + 2;
+        p.shield = p.shieldMax;
+      }, blurb: lv => lv * 2 + " shield that recharges" },
+    revive: { label: "Second wind", icon: "🕯",
+      apply(p) { p.revive = (p.revive || 0) + 1; },
+      blurb: lv => lv + " revive" + (lv > 1 ? "s" : "") + " per run" },
+    chain: { label: "Chain reaction", icon: "⚡",
+      apply(p) { p.chain = (p.chain || 0) + 1; },
+      blurb: lv => "attacks arc to " + lv + " extra foe" + (lv > 1 ? "s" : "") },
+    orbit: { label: "Orbiting blades", icon: "🌀",
+      apply(p) { p.orbits = (p.orbits || 0) + 1; },
+      blurb: lv => lv + " blade" + (lv > 1 ? "s" : "") + " circle you" },
+    shatter: { label: "Shatter", icon: "❄",
+      apply(p) { p.shatter = (p.shatter || 0) + 0.2; },
+      blurb: lv => "+" + lv * 20 + "% damage to slowed or stunned foes" },
+    execute: { label: "Executioner", icon: "🪓",
+      apply(p) { p.execute = (p.execute || 0) + 0.25; },
+      blurb: lv => "+" + lv * 25 + "% damage to wounded foes" },
+    overcharge: { label: "Overcharge", icon: "🔋",
+      apply(p) { p.refund = (p.refund || 0) + 0.1; },
+      blurb: lv => lv * 10 + "% chance a power costs no mana" },
   };
   C.FAMILIES = FAMILIES;
 
@@ -168,7 +192,14 @@ C.wealthyFamiliar = function (res) {
     [/heal|regen|restore|mend|vital|recover/i, "mend"],
     [/pet|familiar|beast|companion|pack|hound|summon/i, "pack"],
     [/dodge|evas|reflex|agil|acrobat/i, "dodge"],
-    [/armor|shield|plate|aegis|guard|barrier|carapace/i, "guard"],
+    [/shield|aegis|ward|barrier|bubble|sanctuary|protection/i, "ward"],
+    [/revive|second wind|resurrect|phoenix|undying|immortal|rebirth/i, "revive"],
+    [/chain|fork|ricochet|arc(?!ane)|multi.?target|jumps? (to|between)/i, "chain"],
+    [/orbit|satellite|floating|swords? around|danmaku/i, "orbit"],
+    [/shatter|fracture|brittle|frozen|freeze|ice age/i, "shatter"],
+    [/execution|finisher|decapitat|guillotine|wounded|last stand|desperate/i, "execute"],
+    [/overcharge|mana|battery|reservoir|spell.?power|arcane pool/i, "overcharge"],
+    [/armor|plate|guard|carapace/i, "guard"],
     [/strength|power|might|force|physique|brawn|muscle/i, "might"],
     [/speed|swift|quick|haste|sprint/i, "swift"],
     [/charm|charisma|social|friend|love|leader|persua/i, "charm"],
@@ -200,10 +231,10 @@ C.wealthyFamiliar = function (res) {
   };
 
   // Grant (or upgrade) a family for a prize and describe it.
-  C.grantFamily = function (res) {
+  C.grantFamily = function (res, forceId) {
     const p = C.G.p, r = res.rarity || 1;
     p.families = p.families || {};
-    let id = C.famFor(res);
+    let id = forceId || C.famFor(res);
     const open = Object.keys(FAMILIES).filter(k => (p.families[k] || 0) < 3);
     if ((p.families[id] || 0) >= 3 && open.length) {
       id = open[Math.floor(Math.random() * open.length)];
@@ -437,25 +468,16 @@ C.wealthyFamiliar = function (res) {
         return "Trait: +1 SPD (move " + Math.round(C.moveSpeed()) + ").";
       }
       if (/vital|health|tough|regen|heal/i.test(nm)) {
-        C.modStat("END", 2);
-        C.noteBuild(res.name.slice(0, 18) + ": END " + p.stats.END + " (HP " + p.maxHp + ")", "pass");
-        return "Trait: +2 END (max HP " + p.maxHp + ").";
+        return "Trait: " + C.grantFamily(res, "ward");
       }
       if (/pull|slot|machine|luck|gamb/i.test(nm)) {
-        C.modStat("DEX", 1);
-        C.noteBuild(res.name.slice(0, 18) + ": DEX " + p.stats.DEX, "pass");
-        return "Trait: +1 DEX (pulls ×" + C.pullMul().toFixed(2) + ").";
+        return "Trait: " + C.grantFamily(res, "jackpot");
       }
       if (/energ|mana|reserve|spirit|focus|meditat/i.test(nm)) {
-        C.modStat("FOC", 3);
-        C.noteBuild(res.name.slice(0, 18) + ": FOC " + p.stats.FOC, "pass");
-        return "Trait: +3 FOC (cooldowns -" + Math.round(C.cdr() * 100) + "%, mana " + C.manaMax() + ").";
+        return "Trait: " + C.grantFamily(res, "overcharge");
       }
       if (/physical|might|brawn|bulk|mighty|strapping/i.test(nm)) {
-        C.modStat("PWR", 2);
-        p.stanceBonus = (p.stanceBonus || 0) + 2;
-        C.noteBuild(res.name.slice(0, 18) + ": PWR " + p.stats.PWR + ", +2s stances", "pass");
-        return "Trait: +2 PWR (damage " + p.dmg.toFixed(1) + "), stances +2s.";
+        return "Trait: " + C.grantFamily(res, "execute");
       }
       if (/affin|attun|align|bloodline|blood of|sorcer|wizard|witch|mage|magic|arcane/i.test(nm)) {
         // Tags first: holy-tagged angel traits have no holy-word in the

@@ -67,7 +67,12 @@
   C.runActive = function (i) {
     const p = C.G.p, ab = p.slots[i];
     if (!ab || ab.cdLeft > 0 || C.G.over || C.G.title) return false;
-    const cost = C.MANA_COSTS[ab.op] || 0;
+    let cost = C.MANA_COSTS[ab.op] || 0;
+    // Overcharge: a chance the power draws nothing from the mana pool.
+    if (cost > 0 && p.refund && Math.random() < p.refund) {
+      cost = 0;
+      C.floater(p.x, p.y - 24, "overcharge!", "#7df9ff");
+    }
     if (p.mana < cost) {
       C.floater(p.x, p.y - 24, "drained!", "#7df9ff");
       C.audio.dry();
@@ -152,6 +157,23 @@
     } else if (ab.op === "surge") {
       p.surge = { t: ab.dur, dmgMult: ab.dmgMult, spdMult: ab.spdMult };
       C.floater(p.x, p.y - 30, "SURGING", "#ff5555");
+    } else if (ab.op === "shield") {
+      p.shieldMax = (p.shieldMax || 0) + ab.power;
+      p.shield = p.shieldMax;
+      p.shieldT = 0;
+      C.floater(p.x, p.y - 30, "🔰 " + Math.round(p.shield), "#7df9ff");
+    } else if (ab.op === "chain") {
+      const g = C.nearestGuard(460);
+      const a = g ? Math.atan2(g.y - p.y, g.x - p.x) : p.facing;
+      C.projs.push({
+        x: p.x, y: p.y, vx: Math.cos(a) * 560, vy: Math.sin(a) * 560,
+        dmg: C.playerDmg(ab.power + armed, ab.element), foe: false, life: 0.9,
+        element: ab.element, chain: 2,
+      });
+    } else if (ab.op === "orbit") {
+      p.orbitT = ab.dur;
+      p.orbitCount = Math.max(p.orbitCount || 0, 2 + Math.floor(ab.rarity / 3));
+      C.floater(p.x, p.y - 30, "🌀 orbit!", "#7df9ff");
     } else if (ab.op === "chrono") {
       // Time bubble: everything nearby slows to a crawl.
       const room = C.curRoom();
@@ -284,6 +306,14 @@
     // Round only display-facing hits: per-frame DoT slices are fractional.
     if (!isDot) amt = Math.round(amt * 10) / 10;
     if (gd.statuses.weaken && gd.statuses.weaken.t > 0) amt *= 1.25;
+    if (!isDot) {
+      const pp = C.G.p;
+      // Shatter rewards setup (slow/stun/weaken), execution rewards pressure.
+      if (pp.shatter && (gd.statuses.slow || gd.statuses.stun || gd.statuses.weaken)) {
+        amt *= 1 + pp.shatter;
+      }
+      if (pp.execute && gd.hp <= (gd.maxHp || gd.hp) * 0.3) amt *= 1 + pp.execute;
+    }
     if (!isDot && gd.shield > 0 && !(opts && opts.pierce)) {
       // Holy/light is shieldbreaking: double soak rate. Wreckers chew it down.
       const soak = element === "light" || element === "holy" ? amt * 2 : amt;
@@ -683,6 +713,15 @@
       return;
     }
     if (element && p.resist[element]) n *= 1 - Math.min(0.5, p.resist[element]);
+    // Aegis shield: absorbs first, then recharges after a quiet spell.
+    if (p.shield > 0) {
+      const absorbed = Math.min(p.shield, n);
+      p.shield -= absorbed;
+      n -= absorbed;
+      p.shieldT = 8;
+      C.floater(p.x, p.y - 24, "🔰" + Math.round(absorbed * 10) / 10, "#7df9ff");
+      if (n <= 0) { p.inv = Math.max(p.inv, 0.4); C.updateHud(); return; }
+    }
     // Thorns: the nearest guard pays for the hit.
     if (p.thorns) {
       const g = C.nearestGuard(150);
@@ -697,6 +736,18 @@
   };
 
   C.die = function () {
+    const p = C.G.p;
+    // Second wind: a family-granted revive spends itself instead of dying.
+    if ((p.revive || 0) > 0) {
+      p.revive -= 1;
+      p.hp = Math.max(1, Math.ceil(p.maxHp / 2));
+      p.inv = 2;
+      C.floater(p.x, p.y - 30, "SECOND WIND!", "#ffe066");
+      C.G.flash = 0.4;
+      C.audio.jackpot();
+      C.updateHud();
+      return;
+    }
     C.G.over = true;
     if (C.clearSavedRun) C.clearSavedRun();
     if (C.ui.deathTitle) {
@@ -1180,6 +1231,22 @@
           }
           pet.cd = hit ? 0.5 : 0.1;
         }
+      } else if (role === "bomber") {
+        pet.cd -= dt;
+        if (pet.cd <= 0) {
+          const g = C.nearestGuard(220);
+          if (g) {
+            C.delayed.push({ x: g.x, y: g.y, t: 0.5, r: 45, dmg: pet.dmg, element: "fire" });
+            pet.cd = 4;
+          } else pet.cd = 0.5;
+        }
+      } else if (role === "thief") {
+        pet.cd -= dt;
+        if (pet.cd <= 0) {
+          room.pickups.push({ kind: "coins", amount: 2 + Math.floor(pet.dmg),
+            x: pet.x, y: pet.y, bob: 0, age: 0 });
+          pet.cd = 14;
+        }
       } else if (role === "medic") {
         pet.cd -= dt;
         if (pet.cd <= 0) {
@@ -1195,6 +1262,24 @@
         }
       }
       // mule (loot magnet) and scout (ticket luck) are passive auras.
+    }
+  };
+
+  // Orbiting blades: passive (family) and timed (power) blades circle you,
+  // cutting anything they sweep through with a per-guard cooldown.
+  C.updateOrbits = function (dt) {
+    const p = C.G.p;
+    if (p.orbitT > 0) p.orbitT -= dt;
+    const n = (p.orbits || 0) + (p.orbitT > 0 ? (p.orbitCount || 0) : 0);
+    if (!n) return;
+    const room = C.curRoom();
+    for (const gd of [...room.guards]) {
+      gd.orbCd = Math.max(0, (gd.orbCd || 0) - dt);
+      if (gd.orbCd > 0) continue;
+      if (Math.hypot(gd.x - p.x, gd.y - p.y) < 54 + n * 2) {
+        C.damageGuard(gd, 1 + n * 0.5, null);
+        gd.orbCd = 0.6;
+      }
     }
   };
 
@@ -1225,6 +1310,21 @@
         for (const gd of [...room.guards]) {
           if (Math.hypot(pr.x - gd.x, pr.y - gd.y) < 14) {
             C.damageGuard(gd, pr.dmg, pr.element, false, pr.pierce ? { pierce: true } : null);
+            // Chain reaction: the hit arcs to nearby foes at reduced power.
+            let arcs = pr.chain || C.G.p.chain || 0;
+            let from = gd;
+            while (arcs-- > 0) {
+              let best = null, bd = 110;
+              for (const o of room.guards) {
+                if (o === from || o.hp <= 0) continue;
+                const dd = Math.hypot(o.x - from.x, o.y - from.y);
+                if (dd < bd) { bd = dd; best = o; }
+              }
+              if (!best) break;
+              C.rings.push({ x: from.x, y: from.y, age: 0, max: 0.18, r: bd, col: "#7df9ff" });
+              C.damageGuard(best, pr.dmg * 0.6, pr.element);
+              from = best;
+            }
             hit = true;
             break;
           }
