@@ -41,7 +41,8 @@
       "<span class='tick' title='mana pool'>⚡" + Math.floor(p.mana) + "/" + C.manaMax() + "</span>" +
       "<span class='tick'>move " + Math.round(C.moveSpeed()) + " · pull ×" +
       C.pullMul().toFixed(2) + " · sat " + C.satCap() +
-      " · bet ×" + C.betMult() + " (Z)</span>";
+      " · bet ×" + C.betMult() + " (Z) · gacha " +
+      ["1×", "adv", "10×"][(p.gachaMode || 0)] + " (X)</span>";
     const mf = Math.max(0, Math.min(1, p.mana / C.manaMax()));
     const mb = C.el("manabar").firstChild;
     if (mb) mb.style.width = (mf * 100).toFixed(1) + "%";

@@ -245,6 +245,28 @@
     else C.bjFinish(mode, false);
   };
 
+  // Ticket exchange: 3 of a tier merge upward, 1 splits into 3 below.
+  C.exchangeTicket = function (i, dir) {
+    const p = C.G.p, t = C.TIERS[i];
+    if (!t) return;
+    if (dir > 0) {
+      const up = C.TIERS[i + 1];
+      if (!up || (p.tickets[t.id] || 0) < 3) return;
+      p.tickets[t.id] -= 3;
+      p.tickets[up.id] = (p.tickets[up.id] || 0) + 1;
+      C.floater(p.x, p.y - 24, "3× " + t.label + " → " + up.label, up.color);
+    } else {
+      const dn = C.TIERS[i - 1];
+      if (!dn || (p.tickets[t.id] || 0) < 1) return;
+      p.tickets[t.id] -= 1;
+      p.tickets[dn.id] = (p.tickets[dn.id] || 0) + 3;
+      C.floater(p.x, p.y - 24, t.label + " → 3× " + dn.label, dn.color);
+    }
+    C.audio.click();
+    C.updateHud();
+    render();
+  };
+
   function render() {
     const G = C.G, mode = G.draft;
     const box = C.ui.draftList;
@@ -313,6 +335,47 @@
           box.appendChild(b);
         }
       }
+    } else if (mode.kind === "gachapick") {
+      box.appendChild(el("p", "🎲 Advantage: three wheels, keep one. " +
+        "Tickets are spent on the pick.", "small"));
+      mode.options.forEach((g, i) => {
+        const res = g.res;
+        const b = el("button", res.name + " · " + C.rarityName(res.rarity) + " " +
+          res.category + " (" + res.rarity.toFixed(1) + "): " +
+          String(res.description || "").slice(0, 100), "draftBtn");
+        b.style.borderColor = C.rarityColor(res.rarity);
+        b.addEventListener("click", () => C.pickGacha(mode, i));
+        box.appendChild(b);
+      });
+      const cancel = el("button", "Cancel (keep the tickets)", "draftBtn dim");
+      cancel.addEventListener("click", () => C.closeDraft());
+      box.appendChild(cancel);
+    } else if (mode.kind === "exchange") {
+      const pp = C.G.p;
+      box.appendChild(el("p",
+        "🎟 Ticket exchange: merge 3 of a tier upward, split 1 into 3 below.", "small"));
+      C.TIERS.forEach((t, i) => {
+        const n = pp.tickets[t.id] || 0;
+        const row = document.createElement("div");
+        row.style.cssText = "display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:4px 0";
+        const lab = document.createElement("span");
+        lab.textContent = t.label + " ×" + n;
+        lab.className = "small";
+        lab.style.cssText = "min-width:110px;color:" + t.color;
+        row.appendChild(lab);
+        const mini = (label, fn, disabled) => {
+          const b = el("button", label, "draftBtn" + (disabled ? " dim" : ""));
+          b.style.cssText = "min-height:0;padding:4px 8px;margin:0;width:auto";
+          if (!disabled) b.addEventListener("click", fn);
+          row.appendChild(b);
+        };
+        if (i < C.TIERS.length - 1) mini("↑ merge 3", () => C.exchangeTicket(i, 1), n < 3);
+        if (i > 0) mini("↓ split 1", () => C.exchangeTicket(i, -1), n < 1);
+        box.appendChild(row);
+      });
+      const done = el("button", "Done (Esc)", "draftBtn dim");
+      done.addEventListener("click", () => C.closeDraft());
+      box.appendChild(done);
     } else if (mode.kind === "shop") {
       const room = mode.room;
       box.appendChild(el("p", "🛒 The chip cage. You have " + C.G.p.coins +
@@ -380,6 +443,8 @@
     C.ui.draftTitle.textContent = mode.kind === "shop" ? "🛒 Chip cage"
       : mode.kind === "blackjack" ? "🃏 Blackjack"
       : mode.kind === "event" ? "🔮 Back room"
+      : mode.kind === "gachapick" ? "🎲 Advantage: pick one"
+      : mode.kind === "exchange" ? "🎟 Ticket exchange"
       : mode.kind === "build" ? "🔧 Tinker bench"
       : mode.kind === "new" ? "🎰 Slots full: draft!" : "🎒 Stash manager";
   }

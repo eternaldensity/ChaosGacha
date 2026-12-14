@@ -57,7 +57,7 @@
         x: C.W / 2, y: C.H / 2 + 60, r: 10, hp: 3, maxHp: 3,
         stats: Object.assign({}, C.BASE_STATS),
         curseHp: 0, moveMult: 1,
-        coins: 100, tickets: blankTickets(), betIdx: 0,
+        coins: 100, tickets: blankTickets(), betIdx: 0, gachaMode: 0,
         weapon: null, dmg: 1, range: 74, atkCd: 0, rollCd: 0, rollT: 0, inv: 0, flashT: 0, moving: false,
         pullMul: 1, discount: 0, coinBonus: 0, pickupBonus: 0, timeBonus: 0, pets: [],
         slots: [], stash: [], abilitiesOwned: 0, facing: 0,

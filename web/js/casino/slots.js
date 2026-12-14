@@ -67,6 +67,23 @@
     return [a, b, c];
   };
 
+  // Several prizes for one machine: advantage (pick one) and ten-pull
+  // bursts. rollBatch keeps the wheels distinct when the pool allows it.
+  C.gachaRollMany = function (tierId, cat, count) {
+    const t = C.tierById(tierId);
+    try {
+      const pool = C.entries();
+      if (!pool.length || !window.ChaosGacha) throw new Error("no data");
+      const out = window.ChaosGacha.rollBatch(pool, null, cat, t.min, t.avg, t.max,
+        { hideNsfw: true, hideNoncon: true }, count, Math.random);
+      return out.map(res => ({ res, strip: [] }));
+    } catch (e) {
+      const out = [];
+      for (let i = 0; i < count; i++) out.push(C.gachaRoll(tierId, cat));
+      return out;
+    }
+  };
+
   C.gachaRoll = function (tierId, cat) {
     const t = C.tierById(tierId);
     try {

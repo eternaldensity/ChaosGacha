@@ -345,6 +345,54 @@ function boot(seed) {
       Object.keys(G.p.families || {}).length + " families");
     C.closeDraft();
 
+    // ---- gacha depth: modes, ten-pull, advantage, exchange ----------------
+    dbg.newRun(false);
+    G = dbg.G();
+    const gRoom = C.curRoom();
+    const gm = gRoom.machines.find(mm => mm.kind === "gacha");
+    ok("casino: gacha modes cycle with X",
+      (dbg.tap("x"), G.p.gachaMode === 1) && (dbg.tap("x"), G.p.gachaMode === 2) &&
+      (dbg.tap("x"), G.p.gachaMode === 0));
+    G.p.tickets[gm.tier] = 10;
+    G.p.gachaMode = 2;
+    G.p.x = gm.x; G.p.y = gm.y + 60;
+    dbg.tap("e");
+    ok("casino: a ten-pull spends ten tickets", (G.p.tickets[gm.tier] || 0) === 0,
+      String(G.p.tickets[gm.tier]));
+    G.p.x = C.W / 2; G.p.y = C.H / 2;
+    for (let i = 0; i < 400 && gm.pull; i++) dbg.update(1 / 60);
+    const prizeDrops = gRoom.pickups.filter(k => k.kind === "prize").length;
+    ok("casino: a ten-pull drops ten prizes", prizeDrops === 10, String(prizeDrops));
+
+    G.p.tickets[gm.tier] = 3;
+    G.p.gachaMode = 1;
+    G.p.x = gm.x; G.p.y = gm.y + 60;
+    dbg.tap("e");
+    ok("casino: advantage opens a pick of three",
+      !!G.draft && G.draft.kind === "gachapick" && G.draft.options.length === 3);
+    ok("casino: advantage does not spend before the pick",
+      G.p.tickets[gm.tier] === 3, String(G.p.tickets[gm.tier]));
+    const pickBtn = [...d.querySelectorAll("#draftList button")]
+      .find(b => !/Cancel/.test(b.textContent));
+    if (pickBtn) pickBtn.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
+    ok("casino: picking spends the tickets and drops the prize",
+      G.p.tickets[gm.tier] === 0 &&
+      gRoom.pickups.filter(k => k.kind === "prize").length === prizeDrops + 1);
+
+    G.p.tickets.gold = 3;
+    dbg.tap("v");
+    ok("casino: V opens the ticket exchange",
+      !!G.draft && G.draft.kind === "exchange", G.draft && G.draft.kind);
+    C.exchangeTicket(2, 1);
+    ok("casino: merging 3 tickets climbs a tier",
+      G.p.tickets.gold === 0 && G.p.tickets.platinum === 1,
+      `gold ${G.p.tickets.gold}, platinum ${G.p.tickets.platinum}`);
+    C.exchangeTicket(3, -1);
+    ok("casino: splitting 1 ticket drops a tier x3",
+      G.p.tickets.platinum === 0 && G.p.tickets.gold === 3,
+      `gold ${G.p.tickets.gold}, platinum ${G.p.tickets.platinum}`);
+    C.closeDraft();
+
     // ---- stealth: LOS, cones, chase/search, cameras -----------------------
     const fakeRoom = { walls: [{ x: 400, y: 0, w: 40, h: 540 }], tempWalls: [] };
     ok("casino: walls block line of sight",
@@ -443,8 +491,10 @@ function boot(seed) {
       .find(b => /^Deal /.test(b.textContent));
     if (dealBtn) dealBtn.dispatchEvent(new w.MouseEvent("click", { bubbles: true }));
     const bj = G.draft.bj;
+    // A natural settles on the deal itself, so the coin delta varies then.
     ok("casino: dealing takes the bet and deals two cards each",
-      G.p.coins === bjCoins - 25 && bj.player.length === 2 && bj.dealer.length === 2,
+      bj.player.length === 2 && bj.dealer.length === 2 &&
+      (bj.phase === "done" ? G.p.coins >= bjCoins - 25 : G.p.coins === bjCoins - 25),
       `${bjCoins} -> ${G.p.coins}, ${bj.player.length}/${bj.dealer.length}`);
     if (bj.phase === "play") {
       const stand = [...d.querySelectorAll("#draftList button")]

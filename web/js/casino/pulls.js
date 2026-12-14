@@ -56,14 +56,28 @@
         })),
       };
     } else {
-      if ((C.G.p.tickets[m.tier] || 0) < 1) {
-        C.showCard("Need 1× " + t.label + " ticket",
-          "Win it from " + t.label + " slots first (depth " + t.minDepth + "+).", "", 2200);
+      const mode = C.G.p.gachaMode || 0;
+      const need = [1, 3, 10][mode] || 1;
+      const have = C.G.p.tickets[m.tier] || 0;
+      if (have < need) {
+        C.showCard("Need " + need + "× " + t.label + " ticket" + (need > 1 ? "s" : ""),
+          mode === 1 ? "Advantage rolls 3 and lets you keep one."
+            : mode === 2 ? "A ten-pull empties the machine in one burst."
+            : "Win them from " + t.label + " slots first (depth " + t.minDepth + "+).",
+          "X changes the pull mode.", 2600);
         return;
       }
-      C.G.p.tickets[m.tier]--;
+      // Advantage: show the three wheels, spend the tickets on the pick.
+      if (mode === 1) {
+        C.openDraft({ kind: "gachapick", options: C.gachaRollMany(m.tier, m.cat, 3), machine: m });
+        return;
+      }
+      C.G.p.tickets[m.tier] -= need;
+      const results = mode === 2 ? C.gachaRollMany(m.tier, m.cat, 10)
+        : [C.gachaRoll(m.tier, m.cat)];
       m.pull = {
-        t: 0, dur: 3.0 * C.pullMul() * (C.G.p.pullMul || 1), gacha: C.gachaRoll(m.tier, m.cat), fin: null,
+        t: 0, dur: 3.0 * C.pullMul() * (C.G.p.pullMul || 1),
+        gacha: results[0], multi: results, fin: null,
         reel: { pos: Math.random() * 280, vel: 300, state: "spin", landT: 0 },
       };
     }
@@ -102,6 +116,20 @@
       tm.hit ? "PERFECT!" : "mistimed", tm.hit ? "#ffe066" : "#8b93a3");
     if (tm.hit) C.audio.jackpot(); else C.audio.dry();
     return true;
+  };
+
+  // Advantage pick: tickets are only spent on the chosen wheel, then it
+  // drops exactly like a normal pull. Cancelling keeps all three tickets.
+  C.pickGacha = function (mode, i) {
+    const g = (mode.options || [])[i], m = mode.machine;
+    if (!g || !m) return;
+    if ((C.G.p.tickets[m.tier] || 0) < 3) return;
+    C.G.p.tickets[m.tier] -= 3;
+    const room = C.curRoom();
+    spawnPickup(room, m, { kind: "prize", res: g.res, tier: m.tier, src: m });
+    C.floater(m.x, m.y - 50, "🎲 " + g.res.name.slice(0, 24), C.rarityColor(g.res.rarity));
+    C.closeDraft();
+    C.updateHud();
   };
 
   function dropSpot(room, m) {
@@ -165,8 +193,23 @@
         C.floater(at.x, at.y - 50, "house wins", "#878d96");
       }
     } else {
-      spawnPickup(room, m, { kind: "prize", res: pull.gacha.res, tier: m.tier, src: m });
-      C.floater(m.x, m.y - 50, "🎲 " + pull.gacha.res.name.slice(0, 24), C.rarityColor(pull.gacha.res.rarity));
+      const results = pull.multi || [pull.gacha];
+      if (results.length === 1) {
+        spawnPickup(room, m, { kind: "prize", res: results[0].res, tier: m.tier, src: m });
+      } else {
+        // Loot burst: fan the prizes out around the machine.
+        results.forEach((g, i) => {
+          const a = -Math.PI / 2 + (i - (results.length - 1) / 2) * 0.34;
+          room.pickups.push({
+            kind: "prize", res: g.res, tier: m.tier, src: m, bob: Math.random() * 6, age: 0,
+            x: Math.max(60, Math.min(C.W - 60, m.x + Math.cos(a) * (C.MW / 2 + 30))),
+            y: Math.max(60, Math.min(C.H - 60, m.y + Math.sin(a) * (C.MH / 2 + 26))),
+          });
+        });
+      }
+      C.floater(m.x, m.y - 50, "🎲 " + (results.length > 1
+        ? results.length + " prizes!"
+        : results[0].res.name.slice(0, 24)), C.rarityColor(results[0].res.rarity));
     }
     C.checkFeats();
     C.updateHud();

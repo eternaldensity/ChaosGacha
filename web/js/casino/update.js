@@ -9,12 +9,14 @@
   let prevQ = false;
   let prevC = false;
   let prevZ = false;
+  let prevX = false;
+  let prevV = false;
 
   // Edge-trigger state can't settle while a modal pauses the sim (an E press
   // that opened the victory overlay stays "held"). Reset it whenever the sim
   // resumes so the next press always registers.
   C.resetInputEdges = function () {
-    prevE = prevP = prevB = prevQ = prevC = prevZ = false;
+    prevE = prevP = prevB = prevQ = prevC = prevZ = prevX = prevV = false;
   };
 
   C.frame = function (ts) {
@@ -230,6 +232,18 @@
       C.updateHud();
     }
     prevZ = zDown;
+    // X cycles the gacha pull mode: 1x / advantage (pick 1 of 3) / ten-pull.
+    const xDown = !!C.keys["x"];
+    if (xDown && !prevX) {
+      p.gachaMode = ((p.gachaMode || 0) + 1) % 3;
+      C.floater(p.x, p.y - 26, "gacha " + ["1×", "advantage", "10×"][p.gachaMode], "#ffe066");
+      C.updateHud();
+    }
+    prevX = xDown;
+    // V opens the ticket exchange (merge 3 up / split 1 down).
+    const vDown = !!C.keys["v"];
+    if (vDown && !prevV) C.openDraft({ kind: "exchange" });
+    prevV = vDown;
     const pDown = !!C.keys["p"];
     if (pDown && !prevP) C.rotatePets();
     prevP = pDown;
