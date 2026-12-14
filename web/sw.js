@@ -37,6 +37,7 @@ const ASSETS = [
   "js/casino/dom.js",
   "js/casino/legacy.js",
   "js/casino/save.js",
+  "js/casino/touch.js",
   "js/casino/state.js",
   "js/casino/hud.js",
   "js/casino/stats.js",

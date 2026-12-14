@@ -11,7 +11,10 @@
     }
     if ((e.key === "b" || e.key === "B") && C.G && C.G.over) { C.toggleSummary(); return; }
     if (e.key === "Enter" && C.G && C.G.victory) { C.continueEndless(); return; }
-    if (e.key === "Escape" && C.G && C.G.draft) { C.closeDraft(); return; }
+    if (e.key === "Escape") {
+      if (C.G && C.G.draft) { C.closeDraft(); return; }
+      if (C.G && !C.G.title && !C.G.over && C.togglePause) { C.togglePause(); return; }
+    }
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(e.key)) e.preventDefault();
     C.keys[e.key.toLowerCase()] = true;
     const k = e.key.toLowerCase();
@@ -41,6 +44,19 @@
   C.ui.sumCopyAll.addEventListener("click", () => C.copyText(C.allEntriesText(), C.ui.sumCopyAll));
   C.ui.sumClose.addEventListener("click", () => C.toggleSummary(false));
   C.ui.startBtn.addEventListener("click", () => { C.audio.ensure(); C.audio.click(); C.startGame(); });
+  C.el("resumeBtn").addEventListener("click", () => C.togglePause(false));
+  C.el("muteBtn").addEventListener("click", () => { C.audio.toggle(); C.applySettings(); });
+  C.el("touchBtn").addEventListener("click", () => {
+    const cur = C.getSettings().touch;
+    C.setSetting("touch", cur === "auto" ? "on" : cur === "on" ? "off" : "auto");
+  });
+  C.el("shakeBtn").addEventListener("click", () =>
+    C.setSetting("shake", !C.getSettings().shake));
+  C.el("abandonBtn").addEventListener("click", () => {
+    C.togglePause(false);
+    if (C.clearSavedRun) C.clearSavedRun();
+    C.newRun(true);
+  });
   C.ui.victoryContinue.addEventListener("click", () => { C.audio.click(); C.continueEndless(); });
   const contBtn = C.el("continueBtn");
   if (contBtn && C.hasSavedRun()) {
@@ -69,6 +85,7 @@
     elevator: () => C.takeElevator(),
   };
 
+  C.setupTouch();
   C.newRun(true);
   C.renderComp();
   requestAnimationFrame(C.frame);

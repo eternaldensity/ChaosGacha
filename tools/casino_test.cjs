@@ -393,6 +393,42 @@ function boot(seed) {
       `gold ${G.p.tickets.gold}, platinum ${G.p.tickets.platinum}`);
     C.closeDraft();
 
+    // ---- pause menu, settings, touch controls -----------------------------
+    dbg.newRun(false);
+    G = dbg.G();
+    w.dispatchEvent(new w.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+    ok("casino: Esc pauses",
+      G.paused === true && !d.getElementById("pause").classList.contains("hide"));
+    const tPaused = G.t;
+    dbg.update(1 / 60);
+    ok("casino: a paused sim does not advance", G.t === tPaused);
+    w.dispatchEvent(new w.KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+    ok("casino: Esc resumes", G.paused === false);
+
+    C.setSetting("touch", "on");
+    ok("casino: settings persist",
+      JSON.parse(w.localStorage.getItem("chaosCasinoSettings.v1")).touch === "on");
+    ok("casino: the touch layer shows when enabled",
+      !d.getElementById("touch").classList.contains("hide"));
+    const eBtn = d.querySelector('#tbuttons button[data-key="e"]');
+    eBtn.dispatchEvent(new w.Event("pointerdown", { bubbles: true }));
+    ok("casino: touch buttons hold a key", C.keys.e === true);
+    eBtn.dispatchEvent(new w.Event("pointerup", { bubbles: true }));
+    ok("casino: touch buttons release a key", C.keys.e === false);
+
+    const stick = d.getElementById("stick");
+    stick.dispatchEvent(new w.MouseEvent("pointerdown",
+      { clientX: 20, clientY: 0, bubbles: true }));
+    ok("casino: the joystick sets a direction", !!C.touchDir && C.touchDir.x > 0,
+      JSON.stringify(C.touchDir));
+    const px0 = G.p.x;
+    dbg.update(1 / 60);
+    ok("casino: the joystick moves the player", G.p.x > px0,
+      `${px0} -> ${G.p.x}`);
+    stick.dispatchEvent(new w.MouseEvent("pointerup", { bubbles: true }));
+    ok("casino: releasing the joystick stops", !C.touchDir);
+    C.setSetting("touch", "auto");
+
     // ---- stealth: LOS, cones, chase/search, cameras -----------------------
     const fakeRoom = { walls: [{ x: 400, y: 0, w: 40, h: 540 }], tempWalls: [] };
     ok("casino: walls block line of sight",

@@ -757,7 +757,10 @@
   C.render = function () {
     const ctx = C.ctx, room = C.curRoom(), p = C.G.p;
     ctx.save();
-    if (C.G.shake > 0) ctx.translate((Math.random() - 0.5) * 6, (Math.random() - 0.5) * 6);
+    const shakeOn = !C.getSettings || C.getSettings().shake;
+    if (C.G.shake > 0 && shakeOn) {
+      ctx.translate((Math.random() - 0.5) * 6, (Math.random() - 0.5) * 6);
+    }
     // Floor carpet (vaults gild it).
     ctx.fillStyle = room.vault ? "#221a10" : "#191423";
     ctx.fillRect(0, 0, C.W, C.H);

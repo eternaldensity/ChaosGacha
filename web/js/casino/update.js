@@ -30,8 +30,13 @@
 
   function moveInput() {
     const k = C.keys;
-    const mx = (k["d"] || k["arrowright"] ? 1 : 0) - (k["a"] || k["arrowleft"] ? 1 : 0);
-    const my = (k["s"] || k["arrowdown"] ? 1 : 0) - (k["w"] || k["arrowup"] ? 1 : 0);
+    let mx = (k["d"] || k["arrowright"] ? 1 : 0) - (k["a"] || k["arrowleft"] ? 1 : 0);
+    let my = (k["s"] || k["arrowdown"] ? 1 : 0) - (k["w"] || k["arrowup"] ? 1 : 0);
+    // Touch stick (C.touchDir) feeds the same movement when no key is held.
+    if (!mx && !my && C.touchDir) {
+      const len = Math.hypot(C.touchDir.x, C.touchDir.y);
+      if (len > 0.25) { mx = C.touchDir.x; my = C.touchDir.y; }
+    }
     return [mx, my];
   }
 
@@ -98,6 +103,7 @@
     if (C.G.title) return; // title screen: frozen room behind the intro
     if (C.G.draft) return; // draft modal pauses the sim
     if (C.G.victory) return; // victory overlay waits for a choice
+    if (C.G.paused) return; // pause menu
     const p = C.G.p, room = C.curRoom();
     if (C.G.cardT > 0) {
       C.G.cardT -= dt;
