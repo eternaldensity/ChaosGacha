@@ -463,9 +463,7 @@ C.wealthyFamiliar = function (res) {
     }
     if (cat === "trait") {
       if (/speed|swift|quick|agil/i.test(nm)) {
-        C.modStat("SPD", 1);
-        C.noteBuild(res.name.slice(0, 18) + ": SPD " + p.stats.SPD, "pass");
-        return "Trait: +1 SPD (move " + Math.round(C.moveSpeed()) + ").";
+        return "Trait: " + C.grantFamily(res, "dodge");
       }
       if (/vital|health|tough|regen|heal/i.test(nm)) {
         return "Trait: " + C.grantFamily(res, "ward");
@@ -491,9 +489,7 @@ C.wealthyFamiliar = function (res) {
           return "Trait: " + aff + " affinity: +" +
             Math.round(p.elemBonus[aff] * 100) + "% " + aff + " damage, 10% " + aff + " resist.";
         }
-        C.modStat("FOC", 2);
-        C.noteBuild(res.name.slice(0, 18) + ": raw magic, cooldowns down", "pass");
-        return "Trait: raw magic: power cooldowns tick faster.";
+        return "Trait: " + C.grantFamily(res, "overcharge");
       }
       if (/invisib|stealth|cloak|silent|unseen|sneak|skulk|prowl|ghost|phantom/i.test(nm)) {
         p.ghost = (p.ghost || 0) + 1;
@@ -501,9 +497,7 @@ C.wealthyFamiliar = function (res) {
         return "Trait: ghost ×" + p.ghost + ": pulls run quieter, guards notice you later.";
       }
       if (/relationship|friendship|\bfriend\b|charm|\bromance\b|social|\bbond\b|companion|\bally\b|trust|leadership|charisma|seduc|persua|empath|rapport/i.test(nm)) {
-        C.modStat("CHA", 2);
-        C.noteBuild(res.name.slice(0, 18) + ": CHA " + p.stats.CHA, "pass");
-        return "Trait: +2 CHA (dominates last longer, talks reach further, pets hit harder).";
+        return "Trait: " + C.grantFamily(res, "pack");
       }
       // Noses for money: wealth/treasure/reward traits boost coin earnings.
       // Placed before the seer branch so Golden Rule ("sixth sense" for

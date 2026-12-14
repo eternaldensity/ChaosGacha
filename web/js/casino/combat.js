@@ -157,6 +157,21 @@
     } else if (ab.op === "surge") {
       p.surge = { t: ab.dur, dmgMult: ab.dmgMult, spdMult: ab.spdMult };
       C.floater(p.x, p.y - 30, "SURGING", "#ff5555");
+    } else if (ab.op === "pull") {
+      // Inverse shove: yank guards toward you, then bite.
+      const room = C.curRoom();
+      const dmg = C.playerDmg(ab.power + armed, ab.element);
+      for (const gd of [...room.guards]) {
+        const dd = Math.hypot(gd.x - p.x, gd.y - p.y);
+        if (dd > 230 || dd < 1) continue;
+        const a = Math.atan2(p.y - gd.y, p.x - gd.x);
+        const fx = C.collideCircle(gd.x + Math.cos(a) * 90, gd.y + Math.sin(a) * 90,
+          9, C.solids(room));
+        gd.x = fx[0]; gd.y = fx[1];
+        C.applyStatus(gd, "stun", 0.3, 0);
+        C.damageGuard(gd, dmg, ab.element);
+      }
+      C.rings.push({ x: p.x, y: p.y, age: 0, max: 0.3, r: 230, col: "#7df9ff" });
     } else if (ab.op === "shield") {
       p.shieldMax = (p.shieldMax || 0) + ab.power;
       p.shield = p.shieldMax;

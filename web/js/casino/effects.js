@@ -222,6 +222,14 @@
         blurb: "turn a guard for " + Math.round(8 + r * 0.5) + "s",
       };
     }
+    if (/black.?hole|singularity|gravity.?well|magnetiz|attract|event horizon|pull (them|targets|enemies|foes)|draw (them|enemies|foes) in/i.test(nm)) {
+      const power = 1 + Math.floor(r / 2);
+      return {
+        name: res.name, rarity: r, op: "pull", element: el, power,
+        cd: C.slotCd(7, r), cdLeft: 0,
+        blurb: "gravity pull (" + power + " dmg + drags guards in)",
+      };
+    }
     if (/wave|tide|tsunami|kinesis|telekinesis|gravity|graviton|gust|vortex|maelstrom|\bwind\b|gale|tornado|repuls/i.test(nm)) {
       const power = 1 + Math.floor(r / 2);
       return {

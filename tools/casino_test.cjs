@@ -440,11 +440,23 @@ function boot(seed) {
     ok("casino: new ops compile from their keywords",
       C.compileAbility({ name: "Chain Lightning", description: "", rarity: 5, tags: [] }).op === "chain" &&
       C.compileAbility({ name: "Orbital Swords", description: "", rarity: 5, tags: [] }).op === "orbit" &&
-      C.compileAbility({ name: "Aegis Ward", description: "", rarity: 5, tags: [] }).op === "shield");
+      C.compileAbility({ name: "Aegis Ward", description: "", rarity: 5, tags: [] }).op === "shield" &&
+      C.compileAbility({ name: "Black Hole", description: "", rarity: 6, tags: [] }).op === "pull" &&
+      C.compileAbility({ name: "Orbital Strike", description: "", rarity: 6, tags: [] }).op === "lobbed");
     ok("casino: new familiar roles",
       C.petRole("Bombardier Beetle", [], "") === "bomber" &&
       C.petRole("Pickpocket Imp", [], "") === "thief",
       C.petRole("Bombardier Beetle", [], "") + "/" + C.petRole("Pickpocket Imp", [], ""));
+
+    ok("casino: speed/social/magic traits grant mechanics",
+      (() => {
+        const before = JSON.parse(JSON.stringify(G.p));
+        C.applyPrize({ category: "trait", name: "Swift", description: "", rarity: 3, tags: [] });
+        C.applyPrize({ category: "trait", name: "Charismatic Leader", description: "", rarity: 3, tags: [] });
+        const fam = G.p.families || {};
+        return fam.dodge >= 1 && fam.pack >= 1 &&
+          G.p.stats.SPD === before.stats.SPD && G.p.stats.CHA === before.stats.CHA;
+      })(), JSON.stringify(G.p.families));
 
     // ---- juice: rare prize reveal + floor transition flash ----------------
     dbg.newRun(false);
