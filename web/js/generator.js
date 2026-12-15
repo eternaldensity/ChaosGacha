@@ -7,11 +7,15 @@ window.ChaosGen = (function () {
   const R = window.ChaosRng;
 
   const DEFAULTS = {
+    layout: "random", // random | mesh | mesh-shells
     radius: 10.0, innerFraction: 0.12, distanceVariance: 0.05,
     clustering: 0.3, clusters: 3,
     degreeDist: "poisson", meanDegree: 2.5, degreeMin: 1, degreeMax: null,
     rejoinBias: 0.7, linkFalloff: 4.0, maxLinkDistance: 0.6,
     localLinkDistance: 0.25,
+    meshSpacing: 0, meshFill: 0.6, meshDegreeCap: 6,
+    shellBucketWidth: 0.75, shellMix: 0.15, shellMixReach: 1,
+    shellMinThickness: 0.5, shellSplitFronts: 10, shellOutward: 0.6,
     rootLinks: 3, rootMinSep: null, // null = 0.35x outermost radius
     connect: true
   };
@@ -73,6 +77,394 @@ window.ChaosGen = (function () {
     });
   }
 
+  function makeNode(item, id, site) {
+    return {
+      id, file: item.f, number: item.n, name: item.name,
+      rarity: item.r, source: item.s, tag: item.t, description: item.d,
+      meta: (item.m || []).slice(),
+      tags: entryTags(item).slice(),
+      ...(item.nsfw ? { nsfw: true } : {}),
+      ...(item.noncon ? { noncon: true } : {}),
+      ...(item.tech ? { tech: true } : {}),
+      pos: site.pos.map(c => Math.round(c * 1e6) / 1e6),
+      r: Math.round(site.r * 1e6) / 1e6
+    };
+  }
+
+  // ------------------------------------------------------------- mesh --
+  // Vertices of the tetrahedral-octahedral honeycomb (FCC lattice): nearest
+  // neighbours span equilateral tetrahedra, so linking them gives the mesh.
+  function fccOffsets() {
+    const out = [];
+    for (let p = 0; p < 3; p++) {
+      const q = (p + 1) % 3;
+      for (const s1 of [1, -1]) for (const s2 of [1, -1]) {
+        const off = [0, 0, 0];
+        off[p] = s1; off[q] = s2;
+        out.push(off);
+      }
+    }
+    return out;
+  }
+  const FCC_OFFSETS = fccOffsets();
+
+  function fccSites(radius, spacing) {
+    const a = spacing / Math.SQRT2;
+    const m = Math.ceil(radius / a) + 1;
+    const sites = [], index = new Map();
+    for (let i = -m; i <= m; i++) {
+      for (let j = -m; j <= m; j++) {
+        for (let k = -m; k <= m; k++) {
+          if ((i + j + k) % 2) continue;
+          const x = i * a, y = j * a, z = k * a;
+          if (x * x + y * y + z * z > radius * radius) continue;
+          if (i === 0 && j === 0 && k === 0) continue; // root sits here
+          index.set(`${i},${j},${k}`, sites.length);
+          sites.push({ pos: [x, y, z], r: Math.hypot(x, y, z) });
+        }
+      }
+    }
+    const neighbours = sites.map(() => []);
+    for (const [key, si] of index) {
+      const [i, j, k] = key.split(",").map(Number);
+      for (const [di, dj, dk] of FCC_OFFSETS) {
+        const sj = index.get(`${i + di},${j + dj},${k + dk}`);
+        if (sj != null) neighbours[si].push(sj);
+      }
+    }
+    return { sites, neighbours };
+  }
+
+  function meshSites(radius, n, P) {
+    const fill = Math.max(0.05, Math.min(1, P.meshFill));
+    const volume = 4 / 3 * Math.PI * radius * radius * radius;
+    let spacing = P.meshSpacing || 0;
+    const explicit = spacing > 0;
+    // FCC density is sqrt(2)/spacing^3, so n/fill sites need this spacing.
+    if (!explicit) spacing = Math.pow(Math.SQRT2 * volume * fill / n, 1 / 3);
+    let res = fccSites(radius, spacing);
+    while (res.sites.length < n) {
+      if (explicit) {
+        throw new Error(`mesh spacing ${spacing} leaves ${res.sites.length} ` +
+          `sites for ${n} entries; use a smaller spacing`);
+      }
+      spacing *= 0.95;
+      res = fccSites(radius, spacing);
+    }
+    return { spacing, sites: res.sites, neighbours: res.neighbours };
+  }
+
+  function meshEdges(nodes, nodeSite, neighbours, P, rng) {
+    const n = nodes.length;
+    const cap = P.meshDegreeCap || 12;
+    const occ = new Map();
+    nodeSite.forEach((si, idx) => occ.set(si, idx));
+    const pairs = [];
+    for (let si = 0; si < neighbours.length; si++) {
+      for (const sj of neighbours[si]) if (sj > si) pairs.push([si, sj]);
+    }
+    rng.shuffle(pairs);
+    const adj = nodes.map(() => new Set());
+    const edges = [];
+    for (const [si, sj] of pairs) {
+      const a = occ.get(si), b = occ.get(sj);
+      if (a == null || b == null || a === b) continue;
+      if (adj[a].size >= cap || adj[b].size >= cap) continue;
+      edges.push({ a, b, d: Math.round(dist3(nodes[a].pos, nodes[b].pos) * 1e6) / 1e6 });
+      adj[a].add(b); adj[b].add(a);
+    }
+    if (!P.connect || n <= 1) return { edges, adj };
+
+    const parent = nodes.map((_, i) => i);
+    const find = x => {
+      while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; }
+      return x;
+    };
+    const union = (a, b) => { const ra = find(a), rb = find(b); if (ra !== rb) parent[ra] = rb; };
+    for (const e of edges) union(e.a, e.b);
+    while (new Set(nodes.map((_, i) => find(i))).size > 1) {
+      const sizes = new Map();
+      for (let i = 0; i < n; i++) sizes.set(find(i), (sizes.get(find(i)) || 0) + 1);
+      let target = null, best = Infinity;
+      for (const [k, c] of sizes) if (c < best) { best = c; target = k; }
+      const seen = new Map(), queue = [];
+      for (let i = 0; i < n; i++) {
+        if (find(i) !== target || seen.has(nodeSite[i])) continue;
+        seen.set(nodeSite[i], i); queue.push(nodeSite[i]);
+      }
+      let hit = null;
+      for (let qi = 0; qi < queue.length && !hit; qi++) {
+        const v = queue[qi], origin = seen.get(v);
+        for (const w of neighbours[v]) {
+          if (seen.has(w)) continue;
+          seen.set(w, origin);
+          const b = occ.get(w);
+          if (b != null && find(b) !== target) { hit = [origin, b]; break; }
+          queue.push(w);
+        }
+      }
+      if (!hit) break;
+      const [a, b] = hit;
+      edges.push({ a, b, d: Math.round(dist3(nodes[a].pos, nodes[b].pos) * 1e6) / 1e6, bridge: true });
+      adj[a].add(b); adj[b].add(a);
+      union(a, b);
+    }
+    return { edges, adj };
+  }
+
+  // Rarity rank onto mesh radius rank: a uniform lattice has little volume
+  // near the centre, so absolute rarity shells would overflow outward.
+  function meshLayout(items, P, rng, onStep) {
+    const n = items.length, radius = P.radius, inner = P.innerFraction;
+    const rmin = Math.min(...items.map(i => i.r));
+    const rmax = Math.max(...items.map(i => i.r));
+    const span = (rmax - rmin) || 1;
+    const { sites, neighbours } = meshSites(radius, n, P);
+    const targets = items.map(it => {
+      let t = radius * (inner + (1 - inner) * ((it.r - rmin) / span));
+      if (P.distanceVariance > 0) t += rng.gauss() * P.distanceVariance * radius;
+      return t;
+    });
+    const tie = items.map(() => rng.random());
+    const entryOrder = items.map((_, i) => i)
+      .sort((a, b) => (targets[a] - targets[b]) || (tie[a] - tie[b]));
+    const siteOrder = sites.map((_, i) => i)
+      .sort((a, b) => (sites[a].r - sites[b].r) || (a - b));
+    const siteOf = new Array(n);
+    entryOrder.forEach((idx, rank) => {
+      const pos = rank * (siteOrder.length - 1) / Math.max(1, n - 1);
+      siteOf[idx] = siteOrder[Math.round(pos)];
+    });
+    const nodes = items.map((item, idx) => makeNode(item, idx, sites[siteOf[idx]]));
+    if (onStep) onStep(0.7, "linking mesh");
+    const { edges } = meshEdges(nodes, siteOf, neighbours, P, rng);
+    return { nodes, edges };
+  }
+
+  function splitBranch(branch, sites, rng) {
+    const fronts = [...branch.fronts];
+    if (fronts.length < 2) return { sites: new Set(branch.sites), fronts: new Set() };
+    const cen = [0, 0, 0];
+    for (const s of fronts) for (let k = 0; k < 3; k++) cen[k] += sites[s].pos[k] / fronts.length;
+    const axis = norm3([rng.range(-1, 1), rng.range(-1, 1), rng.range(-1, 1)]);
+    const side = s => (sites[s].pos[0] - cen[0]) * axis[0]
+      + (sites[s].pos[1] - cen[1]) * axis[1]
+      + (sites[s].pos[2] - cen[2]) * axis[2] >= 0;
+    let leftF = new Set(fronts.filter(side));
+    let rightF = new Set(fronts.filter(s => !side(s)));
+    if (!leftF.size || !rightF.size) {
+      rng.shuffle(fronts);
+      const half = Math.floor(fronts.length / 2);
+      leftF = new Set(fronts.slice(0, half));
+      rightF = new Set(fronts.slice(half));
+    }
+    const leftS = new Set([...branch.sites].filter(side));
+    const rightS = new Set([...branch.sites].filter(s => !side(s)));
+    branch.fronts = leftF;
+    branch.sites = leftS;
+    return { fronts: rightF, sites: rightS };
+  }
+
+  // Buckets by rarity (intermixed), then grows each bucket as a shell of
+  // branching clumps: branches split when their frontier gets wide, leaving
+  // holes between them instead of thinning out homogeneously.
+  function shellLayout(items, P, rng, onStep) {
+    const n = items.length, radius = P.radius;
+    const rmin = Math.min(...items.map(i => i.r));
+    const rmax = Math.max(...items.map(i => i.r));
+    const { sites, neighbours, spacing } = meshSites(radius, n, P);
+    const fill = Math.max(0.05, Math.min(1, P.meshFill));
+
+    // --- bucket by rarity, then intermix neighbouring buckets ---
+    const width = Math.max(1e-6, P.shellBucketWidth);
+    const buckets = new Map();
+    items.forEach((it, idx) => {
+      const b = Math.floor((it.r - rmin) / width);
+      if (!buckets.has(b)) buckets.set(b, []);
+      buckets.get(b).push(idx);
+    });
+    let lo = Infinity, hi = -Infinity;
+    for (const b of buckets.keys()) { lo = Math.min(lo, b); hi = Math.max(hi, b); }
+    const mix = Math.max(0, Math.min(1, P.shellMix));
+    const reach = Math.max(0, Math.floor(P.shellMixReach));
+    if (mix > 0 && reach > 0 && buckets.size > 1) {
+      const moved = new Map();
+      for (const b of [...buckets.keys()].sort((x, y) => x - y)) {
+        const keep = [];
+        for (const idx of buckets.get(b)) {
+          const nb = Math.max(lo, Math.min(hi, b + rng.int(2 * reach + 1) - reach));
+          if (nb !== b && rng.random() < mix) {
+            if (!moved.has(nb)) moved.set(nb, []);
+            moved.get(nb).push(idx);
+          } else keep.push(idx);
+        }
+        buckets.set(b, keep);
+      }
+      for (const [b, extra] of moved) {
+        if (!buckets.has(b)) buckets.set(b, []);
+        buckets.get(b).push(...extra);
+      }
+    }
+    const queue = [...buckets.keys()].sort((x, y) => x - y)
+      .map(b => buckets.get(b)).filter(l => l.length);
+
+    // --- grow shells outward ---
+    const occupied = new Map();
+    const nodeSite = new Array(n);
+    let branches = [], pending = [], r0 = 0;
+    const outward = Math.max(0, P.shellOutward);
+    const splitAt = Math.max(2, P.shellSplitFronts);
+    const minT = Math.max(0.25 * spacing, P.shellMinThickness);
+    const sitesByR = sites.map((_, i) => i)
+      .sort((a, b) => (sites[a].r - sites[b].r) || (a - b));
+    const shellSites = t => {
+      const out = new Set();
+      sites.forEach((s, si) => {
+        if (s.r >= r0 && s.r < r0 + t && !occupied.has(si)) out.add(si);
+      });
+      return out;
+    };
+
+    for (const bucket of queue) {
+      let todo = pending.concat(bucket);
+      pending = [];
+      if (!todo.length) continue;
+      if (r0 >= radius) { pending = todo; continue; }
+      // thickness: enough for the bucket at the fill target, never thinner
+      // than the minimum
+      const need = Math.max(1, Math.ceil(todo.length / fill));
+      let t = minT, seen = 0;
+      for (const si of sitesByR) {
+        if (occupied.has(si) || sites[si].r < r0) continue;
+        if (++seen >= need) { t = Math.max(t, sites[si].r - r0 + 1e-6); break; }
+      }
+      t = Math.min(t, radius - r0);
+      let shell = shellSites(t);
+      if (!shell.size) {
+        let nxt = null;
+        for (const s of sites) if (!occupied.has(s) && s.r >= r0 && (nxt === null || s.r < nxt)) nxt = s.r;
+        if (nxt !== null) { t = Math.max(t, nxt - r0 + 1e-6); shell = shellSites(t); }
+      }
+
+      // attach surviving branches to this shell
+      const alive = [];
+      for (const br of branches) {
+        const fronts = new Set();
+        for (const s of br.sites) {
+          for (const c of neighbours[s]) if (shell.has(c) && !occupied.has(c)) fronts.add(c);
+        }
+        if (fronts.size) { br.fronts = fronts; alive.push(br); }
+      }
+      branches = alive;
+      if (!branches.length) {
+        let seed = null;
+        for (const si of shell) {
+          if (seed === null || sites[si].r < sites[seed].r
+            || (sites[si].r === sites[seed].r && si < seed)) seed = si;
+        }
+        branches = [{ sites: new Set(), fronts: new Set([seed]) }];
+      }
+
+      // subdivide wide branches so clumps split as they grow
+      while (branches.length < todo.length) {
+        let fat = branches[0];
+        for (const br of branches) if (br.fronts.size > fat.fronts.size) fat = br;
+        if (fat.fronts.size < 2 * splitAt) break;
+        branches.push(splitBranch(fat, sites, rng));
+      }
+
+      // grow nodes, picking branches and fronts in proportion to frontier
+      let placed = 0;
+      while (placed < todo.length && branches.length) {
+        let total = 0;
+        for (const br of branches) total += br.fronts.size;
+        if (!total) break;
+        let pick = rng.random() * total, acc = 0, br = branches[branches.length - 1];
+        for (const cand of branches) {
+          acc += cand.fronts.size;
+          if (acc >= pick) { br = cand; break; }
+        }
+        const f = rng.pick([...br.fronts]);
+        if (occupied.has(f)) { br.fronts.delete(f); continue; }
+        const opts = neighbours[f].filter(c => shell.has(c) && !occupied.has(c));
+        if (!opts.length) { br.fronts.delete(f); continue; }
+        const w = opts.map(c => Math.exp(outward * (sites[c].r - sites[f].r) / spacing));
+        let tot = 0;
+        for (const x of w) tot += x;
+        let p2 = rng.random() * tot, a2 = 0, c = opts[opts.length - 1];
+        for (let q = 0; q < opts.length; q++) {
+          a2 += w[q];
+          if (a2 >= p2) { c = opts[q]; break; }
+        }
+        const idx = todo[placed++];
+        occupied.set(c, idx);
+        nodeSite[idx] = c;
+        br.sites.add(c);
+        for (const x of neighbours[c]) if (shell.has(x) && !occupied.has(x)) br.fronts.add(x);
+      }
+      pending = todo.slice(placed);
+      r0 += t;
+      if (onStep) onStep(0.7 * Math.min(1, r0 / radius), "growing shells");
+    }
+
+    // spill into the outermost free holes, rarest entries at the largest
+    // radii, staying attached to the tree
+    if (pending.length) {
+      const frontier = new Set();
+      for (const s of occupied.keys()) for (const c of neighbours[s]) if (!occupied.has(c)) frontier.add(c);
+      const free = [];
+      for (let si = 0; si < sites.length; si++) if (!occupied.has(si)) free.push(si);
+      free.sort((a, b) => (sites[b].r - sites[a].r) || (a - b));
+      for (let p = pending.length - 1; p >= 0 && free.length; p--) {
+        let c = null;
+        for (const si of free) if (frontier.has(si)) { c = si; break; }
+        if (c === null) c = free[0];
+        free.splice(free.indexOf(c), 1);
+        occupied.set(c, pending[p]);
+        nodeSite[pending[p]] = c;
+        frontier.delete(c);
+        for (const x of neighbours[c]) if (!occupied.has(x)) frontier.add(x);
+      }
+    }
+
+    const nodes = items.map((item, idx) => makeNode(item, idx, sites[nodeSite[idx]]));
+    if (onStep) onStep(0.9, "linking mesh");
+    const { edges } = meshEdges(nodes, nodeSite, neighbours, P, rng);
+    return { nodes, edges };
+  }
+
+  // Synthetic origin root: link the nLinks nearest-to-centre nodes, spread
+  // apart so the player starts with options in different directions.
+  function addRoot(nodes, edges, P) {
+    const real = nodes.map(nd => Object.assign({}, nd, { id: nd.id + 1 }));
+    const outEdges = edges.map(e => {
+      const o = { a: e.a + 1, b: e.b + 1, d: e.d };
+      if (e.bridge) o.bridge = true;
+      return o;
+    });
+    const nLinks = Math.max(1, Math.min(P.rootLinks || 3, real.length));
+    const cands = real.slice().sort((a, b) => (a.r - b.r) || (a.id - b.id));
+    const sep = P.rootMinSep != null ? P.rootMinSep
+      : 0.35 * (cands.length ? cands[0].r : 1.0);
+    const chosen = [];
+    for (const nd of cands) {
+      if (chosen.length >= nLinks) break;
+      if (chosen.every(c => dist3(nd.pos, c.pos) >= sep)) chosen.push(nd);
+    }
+    for (const nd of cands) {
+      if (chosen.length >= nLinks) break;
+      if (chosen.every(c => c.id !== nd.id)) chosen.push(nd);
+    }
+    for (const nd of chosen) outEdges.push({ a: 0, b: nd.id, d: nd.r });
+    const root = {
+      id: 0, file: "__root__", number: 0, name: "Origin", rarity: 0.0,
+      source: "System", tag: "both", meta: [], tags: [],
+      description: "The Chaos Tree's root. Free to unlock; every other node costs to unlock.",
+      pos: [0, 0, 0], r: 0.0
+    };
+    return { nodes: [root, ...real], edges: outEdges };
+  }
+
   // onStep(frac, label) is called periodically so the UI can show progress.
   // Implemented synchronously in chunks via awaited slices.
   async function generate(entries, seed, params, opts, onStep) {
@@ -84,6 +476,13 @@ window.ChaosGen = (function () {
       items = rng.sample(items, opts.limit);
     }
     const n = items.length;
+    if (P.layout === "mesh" || P.layout === "mesh-shells") {
+      const res = P.layout === "mesh"
+        ? meshLayout(items, P, rng, onStep)
+        : shellLayout(items, P, rng, onStep);
+      if (onStep) onStep(1, "done");
+      return addRoot(res.nodes, res.edges, P);
+    }
     const radius = P.radius, inner = P.innerFraction;
     const rmin = Math.min(...items.map(i => i.r));
     const rmax = Math.max(...items.map(i => i.r));
@@ -107,19 +506,9 @@ window.ChaosGen = (function () {
                    (1 - cp) * d[1] + cp * a[1],
                    (1 - cp) * d[2] + cp * a[2]]);
       }
-      const pos = [radial * d[0], radial * d[1], radial * d[2]]
-        .map(c => Math.round(c * 1e6) / 1e6);
-      nodes.push({
-        id: idx, file: item.f, number: item.n, name: item.name,
-        rarity: item.r, source: item.s, tag: item.t, description: item.d,
-        meta: (item.m || []).slice(),
-        tags: entryTags(item).slice(),
-        ...(item.nsfw ? { nsfw: true } : {}),
-        ...(item.noncon ? { noncon: true } : {}),
-        ...(item.tech ? { tech: true } : {}),
-        pos,
-        r: Math.round(radial * 1e6) / 1e6
-      });
+      nodes.push(makeNode(item, idx, {
+        pos: [radial * d[0], radial * d[1], radial * d[2]], r: radial
+      }));
       if (onStep && idx % 500 === 0) {
         onStep(idx / n * 0.35, "placing nodes");
         await new Promise(res => setTimeout(res, 0));
@@ -244,37 +633,8 @@ window.ChaosGen = (function () {
       }
     }
 
-    // Synthetic origin root, mirroring add_root(): link the nLinks
-    // nearest-to-centre nodes, spread apart so the player starts with
-    // options in different directions.
-    const real = nodes.map(nd => Object.assign({}, nd, { id: nd.id + 1 }));
-    const outEdges = edges.map(e => {
-      const o = { a: e.a + 1, b: e.b + 1, d: e.d };
-      if (e.bridge) o.bridge = true;
-      return o;
-    });
-    const nLinks = Math.max(1, Math.min(P.rootLinks || 3, real.length));
-    const cands = real.slice().sort((a, b) => (a.r - b.r) || (a.id - b.id));
-    const sep = P.rootMinSep != null ? P.rootMinSep
-      : 0.35 * (cands.length ? cands[0].r : 1.0);
-    const chosen = [];
-    for (const nd of cands) {
-      if (chosen.length >= nLinks) break;
-      if (chosen.every(c => dist3(nd.pos, c.pos) >= sep)) chosen.push(nd);
-    }
-    for (const nd of cands) {
-      if (chosen.length >= nLinks) break;
-      if (chosen.every(c => c.id !== nd.id)) chosen.push(nd);
-    }
-    for (const nd of chosen) outEdges.push({ a: 0, b: nd.id, d: nd.r });
-    const root = {
-      id: 0, file: "__root__", number: 0, name: "Origin", rarity: 0.0,
-      source: "System", tag: "both", meta: [], tags: [],
-      description: "The Chaos Tree's root. Free to unlock; every other node costs to unlock.",
-      pos: [0, 0, 0], r: 0.0
-    };
     if (onStep) onStep(1, "done");
-    return { nodes: [root, ...real], edges: outEdges };
+    return addRoot(nodes, edges, P);
   }
 
   // Build the runtime structure the engine/UI use. Accepts either generator

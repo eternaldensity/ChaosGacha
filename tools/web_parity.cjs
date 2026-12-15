@@ -83,6 +83,29 @@ eq("parseErr", !!err, true);
   const onlyMeta = data.entries.filter(e => e.t === "tree");
   const g3 = await ChaosGen.generate(onlyMeta, 7, {}, {}, () => {});
   eq("metaPassthrough", g3.nodes.filter(n => (n.meta || []).length).length, onlyMeta.length);
+
+  // 4. mesh layouts: unique lattice sites, unit edges, deterministic
+  const connected = res => {
+    const rt = ChaosGen.buildRuntime(res);
+    const seen = new Set([0]), q = [0];
+    while (q.length) { const a = q.pop(); for (const b of rt.adj[a]) if (!seen.has(b)) { seen.add(b); q.push(b); } }
+    return seen.size === res.nodes.length;
+  };
+  for (const layout of ["mesh", "mesh-shells"]) {
+    const res = await ChaosGen.generate(data.entries, 7, { layout }, { limit: 120 }, () => {});
+    const again = await ChaosGen.generate(data.entries, 8, { layout }, { limit: 120 }, () => {});
+    eq(`${layout}Nodes`, res.nodes.length, 121);
+    eq(`${layout}RootOrigin`, res.nodes[0].pos.join(","), "0,0,0");
+    eq(`${layout}UniqueSites`, new Set(res.nodes.filter(n => n.id).map(n => n.pos.join(","))).size, 120);
+    const steps = res.edges.filter(e => !e.bridge).map(e => e.d);
+    eq(`${layout}UnitEdges`, Math.max(...steps) - Math.min(...steps) < 1e-3, true);
+    eq(`${layout}Connected`, connected(res), true);
+    eq(`${layout}Seeded`, JSON.stringify(res) !== JSON.stringify(again), true);
+  }
+  const s1 = await ChaosGen.generate(data.entries, 7, { layout: "mesh-shells" }, { limit: 120 }, () => {});
+  const s2 = await ChaosGen.generate(data.entries, 7, { layout: "mesh-shells" }, { limit: 120 }, () => {});
+  eq("mesh-shellsDeterministic", JSON.stringify(s1) === JSON.stringify(s2), true);
+
   console.log(failures ? `${failures} FAILURES` : "ALL PASS");
   process.exit(failures ? 1 : 0);
 })().catch(e => { console.log("FAIL generator:", e); process.exit(1); });

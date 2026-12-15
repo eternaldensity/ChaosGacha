@@ -988,7 +988,18 @@
     set("newFalloff", num(P.linkFalloff, 4.0));
     set("newMaxDist", num(P.maxLinkDistance, 0.6));
     set("newLocalDist", num(P.localLinkDistance, 0.25));
+    if ($("newLayout")) $("newLayout").value = P.layout || "random";
+    set("newMeshSpacing", num(P.meshSpacing, 0));
+    set("newMeshFill", num(P.meshFill, 0.6));
+    set("newMeshCap", num(P.meshDegreeCap, 6));
+    set("newShellWidth", num(P.shellBucketWidth, 0.75));
+    set("newShellMix", num(P.shellMix, 0.15));
+    set("newShellReach", num(P.shellMixReach, 1));
+    set("newShellMinT", num(P.shellMinThickness, 0.5));
+    set("newShellSplit", num(P.shellSplitFronts, 10));
+    set("newShellOut", num(P.shellOutward, 0.6));
     check("newConnect", P.connect !== false);
+    updateLayoutRows();
     const files = Array.isArray(F.files) ? F.files : [];
     document.querySelectorAll(".fFile").forEach(c => { c.checked = files.includes(c.value); });
     set("newRmin", (F.rarityMin != null) ? F.rarityMin : "");
@@ -1012,6 +1023,21 @@
     check("newNoncon", F.includeNoncon);
     updateNonconRows();
   }
+  // Show only the placement/link fields the chosen layout uses.
+  function updateLayoutRows() {
+    const layout = $("newLayout") ? $("newLayout").value : "random";
+    const mesh = layout === "mesh" || layout === "mesh-shells";
+    const toggle = (id, show) => { const el = $(id); if (el) el.style.display = show ? "" : "none"; };
+    toggle("clusterRow", !mesh);
+    toggle("meshRow", mesh);
+    toggle("linkRows", !mesh);
+    document.querySelectorAll(".shellRow").forEach(el => {
+      el.style.display = layout === "mesh-shells" ? "" : "none";
+    });
+  }
+  if ($("newLayout")) $("newLayout").addEventListener("change", updateLayoutRows);
+  updateLayoutRows();
+
   function readGenForm() {
     const num = (id, def) => {
       const v = parseFloat($(id).value);
@@ -1029,6 +1055,7 @@
       seed: parseInt($("newSeed").value, 10) || Math.floor(Math.random() * 1e9),
       limit: $("newSize").value ? parseInt($("newSize").value, 10) : null,
       params: {
+        layout: $("newLayout") ? $("newLayout").value : "random",
         meanDegree: num("newDegree", 2.5),
         rejoinBias: Math.max(0, Math.min(1, num("newRejoin", 0.7))),
         rootLinks: Math.max(1, Math.min(8, parseInt($("newRoots").value, 10) || 3)),
@@ -1036,6 +1063,15 @@
         distanceVariance: num("newVar", 0.05),
         clustering: num("newCluster", 0.3),
         clusters: Math.max(1, parseInt($("newClusters").value, 10) || 3),
+        meshSpacing: Math.max(0, num("newMeshSpacing", 0)),
+        meshFill: Math.max(0.05, Math.min(1, num("newMeshFill", 0.6))),
+        meshDegreeCap: Math.max(0, parseInt($("newMeshCap").value, 10) || 0),
+        shellBucketWidth: Math.max(0.05, num("newShellWidth", 0.75)),
+        shellMix: Math.max(0, Math.min(1, num("newShellMix", 0.15))),
+        shellMixReach: Math.max(0, parseInt($("newShellReach").value, 10) || 0),
+        shellMinThickness: Math.max(0, num("newShellMinT", 0.5)),
+        shellSplitFronts: Math.max(2, parseInt($("newShellSplit").value, 10) || 10),
+        shellOutward: Math.max(0, num("newShellOut", 0.6)),
         degreeDist: $("newDegDist").value || "poisson",
         degreeMin: Math.max(0, parseInt($("newDegMin").value, 10) || 0),
         degreeMax: $("newDegMax").value === "" ? null : Math.max(1, parseInt($("newDegMax").value, 10)),
@@ -1246,6 +1282,16 @@
         conv(params, "localLinkDistance", num(pp.local_link_distance));
         conv(params, "maxLinkDistance", num(pp.max_link_distance));
         conv(params, "rootLinks", num(pp.root_links));
+        conv(params, "layout", typeof pp.layout === "string" ? pp.layout : undefined);
+        conv(params, "meshSpacing", num(pp.mesh_spacing));
+        conv(params, "meshFill", num(pp.mesh_fill));
+        conv(params, "meshDegreeCap", num(pp.mesh_degree_cap));
+        conv(params, "shellBucketWidth", num(pp.shell_bucket_width));
+        conv(params, "shellMix", num(pp.shell_mix));
+        conv(params, "shellMixReach", num(pp.shell_mix_reach));
+        conv(params, "shellMinThickness", num(pp.shell_min_thickness));
+        conv(params, "shellSplitFronts", num(pp.shell_split_fronts));
+        conv(params, "shellOutward", num(pp.shell_outward));
         if (typeof pp.connect === "boolean") params.connect = pp.connect;
         const filters = {
           files: Array.isArray(pp.files) ? pp.files : undefined,
