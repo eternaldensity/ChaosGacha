@@ -106,6 +106,23 @@ eq("parseErr", !!err, true);
   const s2 = await ChaosGen.generate(data.entries, 7, { layout: "mesh-shells" }, { limit: 120 }, () => {});
   eq("mesh-shellsDeterministic", JSON.stringify(s1) === JSON.stringify(s2), true);
 
+  // 5. tag cohesion clusters tagged entries without changing the node set
+  const sharedTagEdges = res => {
+    const by = new Map(res.nodes.map(n => [n.id, n]));
+    let shared = 0;
+    for (const e of res.edges) {
+      const a = new Set(by.get(e.a).tags || []), b = new Set(by.get(e.b).tags || []);
+      if ([...a].some(t => b.has(t))) shared++;
+    }
+    return shared;
+  };
+  const c0 = await ChaosGen.generate(data.entries, 7,
+    { layout: "mesh-shells", shellTagCohesion: 0 }, { limit: 400 }, () => {});
+  const c1 = await ChaosGen.generate(data.entries, 7,
+    { layout: "mesh-shells", shellTagCohesion: 1 }, { limit: 400 }, () => {});
+  eq("tagCohesionNodes", c1.nodes.length, c0.nodes.length);
+  eq("tagCohesionClusters", sharedTagEdges(c1) > sharedTagEdges(c0) * 2, true);
+
   console.log(failures ? `${failures} FAILURES` : "ALL PASS");
   process.exit(failures ? 1 : 0);
 })().catch(e => { console.log("FAIL generator:", e); process.exit(1); });

@@ -998,6 +998,7 @@
     set("newShellMinT", num(P.shellMinThickness, 0.5));
     set("newShellSplit", num(P.shellSplitFronts, 10));
     set("newShellOut", num(P.shellOutward, 0.6));
+    set("newShellCohesion", num(P.shellTagCohesion, 0));
     check("newConnect", P.connect !== false);
     updateLayoutRows();
     const files = Array.isArray(F.files) ? F.files : [];
@@ -1072,6 +1073,7 @@
         shellMinThickness: Math.max(0, num("newShellMinT", 0.5)),
         shellSplitFronts: Math.max(2, parseInt($("newShellSplit").value, 10) || 10),
         shellOutward: Math.max(0, num("newShellOut", 0.6)),
+        shellTagCohesion: Math.max(0, Math.min(1, num("newShellCohesion", 0))),
         degreeDist: $("newDegDist").value || "poisson",
         degreeMin: Math.max(0, parseInt($("newDegMin").value, 10) || 0),
         degreeMax: $("newDegMax").value === "" ? null : Math.max(1, parseInt($("newDegMax").value, 10)),
@@ -1292,6 +1294,7 @@
         conv(params, "shellMinThickness", num(pp.shell_min_thickness));
         conv(params, "shellSplitFronts", num(pp.shell_split_fronts));
         conv(params, "shellOutward", num(pp.shell_outward));
+        conv(params, "shellTagCohesion", num(pp.shell_tag_cohesion));
         if (typeof pp.connect === "boolean") params.connect = pp.connect;
         const filters = {
           files: Array.isArray(pp.files) ? pp.files : undefined,

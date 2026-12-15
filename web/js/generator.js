@@ -16,6 +16,7 @@ window.ChaosGen = (function () {
     meshSpacing: 0, meshFill: 0.6, meshDegreeCap: 6,
     shellBucketWidth: 0.75, shellMix: 0.15, shellMixReach: 1,
     shellMinThickness: 0.5, shellSplitFronts: 10, shellOutward: 0.6,
+    shellTagCohesion: 0,
     rootLinks: 3, rootMinSep: null, // null = 0.35x outermost radius
     connect: true
   };
@@ -241,6 +242,19 @@ window.ChaosGen = (function () {
     return { nodes, edges };
   }
 
+  // k random distinct elements without shuffling the whole array.
+  function sampleK(rng, arr, k) {
+    if (k >= arr.length) return arr.slice();
+    const out = [], used = new Set();
+    while (out.length < k) {
+      const i = rng.int(arr.length);
+      if (used.has(i)) continue;
+      used.add(i);
+      out.push(arr[i]);
+    }
+    return out;
+  }
+
   function splitBranch(branch, sites, rng) {
     const fronts = [...branch.fronts];
     if (fronts.length < 2) return { sites: new Set(branch.sites), fronts: new Set() };
@@ -315,6 +329,9 @@ window.ChaosGen = (function () {
     const outward = Math.max(0, P.shellOutward);
     const splitAt = Math.max(2, P.shellSplitFronts);
     const minT = Math.max(0.25 * spacing, P.shellMinThickness);
+    const cohesion = Math.max(0, Math.min(1, P.shellTagCohesion));
+    const entryTagsLow = items.map(it =>
+      new Set(entryTags(it).map(t => String(t).toLowerCase())));
     const sitesByR = sites.map((_, i) => i)
       .sort((a, b) => (sites[a].r - sites[b].r) || (a - b));
     const shellSites = t => {
@@ -328,6 +345,7 @@ window.ChaosGen = (function () {
     for (const bucket of queue) {
       let todo = pending.concat(bucket);
       pending = [];
+      const pool = todo.slice();
       if (!todo.length) continue;
       if (r0 >= radius) { pending = todo; continue; }
       // thickness: enough for the bucket at the fill target, never thinner
@@ -345,6 +363,7 @@ window.ChaosGen = (function () {
         for (const s of sites) if (!occupied.has(s) && s.r >= r0 && (nxt === null || s.r < nxt)) nxt = s.r;
         if (nxt !== null) { t = Math.max(t, nxt - r0 + 1e-6); shell = shellSites(t); }
       }
+      if (!shell.size) { pending = todo; continue; } // everything ahead is occupied
 
       // attach surviving branches to this shell
       const alive = [];
@@ -396,13 +415,53 @@ window.ChaosGen = (function () {
           a2 += w[q];
           if (a2 >= p2) { c = opts[q]; break; }
         }
-        const idx = todo[placed++];
+        // pick which entry fills this site: with tag cohesion, prefer
+        // entries whose tags match the clump's already-placed neighbours
+        let idx;
+        if (cohesion > 0 && pool.length > 1) {
+          const nbTags = [];
+          for (const x of neighbours[c]) {
+            const j = occupied.get(x);
+            if (j != null) nbTags.push(entryTagsLow[j]);
+          }
+          const cands = sampleK(rng, pool, Math.min(32, pool.length));
+          if (nbTags.length) {
+            const scores = cands.map(ci => {
+              const tg = entryTagsLow[ci];
+              if (!tg.size) return 0;
+              let sc = 0;
+              for (const nt of nbTags) {
+                if (!nt.size) continue;
+                let inter = 0;
+                for (const tg1 of tg) if (nt.has(tg1)) inter++;
+                sc += inter / Math.sqrt(tg.size * nt.size);
+              }
+              return sc / nbTags.length;
+            });
+            const w = scores.map(s => Math.exp(cohesion * 10 * s));
+            let tot2 = 0;
+            for (const x of w) tot2 += x;
+            const pick2 = rng.random() * tot2;
+            let acc2 = 0;
+            idx = cands[cands.length - 1];
+            for (let q = 0; q < cands.length; q++) {
+              acc2 += w[q];
+              if (acc2 >= pick2) { idx = cands[q]; break; }
+            }
+          } else {
+            idx = cands[rng.int(cands.length)];
+          }
+          pool.splice(pool.indexOf(idx), 1);
+        } else {
+          idx = pool.shift();
+        }
+        placed++;
         occupied.set(c, idx);
         nodeSite[idx] = c;
         br.sites.add(c);
         for (const x of neighbours[c]) if (shell.has(x) && !occupied.has(x)) br.fronts.add(x);
       }
-      pending = todo.slice(placed);
+      pending = pool;
       r0 += t;
       if (onStep) onStep(0.7 * Math.min(1, r0 / radius), "growing shells");
     }

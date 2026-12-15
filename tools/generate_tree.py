@@ -55,6 +55,9 @@ Placement:
                              (default 10)
   --shell-outward F          bias toward growing outward rather than
                              sideways (default 0.6)
+  --shell-tag-cohesion F     prefer entries whose tags match the clump's
+                             neighbours when filling a site (0 = off,
+                             1 = strongest; default 0)
 
 Links:
   --degree-dist {constant,poisson,powerlaw}
@@ -791,6 +794,9 @@ def generate_shell_tree(items, params, rng):
     outward = max(0.0, params["shell_outward"])
     split_at = max(2, params["shell_split_fronts"])
     min_t = max(0.25 * spacing, params["shell_min_thickness"])
+    cohesion = max(0.0, min(1.0, params.get("shell_tag_cohesion", 0.0)))
+    entry_tags = [{str(t).lower() for t in (it.get("tags") or [])}
+                  for it in items]
 
     def shell_sites(t):
         return {si for si in range(len(sites))
@@ -801,6 +807,7 @@ def generate_shell_tree(items, params, rng):
     for bucket in queue:
         todo = pending + bucket
         pending = []
+        pool = list(todo)
         if not todo:
             continue
         if r0 >= radius:           # rim reached: spill to the outer holes
@@ -827,6 +834,9 @@ def generate_shell_tree(items, params, rng):
             if nxt is not None:
                 t = max(t, nxt - r0 + 1e-6)
                 shell = shell_sites(t)
+        if not shell:              # everything ahead is occupied: spill
+            pending = todo
+            continue
 
         # attach surviving branches to this shell
         alive = []
@@ -880,7 +890,31 @@ def generate_shell_tree(items, params, rng):
                 if acc >= pick:
                     c = cand
                     break
-            idx = todo[placed]
+            # pick which entry fills this site: with tag cohesion, prefer
+            # entries whose tags match the clump's already-placed neighbours
+            if cohesion > 0 and len(pool) > 1:
+                nb_tags = [entry_tags[j] for x in neighbours[c]
+                           if (j := occupied.get(x)) is not None]
+                cands = rng.sample(pool, min(32, len(pool)))
+                if nb_tags:
+                    scores = [
+                        sum(len(tg & nt) / math.sqrt(len(tg) * len(nt))
+                            if tg and nt else 0.0
+                            for nt in nb_tags) / len(nb_tags)
+                        for tg in (entry_tags[ci] for ci in cands)]
+                    w = [math.exp(cohesion * 10.0 * s) for s in scores]
+                    pick = rng.random() * sum(w)
+                    acc, idx = 0.0, cands[-1]
+                    for ci, wc in zip(cands, w):
+                        acc += wc
+                        if acc >= pick:
+                            idx = ci
+                            break
+                else:
+                    idx = cands[rng.randrange(len(cands))]
+                pool.remove(idx)
+            else:
+                idx = pool.pop(0)
             placed += 1
             occupied[c] = idx
             node_site[idx] = c
@@ -889,7 +923,7 @@ def generate_shell_tree(items, params, rng):
             br["fronts"].update(x for x in neighbours[c]
                                 if x in shell and x not in occupied)
 
-        pending = todo[placed:]
+        pending = pool
         avg = sum(sites[s]["r"] for s in shell) / max(1, len(shell))
         # clump cross-section: 2x the mean distance from a branch's centroid
         widths = []
@@ -1123,6 +1157,9 @@ def main():
                     help="frontier width at which a branch splits")
     ap.add_argument("--shell-outward", type=float, default=0.6,
                     help="bias toward growing outward rather than sideways")
+    ap.add_argument("--shell-tag-cohesion", type=float, default=0.0,
+                    help="prefer entries whose tags match the clump's "
+                         "neighbours when filling a site (0 = off)")
     ap.add_argument("--degree-dist", default="poisson",
                     choices=["constant", "poisson", "powerlaw"])
     ap.add_argument("--mean-degree", type=float, default=2.5)
@@ -1196,6 +1233,7 @@ def main():
         "shell_min_thickness": args.shell_min_thickness,
         "shell_split_fronts": args.shell_split_fronts,
         "shell_outward": args.shell_outward,
+        "shell_tag_cohesion": args.shell_tag_cohesion,
         "degree_dist": args.degree_dist,
         "mean_degree": args.mean_degree,
         "degree_min": args.degree_min,

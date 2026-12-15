@@ -177,6 +177,10 @@
           <div><label for="newShellOut" title="Bias toward growing outward rather than sideways.">Outward bias</label>
             <input type="number" id="newShellOut" value="0.6" step="0.1" min="0" title="Bias toward growing outward rather than sideways."></div>
         </div>
+        <div class="row shellRow">
+          <div><label for="newShellCohesion" title="Prefer entries whose tags match the clump's neighbours when filling a site: 0 = off, 1 = strongest. Only permutes entries within a shell, so rarity order and structure are untouched.">Tag cohesion</label>
+            <input type="number" id="newShellCohesion" value="0" step="0.1" min="0" max="1" title="Prefer entries whose tags match the clump's neighbours when filling a site: 0 = off, 1 = strongest. Only permutes entries within a shell, so rarity order and structure are untouched."></div>
+        </div>
         <div class="muted small" style="margin-top:8px">Links</div>
         <div id="linkRows">
         <div class="row">
