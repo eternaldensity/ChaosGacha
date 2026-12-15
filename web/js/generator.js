@@ -16,7 +16,7 @@ window.ChaosGen = (function () {
     meshSpacing: 0, meshFill: 0.6, meshDegreeCap: 6,
     shellBucketWidth: 0.75, shellMix: 0.15, shellMixReach: 1,
     shellMinThickness: 0.5, shellSplitFronts: 10, shellOutward: 0.6,
-    shellTagCohesion: 0,
+    shellTagCohesion: 0, shellThemeMemory: 0, shellThemeDecay: 0.75,
     rootLinks: 3, rootMinSep: null, // null = 0.35x outermost radius
     connect: true
   };
@@ -257,7 +257,10 @@ window.ChaosGen = (function () {
 
   function splitBranch(branch, sites, rng) {
     const fronts = [...branch.fronts];
-    if (fronts.length < 2) return { sites: new Set(branch.sites), fronts: new Set() };
+    if (fronts.length < 2) {
+      return { sites: new Set(branch.sites), fronts: new Set(),
+        theme: new Map(branch.theme || []) };
+    }
     const cen = [0, 0, 0];
     for (const s of fronts) for (let k = 0; k < 3; k++) cen[k] += sites[s].pos[k] / fronts.length;
     const axis = norm3([rng.range(-1, 1), rng.range(-1, 1), rng.range(-1, 1)]);
@@ -276,7 +279,7 @@ window.ChaosGen = (function () {
     const rightS = new Set([...branch.sites].filter(s => !side(s)));
     branch.fronts = leftF;
     branch.sites = leftS;
-    return { fronts: rightF, sites: rightS };
+    return { fronts: rightF, sites: rightS, theme: new Map(branch.theme || []) };
   }
 
   // Buckets by rarity (intermixed), then grows each bucket as a shell of
@@ -330,6 +333,8 @@ window.ChaosGen = (function () {
     const splitAt = Math.max(2, P.shellSplitFronts);
     const minT = Math.max(0.25 * spacing, P.shellMinThickness);
     const cohesion = Math.max(0, Math.min(1, P.shellTagCohesion));
+    const themeMem = Math.max(0, Math.min(1, P.shellThemeMemory));
+    const themeDecay = Math.max(0, Math.min(1, P.shellThemeDecay));
     const entryTagsLow = items.map(it =>
       new Set(entryTags(it).map(t => String(t).toLowerCase())));
     const sitesByR = sites.map((_, i) => i)
@@ -381,7 +386,12 @@ window.ChaosGen = (function () {
           if (seed === null || sites[si].r < sites[seed].r
             || (sites[si].r === sites[seed].r && si < seed)) seed = si;
         }
-        branches = [{ sites: new Set(), fronts: new Set([seed]) }];
+        branches = [{ sites: new Set(), fronts: new Set([seed]), theme: new Map() }];
+      }
+      if (themeMem > 0) { // age the memory so recent tags dominate
+        for (const br of branches) {
+          for (const [k, v] of br.theme) br.theme.set(k, v * themeDecay);
+        }
       }
 
       // subdivide wide branches so clumps split as they grow
@@ -425,18 +435,31 @@ window.ChaosGen = (function () {
             if (j != null) nbTags.push(entryTagsLow[j]);
           }
           const cands = sampleK(rng, pool, Math.min(32, pool.length));
-          if (nbTags.length) {
+          const theme = br.theme || new Map();
+          if (nbTags.length || (themeMem > 0 && theme.size)) {
+            let tnorm = 0;
+            for (const v of theme.values()) tnorm += v * v;
+            tnorm = Math.sqrt(tnorm);
             const scores = cands.map(ci => {
               const tg = entryTagsLow[ci];
               if (!tg.size) return 0;
-              let sc = 0;
-              for (const nt of nbTags) {
-                if (!nt.size) continue;
-                let inter = 0;
-                for (const tg1 of tg) if (nt.has(tg1)) inter++;
-                sc += inter / Math.sqrt(tg.size * nt.size);
+              let nbr = 0;
+              if (nbTags.length) {
+                for (const nt of nbTags) {
+                  if (!nt.size) continue;
+                  let inter = 0;
+                  for (const tg1 of tg) if (nt.has(tg1)) inter++;
+                  nbr += inter / Math.sqrt(tg.size * nt.size);
+                }
+                nbr /= nbTags.length;
               }
-              return sc / nbTags.length;
+              let th = 0;
+              if (tnorm) {
+                let sc = 0;
+                for (const tg1 of tg) sc += theme.get(tg1) || 0;
+                th = sc / (Math.sqrt(tg.size) * tnorm);
+              }
+              return nbr + themeMem * th;
             });
             const w = scores.map(s => Math.exp(cohesion * 10 * s));
             let tot2 = 0;
@@ -459,6 +482,9 @@ window.ChaosGen = (function () {
         occupied.set(c, idx);
         nodeSite[idx] = c;
         br.sites.add(c);
+        if (themeMem > 0) {
+          for (const tg of entryTagsLow[idx]) br.theme.set(tg, (br.theme.get(tg) || 0) + 1);
+        }
         for (const x of neighbours[c]) if (shell.has(x) && !occupied.has(x)) br.fronts.add(x);
       }
       pending = pool;

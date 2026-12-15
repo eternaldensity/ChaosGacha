@@ -122,6 +122,11 @@ eq("parseErr", !!err, true);
     { layout: "mesh-shells", shellTagCohesion: 1 }, { limit: 400 }, () => {});
   eq("tagCohesionNodes", c1.nodes.length, c0.nodes.length);
   eq("tagCohesionClusters", sharedTagEdges(c1) > sharedTagEdges(c0) * 2, true);
+  const c2 = await ChaosGen.generate(data.entries, 7,
+    { layout: "mesh-shells", shellTagCohesion: 1, shellThemeMemory: 0.5 },
+    { limit: 400 }, () => {});
+  eq("themeMemoryNodes", c2.nodes.length, c0.nodes.length);
+  eq("themeMemoryConnected", connected(c2), true);
 
   console.log(failures ? `${failures} FAILURES` : "ALL PASS");
   process.exit(failures ? 1 : 0);

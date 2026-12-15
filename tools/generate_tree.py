@@ -58,6 +58,12 @@ Placement:
   --shell-tag-cohesion F     prefer entries whose tags match the clump's
                              neighbours when filling a site (0 = off,
                              1 = strongest; default 0)
+  --shell-theme-memory F     weight of a branch's accumulated tag theme
+                             against the local neighbours, inherited by
+                             child branches across shells (default 0)
+  --shell-theme-decay F      per-shell decay of that memory, so recent
+                             placements dominate while themes persist
+                             (default 0.75)
 
 Links:
   --degree-dist {constant,poisson,powerlaw}
@@ -720,7 +726,8 @@ def split_branch(branch, sites, rng):
     the other, so the two can grow apart in later shells."""
     fronts = list(branch["fronts"])
     if len(fronts) < 2:
-        return {"sites": set(branch["sites"]), "fronts": set()}
+        return {"sites": set(branch["sites"]), "fronts": set(),
+                "theme": Counter(branch.get("theme") or ())}
     cen = tuple(sum(sites[s]["pos"][k] for s in fronts) / len(fronts)
                 for k in range(3))
     axis = norm3(tuple(rng.uniform(-1.0, 1.0) for _ in range(3)))
@@ -737,7 +744,8 @@ def split_branch(branch, sites, rng):
     left_s = {s for s in branch["sites"] if side(s)}
     right_s = set(branch["sites"]) - left_s
     branch["fronts"], branch["sites"] = left_f, left_s
-    return {"fronts": right_f, "sites": right_s}
+    return {"fronts": right_f, "sites": right_s,
+            "theme": Counter(branch.get("theme") or ())}
 
 
 def generate_shell_tree(items, params, rng):
@@ -795,6 +803,8 @@ def generate_shell_tree(items, params, rng):
     split_at = max(2, params["shell_split_fronts"])
     min_t = max(0.25 * spacing, params["shell_min_thickness"])
     cohesion = max(0.0, min(1.0, params.get("shell_tag_cohesion", 0.0)))
+    theme_mem = max(0.0, min(1.0, params.get("shell_theme_memory", 0.0)))
+    theme_decay = max(0.0, min(1.0, params.get("shell_theme_decay", 0.75)))
     entry_tags = [{str(t).lower() for t in (it.get("tags") or [])}
                   for it in items]
 
@@ -849,7 +859,12 @@ def generate_shell_tree(items, params, rng):
         branches = alive
         if not branches:           # first shell (or all branches died): seed
             seed = min(shell, key=lambda si: (sites[si]["r"], si))
-            branches = [{"sites": set(), "fronts": {seed}}]
+            branches = [{"sites": set(), "fronts": {seed},
+                         "theme": Counter()}]
+        if theme_mem > 0:          # age the memory so recent tags dominate
+            for br in branches:
+                for tg in list(br["theme"]):
+                    br["theme"][tg] *= theme_decay
 
         # subdivide wide branches so clumps split as they grow
         while len(branches) < len(todo):
@@ -895,13 +910,23 @@ def generate_shell_tree(items, params, rng):
             if cohesion > 0 and len(pool) > 1:
                 nb_tags = [entry_tags[j] for x in neighbours[c]
                            if (j := occupied.get(x)) is not None]
+                theme = br.get("theme") or {}
                 cands = rng.sample(pool, min(32, len(pool)))
-                if nb_tags:
-                    scores = [
-                        sum(len(tg & nt) / math.sqrt(len(tg) * len(nt))
-                            if tg and nt else 0.0
-                            for nt in nb_tags) / len(nb_tags)
-                        for tg in (entry_tags[ci] for ci in cands)]
+                if nb_tags or (theme_mem > 0 and theme):
+                    tnorm = math.sqrt(sum(v * v for v in theme.values()))
+                    scores = []
+                    for ci in cands:
+                        tg = entry_tags[ci]
+                        if not tg:
+                            scores.append(0.0)
+                            continue
+                        nbr = (sum(len(tg & nt) / math.sqrt(len(tg) * len(nt))
+                                   if nt else 0.0
+                                   for nt in nb_tags) / len(nb_tags)
+                               if nb_tags else 0.0)
+                        th = (sum(theme.get(x, 0) for x in tg)
+                              / (math.sqrt(len(tg)) * tnorm)) if tnorm else 0.0
+                        scores.append(nbr + theme_mem * th)
                     w = [math.exp(cohesion * 10.0 * s) for s in scores]
                     pick = rng.random() * sum(w)
                     acc, idx = 0.0, cands[-1]
@@ -919,6 +944,9 @@ def generate_shell_tree(items, params, rng):
             occupied[c] = idx
             node_site[idx] = c
             br["sites"].add(c)
+            if theme_mem > 0:
+                for tg in entry_tags[idx]:
+                    br["theme"][tg] += 1
             placed_by.setdefault(id(br), []).append(c)
             br["fronts"].update(x for x in neighbours[c]
                                 if x in shell and x not in occupied)
@@ -1160,6 +1188,11 @@ def main():
     ap.add_argument("--shell-tag-cohesion", type=float, default=0.0,
                     help="prefer entries whose tags match the clump's "
                          "neighbours when filling a site (0 = off)")
+    ap.add_argument("--shell-theme-memory", type=float, default=0.0,
+                    help="weight of a branch's accumulated tag theme "
+                         "against the local neighbours (0 = off)")
+    ap.add_argument("--shell-theme-decay", type=float, default=0.75,
+                    help="per-shell decay of the branch theme memory")
     ap.add_argument("--degree-dist", default="poisson",
                     choices=["constant", "poisson", "powerlaw"])
     ap.add_argument("--mean-degree", type=float, default=2.5)
@@ -1234,6 +1267,8 @@ def main():
         "shell_split_fronts": args.shell_split_fronts,
         "shell_outward": args.shell_outward,
         "shell_tag_cohesion": args.shell_tag_cohesion,
+        "shell_theme_memory": args.shell_theme_memory,
+        "shell_theme_decay": args.shell_theme_decay,
         "degree_dist": args.degree_dist,
         "mean_degree": args.mean_degree,
         "degree_min": args.degree_min,
