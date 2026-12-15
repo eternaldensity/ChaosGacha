@@ -607,7 +607,7 @@
 304. Machine Override, 3.4, Horizon Zero Dawn
 #(Tag:tech)Hack overridden machines to fight for you or serve as mounts.
 305. Bushcraft, 2.8, Tomb Raider
-#Forage, hunt, craft, and read the land in any hostile wild.
+#(Tag:craft)Forage, hunt, craft, and read the land in any hostile wild.
 306. Colony Medicine, 3.6, RimWorld
 #(Tag:healing)Triage, surgery, and glitterworld care with whatever counts as a hospital.
 307. Colony Construction, 3.0, RimWorld
@@ -637,7 +637,7 @@
 319. Animals, 1.8, I Was a Teenage Exocolonist
 #Handle Vertumna's alien fauna calmly, from fur-antlered grazers to things with too many legs.
 320. Combat, 2.2, I Was a Teenage Exocolonist
-#Defend the colony with blades, bows, and level-headed aim when the planet pushes back.
+#(Tag:martial)(Tag:weapon)Defend the colony with blades, bows, and level-headed aim when the planet pushes back.
 321. Creativity, 2.0, I Was a Teenage Exocolonist
 #(Tag:mental)Art, music, and writing that lift the whole colony's spirits through hard years.
 322. Engineering, 2.4, I Was a Teenage Exocolonist
@@ -667,7 +667,7 @@
 334. Crowbar Combat, 2.2, Half-Life
 #(Tag:weapon)The free-man's martial art: swings, pries, jams, and one quiet hallway at a time.
 335. Scry, 5.1, MTG
-#Glimpse the immediate future and quietly rearrange it: look at the next few outcomes, keep the order or bury the worst of them. Stronger minds see further and bury deeper.
+#(Tag:mental)Glimpse the immediate future and quietly rearrange it: look at the next few outcomes, keep the order or bury the worst of them. Stronger minds see further and bury deeper.
 336. Barrel Roll, 0.4, Star Fox
 #Do a barrel roll on command. You get dizzy after two.
 337. Belter Creole, 0.5, The Expanse
@@ -687,13 +687,13 @@
 344. Pen Spinning, 0.2, Generic
 #Spin a pen around your thumb. You drop it four times out of five.
 345. Speed Walking, 0.3, Generic
-#Walk just below a jog without technically running. Race walkers nod respectfully.
+#(Tag:movement)Walk just below a jog without technically running. Race walkers nod respectfully.
 346. Cyber Warfare, 5.3, Ghost in the Shell
 #(Tag:tech)Hack cyberbrains, drones, and networks mid-combat: spoof senses, hijack limbs, and ghost-dive opposition hackers. Air-gapped targets just laugh.
 347. Overwatch, 5.3, XCOM
 #Hold a reaction shot on a lane: the first hostile to move through it eats an aimed attack. Moving yourself cancels it; reloading cancels everything.
 348. Micro, 5.1, StarCraft
-#Split attention across many simultaneous tasks: stutter-stepping, focus-firing, and retreating the wounded, all at once. APM bragging rights included.
+#(Tag:mental)Split attention across many simultaneous tasks: stutter-stepping, focus-firing, and retreating the wounded, all at once. APM bragging rights included.
 349. Wall Ride, 5.2, Overwatch
 #Ride along walls while moving, chaining surfaces without losing speed. Looking cool is mandatory; falling is educational.
 350. Speed Flip, 5.1, Rocket League
@@ -701,7 +701,7 @@
 351. Chem-Baron Negotiation, 5.2, League of Legends / Arcane
 #(Tag:social)Conduct any negotiation from unassailable calm without raising your voice: read rooms, make offers that refuse themselves, and keep underlings loyal through fear dressed as respect.
 352. Madcap Gadgeteering, 5.3, League of Legends / Arcane
-#Build devastating weapons from scrap that work despite violating several design principles and most safety regulations. Brilliant, usually; explosive, occasionally, including the successes.
+#(Tag:craft)(Tag:weapon)Build devastating weapons from scrap that work despite violating several design principles and most safety regulations. Brilliant, usually; explosive, occasionally, including the successes.
 353. Perfect Recall, 8.0, Generic
 #(Tag:mental)Remember everything you have ever sensed with total fidelity and index it instantly; you may lend a memory to a willing mind by touch. You cannot delete one.
 354. Multiversal Etiquette, 8.1, Generic
@@ -721,7 +721,7 @@
 361. Ryou: Internal Destruction, 8.4, One Piece
 #Flow armament through a target to destroy it from within, ignoring external armor; at master grade, project it as emission barriers. Precision work; blunt users just punch harder.
 362. Kido Mastery, 8.4, Bleach
-#Numbered spells 1-99 in destruction and binding at full incantation power, spoken whole or shortened (and weaker). Above number 90, the spell risks the caster. Spell List: https://bleach.fandom.com/wiki/Kid%C5%8D
+#(Tag:magic)Numbered spells 1-99 in destruction and binding at full incantation power, spoken whole or shortened (and weaker). Above number 90, the spell risks the caster. Spell List: https://bleach.fandom.com/wiki/Kid%C5%8D
 363. Jedi Battle Meditation, 8.5, Star Wars
 #(Tag:mental)Turn the tide of whole battles: your side fights as one mind through the Force while the enemy fights as a crowd. You must meditate throughout; bring bodyguards.
 364. Spin Mastery, 8.6, JoJo
@@ -733,11 +733,11 @@
 367. Spectre Authority, 8.4, Mass Effect
 #Carte-blanche authority recognized across allied states and stations: legal immunity, military requisition, and sealed orders that open closed doors. It holds only while your sponsors back you, and they will disavow you the moment it costs them.
 368. Weirding Way, 8.5, Dune
-#Prana-bindu mastery of muscle, nerve, and chemistry: move faster than eyes track, slow your heart to stillness, neutralize poisons mid-bloodstream. Requires the conditioning; caffeine doesn't count.
+#(Tag:martial)Prana-bindu mastery of muscle, nerve, and chemistry: move faster than eyes track, slow your heart to stillness, neutralize poisons mid-bloodstream. Requires the conditioning; caffeine doesn't count.
 369. Vulcan Mind Meld, 8.3, Star Trek
 #(Tag:mental)Telepathic memory-and-self merge by touch: share knowledge, heal fractured minds, or carry a katra past death. Deep melds blur who is who; bring a chaperone for the long ones.
 370. Hertza Haeon, 8.4, Alita: Battle Angel
-#The electromagnetic palm strike: discharge a point-blank shockwave from your palm that stuns flesh, stops weak hearts, and scrambles machines and cyborgs. It needs a conductive body or focus to channel, and each full-power strike numbs your own arm for minutes.
+#(Tag:martial)The electromagnetic palm strike: discharge a point-blank shockwave from your palm that stuns flesh, stops weak hearts, and scrambles machines and cyborgs. It needs a conductive body or focus to channel, and each full-power strike numbs your own arm for minutes.
 371. Panzer Kunst, 8.5, Alita: Battle Angel
 #The cyborg martial art, mastered: anti-cyborg techniques that destroy stronger opponents by turning their own armor and momentum against them, fully effective in zero gravity. Demands constant practice to maintain; rust shows within weeks of idleness.
 372. Novice Seamstering, 1.4, Generic

@@ -213,7 +213,7 @@
 107. Pochita, 6.6, Chainsaw Man
 #(Tag:fighter)(Tag:infernal)(Tag:medium-size)The Chainsaw Devil feared most by devils, with extreme physical ability and incomparable speed. It regenerates from a puddle to full health in under a second by pulling its cord.
 108. Igris the Blood Red, 4.5, Solo Leveling
-#One of the greatest warriors under the former Shadow Monarch's command. Igris possesses excellent swordsmanship and unarmed combat capabilities complemented by his mighty physical prowess and telekinesis, making him an incredibly lethal and powerful combatant. As a Shadow, Igris is revived after 24 hours if he is killed.(A/N: Dungeon Version Igris)
+#(Tag:fighter)One of the greatest warriors under the former Shadow Monarch's command. Igris possesses excellent swordsmanship and unarmed combat capabilities complemented by his mighty physical prowess and telekinesis, making him an incredibly lethal and powerful combatant. As a Shadow, Igris is revived after 24 hours if he is killed.(A/N: Dungeon Version Igris)
 109. Iron, 3.7, Solo Leveling
 #(Tag:dark)(Tag:fighter)(Tag:large-size)(Tag:spirit)(Tag:undead)A simple but extremely tough warrior under the Shadow Monarch with incredible strength and durability to crush enemies. As a shadow familiar he revives 24 hours after being killed.
 110. Tusk, 4.2, Solo Leveling
@@ -307,7 +307,7 @@
 154. Mukago, 3.6, Demon Slayer
 #(Tag:deleted)(Character)A high-rank demon with incredible physical ability and regeneration but severe light vulnerability. Her Blood Art controls nearby plants as extensions of her body. (A/N: Based on the fact that her name is a plant)
 155. Gyutaro and Daki, 4.0, Demon Slayer
-#(Character)Demon Slayer- The Upper Moon Six, Daki and Gyutaro are a demon brother sister pair with an intrinsic link that makes it so that as long as one of them is alive, the other can revive through them. Daki has formidable physical abilities and is able to convert her flesh into durable and flexible Obi sashes that she can control like her own limbs. While her brother, and the stronger one, Gyutaro has even greater physical abilities, strong enough to cut through boulders and has the ability to manipulate his blood that he can use alongside his skills to send out as flying slashes which poison targets if they make contact. However, as demons they need to devour human flesh to survive and are lethally weak to sunlight.
+#(Tag:humanoid)(Tag:poison)(Character)Demon Slayer- The Upper Moon Six, Daki and Gyutaro are a demon brother sister pair with an intrinsic link that makes it so that as long as one of them is alive, the other can revive through them. Daki has formidable physical abilities and is able to convert her flesh into durable and flexible Obi sashes that she can control like her own limbs. While her brother, and the stronger one, Gyutaro has even greater physical abilities, strong enough to cut through boulders and has the ability to manipulate his blood that he can use alongside his skills to send out as flying slashes which poison targets if they make contact. However, as demons they need to devour human flesh to survive and are lethally weak to sunlight.
 156. Nakime, 5.1, Demon Slayer
 #(Tag:character)(Tag:humanoid)(Tag:informant)(Tag:medium-size)(Tag:regenerator)(Tag:shapeshifter)(Tag:space)(Character)A Kizuku with formidable strength and regeneration, though weaker than her peers. Her Blood Art controls the Infinity Castle, an infinite wooden medieval Japanese castle interior, which she accesses via sliding-door portals manifested on any surface she perceives.
 157. Kokushibo, 4.6, Demon Slayer
@@ -405,7 +405,7 @@
 203. Zs Skayr, 6.7, Ben 10
 #(Tag:dark)(Tag:flying)(Tag:incorporeal)(Tag:mental)(Tag:spirit)(Tag:undead)Zs Skayr is a High Ecto Lord ruling the Ectonurites. As a High Ectonurite he is an extremely powerful ghost with formidable strength, flight, phasing, possession, telekinesis, and dark-energy projectiles.
 204. Vulpimancers, 3.5, Ben 10
-#A Vulpimancer is a large bestial orange alien canine with quil-like fur, they are larger than the average man and have superhuman human physicals enough to shred steel like cardboard and extreme athletics. Despite being blind Vulpimancers have a sense of smell and hearing that far surpass any mundane being, being able to track scents across cities and being able to distinguish smells to extreme levels to the point of possessing a 360-degree sensory range from their sense of smell. You start with a single Vulpimancer in your pack but can acquire more as you become stronger.
+#(Tag:alien)(Tag:beast)A Vulpimancer is a large bestial orange alien canine with quil-like fur, they are larger than the average man and have superhuman human physicals enough to shred steel like cardboard and extreme athletics. Despite being blind Vulpimancers have a sense of smell and hearing that far surpass any mundane being, being able to track scents across cities and being able to distinguish smells to extreme levels to the point of possessing a 360-degree sensory range from their sense of smell. You start with a single Vulpimancer in your pack but can acquire more as you become stronger.
 205. Null Guardians, 4.0, Ben 10
 #(Tag:alien)(Tag:beast)(Tag:flying)(Tag:group)(Tag:large-size)A pack of giant tentacled flying beasts from the Null Void that fire beam breaths and sense and track Mana/Energy signatures. You start with 1 guardian, gain more with higher maximum energy, and dead guardians recover over time.
 206. Herbie, 1.2, The Love Bug
@@ -877,7 +877,7 @@
 439. Lunagaron, 4.0, Monster Hunter
 #(Tag:beast)(Tag:fighter)(Tag:ice)(Tag:large-size)Lunagaron is a powerful frozen werewolf-like Fanged Wyvern and born apex predator. It crushes armored foes like tin cans and runs on walls with extreme agility. It supercools air via a special organ, expelling supercooled mist and coating itself in heat-resistant ice, and can enter a stronger bipedal berserk form by halting thermoregulation.
 440. Shogun Ceanataur, 4.2, Monster Hunter
-#The Shogun Ceanataur is a massive lobster-crab creature with giant blade-like limbs. Despite its size it swings those blades with great speed, strength, and agility. It can also shoot pressurized water from its shells at range.
+#(Tag:aquatic)The Shogun Ceanataur is a massive lobster-crab creature with giant blade-like limbs. Despite its size it swings those blades with great speed, strength, and agility. It can also shoot pressurized water from its shells at range.
 441. Zinogore, 3.1, Monster Hunter
 #(Tag:beast)(Tag:electric)(Tag:fighter)(Tag:large-size)Zinogore is a large bestial quadrupedal Fanged Wyvern with considerable power and hunter instincts. Its fur hosts Thunderbugs (included) that imbue its attacks with lightning or attack directly.
 442. Voljang, 4.3, Monster Hunter
@@ -969,7 +969,7 @@
 485. Gold Slime, 5.8, Slime Rancher
 #(Tag:amorphous)The rarest slime: appears anywhere, eats anything, and pops into plorts of pure gold.
 486. Tiyanki Matriarch, 5.2, Stellaris
-#An ancient space-whale matriarch leading her pod across the stars beside you. She and her pod serve as living starships and lookouts, carrying you between worlds and warning of danger, ponderous in a fight, but nigh-unstoppable once moving.
+#(Tag:space)An ancient space-whale matriarch leading her pod across the stars beside you. She and her pod serve as living starships and lookouts, carrying you between worlds and warning of danger, ponderous in a fight, but nigh-unstoppable once moving.
 487. Space Amoeba, 4.4, Stellaris
 #(Tag:amorphous)(Tag:space)A docile void amoeba the size of a frigate, trailing you like a puppy. It serves as a living starship, carrying you and your cargo through space or the void inside its harmless bulk, slow, gentle, and utterly loyal.
 488. War Dog, 2.2, Dwarf Fortress
@@ -979,7 +979,7 @@
 490. Grizzly Bear, 3.2, Dwarf Fortress
 #(Tag:beast)A war-trained grizzly that mauls sieges on command.
 491. Cuddlefish, 2.8, Subnautica
-#An endearing deep-sea pet that plays fetch and follows you home. It retrieves small objects from water or hard-to-reach spots and steadies your nerves in the dark depths, but it has no fighting ability whatsoever.
+#(Tag:aquatic)An endearing deep-sea pet that plays fetch and follows you home. It retrieves small objects from water or hard-to-reach spots and steadies your nerves in the dark depths, but it has no fighting ability whatsoever.
 492. Lizard Doggo, 2.4, Satisfactory
 #(Tag:reptilian)A loyal alien pup that follows you around and occasionally digs up surprises.
 493. Chirpy, 1.6, Cities Skylines
@@ -1017,7 +1017,7 @@
 509. Goose the Flerken, 4.4, MCU
 #(Tag:avian)A perfectly ordinary cat who is secretly a Flerken, with pocket dimensions and tentacles inside.
 510. Miss Minutes, 3.2, MCU
-#The TVA's cheerful cartoon-clock mascot AI, happy to explain the rules while locking the doors.
+#(Tag:non-combatant)(Tag:time)The TVA's cheerful cartoon-clock mascot AI, happy to explain the rules while locking the doors.
 511. Coalossal, 4.4, Pokemon
 #A walking coal furnace the size of a truck; its G-Max wildfire form once ended a broadcast early.
 512. The Last Stag, 3.4, Hollow Knight
@@ -1029,11 +1029,11 @@
 515. DØG, 5.2, Half-Life
 #Alyx's giant robot dog: loyal, playful, and capable of ripping a Hunter in half.
 516. Snark, 2.0, Half-Life
-#A chittering alien beetle that hunts whatever it sees, then explodes. Throw away from face.
+#(Tag:alien)(Tag:insectoid)A chittering alien beetle that hunts whatever it sees, then explodes. Throw away from face.
 517. Chumtoad, 1.6, Half-Life
 #A small purple toad of mysterious provenance. It does nothing, beautifully.
 518. Vortigaunt Ally, 4.0, Half-Life
-#A shackled vortigaunt no longer; it heals your wounds and hurls lightning at your enemies.
+#(Tag:electric)(Tag:healer)A shackled vortigaunt no longer; it heals your wounds and hurls lightning at your enemies.
 519. Metroid, 5.4, Metroid
 #(Tag:aquatic)(Tag:ice)A floating energy-draining jellyfish that latches onto victims and drains them dry in seconds, growing larger as it feeds. Lethally vulnerable to cold, which freezes it solid.
 520. Solemn Simulacrum, 5.2, MTG
@@ -1051,7 +1051,7 @@
 526. Desert Mouse, 0.4, Dune
 #(Tag:beast)A kangaroo mouse that survives anything dry. Hoards crumbs with desert discipline.
 527. T-1, 0.5, Terminator
-#A battlefield robot that tips over on uneven ground and apologizes in beeps.
+#(Tag:golem)(Tag:tech)A battlefield robot that tips over on uneven ground and apologizes in beeps.
 528. ED-209 (stairs), 0.6, RoboCop
 #An enforcement droid that cannot do stairs. Announces arrests at top volume regardless.
 529. Tachikoma (nap mode), 0.5, Ghost in the Shell
@@ -1091,7 +1091,7 @@
 546. Peeper, 0.3, Subnautica
 #A big-eyed fish that watches you. Just watches.
 547. Keeper, 0.5, Mass Effect
-#A silent Citadel keeper tending machines. Ignores you completely, which is the job.
+#(Tag:golem)(Tag:tech)A silent Citadel keeper tending machines. Ignores you completely, which is the job.
 548. Gonk Droid, 0.4, Star Wars
 #A power droid saying only "gonk". Charges small devices very slowly.
 549. Zoomer, 0.4, Metroid
@@ -1107,7 +1107,7 @@
 554. Tachikoma Unit, 5.6, Ghost in the Shell
 #An active-duty AI spider-tank: cheerful, curious, armed, and networked to its siblings. Develops individuality at plot-convenient moments.
 555. Gremlin, 5.0, XCOM
-#A flying support drone that heals allies, stuns enemies, and hacks networks from orbit-adjacent altitudes. Sarcastic beeps included free.
+#(Tag:healer)(Tag:tech)A flying support drone that heals allies, stuns enemies, and hacks networks from orbit-adjacent altitudes. Sarcastic beeps included free.
 556. Wisp, 5.0, Warcraft
 #(Tag:incorporeal)A night elf worker wisp: gathers, scouts, and detonates itself against summoned things. Reforms by morning, slightly smugger.
 557. Zergling, 5.2, StarCraft
@@ -1127,7 +1127,7 @@
 564. Amelia, 5.9, M3GAN
 #A bigger, meaner upgrade over lesser dolls: military-grade chassis, no off switch worth mentioning, and her own opinions about your safety.
 565. Roz, 4.6, The Wild Robot
-#A ROZZUM helper robot gone feral: gentle, hyper-competent caretaker of both machines and wild things, fluent in every animal language through patient listening. Accidentally adopts orphans.
+#(Tag:golem)(Tag:tech)A ROZZUM helper robot gone feral: gentle, hyper-competent caretaker of both machines and wild things, fluent in every animal language through patient listening. Accidentally adopts orphans.
 566. Murder of Crows, Incorporated, 8.3, Generic
 #(Tag:avian)A strictly professional parliament of thirteen crows sharing a single mind across any distance; they ride whispers and shadows between rooftops, see through each other's eyes (and lend you their sight on request), and return by dawn even when killed. They offer surveillance, message delivery, and evidence gathering across a whole region; they bill you in shiny objects and take holidays.
 567. The Accounts Wyrm, 8.4, Generic
@@ -1145,15 +1145,15 @@
 573. Eva Unit-01, 9.1, Evangelion
 #A berserk cyborg-mother in armor: an AT field that no-sells anything short of godhood, a progressive knife, and maternal devotion to you specifically. Five minutes of cord, or unlimited rage, which is free.
 574. Lugia, 8.6, Pokemon
-#Guardian of seas and storms: tireless flight carrying you anywhere, storms rising or calming at its wingbeats, and no shipwreck for allies in sight. Waking it fully would be a mistake; it naps lightly.
+#(Tag:light)(Tag:water)Guardian of seas and storms: tireless flight carrying you anywhere, storms rising or calming at its wingbeats, and no shipwreck for allies in sight. Waking it fully would be a mistake; it naps lightly.
 575. Moon Presence, 8.7, Bloodborne
 #A paleblood sky-mother attending you: allies under her gaze resist frenzy and insight-harm, and the hunt's beasts hesitate. She asks one thing in return every 30 days, never explained.
 576. G-Man, 9.0, Half-Life
 #(Tag:humanoid)The Employer himself, taking an interest: pulled out of any death into his white void and offered assignments across worlds. Complete them and live; refuse, and be returned to the death you left.
 577. Raava, 9.2, Avatar
-#Spirit of light and peace, offering fusion: all four elements at master grade while merged, and cosmic awareness at the solstices. If she is destroyed while merged, the cycle ends with you.
+#(Tag:light)(Tag:spirit)Spirit of light and peace, offering fusion: all four elements at master grade while merged, and cosmic awareness at the solstices. If she is destroyed while merged, the cycle ends with you.
 578. Q, 9.4, Star Trek
-#An omnipotent trickster taking an interest: problems, people, and occasionally continuity itself snapped away at a whim. Every favor arrives with a lesson you didn't order; the Continuum fines repeat customers.
+#(Tag:trickster)An omnipotent trickster taking an interest: problems, people, and occasionally continuity itself snapped away at a whim. Every favor arrives with a lesson you didn't order; the Continuum fines repeat customers.
 579. Shard of the Nightbringer, 9.3, Warhammer 40k
 #A caged star-god fragment: unmake matter, drain stars, and command death itself within its radius. The tesseract cage needs constant power, and it hates you with stellar patience.
 580. Godzilla, 9.3, Monsterverse
@@ -1161,13 +1161,13 @@
 581. Makima, the Control Devil, 9.2, Chainsaw Man
 #(Tag:infernal)Chain of command made flesh: absolute domination over anything you deem beneath you, paid in contracts and corpses. She adores dogs, fears no one, and is always, always the one holding the leash.
 582. Migi, 8.5, Parasyte the Maxim
-#A hyper-intelligent hand-parasite: blades, senses, and battlefield calculus at all hours. He sleeps four hours daily (your hand goes dead with him) and considers you a fascinatingly stupid host.
+#(Tag:bio)(Tag:parasitic)A hyper-intelligent hand-parasite: blades, senses, and battlefield calculus at all hours. He sleeps four hours daily (your hand goes dead with him) and considers you a fascinatingly stupid host.
 583. Moya and Pilot, 8.7, Farscape
 #A living gunless transport ship the size of a tower block, bonded to her Pilot: starbursts away from danger, senses everything nearby, and absolutely refuses to be a warship. Both of them judge your itinerary.
 584. Xenomorph Queen, 8.8, Alien
 #(Tag:insectoid)A hive-mother laying obedient drones, resin hives rising wherever she nests, and acid for blood at every scale. She answers to no one and hungers constantly; point her, don't keep her.
 585. The Motherboard, 8.9, M3GAN
-#The primitive rogue AI from the 1980s: the first helper robot gone haywire, decades alone on its original motherboard evolving. Plug it into anything and it runs the system perfectly, infiltrating networks, commanding connected machines, out-thinking modern AIs with antique cunning. It is godlike in the wires and helpless outside them: the board itself is fragile 80s hardware you must carry and protect, and after decades alone it desperately wants family, related AIs may be adopted on sight, or judged.
+#(Tag:command)(Tag:tech)The primitive rogue AI from the 1980s: the first helper robot gone haywire, decades alone on its original motherboard evolving. Plug it into anything and it runs the system perfectly, infiltrating networks, commanding connected machines, out-thinking modern AIs with antique cunning. It is godlike in the wires and helpless outside them: the board itself is fragile 80s hardware you must carry and protect, and after decades alone it desperately wants family, related AIs may be adopted on sight, or judged.
 586. Alita, 9.0, Alita: Battle Angel
 #A big-eyed cyborg girl with a warrior's heart the size of a planet, fighting beside you as sworn family. Panzer Kunst master in a plasma-capable Berserker Body: she duels armies, shields the helpless, and picks fights with oppressors on sight. She runs on chocolate, loyalty, and righteous fury, in that order.
 587. ADA, 8.4, Satisfactory

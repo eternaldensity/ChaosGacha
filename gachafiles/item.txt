@@ -155,7 +155,7 @@
 78. Dimension Lost, 8.2, Highschool DxD
 #(Tag:bound)(Tag:movement)(Tag:space)(Tag:tool)Longinus created by God, world-destroying with a skilled user. Creates mist serving as inviolable barriers or portals to self-made pocket dimensions, allowing free teleportation of self and others.
 79. Sephiroth Graal, 7.4, Highschool DxD
-#Longinus created by God granting god-level knowledge of Soul, Death, and Life, allowing manipulation of souls and life if the user withstands its mind-crushing information.
+#(Tag:divine)(Tag:life)(Tag:necro)(Tag:spirit)Longinus created by God granting god-level knowledge of Soul, Death, and Life, allowing manipulation of souls and life if the user withstands its mind-crushing information.
 80. Alchemist's Cauldron, 3.6, Generic
 #(Tag:building)(Tag:deleted)(Tag:magic)Large cauldron filling itself with a chosen basic potion once daily: Enhanced Strength, Enhanced Agility, Waterbreathing, Healing, Minor Regeneration, Stone Skin, etc. Must know the potion (No Elixirs), Rare rank or below.
 81. Dragon Vessel Intermediate, 4.2, Generic
@@ -413,7 +413,7 @@
 207. Golden Cross, 2.6, Generic
 #(Tag:accessory)(Tag:holy)A golden cross blessed by a powerful angel. Worn around the neck, it wards off evil and curses and burns nearby demonic entities.
 208. Super Absorbent Sponge, 1.4, Terraria
-#A sponge holding approximately 1,000,000,000 liters of water without changing size or weight.
+#(Tag:water)A sponge holding approximately 1,000,000,000 liters of water without changing size or weight.
 209. Heavy Blade, 2.9, Generic
 #(Tag:blade)(Tag:weapon)A very durable longsword with controllable weight from 5 kg to 50,000 kg.
 210. Metal Gear Excelsus, 6.7, Metal Gear
@@ -693,7 +693,7 @@
 347. Capsule Case, 4.7, Dragon Ball
 #(Tag:building)(Tag:tech)(Tag:tool) A case of 20 Capsule Corp capsules holding a house, fridge, oven, large preserved food stores, boat, high-tech motorcycle, etc. Any slightly upgraded mundane appliance or vehicle counts as a capsule here. Restock Timer: 48 hours.
 348. Rites of the Erdtree, 5.2, Elden Ring
-#(Tome) Rites of the ancient Erdtree worshippers teaching its miracles. Spell List: https://eldenring.wiki.fextralife.com/Erdtree+Incantations
+#(Tag:grimoire)(Tag:magic)(Tome) Rites of the ancient Erdtree worshippers teaching its miracles. Spell List: https://eldenring.wiki.fextralife.com/Erdtree+Incantations
 349. Grimoire of Spatial Magic, 6.8, Black Clover
 #(Tag:grimoire)(Tag:magic)(Tag:space)(Tome) A book of Clover Kingdom Spatial Magic secrets teaching its contained spells. Spell List: https://blackclover.fandom.com/wiki/Spatial_Magic
 350. Grimoire of Lightning Magic, 5.0, Black Clover
@@ -1217,7 +1217,7 @@
 609. The Rock, 1.5, Generic
 #(Tag:bludgeon)(Tag:weapon)The rock King Arthur pulled a sword from. Magically enchanted to be utterly indestructible to all effects below Mythical level.
 610. One Million Buzzsaws, 2.5, Hollow Knight
-#One million 3-meter permanently spinning steel buzzsaws from the White Palace that cannot be stopped without being destroyed. Each must be taken from storage manually and can injure a careless user.
+#(Tag:weapon)One million 3-meter permanently spinning steel buzzsaws from the White Palace that cannot be stopped without being destroyed. Each must be taken from storage manually and can injure a careless user.
 611. Instant Death Soup, 2.7, Generic
 #(Tag:consumable)A pot of very hot spicy soup that instantly kills anyone who willingly drinks it while knowing its effects, regardless of constitution or abilities. The whole soup must be consumed for it to take effect.
 612. Very Hot Soup, 3.1, Generic
@@ -1735,7 +1735,7 @@
 868. Chainsaw, 2.4, Satisfactory
 #(Tag:flexible)Clears whole forests in seconds and mulches wood and leaves into biomass.
 869. Xeno-Zapper, 2.0, Satisfactory
-#Standard-issue electric prod; stings alien wildlife and gets stingers moving.
+#(Tag:electric)Standard-issue electric prod; stings alien wildlife and gets stingers moving.
 870. Rebar Gun, 2.6, Satisfactory
 #(Tag:gun)(Tag:weapon)Fires sharpened rebar spikes; silent, cheap, and surprisingly lethal.
 871. Nobelisk Detonator, 3.0, Satisfactory
@@ -1745,11 +1745,11 @@
 873. Blade Runners, 3.2, Satisfactory
 #(Tag:blade)(Tag:weapon)Exoskeleton legs that boost sprint speed and let you powerslide under everything.
 874. Jetpack, 4.2, Satisfactory
-#Packaged-fuel flight with a satisfying roar; keep an eye on the fuel gauge.
+#(Tag:movement)Packaged-fuel flight with a satisfying roar; keep an eye on the fuel gauge.
 875. Gas Mask, 2.2, Satisfactory
 #(Tag:accessory)Breathe easy in poison-pillared zones while the filter holds out.
 876. Mercer Sphere, 5.4, Satisfactory
-#A humming alien artifact. Study to unlock alien technology that uses it for mass dimensional uploading, storage, and retrieval of items. Restock Timer: 168 hours.
+#(Tag:dimension)(Tag:space)A humming alien artifact. Study to unlock alien technology that uses it for mass dimensional uploading, storage, and retrieval of items. Restock Timer: 168 hours.
 877. Somersloop, 5.6, Satisfactory
 #An impossible looping alien doodad; slot it into a machine to increase that machine's output from the same ingredients using more power. At maximum, double the output for 4x the power. The number of Somersloops needed to reach this maximum depends on recipe complexity. Restock Timer: 720 hours.
 878. Analysis Visor, 2.6, No Man's Sky
@@ -1757,17 +1757,17 @@
 879. Terrain Manipulator, 3.4, No Man's Sky
 #(Tag:earth)Reshape whole landscapes, mine underfoot, and flatten base sites with multitool modes.
 880. Boltcaster, 2.8, No Man's Sky
-#The standard-issue multitool rifle: rapid plasma bolts, with room for upgrades. You might be able to buy or salvage standard upgrade modules for it; it can take up to three at a time.
+#(Tag:gun)(Tag:weapon)The standard-issue multitool rifle: rapid plasma bolts, with room for upgrades. You might be able to buy or salvage standard upgrade modules for it; it can take up to three at a time.
 881. Blaze Javelin, 3.6, No Man's Sky
 #(Tag:fire)(Tag:weapon)A charged railbeam that pierces rock and sentinels alike.
 882. Hyperdrive, 4.6, No Man's Sky
 #(Tag:teleport)Fold space between stars on warp cells; the whole galaxy opens up.
 883. Minotaur Exocraft, 5.2, No Man's Sky
-#A piloted mech suit with mining laser, stomp jets, and a cockpit with a view.
+#(Tag:tech)(Tag:vehicle)A piloted mech suit with mining laser, stomp jets, and a cockpit with a view.
 884. Living Ship, 6.8, No Man's Sky
 #(Tag:vehicle)A grown void-egg starship that is alive: it gestates its own upgrades, bleeds, and sings in transit.
 885. Foundation, 2.4, Dyson Sphere Program
-#Pave any terrain flat for building; the entire factory stands on these.
+#(Tag:building)(Tag:earth)Pave any terrain flat for building; the entire factory stands on these.
 886. Solar Sail, 3.0, Dyson Sphere Program
 #(Tag:fire)Paper-thin orbital mirrors, launched by the thousand to begin the swarm.
 887. Proliferator, 3.8, Dyson Sphere Program
@@ -1797,19 +1797,19 @@
 899. Rope Ascender, 3.4, Tomb Raider
 #(Tag:flexible)(Tag:tool)Motorized ascender that zips you up ropes and rappels you down cliffs.
 900. Seaglide, 2.6, Subnautica
-#Handheld underwater scooter with light and sonar map; every diver's first love.
+#(Tag:movement)Handheld underwater scooter with light and sonar map; every diver's first love.
 901. Seamoth, 4.2, Subnautica
 #(Tag:insectoid)Nippy one-person sub with crush-depth upgrades and a perimeter defense zapper.
 902. Prawn Suit, 5.2, Subnautica
 #(Tag:armor)Powered exosuit with drill and grapple arms, for punching leviathans in the face.
 903. Cyclops, 6.4, Subnautica
-#A full submarine base with silent running, decoys, and room for a Seamoth in the belly.
+#(Tag:vehicle)A full submarine base with silent running, decoys, and room for a Seamoth in the belly.
 904. Habitat Builder, 3.6, Subnautica
 #(Tag:building)Prints seabase modules from titanium anywhere with a flat-ish seabed.
 905. Stasis Rifle, 4.0, Subnautica
 #(Tag:ice)(Tag:time)Freezes anything in a time bubble, up to and including Reapers. Briefly.
 906. Thermoblade, 3.0, Subnautica
-#Superheated survival knife that cooks fish as it cuts them.
+#(Tag:blade)(Tag:weapon)Superheated survival knife that cooks fish as it cuts them.
 907. Ultra Glide Fins, 2.4, Subnautica
 #Slick fins that make you properly fast underwater.
 908. Focus, 3.2, Horizon Zero Dawn
@@ -1817,25 +1817,25 @@
 909. Shield-Weaver, 5.6, Horizon Zero Dawn
 #(Tag:shield)Ancient power armor projecting a rechargeable energy shield around its wearer.
 910. Ropecaster, 3.4, Horizon Zero Dawn
-#Pins machines down with tethers; enough ropes will tie down a Thunderjaw.
+#(Tag:tech)(Tag:weapon)Pins machines down with tethers; enough ropes will tie down a Thunderjaw.
 911. Tripcaster, 3.2, Horizon Zero Dawn
-#Lays shock, fire, and explosive tripwires for the ambush engineer.
+#(Tag:tech)(Tag:weapon)Lays shock, fire, and explosive tripwires for the ambush engineer.
 912. Blast Sling, 3.8, Horizon Zero Dawn
 #(Tag:bow)(Tag:kinetic)Lobs proximity bombs in a satisfying arc with a bigger boom. Carries six bombs; ammunition restocks every 24 hours.
 913. Tearblaster, 3.6, Horizon Zero Dawn
-#Close-range cannon blast that rips armor plates and components clean off.
+#(Tag:gun)(Tag:weapon)Close-range cannon blast that rips armor plates and components clean off.
 914. Black Lotus, 8.6, MTG
-#Sacrifice it for three mana of any color. The most famous cardboard on Earth.
+#(Tag:magic)Sacrifice it for three mana of any color. The most famous cardboard on Earth.
 915. Mox Pearl, 7.2, MTG
-#Zero-mana artifact that taps for white. Power Nine fast mana.
+#(Tag:magic)Zero-mana artifact that taps for white. Power Nine fast mana.
 916. Mox Ruby, 7.2, MTG
-#Zero-mana artifact that taps for red. Power Nine fast mana.
+#(Tag:magic)Zero-mana artifact that taps for red. Power Nine fast mana.
 917. Mox Sapphire, 7.4, MTG
-#Zero-mana artifact that taps for blue; the priciest of the five Moxen.
+#(Tag:magic)Zero-mana artifact that taps for blue; the priciest of the five Moxen.
 918. Mox Jet, 7.2, MTG
 #(Tag:vehicle)Zero-mana artifact that taps for black. Power Nine fast mana.
 919. Mox Emerald, 7.2, MTG
-#Zero-mana artifact that taps for green. Power Nine fast mana.
+#(Tag:magic)Zero-mana artifact that taps for green. Power Nine fast mana.
 920. Charge Rifle, 4.4, RimWorld
 #(Tag:gun)(Tag:movement)(Tag:weapon)Spacer-tech pulse rifle that outshoots anything short of a charge lance.
 921. Charge Lance, 4.8, RimWorld
@@ -1851,7 +1851,7 @@
 926. Nanoceramic Blade, 3.6, Deus Ex
 #(Tag:blade)(Tag:material)(Tag:weapon)Monomolecular sword that cuts through armor, bots, and bad decisions.
 927. Service Weapon, 5.0, Control
-#The Director's shapeshifting gun: Spin, Grip, Shatter, Pierce, and Charge forms in one impossible object.
+#(Tag:gun)(Tag:weapon)The Director's shapeshifting gun: Spin, Grip, Shatter, Pierce, and Charge forms in one impossible object.
 928. Hotline, 4.4, Control
 #A red Bakelite phone that calls the Board directly, geometry optional. The Board answers in cryptic instructions, sideways comments, and fragments of backstory that turn out to matter later.
 929. Hedron Resonance Amplifier, 4.6, Control
@@ -1935,17 +1935,17 @@
 968. SHIELD Flying Car, 4.0, Marvel
 #(Tag:shield)(Tag:vehicle)Coulson's cherry-red 1962 Corvette convertible with VTOL flight, machine guns, and flamethrowers. She has a name, and it is Lola.
 969. Darkhold, 7.6, MCU
-#The Book of the Damned, transcribed from Wundagore's dark dimension; every spell in it corrupts its reader.
+#(Tag:dark)(Tag:grimoire)(Tag:magic)The Book of the Damned, transcribed from Wundagore's dark dimension; every spell in it corrupts its reader.
 970. Book of Vishanti, 7.2, MCU
 #(Tag:grimoire)The collected white magic counterweight to the Darkhold; its defensive spells answer nearly anything.
 971. Ten Rings, 6.4, MCU
 #(Tag:accessory)Ten bracelets of alien origin granting longevity, concussive blasts, and a small army's obedience.
 972. Loki's Sceptre, 7.0, MCU
-#The Chitauri sceptre housing the Mind Stone, bending minds and firing energy alike.
+#(Tag:mental)The Chitauri sceptre housing the Mind Stone, bending minds and firing energy alike.
 973. Staff of the Living Tribunal, 4.6, MCU
 #(Tag:catalyst)A mystic staff that cracks the ground with golden force and pries open sealed things.
 974. TemPad, 5.8, MCU
-#A TVA time-pad that opens Time Doors to anywhen; pruning charges not included.
+#(Tag:time)A TVA time-pad that opens Time Doors to anywhen; pruning charges not included.
 975. Time Stick, 4.6, MCU
 #(Tag:time)A TVA Time Stick that alters a target's flow of time, or disintegrates organic and inorganic targets alike, sending them to the Void. Touch range only.
 976. Reset Charge, 5.2, MCU
@@ -1953,7 +1953,7 @@
 977. Yaka Arrow, 4.4, MCU
 #(Tag:weapon)A whistle-guided Yaka arrow that carves through targets and curves back to hand.
 978. Yondu's Fin, 3.8, MCU
-#The head-mounted Centaurian fin that conducts the Yaka arrow by whistle alone.
+#(Tag:weapon)The head-mounted Centaurian fin that conducts the Yaka arrow by whistle alone.
 979. Photostatic Veil, 3.4, MCU
 #A Black Widow mesh mask that wears anyone's face well enough to fool scanners.
 980. CPH4, 5.2, Lucy
@@ -2007,7 +2007,7 @@
 1004. Spatchcock, 4.0, Sunless Skies
 #(Tag:railway)A patchwork sky-locomotive held together by rivets, prayer, and Roger's excellent tea service.
 1005. War Rig, 4.8, Mad Max
-#The armored tanker rig: guzzoline, mothers' milk, and one very shiny steering wheel.
+#(Tag:vehicle)The armored tanker rig: guzzoline, mothers' milk, and one very shiny steering wheel.
 1006. Armored Train, 5.4, Battlefield
 #(Tag:railway)(Tag:armor)(Tag:vehicle)A behemoth armored battle train bristling with cannons; the track is more of a suggestion.
 1007. Aurora, 5.0, Metro
@@ -2053,7 +2053,7 @@
 1027. Pithing Needle, 5.1, MTG
 #Name one ability, item power, or spell; its owner cannot activate it while you hold this needle and picture them clearly. One name at a time; renaming takes an hour of focus.
 1028. Panharmonicon, 5.3, MTG
-#A humming engine that doubles the triggered effects of things you control: arrivals, deaths, thresholds, all of it firing twice. Costs are not copied, and upkeep still ticks once.
+#(Tag:machine)(Tag:tech)A humming engine that doubles the triggered effects of things you control: arrivals, deaths, thresholds, all of it firing twice. Costs are not copied, and upkeep still ticks once.
 1029. Mirror of Night, 5.7, Hades
 #A mirror of stolen darkness with a talent tree you allocate at will: stubborn defiance, death resistance, energy reserves, casting strength, and more. Refund and reallocate freely between battles.
 1030. Lucky Tooth, 5.3, Hades
@@ -2071,7 +2071,7 @@
 1036. Descura, the Witch's Staff, 5.4, Hades 2
 #(Tag:catalyst)(Tag:magic)The witch's staff: forceful bolts, a charged omega blast that consumes magick, and a special that lobs your casting stone and recalls it. Never runs dry, only runs hot.
 1037. Arachne's Cocoon, 4.8, Hades 2
-#A spool of Arachne's silk that wraps you in ablative armor cocoons, each absorbing a full hit before bursting. Three cocoons per rest; the silk itches terribly.
+#(Tag:armor)A spool of Arachne's silk that wraps you in ablative armor cocoons, each absorbing a full hit before bursting. Three cocoons per rest; the silk itches terribly.
 1038. Old Spiked Collar, 5.2, Hades
 #A spiked collar granting a reserve of bonus health that absorbs harm first. The reserve refills between battles; Cerberus has never noticed it missing.
 1039. Pom Blossom, 5.5, Hades
@@ -2081,7 +2081,7 @@
 1041. White Antler, 5.4, Hades
 #An antler charm making critical strikes far more likely; clean hits find weak points on their own.
 1042. Lambent Plume, 5.5, Hades
-#A feather that stacks dodge chance the longer you keep moving without stopping. Standing still resets it.
+#(Tag:movement)A feather that stacks dodge chance the longer you keep moving without stopping. Standing still resets it.
 1043. Harpy Feather Duster, 4.6, Hades
 #(Tag:avian)A duster that makes breakables and containers hide more valuables. Dust first, loot second.
 1044. Cosmic Egg, 5.6, Hades
@@ -2107,7 +2107,7 @@
 1054. Deflated Balloon, 0.2, Generic
 #A balloon with no air and no squeak left. Pops only emotionally.
 1055. USB Cable (wrong end), 0.3, Generic
-#Both ends are the wrong end. Data transfer is theoretical.
+#(Tag:tech)Both ends are the wrong end. Data transfer is theoretical.
 1056. Takeout Menu (closed), 0.2, Generic
 #Menu for a restaurant that closed years ago. The pictures still look good.
 1057. Empty Missile Tank, 0.4, Metroid
@@ -2153,13 +2153,13 @@
 1077. Lethe Water (sip), 0.5, Hades
 #(Tag:water)One sip erases roughly the last minute. Single use; the flask stays empty as a lesson.
 1078. Zat'nik'tel, 4.8, Stargate
-#Goa'uld sidearm with three settings per target: first shot stuns, second kills, third disintegrates. Resets are per target, so count your shots.
+#(Tag:weapon)Goa'uld sidearm with three settings per target: first shot stuns, second kills, third disintegrates. Resets are per target, so count your shots.
 1079. Sarcophagus, 5.8, Stargate
-#Goa'uld healing sarcophagus that restores any wound, illness, or age on a long rest inside. Each use costs a sliver of soul and feeds a quiet hunger for more.
+#(Tag:life)(Tag:spirit)Goa'uld healing sarcophagus that restores any wound, illness, or age on a long rest inside. Each use costs a sliver of soul and feeds a quiet hunger for more.
 1080. Puddle Jumper, 5.6, Stargate
-#A cloaking puddle jumper seating four: flies, swims, squeezes through gates, and hides from nearly everything. Needs drone weapons separately; they are never included.
+#(Tag:stealth)(Tag:tech)(Tag:vehicle)A cloaking puddle jumper seating four: flies, swims, squeezes through gates, and hides from nearly everything. Needs drone weapons separately; they are never included.
 1081. Viper Mk II, 5.4, Battlestar Galactica
-#A Colonial Viper interceptor: brutally fast, manually flown, no networked systems to subvert. Lands like a brick and turns like a rumour.
+#(Tag:vehicle)A Colonial Viper interceptor: brutally fast, manually flown, no networked systems to subvert. Lands like a brick and turns like a rumour.
 1082. Witcher Medallion, 5.0, The Witcher
 #(Tag:magic)A wolf's-head medallion vibrating near magic, monsters, and curses, stronger for closer and fouler. Useless as jewelry; wolves approve.
 1083. Hearthstone, 5.0, Warcraft
@@ -2175,9 +2175,9 @@
 1088. Battle-Car, 5.4, Rocket League
 #(Tag:vehicle)A supersonic acrobatic rocket car with flip, boost, and demolition manners. Ball not included; walls are load-bearing suggestions. Boost refills from pads and pickups; without it, just a fast car.
 1089. Facts Given, 5.6, MTG
-#A misprinted card: rip it to roll four gold tickets, keep two, and your nemesis receives the other two.
+#(Tag:card)(Tag:meta)(Tag:ticket)A misprinted card: rip it to roll four gold tickets, keep two, and your nemesis receives the other two.
 1090. Gift and Fiction, 5.4, MTG
-#A misprinted card: rip it to gain five silver coupons; your nemesis divides them into two groups, you keep one group and they take the other.
+#(Tag:card)(Tag:meta)A misprinted card: rip it to gain five silver coupons; your nemesis divides them into two groups, you keep one group and they take the other.
 1091. Cat Costume, 0.4, Baby Cat
 #The lowest-effort cat costume: fuzzy pink cat ears with bells, pink bow collar with a bell, white fluffy tail. Supply your own gloves, boots, and underwear.
 1092. Purrpetual Petz, 3.8, M3GAN
@@ -2191,17 +2191,17 @@
 1096. Hextech Gauntlets, 5.5, League of Legends / Arcane
 #(Tag:earth)Enormous hextech brawling gauntlets: seismic punches, shockwave claps, and a shield mode that mostly protects other people from you. Fittings run large.
 1097. Shimmer, 5.3, League of Legends / Arcane
-#A vial of violet Shimmer granting monstrous strength and speed while it lasts, at the usual price: addiction, mutation, and purple eyes that never quite fade.
+#(Tag:consumable)(Tag:elixir)A vial of violet Shimmer granting monstrous strength and speed while it lasts, at the usual price: addiction, mutation, and purple eyes that never quite fade.
 1098. Jinx's Pow-Pow, 5.7, League of Legends / Arcane
 #(Tag:curse)A custom minigun with separation anxiety: devastating suppressive fire that jams if ignored, sulks if cleaned by anyone else, and works best while being sung to.
 1099. Hexcore, 5.8, League of Legends / Arcane
-#An unstable arcane gem that powers hextech evolution and whispers equations no one taught it. Grants insights freely; mutates the bearer slowly and without asking.
+#(Tag:magic)(Tag:tech)An unstable arcane gem that powers hextech evolution and whispers equations no one taught it. Grants insights freely; mutates the bearer slowly and without asking.
 1100. Ambessa's Charm, 5.4, League of Legends / Arcane
 #(Tag:accessory)(Tag:mental)A Noxian war-charm that drinks hostile magic aimed at the bearer, up to a measure, then must be emptied by force of will. Smells faintly of war paint and disapproval.
 1101. Chaos's Shoe, 5.5, Generic
-#(Gacha) A nice black leather left shoe that fits you. Drop it after a gacha roll to change the result to randomly the next or previous item on the wheel.
+#(Tag:meta)(Gacha) A nice black leather left shoe that fits you. Drop it after a gacha roll to change the result to randomly the next or previous item on the wheel.
 1102. Chaos's Other Shoe, 5.7, Generic
-#(Gacha) A nice black leather right shoe that fits you. When rolled, it lands on your head: lose your previous roll to reroll the ticket that gave you the shoe. You get to keep the shoe.
+#(Tag:meta)(Gacha) A nice black leather right shoe that fits you. When rolled, it lands on your head: lose your previous roll to reroll the ticket that gave you the shoe. You get to keep the shoe.
 1125. Scent Hound Whistle, 3.5, Generic
 #(Tag:meta)(Tree)(Meta:trace-name-use) A carved wooden hound whistle. One blow summons a tireless phantom scent hound that traces the route to the closest node matching a name, then fades; the whistle cracks after a single use.
 1103. Second Breakfast Box, 8.0, Generic
@@ -2221,7 +2221,7 @@
 1110. The Honest Die, 9.4, Generic
 #(Tag:card)A d20 that lands on exactly what the roller most needs (never what they want) in any game of chance they play for real stakes, dice, cards, coins, wagers, trials by lot. Staged or stakeless flips do nothing, and it reaches no further than the game: no meta-luck, no gacha pulls. Each roll also speaks one truth the roller most needs to hear, aloud, where everyone present can hear it.
 1111. The Triforce, 9.3, The Legend of Zelda
-#Three relics granting absolute expression of their bearer's dominant virtue: Power, Courage, Wisdom. United, one wish within the world's bounds. It arrives split across the world, you hold only what you can keep.
+#(Tag:divine)Three relics granting absolute expression of their bearer's dominant virtue: Power, Courage, Wisdom. United, one wish within the world's bounds. It arrives split across the world, you hold only what you can keep.
 1112. Command Block, 9.6, Minecraft
 #(Tag:command)Executes one written sentence on the world per redstone pulse, parsed with total literality. Needs power; needs precision; typos are cataclysms.
 1113. Zenith Blade, 8.9, Terraria
@@ -2235,7 +2235,7 @@
 1117. Eye of the Universe, 9.7, Outer Wilds
 #You know where it is and how to reach it. Enter, and seed the next universe with laws of your choosing. Single use; everything ends first.
 1118. The Moment, 9.5, Doctor Who
-#The Time Lord weapon with a conscience: it can unmake anything short of a fixed point, but it judges the wielder first and shows them the cost in full. Fail its judgment and it drops you home, disarmed.
+#(Tag:time)The Time Lord weapon with a conscience: it can unmake anything short of a fixed point, but it judges the wielder first and shows them the cost in full. Fail its judgment and it drops you home, disarmed.
 1119. Genesis Device, 9.0, Star Trek
 #(Tag:bio)Terraform a dead world to lush life in hours, or unmake a living one just as fast. Protomatter instability means inhabited targets may come out wrong; Starfleet will have questions either way.
 1120. DeLorean Time Machine, 8.9, Back to the Future
@@ -2245,7 +2245,7 @@
 1122. Gravitational Beam Emitter, 9.1, Blame
 #(Tag:gravity)(Tag:gun)(Tag:tech)(Tag:weapon)A sidearm firing gravitational-collapse beams that pierce planets end to end. Recoil and charge time scale with output, and silence is mandatory: everything hears a GBE shot.
 1123. Berserker Body, 8.6, Alita: Battle Angel
-#An ancient URM nanotech combat body, offered as a full replacement: superhuman strength, speed, and durability, plasma discharge, and self-repair that knits wounds mid-fight. Attunement is agonizing and demands a compatible nervous system; overuse runs the furnace into berserk overload.
+#(Tag:armor)(Tag:tech)An ancient URM nanotech combat body, offered as a full replacement: superhuman strength, speed, and durability, plasma discharge, and self-repair that knits wounds mid-fight. Attunement is agonizing and demands a compatible nervous system; overuse runs the furnace into berserk overload.
 1124. Damascus Blade, 8.2, Alita: Battle Angel
 #(Tag:blade)(Tag:weapon)A bracelet unfolding into a blade that cuts armor, cyborgs, and monsters like paper and never dulls. It has no guard and no mercy: in unskilled hands it endangers the wielder as much as the foe (Panzer Kunst training recommended).
 1126. Monsterbane Blade, 4.3, DnD

@@ -955,9 +955,9 @@
 478. Soul Vessel, 5.5, Hollow Knight
 #(Tag:power)(Tag:spirit)You are a vessel. You can absorb and channel "soul" to heal yourself by focusing or train to use it in Shaman spells such as Howling Wraiths, Soul Nails, short-range teleportation, and similar spells. You gain soul by injuring living beings, and your maximum storage scales with your maximum energy while remaining distinctly separate.
 479. Ambidextrous, 1.2, Generic
-#You are perfectly ambidextrous. You use both arms and hands as if both were dominant, and the same balance applies to all limbs, perfectly balanced, as all things should be.
+#(Tag:body)You are perfectly ambidextrous. You use both arms and hands as if both were dominant, and the same balance applies to all limbs, perfectly balanced, as all things should be.
 480. Total Overhaul, 3.3, Generic
-#You have received a body tune-up. Every aspect of your body upgrades, slightly increasing all physical stats and energy reserves and, most importantly, fixing all physical or genetic problems afflicting your body at the moment you roll this trait.
+#(Tag:body)You have received a body tune-up. Every aspect of your body upgrades, slightly increasing all physical stats and energy reserves and, most importantly, fixing all physical or genetic problems afflicting your body at the moment you roll this trait.
 481. Greater Beastkin, 4.4, Generic
 #(Tag:beastkin)(Tag:nature)(Tag:nature+)(Tag:perception+)(Tag:physical+)(Tag:race-change)Race Change - You are a Greater Beastkin, half beast and half whatever you are. You gain superhuman physical abilities and enhanced natural senses and instincts. You gain more affinity for nature-based abilities and spells, letting you use them more effectively. Your beast side is powerful too; even simple cat claws are tough as iron. (Chosen beast is decided by the writer, not an in-story choice)
 482. Noble Beastkin, 5.7, Generic
@@ -1275,15 +1275,15 @@
 637. Root Pact, 4.0, Generic
 #(Tag:meta)(Tag:nature)(Tree)(Meta:root-pact) Nodes within two connections of the Origin root unlock for no core, but cost ten times the points.
 638. Intelligent, 3.4, Stellaris
-#Your mind learns fast: research, engineering, and study all come noticeably easier.
+#(Tag:mental)Your mind learns fast: research, engineering, and study all come noticeably easier.
 639. Rapid Breeders, 3.0, Stellaris
-#Your kind multiplies quickly; growth, recovery, and repopulation outpace everyone.
+#(Tag:growth)Your kind multiplies quickly; growth, recovery, and repopulation outpace everyone.
 640. Mind over Matter, 5.6, Stellaris
 #(Tag:alter)(Tag:mental)(Tag:mind)Your mind touches the Shroud; latent psychic potential hums beneath every thought.
 641. Lithoid, 4.2, Stellaris
 #(Tag:earth)You are living rock: silicon flesh that shrugs off hunger and laughs at vacuum.
 642. Hive-Minded, 4.8, Stellaris
-#You are a node in a greater gestalt, sharing senses and purpose with the whole.
+#(Tag:mind)You are a node in a greater gestalt, sharing senses and purpose with the whole.
 643. Ocean-Born, 3.2, Stellaris
 #(Tag:water)Born to water worlds; you swim, dive, and work the seas better than any landwalker.
 644. Iron-Willed, 3.0, RimWorld
@@ -1291,11 +1291,11 @@
 645. Kind, 2.6, RimWorld
 #You lift everyone around you and never start social fights; even raiders hesitate.
 646. Psychopath, 3.8, RimWorld
-#No empathy, no problem: organ harvesting, butchering, and horror leave you untouched.
+#(Tag:mental)No empathy, no problem: organ harvesting, butchering, and horror leave you untouched.
 647. Cannibal, 3.4, RimWorld
-#Human meat is a delicacy and butchering people is honest work; corpses are groceries.
+#(Tag:necro)Human meat is a delicacy and butchering people is honest work; corpses are groceries.
 648. Arsonist, 2.8, RimWorld
-#You love fire a little too much and will occasionally go start one on purpose. Sorry.
+#(Tag:fire)You love fire a little too much and will occasionally go start one on purpose. Sorry.
 649. Strange Mood, 4.4, Dwarf Fortress
 #Fall into a fey trance, claim a workshop, and produce a priceless artifact from whatever is at hand.
 650. Traffic Engineer, 3.2, Cities Skylines

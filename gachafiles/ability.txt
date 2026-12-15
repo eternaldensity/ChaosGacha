@@ -399,7 +399,7 @@
 200. Sandshot, 1.1, Generic
 #(Tag:earth)Conjure and launch sand from your fingers at non-lethal but painful speeds.
 201. Desperado's Cloak, 2.2, Generic
-#Allows the user to summon a cloud of blinding sand around the user that they can see through. The more energy they expend, the larger the cloud and the longer it lasts.
+#(Tag:stealth)Allows the user to summon a cloud of blinding sand around the user that they can see through. The more energy they expend, the larger the cloud and the longer it lasts.
 202. Sandblast, 2.6, Generic
 #(Tag:earth)Launch blasts of high-velocity sand clouds that rend and shred metals and especially flesh.
 203. Death Valley Duster, 3.8, Generic
@@ -427,7 +427,7 @@
 214. Earth Burst, 2.6, Generic
 #(Tag:earth)Allows the user to explode the earth around them by striking the ground, creating explosions and generating shrapnel to maim opponents. The harder they strike the ground, the greater theiy can burst the earth.
 215. Earthen Artillery, 4.2, Pokemon
-#Allows the user to transmute the earth around them into spears, arrows, and spikes alongside a variety of shaped projectiles that shoot upwards and act as bombardments, dealing extra damage to flying opponents. The more energy they expend, the more bombardments they can unleash with greater power.
+#(Tag:earth)Allows the user to transmute the earth around them into spears, arrows, and spikes alongside a variety of shaped projectiles that shoot upwards and act as bombardments, dealing extra damage to flying opponents. The more energy they expend, the more bombardments they can unleash with greater power.
 216. Metalshape, 4.2, MHA
 #(Tag:earth)(Tag:kinesis)Allows the user to move and alter the shape of metals they are in contact with, making rebar act like a whip, a metal wall turn into a statue, turning your armor into a sword etc. the greater a mass they are trying to change the more energy they expend.
 217. Mud Manipulation, 3.4, Generic
@@ -967,7 +967,7 @@
 484. Phoenix Force, 8.5, Marvel
 #(Tag:avian)Hosts the Phoenix Force, source of all life and fire in the universe, but it exerts no control or influence over you; you simply channel its abilities.
 485. Sting, 8.2, Generic
-#Allows the user to imbue their projectiles with 'Sting', the ultimate weapon of the entities, making their projectile a multi-dimensional attack that can pierce any defense and barrier no matter what. Anything short of reality manipulation this ability will punch through easily.
+#(Tag:space)Allows the user to imbue their projectiles with 'Sting', the ultimate weapon of the entities, making their projectile a multi-dimensional attack that can pierce any defense and barrier no matter what. Anything short of reality manipulation this ability will punch through easily.
 486. Rally, 3.3, Generic
 #(Tag:buff)(Tag:mental)Emits a rousing cry that bolsters allies with lion-like courage and endless motivation, turning even a chef into a warrior able to fell a soldier.
 487. Cybele, 5.4, Fate
@@ -1099,7 +1099,7 @@
 550. Wither, 5.4, Generic
 #(Tag:necro)(Tag:poison)Emits a withering aura that drains vitality, breaks targets down internally, and disables regeneration, lingering like poison. With training, grows more potent and usable as a tangible attack.
 551. Sublimate Presence, 4.2, Generic
-#Melds your presence with the environment while still, making you nigh-impossible to discern from foliage or dirt.
+#(Tag:stealth)Melds your presence with the environment while still, making you nigh-impossible to discern from foliage or dirt.
 552. Mark, 2.7, Generic
 #(Tag:divination)Marks targets by touch, keeping perfect awareness of their location and distance while active.
 553. Future Sight, 5.9, One Piece
@@ -1205,7 +1205,7 @@
 603. Pearl Jam, 3.9, Generic
 #(Tag:alter)(Tag:recovery)Lets you imbue Pearl Jam into your cooking to drastically improve it. Based on food quality, ingredients, and your power, it gains effects like healing and curing illness.
 604. Projection, 3.8, Type Moon
-#Allows the user to wield the power of Projection Magic, letting them to construct the shape and form of an item that they are intimately and fully familiar with out of their Magical Energy, letting them create near replicas in the form of 'Phantasms' that start fading out of existence over time. The more powerful and complex an object is, the more energy is needed to project it.
+#(Tag:magic)Allows the user to wield the power of Projection Magic, letting them to construct the shape and form of an item that they are intimately and fully familiar with out of their Magical Energy, letting them create near replicas in the form of 'Phantasms' that start fading out of existence over time. The more powerful and complex an object is, the more energy is needed to project it.
 605. Structural Grasping, 3.1, Type Moon
 #(Tag:sense)Allows the user to enact Structural Grasping, letting them run through energy through an object or an item to acquire a detailed breakdown of their structure and design as if they were viewing its blueprint.
 606. Hound Nose, 2.6, Generic
@@ -1269,7 +1269,7 @@
 635. Susanoo, 4.6, Naruto
 #(Tag:spirit)Lets you form a humanoid energy construct around your body with exceptional defense for attack and defense, while retaining selective intangibility to act from inside. Starts skeletal, growing stronger and more complete with training.
 636. Eternal Mangekyo Sharingan - Sasuke, 6.1, Naruto
-#Allows the user to wield the power of the Mangekyo Sharingan of Sasuke Uchiha, a sharingan which has been perfected. In addition to granting extreme visual prowess, photographic memory, and the ability to cast illusions, the Mangekyo Sharingan of Sasuke allows the user to naturally use both the Amaterasu(Epic) and Susanoo(Elite) abilities without the need for ability slots for as long it is active. However, this ability is very taxing on the eyes and consumes Stamina, Vitality and Energy to stay active.
+#(Tag:mental)(Tag:ocular)Allows the user to wield the power of the Mangekyo Sharingan of Sasuke Uchiha, a sharingan which has been perfected. In addition to granting extreme visual prowess, photographic memory, and the ability to cast illusions, the Mangekyo Sharingan of Sasuke allows the user to naturally use both the Amaterasu(Epic) and Susanoo(Elite) abilities without the need for ability slots for as long it is active. However, this ability is very taxing on the eyes and consumes Stamina, Vitality and Energy to stay active.
 637. Susanoo Ribs, 3.7, Naruto
 #(Tag:spirit)Lets you form Susanoo's ribs from your energy as durable, selectively intangible defense you can attack from inside.
 638. Barrier, 4.8, Unordinary
@@ -1675,7 +1675,7 @@
 838. Octopus Physique, 3.2, Generic
 #(Tag:aquatic)(Tag:enhancer)(Tag:transformation)(Tag:water)Lets you transform into an octopus or octopus hybrid at will, gaining enhanced stats boosted underwater, independent body control, slow limb and organ regeneration, and other octopus traits.
 839. Minotaur Form, 4.7, Generic
-#Allows the user to take on the form of the Legendary Minatour, granting them tremendous strength, endurance and vitality in exchange for losing their inhibitions and greatly amplified impulses. In addition, while in this form they recover from wounds very quickly. With training the user may attain greater control over this form.
+#(Tag:transformation)Allows the user to take on the form of the Legendary Minatour, granting them tremendous strength, endurance and vitality in exchange for losing their inhibitions and greatly amplified impulses. In addition, while in this form they recover from wounds very quickly. With training the user may attain greater control over this form.
 840. Outgun, 2.4, Generic
 #(Tag:tech)(Tag:transformation)Lets you transmute touched material into any known gun plus bullets. Gun power scales with material quality.
 841. Capture Token, 4.5, Generic
@@ -2813,7 +2813,7 @@
 1410. Titan Shield, 4.8, Deus Ex
 #Project hardened dermal armor that shrugs off bullets and explosions while active, at a heavy energy cost.
 1411. Remote Hacking, 4.0, Deus Ex
-#Breach cameras, turrets, robots, and door panels from a distance without ever touching a terminal.
+#(Tag:tech)Breach cameras, turrets, robots, and door panels from a distance without ever touching a terminal.
 1412. CASIE, 3.6, Deus Ex
 #(Tag:mental)Read micro-expressions and pheromones to profile anyone mid-conversation, then nudge them toward the answer you wanted.
 1413. Psycast Skip, 3.8, RimWorld
@@ -2825,11 +2825,11 @@
 1416. Psycast Invisibility, 4.2, RimWorld
 #(Tag:stealth)Vanish from enemy perception entirely and walk through a raid unseen; attacking breaks the effect.
 1417. Word of Serenity, 3.4, RimWorld
-#Speak with irresistible calm that ends mental breaks on the spot and steadies volatile colonists.
+#(Tag:mental)Speak with irresistible calm that ends mental breaks on the spot and steadies volatile colonists.
 1418. Time Walk, 7.8, MTG
 #(Tag:time)Take an extra turn after this one. Two mana, one extra turn, and a permanent seat on every banned list.
 1419. Ancestral Recall, 7.4, MTG
-#Target player draws three cards. One blue mana for the most efficient draw spell ever printed.
+#(Tag:magic)Target player draws three cards. One blue mana for the most efficient draw spell ever printed.
 1420. Counterspell, 4.4, MTG
 #(Tag:anti-magic)(Tag:magic)Counter target spell. Two blue mana that simply says no to anything.
 1421. Swords to Plowshares, 4.2, MTG
@@ -2845,7 +2845,7 @@
 1426. Chameleon Cloak, 3.6, Divinity Original Sin
 #(Tag:stealth)Blend perfectly into the surroundings, turning invisible for two turns unless you attack or cast.
 1427. Chicken Claw, 3.0, Divinity Original Sin
-#Polymorph an enemy into a clucking chicken that wanders helplessly for its turn.
+#(Tag:transformation)Polymorph an enemy into a clucking chicken that wanders helplessly for its turn.
 1428. Tentacle Lash, 3.4, Divinity Original Sin
 #Sprout a tentacle that lashes distant enemies for damage and disarms them.
 1429. Bull Horns, 2.8, Divinity Original Sin
@@ -2867,7 +2867,7 @@
 1437. Silent Strike, 3.0, Horizon Zero Dawn
 #(Tag:kinetic)(Tag:stealth)Takedown unaware machines and humans from stealth for massive damage.
 1438. Survivalist, 2.6, Tomb Raider
-#Hunter vision that highlights enemies, animals, traps, and salvage through the environment.
+#(Tag:sense)Hunter vision that highlights enemies, animals, traps, and salvage through the environment.
 1439. Loop Memory, 5.0, I Was a Teenage Exocolonist
 #(Tag:mental)(Tag:time)Retain skills, relationships, and knowledge across loops of your life on Vertumna, redoing years better each time.
 1440. Seeker Subroutine, 3.4, Tron 2.0
@@ -2883,7 +2883,7 @@
 1445. Summon Tsunami, 5.4, Cities Skylines
 #(Tag:summon)Call down a city-devouring tsunami wave, then watch the flooded districts from your disaster overview.
 1446. Firewall, 3.2, Tron 2.0
-#Equip a defensive subroutine that hardens your disc against hostile code and viral attacks.
+#(Tag:tech)Equip a defensive subroutine that hardens your disc against hostile code and viral attacks.
 1447. Timeline Shift, 5.8, Life is Strange
 #Shift yourself between two parallel timelines, carrying objects and consequences across with you.
 1448. Eldritch Constructs, 4.6, MCU
@@ -2909,21 +2909,21 @@
 1458. Vortessence, 4.4, Half-Life
 #Channel the Vortessence to knit wounds closed and throw crackling green lightning alike.
 1459. Xen Transit, 5.6, Half-Life
-#Slip between Earth and the border world Xen, stepping across like the Nihilanth shuffled you there.
+#(Tag:space)Slip between Earth and the border world Xen, stepping across like the Nihilanth shuffled you there.
 1460. Antlion Pheromones, 3.0, Half-Life
-#Exude the scent-command that turns nearby antlions into your obedient swarm.
+#(Tag:command)Exude the scent-command that turns nearby antlions into your obedient swarm.
 1461. Screw Attack, 5.9, Metroid
 #Launch into a spinning somersault charge that shreds through anything it touches while you stay invincible throughout. You cannot steer mid-spin, and landing somewhere awkward is your own problem.
 1462. Space Jump, 5.2, Metroid
 #(Tag:movement)(Tag:space)Jump again in midair as often as you like while spinning, each leap matching a grounded jump. Works only while moving; stall and you fall.
 1463. Shinespark, 5.6, Metroid
-#Store a full sprint's momentum, then launch yourself as an invincible supersonic projectile in a chosen direction until something very solid stops you. Charging takes a few seconds of uninterrupted running.
+#(Tag:kinetic)(Tag:movement)Store a full sprint's momentum, then launch yourself as an invincible supersonic projectile in a chosen direction until something very solid stops you. Charging takes a few seconds of uninterrupted running.
 1464. Flash Shift, 5.1, Metroid
 #(Tag:teleport)Blink a short distance instantly, up to three times before touching ground resets the count. Each shift preserves your momentum and can aim any direction including straight up.
 1465. Proliferate, 5.5, MTG
 #Add one more counter of each kind already present on anything you choose: charges, poison, energy reserves, fading timers, all of it. Cannot create a counter type that isn't already there.
 1466. Populate, 5.2, MTG
-#Create a copy of a token, summon, or other expendable minion you own, identical down to its remaining duration. One copy per use.
+#(Tag:summon)Create a copy of a token, summon, or other expendable minion you own, identical down to its remaining duration. One copy per use.
 1467. Overload, 5.8, MTG
 #Scale any single-target effect you produce to strike every valid target instead, at triple the energy cost. Friend and foe alike, no exceptions.
 1468. Cipher, 5.4, MTG
@@ -2951,13 +2951,13 @@
 1479. Static Cling, 0.3, Generic
 #(Tag:electric)Your clothes cling statically at dramatic moments. Dryer sheets help for an hour.
 1480. Earworm, 0.4, Generic
-#Plant a jingle in someone's head for about an hour. They will hum it. Everyone will know why.
+#(Tag:mental)(Tag:sound)Plant a jingle in someone's head for about an hour. They will hum it. Everyone will know why.
 1481. Warm Hands, 0.3, Generic
 #Your hands are always warm. Comforting in winter; melts chocolate in summer.
 1482. Hiccup, 0.2, Generic
-#Give someone the hiccups for about a minute. No cure assists.
+#(Tag:debuff)Give someone the hiccups for about a minute. No cure assists.
 1483. Squeak, 0.2, Generic
-#Your shoes squeak on command. Stealth is not an option while shod.
+#(Tag:sound)Your shoes squeak on command. Stealth is not an option while shod.
 1484. Wrinkle, 0.3, Generic
 #Smooth wrinkles from clothing by touch. Does not work on skin, no matter how often asked.
 1485. Asgard Beam, 5.5, Stargate
@@ -2969,7 +2969,7 @@
 1488. Witcher Signs, 5.4, The Witcher
 #(Tag:magic)Cast the five witcher signs with a gesture: stunning Aard, burning Igni, trapping Yrden, shielding Quen, and charming Axii. Simple, fast, and weaker than true sorcery.
 1489. Heroism, 5.5, Warcraft
-#Drive allies into a mass battle frenzy: greatly quickened strikes and movement for under a minute, then exhaustion. One chorus per battle; the drums remember.
+#(Tag:sound)Drive allies into a mass battle frenzy: greatly quickened strikes and movement for under a minute, then exhaustion. One chorus per battle; the drums remember.
 1490. Psionics, 5.6, XCOM
 #(Tag:mental)Break minds at range: panic rookies, dominate the weak-willed, and detonate Rift anomalies. Each intrusion risks feedback that stuns you instead.
 1491. Psionic Storm, 5.8, StarCraft
@@ -2993,13 +2993,13 @@
 1500. Garden of Forking Paths, 9.1, Generic
 #(Tag:mental)Live out the next 10 minutes in up to three parallel previews, then choose which one becomes real; the others fade, but you keep all three memories. Once per week.
 1501. Unwritten, 9.3, Generic
-#Erase yourself from one written record, memory, or contract across a whole world: every copy, every mind. It undoes nothing that happened, only all record and recall of it. One record-set per 30 days.
+#(Tag:mental)Erase yourself from one written record, memory, or contract across a whole world: every copy, every mind. It undoes nothing that happened, only all record and recall of it. One record-set per 30 days.
 1502. Erasure, 8.7, MHA
-#While you look unblinkingly at a target, their powers stop working: quirks, and by extension most supernatural abilities below Divine rank, simply switch off. Blink and it lapses; dry eye is the occupational hazard.
+#(Tag:ocular)While you look unblinkingly at a target, their powers stop working: quirks, and by extension most supernatural abilities below Divine rank, simply switch off. Blink and it lapses; dry eye is the occupational hazard.
 1503. Domain Expansion: Unlimited Void, 9.1, Jujutsu Kaisen
 #(Tag:dark)Raise a barrier some 200 meters across around yourself for up to a few minutes at ruinous energy cost. Everyone inside but you is flooded with infinite information: they perceive everything and can do nothing, no movement, no powers, no resistance, while your strikes inside cannot miss. Mindless, formless, or incorporeal beings have nothing to flood and walk through it unaffected.
 1504. Instrumentality, 9.4, Evangelion
-#Dissolve the boundaries between all souls in range into one gestalt consciousness, held or released at your decision. Anyone with sufficient sense of self can reject it.
+#(Tag:spirit)Dissolve the boundaries between all souls in range into one gestalt consciousness, held or released at your decision. Anyone with sufficient sense of self can reject it.
 1505. SAVE Point, 9.0, Undertale
 #(Tag:time)Anchor a SAVE; die and you reload there with full memory while the world resets around you. Each load frays something: someone always half-remembers.
 1506. Gold Experience Requiem, 9.2, JoJo
@@ -3262,3 +3262,5 @@
 #(Tag:enhancer)(Tag:meta)(Tag:transformation)Allows the user to transform into an empowered monstrous form by submitting a willing "Master" and borrowing their energy. In this form, all of their physical abilities are enhanced, and they gain an extra ability based on the ability of their "Master" that is between Uncommon and Elite rarity. Maintaining this form strains the user's body and consumes their stamina greatly. Once the transformation is dispelled, the "Master" is compelled to reward the User according to their inner desires, proportional to the service they rendered to them.
 1655. Eternal Chains, 5.7, Chained Soldier
 #(Tag:buff)(Tag:enhancer)(Tag:summon)(Tag:transformation)Allows the user to transform a defeated or submitted target into their "Slave", which is done by the target performing an act of submission. The slave will gain a great boost to their physical abilities when under the command of the User, but whenever the Slave fulfills an order or mission, the User must reward them proportionally to their service. If this ability is used on a humanoid, the target will transform into an empowered version of themselves and will be under the same stipulations as above, but their transformation is temporary and consumes the User's energy to stay active and fuel their abilities. A slave can only be released in death.
+1656. Bad Apple!!, 0.9, Touhou
+#(Tag:sound)Make something you focus on that could conceivably display a changing image or make sounds play Bad Apple.
