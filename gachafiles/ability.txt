@@ -395,7 +395,7 @@
 198. Extinction Meteors, 5.2, Generic
 #(Tag:earth)Bring down giant meteors for massive devastation and damage. Mass, power and speed depend on energy expended. Quite expensive to use.
 199. Pocket Sand, 0.4, Generic
-#(Tag:earth)Conjure and launch a handful of sand from your hands. Shouting "pocket sand!" while doing so might make it stronger.
+#(Tag:earth)Conjure and fling a handful of blinding sand into a target's face from a few steps away; the grit stings their eyes and spoils their aim for a moment. Shouting "pocket sand!" first doesn't change the effect, but it does make you feel better about it.
 200. Sandshot, 1.1, Generic
 #(Tag:earth)Conjure and launch sand from your fingers at non-lethal but painful speeds.
 201. Desperado's Cloak, 2.2, Generic
@@ -2937,7 +2937,7 @@
 1472. Nightlight, 0.3, Generic
 #(Tag:light)Glow faintly in the dark, about as bright as a nightlight. Cannot be switched off while you sleep.
 1473. Itch, 0.2, Generic
-#Inflict a mild itch on a target once per day. Somehow they always know it was you.
+#Inflict a mild itch on one target in sight, once per day. It lasts an hour and nothing short of magic cures it early; the victim always knows it was you, which is the price of the trick.
 1474. Sneeze, 0.3, Generic
 #Induce a single sneeze in someone nearby. Useless in combat, devastating in libraries.
 1475. Fizz, 0.4, Generic

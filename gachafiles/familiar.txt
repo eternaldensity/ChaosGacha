@@ -1045,9 +1045,9 @@
 523. Tribble, 0.5, Star Trek
 #A cooing ball of fur that eats grain and multiplies if overfed. Do not overfeed it.
 524. Adipose, 0.4, Doctor Who
-#A tiny waddling fat blob. Harmless, hungry, and weirdly cheerful about both.
+#A tiny waddling blob of living fat: completely harmless in a fight, endlessly hungry, and cheerful about both. It eats anything you feed it, follows you everywhere, and makes a convenient disposal for scraps.
 525. Woodsprite, 0.3, James Cameron's Avatar
-#(Tag:small-size)A floating seed that follows the pure-hearted and lands on you approvingly. No further function known.
+#(Tag:small-size)A floating, glowing seed-spirit that drifts after you and lands on your shoulder approvingly. It sheds soft light in darkness and calms nearby animals and plants, but it has no combat value at all.
 526. Desert Mouse, 0.4, Dune
 #(Tag:beast)A kangaroo mouse that survives anything dry. Hoards crumbs with desert discipline.
 527. T-1, 0.5, Terminator
@@ -1059,17 +1059,17 @@
 530. Mimic (mug), 0.4, Prey
 #(Tag:amorphous)(Tag:shapeshifter)A shapeshifter stuck as a coffee mug. Forgets how to turn back for hours at a time.
 531. XCOM Rookie, 0.4, XCOM
-#Misses 95% of shots and panics photogenically. Somehow survives.
+#An XCOM rookie: misses 95% of its shots, panics spectacularly under fire, and against all odds and statistics survives. Treat it as a lucky charm that occasionally fires a weapon.
 532. Roach (distant), 0.4, The Witcher
-#Comes when whistled, from very far away, eventually. Loyal at range.
+#Your horse. Whistle and it comes to you - from wherever you left it, however absurd the distance or obstacle, though never quickly. A loyal mount that always finds its way back.
 533. Nug (royal), 0.3, Dragon Age
-#A tiny royal rabbit-pig that demands lettuce and receives it.
+#A tiny royal rabbit-pig that demands lettuce and, being royalty, receives it. Its nose finds edible plants and vegetables nearby, and its displeasure is a squeal audible across a whole castle.
 534. Mockingjay (tone-deaf), 0.4, The Hunger Games
 #Copies tunes off-key with total confidence. Nobody has the heart to stop it.
 535. Direwolf Pup (runt), 0.5, Game of Thrones
-#Smallest of the litter and fierce about snacks. Will grow; slowly.
+#The runt of a direwolf litter: small now, but it will grow into a horse-sized predator with time. Already it has a keen nose for prey, teeth bigger than its dignity, and fierce loyalty to whoever feeds it.
 536. Palisman (sleepy), 0.4, The Owl House
-#A bat palisman asleep twenty hours a day. The other four hours it judges you.
+#A bat palisman carved from enchanted wood: a magical familiar that can fly, carry a small object, and lend a little power to a witch's staff. It is awake four hours a day. It spends them judging you.
 537. Fairy (common), 0.3, Touhou
 #(Tag:fae)A weak common fairy. Revives shortly after every beating, annoyingly cheerful about it.
 538. Goblin (illiterate), 0.4, Pathfinder
@@ -1077,29 +1077,29 @@
 539. Peasant (pitchfork), 0.2, DnD
 #Has a pitchfork and fears everything. Mobs only if at least forty others join first.
 540. Boo, 0.3, Baldur's Gate
-#A miniature giant space hamster squeaking tactical advice. The tactics are sound.
+#A miniature giant space hamster whose squeaks are sound tactical advice: it spots ambushes, calls target priority, and knows when to run. It cannot fight, but it will not stop optimizing your plans.
 541. Morte, 0.4, Planescape
-#A floating skull that complains constantly and knows things. Mostly complains.
+#A floating, wisecracking skull stuffed with lore: ask and it recites facts about people, planes, magic or history, then complains about the question. No hands, no body, no filter.
 542. Peon, 0.3, Warcraft
 #Gathers resources slowly and asks if something needs doing. Something always does.
 543. SCV (cowardly), 0.3, StarCraft
 #A pudgy terran worker: mines resources and builds, repairs, or upgrades structures and gear, if slowly. Flees loudly at the first sign of trouble, which makes it an excellent alarm system.
 544. Poro, 0.4, League of Legends
-#Round, friendly, and tongue-first. Loves snacks; fears nothing, understands less.
+#A round, friendly ball of fur with a tongue bigger than its body: it loves snacks, fears nothing, and understands less. It cannot fight, but its absurd good cheer lifts the mood of anyone who sees it.
 545. Dodo, 0.3, Ark
-#Level one forever. Waddles directly into danger with total confidence.
+#A dodo: it cannot fight or fly, waddles straight into danger with total confidence, and survives mostly through sheer obliviousness. It makes excellent bait.
 546. Peeper, 0.3, Subnautica
-#A big-eyed fish that watches you. Just watches.
+#A big-eyed fish that follows you through water and watches everything you do. It has no combat value, but its huge eyes see clearly in the dark depths and it never blinks first.
 547. Keeper, 0.5, Mass Effect
-#(Tag:golem)(Tag:tech)A silent Citadel keeper tending machines. Ignores you completely, which is the job.
+#(Tag:golem)(Tag:tech)A silent Citadel keeper that tends machinery and ignores you completely - which is exactly the job. It keeps any machine you own running smoothly, and will not answer questions, fight, or stop working.
 548. Gonk Droid, 0.4, Star Wars
 #A power droid saying only "gonk". Charges small devices very slowly.
 549. Zoomer, 0.4, Metroid
 #Crawls walls and ceilings harmlessly. Startles easily; startles you in return.
 550. Storm Crow, 0.5, MTG
-#(Tag:avian)(Tag:electric)A crow that eats grain and judges your plays. Strictly worse than it thinks.
+#(Tag:avian)(Tag:electric)A grain-eating crow that scouts ahead, carries small objects, and jeers at your plays. In a fight it is a small, fast flyer - strictly worse than it thinks it is, which has never once stopped it.
 551. Shade, 0.5, Hades
-#(Tag:dark)(Tag:incorporeal)A mewling dead soul, faintly green. Company, of a sort.
+#(Tag:incorporeal)(Tag:dark)A mewling dead soul from the underworld, faintly green and wholly pathetic: it keeps you company, cannot fight, and complains softly in the corner. It is at least loyal.
 552. Grunt (sleeping), 0.3, Halo
 #A squat, methane-breathing Unggoy in a respirator mask; not remotely human. Naps through briefings, wakes screaming at nothing, and needs a visible nap schedule (plus a methane feed to breathe).
 553. Cylon Raider, 5.2, Battlestar Galactica

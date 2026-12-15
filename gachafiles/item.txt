@@ -1825,17 +1825,17 @@
 913. Tearblaster, 3.6, Horizon Zero Dawn
 #(Tag:gun)(Tag:weapon)Close-range cannon blast that rips armor plates and components clean off.
 914. Black Lotus, 8.6, MTG
-#(Tag:magic)Sacrifice it for three mana of any color. The most famous cardboard on Earth.
+#(Tag:magic)A black lotus flower that, when crushed, releases three units of mana in any colour mix you choose - a huge burst of magical fuel for spells, items or abilities at once. The most famous card in Magic: The Gathering.
 915. Mox Pearl, 7.2, MTG
-#(Tag:magic)Zero-mana artifact that taps for white. Power Nine fast mana.
+#(Tag:magic)A palm-sized pearl artifact that produces one unit of white mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 916. Mox Ruby, 7.2, MTG
-#(Tag:magic)Zero-mana artifact that taps for red. Power Nine fast mana.
+#(Tag:magic)A palm-sized ruby artifact that produces one unit of red mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 917. Mox Sapphire, 7.4, MTG
-#(Tag:magic)Zero-mana artifact that taps for blue; the priciest of the five Moxen.
+#(Tag:magic)A palm-sized sapphire artifact that produces one unit of blue mana - magical fuel for spells, items and abilities - then recharges within a minute. The priciest of the five Moxen and, like them, part of the Power Nine.
 918. Mox Jet, 7.2, MTG
 #(Tag:vehicle)Zero-mana artifact that taps for black. Power Nine fast mana.
 919. Mox Emerald, 7.2, MTG
-#(Tag:magic)Zero-mana artifact that taps for green. Power Nine fast mana.
+#(Tag:magic)A palm-sized emerald artifact that produces one unit of green mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 920. Charge Rifle, 4.4, RimWorld
 #(Tag:gun)(Tag:movement)(Tag:weapon)Spacer-tech pulse rifle that outshoots anything short of a charge lance.
 921. Charge Lance, 4.8, RimWorld
@@ -1999,7 +1999,7 @@
 1000. Polar Express, 4.6, The Polar Express
 #(Tag:railway)A Christmas Eve steam train to the North Pole for children who still believe loudly enough.
 1001. Orient Express, 3.6, Agatha Christie
-#(Tag:railway)The Simplon-Orient luxury express, first class only, murderer probably included.
+#(Tag:railway)The Simplon-Orient luxury express: a first-class sleeper train that carries you anywhere with rails, comfortable and staffed. Its passenger list is drawn from the gacha and regularly includes at least one murderer - the train is safe, the company is not.
 1002. Source Code, 5.4, Source Code
 #(Tag:railway)(Tag:tech)A program that drops your mind into a doomed train passenger's final eight minutes, looping with memories intact until you find the bomb. Your body waits safely outside.
 1003. Jules Verne Time Train, 7.2, Back to the Future
@@ -2101,27 +2101,27 @@
 1051. Hotel Pen, 0.1, Generic
 #(Tag:mundane)Writes for exactly one signature, then gives up. Stolen legally.
 1052. Traffic Cone (mini), 0.3, Generic
-#A miniature traffic cone. Directs nothing; respected by no one.
+#A miniature traffic cone, six inches tall: it directs no traffic and commands no respect, but it marks a spot clearly and fits in a pocket.
 1053. Single Chopstick, 0.2, Generic
 #One chopstick. Pairs with nothing. Stabs adequately.
 1054. Deflated Balloon, 0.2, Generic
-#A balloon with no air and no squeak left. Pops only emotionally.
+#A limp, deflated balloon: it holds no air, makes no squeak, and cannot pop. It can still be tied, stuffed in a pocket, or worn as a very sad hat.
 1055. USB Cable (wrong end), 0.3, Generic
 #(Tag:tech)Both ends are the wrong end. Data transfer is theoretical.
 1056. Takeout Menu (closed), 0.2, Generic
-#Menu for a restaurant that closed years ago. The pictures still look good.
+#A takeout menu from a restaurant that closed years ago: every dish pictured looks delicious and none of it can be ordered. At least it is a free source of food ideas.
 1057. Empty Missile Tank, 0.4, Metroid
 #(Tag:vehicle)An empty missile expansion tank. Holds sandwiches now.
 1058. Oxygen Candle (half), 0.5, The Expanse
 #Half a chemical oxygen candle. Burns fifteen minutes of thin, tinny air.
 1059. Unobtanium Pebble, 0.3, James Cameron's Avatar
-#A pebble of unobtanium too small to interest anyone. Worth: one (1) pebble.
+#A pebble of unobtanium - the impossibly tough, impossibly valuable alien mineral - in a piece too small to interest anyone. It is indestructible, weighs almost nothing, and is worth exactly one pebble.
 1060. Stillsuit Patch Kit, 0.4, Dune
 #(Tag:tool)Patches stillsuit leaks adequately. Does not patch the wearer's complaining.
 1061. Mud (thermal), 0.5, Predator
 #(Tag:earth)Special mud that hides body heat from thermal vision while wet. Dries fast; reapply under fire.
 1062. Endoskeleton Finger, 0.4, Terminator
-#One hyperalloy finger. Points accusingly. Cannot be bent, broken, or returned.
+#One hyperalloy finger from a Terminator endoskeleton: unbreakable, unbendable, and impossible to return. It points accusingly, and makes an indestructible pry bar for small spaces.
 1063. Sonic Screwdriver (dead), 0.6, Doctor Who
 #(Tag:sound)(Tag:tool)Does everything except work: the battery is dead and replacements don't exist. Still excellent for pointing.
 1064. Talkie Toaster, 0.5, Red Dwarf
@@ -2133,9 +2133,9 @@
 1067. MALP (stuck), 0.5, Stargate
 #A probe stuck in a ditch just past the event horizon. Telemetry works; retrieval does not.
 1068. Cylon Toaster (quiet), 0.4, Battlestar Galactica
-#(Tag:mundane)Makes toast and says nothing. The silence is the point. Probably.
+#(Tag:mundane)A toaster built from a Cylon Centurion's head: it makes perfect toast and never says a word. No beeps, no alerts, no announcements - the silence is the point.
 1069. Encyclopedia Galactica (abridged), 0.5, Foundation
-#Abridged to one volume. Covers everything briefly and nothing usefully.
+#The Encyclopedia Galactica compressed into a single volume: an entry on every topic imaginable, each one a sentence or two long. Excellent for naming things, useless for actually doing them.
 1070. Knife Missile (blunt), 0.6, Culture
 #(Tag:blade)(Tag:weapon)A formerly godlike smart munition, now blunt and docile. Follows you like a duckling.
 1071. DRD (lost), 0.4, Farscape
@@ -2147,7 +2147,7 @@
 1074. Joja Cola, 0.2, Stardew Valley
 #Corporate cola. Restores a sip of energy and a pang of guilt.
 1075. Bonesaw, 0.5, MTG
-#(Tag:bio)A bone saw granting +1/+0. Rusty, loud, and eager.
+#(Tag:bio)A rusty bone saw that makes its wielder's attacks land a little harder (+1 power) without any extra protection (+0 toughness). A cheap, common weapon: loud, eager, and best used on something already down.
 1076. Shiv (dull), 0.4, Riddick
 #(Tag:blade)(Tag:dagger)A dull shiv. Shanks poorly. Intimidates only the already intimidated.
 1077. Lethe Water (sip), 0.5, Hades

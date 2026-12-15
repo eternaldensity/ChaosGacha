@@ -675,19 +675,19 @@
 338. Running Down Corridors, 0.4, Doctor Who
 #(Tag:movement)You know how to run down corridors with purpose while shouting explanations. You are slightly faster when pursued and never lose your breath mid-explanation.
 339. Small Talk, 0.2, Generic
-#Sustain conversations about the weather indefinitely. Any other topic ends them.
+#You know how to keep a conversation about the weather going indefinitely; any other topic ends it within a minute. Excellent for defusing tension, useless for anything else.
 340. Power Nap, 0.3, Generic
-#Fall asleep anywhere in under a minute and wake in ten, mostly refreshed. Loud noises void the warranty.
+#You know how to fall asleep anywhere in under a minute and wake after ten, refreshed enough to keep going. Loud noises wake you early and leave you groggy.
 341. Microwave Timing, 0.2, Generic
-#Stop the microwave with one second left, usually. The beep fears you, mostly.
+#You know microwave timing down to the second: you can stop it with exactly one second left, most of the time. The beep never surprises you.
 342. Coin Spin, 0.3, Generic
-#Spin a coin on a table and catch it about half the time.
+#You know how to spin a coin on a table and how to catch it, succeeding about half the time - a coin flip's odds with a flourish.
 343. Stone Skip, 0.3, Generic
-#Skip a stone once on calm water. Twice, if nobody is watching.
+#You know how to pick flat stones and skip them once across calm water; with no audience watching, twice.
 344. Pen Spinning, 0.2, Generic
-#Spin a pen around your thumb. You drop it four times out of five.
+#You know the mechanics of pen spinning - thumb around, fountain, sonic - and can land the basic tricks, though you still drop the pen four times out of five.
 345. Speed Walking, 0.3, Generic
-#(Tag:movement)Walk just below a jog without technically running. Race walkers nod respectfully.
+#(Tag:movement)You know the technique of race walking: moving just below a jog without ever technically running, and you can keep it up for hours.
 346. Cyber Warfare, 5.3, Ghost in the Shell
 #(Tag:tech)Hack cyberbrains, drones, and networks mid-combat: spoof senses, hijack limbs, and ghost-dive opposition hackers. Air-gapped targets just laugh.
 347. Overwatch, 5.3, XCOM
