@@ -23,7 +23,8 @@ Content:
   --limit N                  randomly sample at most N entries
 
 Placement:
-  --layout {random,mesh}     node/edge layout (default: random)
+  --layout {random,mesh,mesh-shells}
+                             node/edge layout (default: random)
   --radius F                 sphere radius (normalized units, default 10.0)
   --distance-variance F      radial jitter as a fraction of radius (0..1;
                              default 0.05)
@@ -41,6 +42,19 @@ Placement:
                              auto-sizing the spacing (default 0.6)
   --mesh-degree-cap N        keep at most N of a node's 12 mesh neighbours
                              (0 = all, default 6)
+
+  shell layout (--layout mesh-shells) buckets entries by rarity and grows
+  each bucket as a branching shell of clumps through the mesh:
+  --shell-bucket-width F     rarity units per bucket/shell (default 0.75)
+  --shell-mix F              fraction of entries swapped to nearby buckets
+                             (default 0.15)
+  --shell-mix-reach N        how many buckets away mixing can move entries
+                             (default 1)
+  --shell-min-thickness F    minimum shell depth in radius units (default 0.5)
+  --shell-split-fronts N     frontier width at which a branch splits
+                             (default 10)
+  --shell-outward F          bias toward growing outward rather than
+                             sideways (default 0.6)
 
 Links:
   --degree-dist {constant,poisson,powerlaw}
@@ -547,6 +561,102 @@ def fcc_sites(radius, spacing):
     return sites, neighbours
 
 
+def mesh_sites(radius, n, params):
+    """Size the tetrahedral mesh: (sites, neighbours, edge length).
+
+    The spacing is explicit (--mesh-spacing) or solved so n entries occupy
+    --mesh-fill of the ball's sites (FCC density is sqrt(2)/spacing^3)."""
+    fill = max(0.05, min(1.0, params.get("mesh_fill", 0.6)))
+    volume = 4.0 / 3.0 * math.pi * radius ** 3
+    spacing = params.get("mesh_spacing") or 0.0
+    explicit = spacing > 0
+    if not explicit:
+        spacing = (math.sqrt(2.0) * volume * fill / n) ** (1.0 / 3.0)
+    sites, neighbours = fcc_sites(radius, spacing)
+    while len(sites) < n:
+        if explicit:
+            sys.exit(f"--mesh-spacing {spacing:g} leaves {len(sites)} mesh "
+                     f"sites for {n} entries; use a smaller spacing")
+        spacing *= 0.95
+        sites, neighbours = fcc_sites(radius, spacing)
+    print(f"  mesh: {len(sites)} sites, edge length {spacing:.4f}", flush=True)
+    return sites, neighbours, spacing
+
+
+def mesh_edges(nodes, node_site, neighbours, params, rng):
+    """Mesh edges between occupied sites, thinned to the degree cap, then
+    bridge edges across the lattice to connect components when requested.
+    Returns (edges, adjacency)."""
+    n = len(nodes)
+    cap = params.get("mesh_degree_cap") or 12
+    occ = {si: idx for idx, si in enumerate(node_site)}
+    pairs = [(si, sj) for si in range(len(neighbours)) for sj in neighbours[si]
+             if sj > si]
+    rng.shuffle(pairs)
+    adj = [set() for _ in range(n)]
+    edges = []
+    for si, sj in pairs:
+        a, b = occ.get(si), occ.get(sj)
+        if a is None or b is None or a == b:
+            continue
+        if len(adj[a]) >= cap or len(adj[b]) >= cap:
+            continue
+        d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
+        edges.append({"a": a, "b": b, "d": round(d, 6)})
+        adj[a].add(b)
+        adj[b].add(a)
+
+    if not params["connect"] or n <= 1:
+        return edges, adj
+
+    parent = list(range(n))
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[ra] = rb
+
+    for e in edges:
+        union(e["a"], e["b"])
+    while len({find(i) for i in range(n)}) > 1:
+        sizes = Counter(find(i) for i in range(n))
+        target = min(sizes, key=sizes.get)
+        seen, queue = {}, deque()
+        for i in range(n):
+            if find(i) != target or node_site[i] in seen:
+                continue
+            seen[node_site[i]] = i
+            queue.append(node_site[i])
+        hit = None
+        while queue and hit is None:
+            v = queue.popleft()
+            origin = seen[v]
+            for w in neighbours[v]:
+                if w in seen:
+                    continue
+                seen[w] = origin
+                b = occ.get(w)
+                if b is not None and find(b) != target:
+                    hit = (origin, b)
+                    break
+                queue.append(w)
+        if hit is None:
+            break
+        a, b = hit
+        d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
+        edges.append({"a": a, "b": b, "d": round(d, 6), "bridge": True})
+        adj[a].add(b)
+        adj[b].add(a)
+        union(a, b)
+    return edges, adj
+
+
 def generate_mesh_tree(items, params, rng):
     """Place entries on an equilateral tetrahedral mesh and link neighbours.
 
@@ -563,23 +673,7 @@ def generate_mesh_tree(items, params, rng):
     rmin = min(i["rarity"] for i in items)
     rmax = max(i["rarity"] for i in items)
     span = (rmax - rmin) or 1.0
-
-    fill = max(0.05, min(1.0, params.get("mesh_fill", 0.6)))
-    volume = 4.0 / 3.0 * math.pi * radius ** 3
-    spacing = params.get("mesh_spacing") or 0.0
-    explicit = spacing > 0
-    if not explicit:
-        # FCC density is sqrt(2)/spacing^3, so n/fill sites need
-        # spacing = (sqrt(2) * volume * fill / n)^(1/3).
-        spacing = (math.sqrt(2.0) * volume * fill / n) ** (1.0 / 3.0)
-    sites, neighbours = fcc_sites(radius, spacing)
-    while len(sites) < n:
-        if explicit:
-            sys.exit(f"--mesh-spacing {spacing:g} leaves {len(sites)} mesh "
-                     f"sites for {n} entries; use a smaller spacing")
-        spacing *= 0.95
-        sites, neighbours = fcc_sites(radius, spacing)
-    print(f"  mesh: {len(sites)} sites, edge length {spacing:.4f}", flush=True)
+    sites, neighbours, _spacing = mesh_sites(radius, n, params)
 
     # --- assign entries to sites by radial rank ---
     # A uniform mesh has few sites near the centre (the ball's volume grows
@@ -612,73 +706,234 @@ def generate_mesh_tree(items, params, rng):
             "r": round(site["r"], 6),
         })
 
-    # --- mesh edges, thinned to the degree cap in random order ---
-    cap = params.get("mesh_degree_cap") or 12
-    occ = {si: idx for idx, si in enumerate(site_of)}
-    pairs = [(si, sj) for si in range(len(sites)) for sj in neighbours[si]
-             if sj > si]
-    rng.shuffle(pairs)
-    adj = [set() for _ in range(n)]
-    edges = []
-    for si, sj in pairs:
-        a, b = occ.get(si), occ.get(sj)
-        if a is None or b is None or a == b:
+    edges, adj = mesh_edges(nodes, site_of, neighbours, params, rng)
+    return nodes, edges, [len(adj[i]) for i in range(n)]
+
+
+def split_branch(branch, sites, rng):
+    """Split a clump in half by a random plane through its frontier.
+
+    The parent keeps one half (sites and fronts); the returned branch gets
+    the other, so the two can grow apart in later shells."""
+    fronts = list(branch["fronts"])
+    if len(fronts) < 2:
+        return {"sites": set(branch["sites"]), "fronts": set()}
+    cen = tuple(sum(sites[s]["pos"][k] for s in fronts) / len(fronts)
+                for k in range(3))
+    axis = norm3(tuple(rng.uniform(-1.0, 1.0) for _ in range(3)))
+
+    def side(s):
+        return sum((sites[s]["pos"][k] - cen[k]) * axis[k] for k in range(3)) >= 0
+
+    left_f = {s for s in fronts if side(s)}
+    right_f = set(fronts) - left_f
+    if not left_f or not right_f:      # plane missed the frontier: split evenly
+        rng.shuffle(fronts)
+        half = len(fronts) // 2
+        left_f, right_f = set(fronts[:half]), set(fronts[half:])
+    left_s = {s for s in branch["sites"] if side(s)}
+    right_s = set(branch["sites"]) - left_s
+    branch["fronts"], branch["sites"] = left_f, left_s
+    return {"fronts": right_f, "sites": right_s}
+
+
+def generate_shell_tree(items, params, rng):
+    """Grow rarity-ordered shells of branching clumps through the mesh.
+
+    Entries are bucketed by rarity and neighbouring buckets are intermixed
+    (--shell-mix / --shell-mix-reach). Buckets are then placed one at a
+    time, working spherically outward: each bucket becomes a shell at least
+    --shell-min-thickness deep, and its nodes grow as clumps from the
+    previous shell's branches. A branch splits when its frontier gets wide,
+    so the structure subdivides into thicker mesh branches as it expands,
+    leaving holes between them instead of thinning out homogeneously.
+    Returns (nodes, edges, targets) like generate_tree.
+    """
+    n = len(items)
+    radius = params["radius"]
+    inner = params.get("inner_fraction", 0.12)
+    rmin = min(i["rarity"] for i in items)
+    rmax = max(i["rarity"] for i in items)
+    span = (rmax - rmin) or 1.0
+    sites, neighbours, spacing = mesh_sites(radius, n, params)
+    fill = max(0.05, min(1.0, params.get("mesh_fill", 0.6)))
+
+    # --- bucket by rarity, then intermix neighbouring buckets ---
+    width = max(1e-6, params["shell_bucket_width"])
+    buckets = {}
+    for idx, item in enumerate(items):
+        buckets.setdefault(int((item["rarity"] - rmin) // width),
+                           []).append(idx)
+    lo, hi = min(buckets), max(buckets)
+    mix = max(0.0, min(1.0, params["shell_mix"]))
+    reach = max(0, int(params["shell_mix_reach"]))
+    if mix > 0 and reach > 0 and len(buckets) > 1:
+        moved = {}
+        for b in sorted(buckets):
+            keep = []
+            for idx in buckets[b]:
+                nb = max(lo, min(hi, b + rng.randint(-reach, reach)))
+                if nb != b and rng.random() < mix:
+                    moved.setdefault(nb, []).append(idx)
+                else:
+                    keep.append(idx)
+            buckets[b] = keep
+        for b, extra in moved.items():
+            buckets.setdefault(b, []).extend(extra)
+    queue = [buckets[b] for b in sorted(buckets) if buckets[b]]
+
+    # --- grow shells outward ---
+    occupied = {}                  # site -> node index
+    node_site = [None] * n
+    branches = []                  # {"sites": set, "fronts": set}
+    pending = []
+    r0 = 0.0
+    outward = max(0.0, params["shell_outward"])
+    split_at = max(2, params["shell_split_fronts"])
+    min_t = max(0.25 * spacing, params["shell_min_thickness"])
+
+    def shell_sites(t):
+        return {si for si in range(len(sites))
+                if r0 <= sites[si]["r"] < r0 + t and si not in occupied}
+
+    sites_by_r = sorted(range(len(sites)),
+                        key=lambda si: (sites[si]["r"], si))
+    for bucket in queue:
+        todo = pending + bucket
+        pending = []
+        if not todo:
             continue
-        if len(adj[a]) >= cap or len(adj[b]) >= cap:
+        if r0 >= radius:           # rim reached: spill to the outer holes
+            pending = todo
             continue
-        d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
-        edges.append({"a": a, "b": b, "d": round(d, 6)})
-        adj[a].add(b)
-        adj[b].add(a)
-
-    # --- connectivity: bridge components across the lattice ---
-    if params["connect"] and n > 1:
-        parent = list(range(n))
-
-        def find(x):
-            while parent[x] != x:
-                parent[x] = parent[parent[x]]
-                x = parent[x]
-            return x
-
-        def union(a, b):
-            ra, rb = find(a), find(b)
-            if ra != rb:
-                parent[ra] = rb
-
-        for e in edges:
-            union(e["a"], e["b"])
-        while len({find(i) for i in range(n)}) > 1:
-            sizes = Counter(find(i) for i in range(n))
-            target = min(sizes, key=sizes.get)
-            seen, queue = {}, deque()
-            for i in range(n):
-                if find(i) != target or site_of[i] in seen:
-                    continue
-                seen[site_of[i]] = i
-                queue.append(site_of[i])
-            hit = None
-            while queue and hit is None:
-                v = queue.popleft()
-                origin = seen[v]
-                for w in neighbours[v]:
-                    if w in seen:
-                        continue
-                    seen[w] = origin
-                    b = occ.get(w)
-                    if b is not None and find(b) != target:
-                        hit = (origin, b)
-                        break
-                    queue.append(w)
-            if hit is None:
+        # thickness: deep enough to host the bucket at the fill target,
+        # but never thinner than --shell-min-thickness
+        need = max(1, int(math.ceil(len(todo) / max(0.05, fill))))
+        t = min_t
+        seen = 0
+        for si in sites_by_r:
+            if si in occupied or sites[si]["r"] < r0:
+                continue
+            seen += 1
+            if seen >= need:
+                t = max(t, sites[si]["r"] - r0 + 1e-6)
                 break
-            a, b = hit
-            d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
-            edges.append({"a": a, "b": b, "d": round(d, 6), "bridge": True})
-            adj[a].add(b)
-            adj[b].add(a)
-            union(a, b)
+        t = min(t, radius - r0) if r0 < radius else 1e-6
+        shell = shell_sites(t)
+        if not shell:              # no sites left ahead: extend to the next
+            nxt = min((sites[si]["r"] for si in range(len(sites))
+                       if si not in occupied and sites[si]["r"] >= r0),
+                      default=None)
+            if nxt is not None:
+                t = max(t, nxt - r0 + 1e-6)
+                shell = shell_sites(t)
 
+        # attach surviving branches to this shell
+        alive = []
+        for br in branches:
+            fronts = {c for s in br["sites"] for c in neighbours[s]
+                      if c in shell and c not in occupied}
+            if fronts:
+                br["fronts"] = fronts
+                alive.append(br)
+        branches = alive
+        if not branches:           # first shell (or all branches died): seed
+            seed = min(shell, key=lambda si: (sites[si]["r"], si))
+            branches = [{"sites": set(), "fronts": {seed}}]
+
+        # subdivide wide branches so clumps split as they grow
+        while len(branches) < len(todo):
+            fat = max(branches, key=lambda br: len(br["fronts"]))
+            if len(fat["fronts"]) < 2 * split_at:
+                break
+            branches.append(split_branch(fat, sites, rng))
+
+        # grow nodes, picking branches and fronts in proportion to frontier
+        placed = 0
+        placed_by = {}
+        while placed < len(todo) and branches:
+            total = sum(len(br["fronts"]) for br in branches)
+            if total == 0:
+                break
+            pick = rng.random() * total
+            acc, br = 0.0, branches[-1]
+            for cand in branches:
+                acc += len(cand["fronts"])
+                if acc >= pick:
+                    br = cand
+                    break
+            f = rng.choice(tuple(br["fronts"]))
+            if f in occupied:
+                br["fronts"].discard(f)
+                continue
+            opts = [c for c in neighbours[f]
+                    if c in shell and c not in occupied]
+            if not opts:
+                br["fronts"].discard(f)
+                continue
+            w = [math.exp(outward * (sites[c]["r"] - sites[f]["r"]) / spacing)
+                 for c in opts]
+            pick = rng.random() * sum(w)
+            acc, c = 0.0, opts[-1]
+            for cand, wc in zip(opts, w):
+                acc += wc
+                if acc >= pick:
+                    c = cand
+                    break
+            idx = todo[placed]
+            placed += 1
+            occupied[c] = idx
+            node_site[idx] = c
+            br["sites"].add(c)
+            placed_by.setdefault(id(br), []).append(c)
+            br["fronts"].update(x for x in neighbours[c]
+                                if x in shell and x not in occupied)
+
+        pending = todo[placed:]
+        avg = sum(sites[s]["r"] for s in shell) / max(1, len(shell))
+        # clump cross-section: 2x the mean distance from a branch's centroid
+        widths = []
+        for pts in placed_by.values():
+            ps = [sites[s]["pos"] for s in pts]
+            cen = tuple(sum(p[k] for p in ps) / len(ps) for k in range(3))
+            widths.append(2.0 * sum(math.dist(p, cen) for p in ps) / len(ps))
+        widths.sort()
+        med_w = widths[len(widths) // 2] if widths else 0.0
+        print(f"  shell {r0:5.2f}-{r0 + t:5.2f}: {placed:4d} nodes in"
+              f" {len(shell):5d} sites ({placed / max(1, len(shell)):.0%}),"
+              f" {len(branches)} branches, clump d {med_w:.2f},"
+              f" mean r {avg:.2f}", flush=True)
+        r0 += t
+
+    # anything still unplaced fills the outermost free holes, keeping the
+    # rarest entries at the largest radii and staying attached to the tree
+    if pending:
+        frontier = {c for s in occupied for c in neighbours[s]
+                    if c not in occupied}
+        free = sorted((si for si in range(len(sites)) if si not in occupied),
+                      key=lambda si: sites[si]["r"], reverse=True)
+        for idx in reversed(pending):
+            if not free:
+                break
+            c = next((si for si in free if si in frontier), free[0])
+            free.remove(c)
+            occupied[c] = idx
+            node_site[idx] = c
+            frontier.discard(c)
+            frontier.update(x for x in neighbours[c] if x not in occupied)
+        print(f"  spilled {len(pending)} carried-over nodes into outer holes",
+              flush=True)
+
+    nodes = []
+    for idx, item in enumerate(items):
+        site = sites[node_site[idx]]
+        nodes.append({
+            "id": idx,
+            **item,
+            "pos": [round(c, 6) for c in site["pos"]],
+            "r": round(site["r"], 6),
+        })
+    edges, adj = mesh_edges(nodes, node_site, neighbours, params, rng)
     return nodes, edges, [len(adj[i]) for i in range(n)]
 
 
@@ -840,9 +1095,10 @@ def main():
     ap.add_argument("--exclude-tags", default="",
                     help="comma-separated thematic tags to leave out (e.g. deleted)")
     ap.add_argument("--limit", type=int)
-    ap.add_argument("--layout", default="random", choices=["random", "mesh"],
-                    help="node/edge layout: random (default) or an "
-                         "equilateral tetrahedral mesh")
+    ap.add_argument("--layout", default="random",
+                    choices=["random", "mesh", "mesh-shells"],
+                    help="node/edge layout: random (default), an equilateral "
+                         "tetrahedral mesh, or branching mesh shells")
     ap.add_argument("--radius", type=float, default=10.0)
     ap.add_argument("--distance-variance", type=float, default=0.05)
     ap.add_argument("--clustering", type=float, default=0.3)
@@ -855,6 +1111,18 @@ def main():
     ap.add_argument("--mesh-degree-cap", type=int, default=6,
                     help="keep at most N of a node's 12 mesh neighbours "
                          "(0 = all)")
+    ap.add_argument("--shell-bucket-width", type=float, default=0.75,
+                    help="rarity units per shell bucket")
+    ap.add_argument("--shell-mix", type=float, default=0.15,
+                    help="fraction of entries intermixed with nearby buckets")
+    ap.add_argument("--shell-mix-reach", type=int, default=1,
+                    help="how many buckets away intermixing can move entries")
+    ap.add_argument("--shell-min-thickness", type=float, default=0.5,
+                    help="minimum shell depth in radius units")
+    ap.add_argument("--shell-split-fronts", type=int, default=10,
+                    help="frontier width at which a branch splits")
+    ap.add_argument("--shell-outward", type=float, default=0.6,
+                    help="bias toward growing outward rather than sideways")
     ap.add_argument("--degree-dist", default="poisson",
                     choices=["constant", "poisson", "powerlaw"])
     ap.add_argument("--mean-degree", type=float, default=2.5)
@@ -922,6 +1190,12 @@ def main():
         "mesh_spacing": args.mesh_spacing,
         "mesh_fill": args.mesh_fill,
         "mesh_degree_cap": args.mesh_degree_cap,
+        "shell_bucket_width": args.shell_bucket_width,
+        "shell_mix": args.shell_mix,
+        "shell_mix_reach": args.shell_mix_reach,
+        "shell_min_thickness": args.shell_min_thickness,
+        "shell_split_fronts": args.shell_split_fronts,
+        "shell_outward": args.shell_outward,
         "degree_dist": args.degree_dist,
         "mean_degree": args.mean_degree,
         "degree_min": args.degree_min,
@@ -939,6 +1213,8 @@ def main():
           f"(seed {args.seed})...", flush=True)
     if args.layout == "mesh":
         nodes, edges, targets = generate_mesh_tree(items, params, rng)
+    elif args.layout == "mesh-shells":
+        nodes, edges, targets = generate_shell_tree(items, params, rng)
     else:
         nodes, edges, targets = generate_tree(items, params, rng)
     print("linking done, adding root + stats...", flush=True)
