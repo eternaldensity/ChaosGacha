@@ -23,12 +23,24 @@ Content:
   --limit N                  randomly sample at most N entries
 
 Placement:
+  --layout {random,mesh}     node/edge layout (default: random)
   --radius F                 sphere radius (normalized units, default 10.0)
   --distance-variance F      radial jitter as a fraction of radius (0..1;
                              default 0.05)
+
+  random layout (--layout random):
   --clustering F             how strongly nodes pull toward cluster anchors
                              (0 = uniform on shells, 1 = tight clusters)
   --clusters N               number of cluster anchors
+
+  mesh layout (--layout mesh) places nodes on the vertices of an
+  equilateral tetrahedral mesh (tetrahedral-octahedral honeycomb) and
+  links nodes along the mesh edges:
+  --mesh-spacing F           mesh edge length (0 = auto, default)
+  --mesh-fill F              target fraction of mesh sites occupied when
+                             auto-sizing the spacing (default 0.6)
+  --mesh-degree-cap N        keep at most N of a node's 12 mesh neighbours
+                             (0 = all, default 6)
 
 Links:
   --degree-dist {constant,poisson,powerlaw}
@@ -66,7 +78,7 @@ import random
 import re
 import sys
 import time
-from collections import Counter
+from collections import Counter, deque
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GACHA_DIR = os.path.join(ROOT, "gachafiles")
@@ -485,6 +497,191 @@ def generate_tree(items, params, rng):
     return nodes, edges, targets
 
 
+# ------------------------------------------------------------------ mesh --
+def fcc_neighbour_offsets():
+    """The 12 nearest-neighbour offsets of the FCC lattice (integer coords)."""
+    offsets = []
+    for p in range(3):
+        q = (p + 1) % 3
+        for s1 in (1, -1):
+            for s2 in (1, -1):
+                off = [0, 0, 0]
+                off[p] = s1
+                off[q] = s2
+                offsets.append(tuple(off))
+    return offsets
+
+
+def fcc_sites(radius, spacing):
+    """Vertices of an equilateral tetrahedral mesh inside a ball.
+
+    The face-centred cubic lattice is the vertex set of the
+    tetrahedral-octahedral honeycomb: nearest neighbours span equilateral
+    tetrahedra (and octahedra), so linking neighbours gives the mesh edges.
+    Sites are integer coordinates (i, j, k) with i+j+k even, scaled so the
+    nearest-neighbour distance is `spacing`.
+    Returns (sites, neighbours); a site is {"pos": (x, y, z), "r": radius}.
+    """
+    a = spacing / math.sqrt(2.0)
+    m = int(math.ceil(radius / a)) + 1
+    sites, index = [], {}
+    for i in range(-m, m + 1):
+        for j in range(-m, m + 1):
+            for k in range(-m, m + 1):
+                if (i + j + k) % 2:
+                    continue
+                x, y, z = i * a, j * a, k * a
+                if x * x + y * y + z * z > radius * radius:
+                    continue
+                if (i, j, k) == (0, 0, 0):
+                    continue        # the Origin root sits at the centre
+                index[(i, j, k)] = len(sites)
+                sites.append({"pos": (x, y, z),
+                              "r": math.sqrt(x * x + y * y + z * z)})
+    neighbours = [[] for _ in sites]
+    for (i, j, k), si in index.items():
+        for di, dj, dk in fcc_neighbour_offsets():
+            sj = index.get((i + di, j + dj, k + dk))
+            if sj is not None:
+                neighbours[si].append(sj)
+    return sites, neighbours
+
+
+def generate_mesh_tree(items, params, rng):
+    """Place entries on an equilateral tetrahedral mesh and link neighbours.
+
+    Entries are matched onto sites in radius order (rarity rank -> site
+    rank), because a uniform lattice has few sites near the centre and
+    absolute rarity shells would overflow and spill outward. Edges are mesh
+    edges (optionally thinned to a degree cap), with long bridge edges only
+    to connect components when requested.
+    Returns (nodes, edges, targets) like generate_tree.
+    """
+    n = len(items)
+    radius = params["radius"]
+    inner = params.get("inner_fraction", 0.12)
+    rmin = min(i["rarity"] for i in items)
+    rmax = max(i["rarity"] for i in items)
+    span = (rmax - rmin) or 1.0
+
+    fill = max(0.05, min(1.0, params.get("mesh_fill", 0.6)))
+    volume = 4.0 / 3.0 * math.pi * radius ** 3
+    spacing = params.get("mesh_spacing") or 0.0
+    explicit = spacing > 0
+    if not explicit:
+        # FCC density is sqrt(2)/spacing^3, so n/fill sites need
+        # spacing = (sqrt(2) * volume * fill / n)^(1/3).
+        spacing = (math.sqrt(2.0) * volume * fill / n) ** (1.0 / 3.0)
+    sites, neighbours = fcc_sites(radius, spacing)
+    while len(sites) < n:
+        if explicit:
+            sys.exit(f"--mesh-spacing {spacing:g} leaves {len(sites)} mesh "
+                     f"sites for {n} entries; use a smaller spacing")
+        spacing *= 0.95
+        sites, neighbours = fcc_sites(radius, spacing)
+    print(f"  mesh: {len(sites)} sites, edge length {spacing:.4f}", flush=True)
+
+    # --- assign entries to sites by radial rank ---
+    # A uniform mesh has few sites near the centre (the ball's volume grows
+    # as r^3), so absolute rarity shells overflow badly. Matching entries
+    # onto sites in radius order keeps the rarity order and uses the mesh
+    # evenly from centre to rim.
+    variance = params.get("distance_variance", 0.0)
+    targets = []
+    for item in items:
+        t = (item["rarity"] - rmin) / span
+        target = radius * (inner + (1.0 - inner) * t)
+        if variance > 0:
+            target += rng.gauss(0.0, variance * radius)
+        targets.append(target)
+    tie = [rng.random() for _ in range(n)]
+    entry_order = sorted(range(n), key=lambda i: (targets[i], tie[i]))
+    site_order = sorted(range(len(sites)), key=lambda si: (sites[si]["r"], si))
+    site_of = [None] * n
+    for rank, idx in enumerate(entry_order):
+        pos = rank * (len(site_order) - 1) / max(1, n - 1)
+        site_of[idx] = site_order[int(round(pos))]
+
+    nodes = []
+    for idx, item in enumerate(items):
+        site = sites[site_of[idx]]
+        nodes.append({
+            "id": idx,
+            **item,
+            "pos": [round(c, 6) for c in site["pos"]],
+            "r": round(site["r"], 6),
+        })
+
+    # --- mesh edges, thinned to the degree cap in random order ---
+    cap = params.get("mesh_degree_cap") or 12
+    occ = {si: idx for idx, si in enumerate(site_of)}
+    pairs = [(si, sj) for si in range(len(sites)) for sj in neighbours[si]
+             if sj > si]
+    rng.shuffle(pairs)
+    adj = [set() for _ in range(n)]
+    edges = []
+    for si, sj in pairs:
+        a, b = occ.get(si), occ.get(sj)
+        if a is None or b is None or a == b:
+            continue
+        if len(adj[a]) >= cap or len(adj[b]) >= cap:
+            continue
+        d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
+        edges.append({"a": a, "b": b, "d": round(d, 6)})
+        adj[a].add(b)
+        adj[b].add(a)
+
+    # --- connectivity: bridge components across the lattice ---
+    if params["connect"] and n > 1:
+        parent = list(range(n))
+
+        def find(x):
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+
+        def union(a, b):
+            ra, rb = find(a), find(b)
+            if ra != rb:
+                parent[ra] = rb
+
+        for e in edges:
+            union(e["a"], e["b"])
+        while len({find(i) for i in range(n)}) > 1:
+            sizes = Counter(find(i) for i in range(n))
+            target = min(sizes, key=sizes.get)
+            seen, queue = {}, deque()
+            for i in range(n):
+                if find(i) != target or site_of[i] in seen:
+                    continue
+                seen[site_of[i]] = i
+                queue.append(site_of[i])
+            hit = None
+            while queue and hit is None:
+                v = queue.popleft()
+                origin = seen[v]
+                for w in neighbours[v]:
+                    if w in seen:
+                        continue
+                    seen[w] = origin
+                    b = occ.get(w)
+                    if b is not None and find(b) != target:
+                        hit = (origin, b)
+                        break
+                    queue.append(w)
+            if hit is None:
+                break
+            a, b = hit
+            d = math.dist(nodes[a]["pos"], nodes[b]["pos"])
+            edges.append({"a": a, "b": b, "d": round(d, 6), "bridge": True})
+            adj[a].add(b)
+            adj[b].add(a)
+            union(a, b)
+
+    return nodes, edges, [len(adj[i]) for i in range(n)]
+
+
 def _dist_pos(a, b):
     return math.dist(a["pos"], b["pos"])
 
@@ -643,10 +840,21 @@ def main():
     ap.add_argument("--exclude-tags", default="",
                     help="comma-separated thematic tags to leave out (e.g. deleted)")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--layout", default="random", choices=["random", "mesh"],
+                    help="node/edge layout: random (default) or an "
+                         "equilateral tetrahedral mesh")
     ap.add_argument("--radius", type=float, default=10.0)
     ap.add_argument("--distance-variance", type=float, default=0.05)
     ap.add_argument("--clustering", type=float, default=0.3)
     ap.add_argument("--clusters", type=int, default=3)
+    ap.add_argument("--mesh-spacing", type=float, default=0.0,
+                    help="mesh edge length (0 = auto-size from --mesh-fill)")
+    ap.add_argument("--mesh-fill", type=float, default=0.6,
+                    help="target fraction of mesh sites occupied when "
+                         "auto-sizing the spacing")
+    ap.add_argument("--mesh-degree-cap", type=int, default=6,
+                    help="keep at most N of a node's 12 mesh neighbours "
+                         "(0 = all)")
     ap.add_argument("--degree-dist", default="poisson",
                     choices=["constant", "poisson", "powerlaw"])
     ap.add_argument("--mean-degree", type=float, default=2.5)
@@ -706,10 +914,14 @@ def main():
         "tags": sorted(tag_filter) if tag_filter else [],
         "exclude_tags": sorted(exclude_tag_filter) if exclude_tag_filter else [],
         "limit": args.limit,
+        "layout": args.layout,
         "radius": args.radius,
         "distance_variance": args.distance_variance,
         "clustering": args.clustering,
         "clusters": args.clusters,
+        "mesh_spacing": args.mesh_spacing,
+        "mesh_fill": args.mesh_fill,
+        "mesh_degree_cap": args.mesh_degree_cap,
         "degree_dist": args.degree_dist,
         "mean_degree": args.mean_degree,
         "degree_min": args.degree_min,
@@ -723,9 +935,12 @@ def main():
     }
 
     rng = random.Random(args.seed)
-    print(f"loaded {len(items)} entries, generating (seed {args.seed})...",
-          flush=True)
-    nodes, edges, targets = generate_tree(items, params, rng)
+    print(f"loaded {len(items)} entries, generating {args.layout} layout "
+          f"(seed {args.seed})...", flush=True)
+    if args.layout == "mesh":
+        nodes, edges, targets = generate_mesh_tree(items, params, rng)
+    else:
+        nodes, edges, targets = generate_tree(items, params, rng)
     print("linking done, adding root + stats...", flush=True)
     nodes, edges = add_root(nodes, edges, n_links=args.root_links)
     stats = compute_stats(nodes, edges, targets)
