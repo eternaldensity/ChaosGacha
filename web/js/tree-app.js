@@ -1001,6 +1001,7 @@
     set("newShellCohesion", num(P.shellTagCohesion, 0));
     set("newShellTheme", num(P.shellThemeMemory, 0));
     set("newShellThemeDecay", num(P.shellThemeDecay, 0.75));
+    set("newShellSource", num(P.shellSourceWeight, 0));
     check("newConnect", P.connect !== false);
     updateLayoutRows();
     const files = Array.isArray(F.files) ? F.files : [];
@@ -1078,6 +1079,7 @@
         shellTagCohesion: Math.max(0, Math.min(1, num("newShellCohesion", 0))),
         shellThemeMemory: Math.max(0, Math.min(1, num("newShellTheme", 0))),
         shellThemeDecay: Math.max(0, Math.min(1, num("newShellThemeDecay", 0.75))),
+        shellSourceWeight: Math.max(0, num("newShellSource", 0)),
         degreeDist: $("newDegDist").value || "poisson",
         degreeMin: Math.max(0, parseInt($("newDegMin").value, 10) || 0),
         degreeMax: $("newDegMax").value === "" ? null : Math.max(1, parseInt($("newDegMax").value, 10)),
@@ -1301,6 +1303,7 @@
         conv(params, "shellTagCohesion", num(pp.shell_tag_cohesion));
         conv(params, "shellThemeMemory", num(pp.shell_theme_memory));
         conv(params, "shellThemeDecay", num(pp.shell_theme_decay));
+        conv(params, "shellSourceWeight", num(pp.shell_source_weight));
         if (typeof pp.connect === "boolean") params.connect = pp.connect;
         const filters = {
           files: Array.isArray(pp.files) ? pp.files : undefined,

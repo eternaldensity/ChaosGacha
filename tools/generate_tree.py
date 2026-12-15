@@ -64,6 +64,9 @@ Placement:
   --shell-theme-decay F      per-shell decay of that memory, so recent
                              placements dominate while themes persist
                              (default 0.75)
+  --shell-source-weight F    bonus when a neighbour shares the entry's
+                             source (franchise), added to the tag
+                             similarity (default 0)
 
 Links:
   --degree-dist {constant,poisson,powerlaw}
@@ -805,8 +808,10 @@ def generate_shell_tree(items, params, rng):
     cohesion = max(0.0, min(1.0, params.get("shell_tag_cohesion", 0.0)))
     theme_mem = max(0.0, min(1.0, params.get("shell_theme_memory", 0.0)))
     theme_decay = max(0.0, min(1.0, params.get("shell_theme_decay", 0.75)))
+    src_weight = max(0.0, params.get("shell_source_weight", 0.0))
     entry_tags = [{str(t).lower() for t in (it.get("tags") or [])}
                   for it in items]
+    entry_source = [it.get("source") or "" for it in items]
 
     def shell_sites(t):
         return {si for si in range(len(sites))
@@ -908,8 +913,9 @@ def generate_shell_tree(items, params, rng):
             # pick which entry fills this site: with tag cohesion, prefer
             # entries whose tags match the clump's already-placed neighbours
             if cohesion > 0 and len(pool) > 1:
-                nb_tags = [entry_tags[j] for x in neighbours[c]
-                           if (j := occupied.get(x)) is not None]
+                nb = [j for x in neighbours[c]
+                      if (j := occupied.get(x)) is not None]
+                nb_tags = [entry_tags[j] for j in nb]
                 theme = br.get("theme") or {}
                 cands = rng.sample(pool, min(32, len(pool)))
                 if nb_tags or (theme_mem > 0 and theme):
@@ -917,15 +923,18 @@ def generate_shell_tree(items, params, rng):
                     scores = []
                     for ci in cands:
                         tg = entry_tags[ci]
-                        if not tg:
+                        if not tg and not src_weight:
                             scores.append(0.0)
                             continue
-                        nbr = (sum(len(tg & nt) / math.sqrt(len(tg) * len(nt))
-                                   if nt else 0.0
-                                   for nt in nb_tags) / len(nb_tags)
-                               if nb_tags else 0.0)
+                        nbr = 0.0
+                        for j, nt in zip(nb, nb_tags):
+                            if tg and nt:
+                                nbr += len(tg & nt) / math.sqrt(len(tg) * len(nt))
+                            if src_weight and entry_source[ci] == entry_source[j]:
+                                nbr += src_weight
+                        nbr /= len(nb) if nb else 1
                         th = (sum(theme.get(x, 0) for x in tg)
-                              / (math.sqrt(len(tg)) * tnorm)) if tnorm else 0.0
+                              / (math.sqrt(len(tg)) * tnorm)) if tnorm and tg else 0.0
                         scores.append(nbr + theme_mem * th)
                     w = [math.exp(cohesion * 10.0 * s) for s in scores]
                     pick = rng.random() * sum(w)
@@ -1193,6 +1202,8 @@ def main():
                          "against the local neighbours (0 = off)")
     ap.add_argument("--shell-theme-decay", type=float, default=0.75,
                     help="per-shell decay of the branch theme memory")
+    ap.add_argument("--shell-source-weight", type=float, default=0.0,
+                    help="bonus when a neighbour shares the entry's source")
     ap.add_argument("--degree-dist", default="poisson",
                     choices=["constant", "poisson", "powerlaw"])
     ap.add_argument("--mean-degree", type=float, default=2.5)
@@ -1269,6 +1280,7 @@ def main():
         "shell_tag_cohesion": args.shell_tag_cohesion,
         "shell_theme_memory": args.shell_theme_memory,
         "shell_theme_decay": args.shell_theme_decay,
+        "shell_source_weight": args.shell_source_weight,
         "degree_dist": args.degree_dist,
         "mean_degree": args.mean_degree,
         "degree_min": args.degree_min,

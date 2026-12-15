@@ -127,6 +127,14 @@ eq("parseErr", !!err, true);
     { limit: 400 }, () => {});
   eq("themeMemoryNodes", c2.nodes.length, c0.nodes.length);
   eq("themeMemoryConnected", connected(c2), true);
+  const c3 = await ChaosGen.generate(data.entries, 7,
+    { layout: "mesh-shells", shellTagCohesion: 1, shellSourceWeight: 1 },
+    { limit: 400 }, () => {});
+  const sameSource = res => {
+    const by = new Map(res.nodes.map(n => [n.id, n]));
+    return res.edges.filter(e => by.get(e.a).source === by.get(e.b).source).length;
+  };
+  eq("sourceWeightClusters", sameSource(c3) > sameSource(c1), true);
 
   console.log(failures ? `${failures} FAILURES` : "ALL PASS");
   process.exit(failures ? 1 : 0);

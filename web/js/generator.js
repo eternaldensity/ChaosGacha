@@ -17,6 +17,7 @@ window.ChaosGen = (function () {
     shellBucketWidth: 0.75, shellMix: 0.15, shellMixReach: 1,
     shellMinThickness: 0.5, shellSplitFronts: 10, shellOutward: 0.6,
     shellTagCohesion: 0, shellThemeMemory: 0, shellThemeDecay: 0.75,
+    shellSourceWeight: 0,
     rootLinks: 3, rootMinSep: null, // null = 0.35x outermost radius
     connect: true
   };
@@ -335,8 +336,10 @@ window.ChaosGen = (function () {
     const cohesion = Math.max(0, Math.min(1, P.shellTagCohesion));
     const themeMem = Math.max(0, Math.min(1, P.shellThemeMemory));
     const themeDecay = Math.max(0, Math.min(1, P.shellThemeDecay));
+    const srcWeight = Math.max(0, P.shellSourceWeight);
     const entryTagsLow = items.map(it =>
       new Set(entryTags(it).map(t => String(t).toLowerCase())));
+    const entrySource = items.map(it => it.s || "");
     const sitesByR = sites.map((_, i) => i)
       .sort((a, b) => (sites[a].r - sites[b].r) || (a - b));
     const shellSites = t => {
@@ -429,11 +432,12 @@ window.ChaosGen = (function () {
         // entries whose tags match the clump's already-placed neighbours
         let idx;
         if (cohesion > 0 && pool.length > 1) {
-          const nbTags = [];
+          const nb = [];
           for (const x of neighbours[c]) {
             const j = occupied.get(x);
-            if (j != null) nbTags.push(entryTagsLow[j]);
+            if (j != null) nb.push(j);
           }
+          const nbTags = nb.map(j => entryTagsLow[j]);
           const cands = sampleK(rng, pool, Math.min(32, pool.length));
           const theme = br.theme || new Map();
           if (nbTags.length || (themeMem > 0 && theme.size)) {
@@ -442,16 +446,19 @@ window.ChaosGen = (function () {
             tnorm = Math.sqrt(tnorm);
             const scores = cands.map(ci => {
               const tg = entryTagsLow[ci];
-              if (!tg.size) return 0;
+              if (!tg.size && !srcWeight) return 0;
               let nbr = 0;
-              if (nbTags.length) {
-                for (const nt of nbTags) {
-                  if (!nt.size) continue;
-                  let inter = 0;
-                  for (const tg1 of tg) if (nt.has(tg1)) inter++;
-                  nbr += inter / Math.sqrt(tg.size * nt.size);
+              if (nb.length) {
+                for (let q = 0; q < nb.length; q++) {
+                  const nt = nbTags[q];
+                  if (tg.size && nt.size) {
+                    let inter = 0;
+                    for (const tg1 of tg) if (nt.has(tg1)) inter++;
+                    nbr += inter / Math.sqrt(tg.size * nt.size);
+                  }
+                  if (srcWeight && entrySource[ci] === entrySource[nb[q]]) nbr += srcWeight;
                 }
-                nbr /= nbTags.length;
+                nbr /= nb.length;
               }
               let th = 0;
               if (tnorm) {
