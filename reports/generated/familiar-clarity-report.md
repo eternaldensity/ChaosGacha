@@ -136,7 +136,7 @@ powers or act independently.
   to defined copy/absorb set, reserve, or remove? What justifies 9.6?
 
 ### Data errors (owner must rewrite, not editors)
-- **[155. Daki](entries/familiar.md#155-daki) — 4.0 Elite (Demon Slayer) (4.0)**: description is a copy of 157 Kokushibo (Moon
+- **155. Daki (4.0)**: description is a copy of 157 Kokushibo (Moon
   Breathing swordsman, "his" for female Daki). Rewrite with obi powers +
   correct pronouns. Note 155 (4.0) vs 157 (4.6) share text — reprice too.
 - **[173. Neferpitou](entries/familiar.md#173-neferpitou) — 5.7 Epic (Hunter x Hunter) (5.7)**: mixed pronouns (She…His…her…His). Fix +

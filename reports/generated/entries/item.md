@@ -1,23 +1,23 @@
 # item — Entry Reference
 
-1129 entries. Sorted by rarity, then number.
+1216 entries. Sorted by rarity, then number.
 
 | Tier | Count |
 |---|---|
-| Trash | 68 |
-| Common | 116 |
-| Uncommon | 153 |
-| Rare | 229 |
-| Elite | 216 |
-| Epic | 194 |
-| Legendary | 64 |
-| Mythical | 48 |
+| Trash | 70 |
+| Common | 124 |
+| Uncommon | 165 |
+| Rare | 249 |
+| Elite | 233 |
+| Epic | 211 |
+| Legendary | 74 |
+| Mythical | 49 |
 | Divine | 24 |
 | Transcendent | 17 |
 
 ## Index by tier
 
-### Trash (68)
+### Trash (70)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -61,6 +61,7 @@
 | 1071 | [DRD (lost)](#1071-drd-lost) | 0.4 | Farscape |
 | 1076 | [Shiv (dull)](#1076-shiv-dull) | 0.4 | Riddick |
 | 1091 | [Cat Costume](#1091-cat-costume) | 0.4 | Baby Cat |
+| 1207 | [Forty Cakes](#1207-forty-cakes) | 0.4 | DC |
 | 444 | [Five Hundred Cigarettes](#444-five-hundred-cigarettes) | 0.5 | Generic |
 | 548 | [2008 Menu #4 Cheese and Vegetable Omelette](#548-2008-menu-4-cheese-and-vegetable-omelette) | 0.5 | Generic |
 | 695 | [Heavy Rock](#695-heavy-rock) | 0.5 | Generic |
@@ -81,6 +82,7 @@
 | 1066 | [Lawgiver (empty)](#1066-lawgiver-empty) | 0.6 | Judge Dredd |
 | 1070 | [Knife Missile (blunt)](#1070-knife-missile-blunt) | 0.6 | Culture |
 | 1073 | [Companion Cube (inert)](#1073-companion-cube-inert) | 0.6 | Portal |
+| 1184 | [Naruto's Swing](#1184-narutos-swing) | 0.6 | Naruto |
 | 103 | [Dread Helm](#103-dread-helm) | 0.7 | DnD |
 | 211 | [The Straw Hat](#211-the-straw-hat) | 0.7 | One Piece |
 | 655 | [Glock](#655-glock) | 0.7 | Generic |
@@ -90,7 +92,7 @@
 | 105 | [All-purpose tool](#105-all-purpose-tool) | 0.9 | DnD |
 | 747 | [Leather Bag of Holding](#747-leather-bag-of-holding) | 0.9 | Generic |
 
-### Common (116)
+### Common (124)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -111,6 +113,7 @@
 | 671 | [Bondage of Enduring](#671-bondage-of-enduring) | 1.1 | Generic |
 | 808 | [Kaguya Fumo](#808-kaguya-fumo) | 1.1 | Touhou |
 | 843 | [One Thousand Bottles of Baby Oil](#843-one-thousand-bottles-of-baby-oil) | 1.1 | Generic |
+| 1147 | [Lifetime Nuka-Cola Supply](#1147-lifetime-nuka-cola-supply) | 1.1 | Fallout |
 | 104 | [Cleaning Stone](#104-cleaning-stone) | 1.2 | DnD |
 | 123 | [Tank](#123-tank) | 1.2 | Generic |
 | 447 | [ColorS](#447-colors) | 1.2 | Fairy Tail |
@@ -120,11 +123,15 @@
 | 820 | [The Chair](#820-the-chair) | 1.2 | Devil May Cry |
 | 833 | [Father Garcia's Trenchcoat](#833-father-garcias-trenchcoat) | 1.2 | Faith the Unholy Trinity |
 | 835 | [Big Hat Logan's Big Hat](#835-big-hat-logans-big-hat) | 1.2 | Dark Souls |
+| 1185 | [Bag of Charity](#1185-bag-of-charity) | 1.2 | Generic |
+| 1205 | [Dreamcaster](#1205-dreamcaster) | 1.2 | Generic |
 | 226 | [Kaneda's Bike](#226-kanedas-bike) | 1.3 | Akira |
 | 272 | [Charismatic Sunglasses](#272-charismatic-sunglasses) | 1.3 | Generic |
 | 470 | [Weapon Voucher](#470-weapon-voucher) | 1.3 | Generic |
 | 657 | [Silver Spoon](#657-silver-spoon) | 1.3 | Generic |
 | 1012 | [Gambler's Bronze Die](#1012-gamblers-bronze-die) | 1.3 | Generic |
+| 1144 | [Showman's Wand](#1144-showmans-wand) | 1.3 | Generic |
+| 1211 | [Spell Card: Reload](#1211-spell-card-reload) | 1.3 | Yugioh |
 | 155 | [Doyen's Virility Pills](#155-doyens-virility-pills) | 1.4 | Hunter x Hunter |
 | 161 | [Scrap Iron Candy](#161-scrap-iron-candy) | 1.4 | Black Souls |
 | 208 | [Super Absorbent Sponge](#208-super-absorbent-sponge) | 1.4 | Terraria |
@@ -152,6 +159,7 @@
 | 653 | [Crystal Spear](#653-crystal-spear) | 1.5 | Elden Ring |
 | 672 | [Bunny's Blessings](#672-bunnys-blessings) | 1.5 | Generic |
 | 748 | [Bronze Bag of Holding](#748-bronze-bag-of-holding) | 1.5 | Generic |
+| 1152 | [Cookie of Pain and Misery](#1152-cookie-of-pain-and-misery) | 1.5 | Generic |
 | 71 | [Shitty Copper](#71-shitty-copper) | 1.6 | Generic |
 | 119 | [Perfect Decoy](#119-perfect-decoy) | 1.6 | Generic |
 | 149 | [Hormone Cookies](#149-hormone-cookies) | 1.6 | Hunter x Hunter |
@@ -200,6 +208,7 @@
 | 813 | [Mokou Fumo](#813-mokou-fumo) | 1.8 | Touhou |
 | 942 | [Instant Camera](#942-instant-camera) | 1.8 | Life is Strange |
 | 1129 | [Replicating Nanobot](#1129-replicating-nanobot) | 1.8 | Q-UP |
+| 1204 | [Vial of Rainfall](#1204-vial-of-rainfall) | 1.8 | Generic |
 | 130 | [Crate of Explosives](#130-crate-of-explosives) | 1.9 | Generic |
 | 147 | [X-ray Goggles](#147-x-ray-goggles) | 1.9 | Hunter x Hunter |
 | 152 | [Long Lost Delivery](#152-long-lost-delivery) | 1.9 | Hunter x Hunter |
@@ -210,8 +219,9 @@
 | 649 | [Buffout](#649-buffout) | 1.9 | Fallout |
 | 714 | [Third Arm Sash](#714-third-arm-sash) | 1.9 | Xiaolin Showdown |
 | 842 | [Claidheamh Mor](#842-claidheamh-mor) | 1.9 | Team Fortress 2 |
+| 1148 | [Cuirasser](#1148-cuirasser) | 1.9 | Type Moon |
 
-### Uncommon (153)
+### Uncommon (165)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -232,6 +242,8 @@
 | 869 | [Xeno-Zapper](#869-xeno-zapper) | 2.0 | Satisfactory |
 | 937 | [Q-Up Coin](#937-q-up-coin) | 2.0 | Q-UP |
 | 994 | [Passing Train](#994-passing-train) | 2.0 | Stardew Valley |
+| 1143 | [Quick Change Cloth](#1143-quick-change-cloth) | 2.0 | Generic |
+| 1157 | [Dragon Tooth](#1157-dragon-tooth) | 2.0 | Dark Souls |
 | 57 | [Ring of Swiftness](#57-ring-of-swiftness) | 2.1 | Generic |
 | 151 | [Hideout Realtor](#151-hideout-realtor) | 2.1 | Hunter x Hunter |
 | 159 | [Hero's Bandages](#159-heros-bandages) | 2.1 | Generic |
@@ -240,6 +252,8 @@
 | 558 | [Regalia](#558-regalia) | 2.1 | Final Fantasy |
 | 622 | [Perfume Pouch](#622-perfume-pouch) | 2.1 | Elden Ring |
 | 676 | [Second Skin](#676-second-skin) | 2.1 | Generic |
+| 1142 | [Sleight of Hat](#1142-sleight-of-hat) | 2.1 | Generic |
+| 1217 | [Spell Card: Raimei](#1217-spell-card-raimei) | 2.1 | Yugioh |
 | 86 | [Havel's Greatshield](#86-havels-greatshield) | 2.2 | Dark Souls |
 | 124 | [Pocket Armory](#124-pocket-armory) | 2.2 | Generic |
 | 165 | [Evil Eye Ring](#165-evil-eye-ring) | 2.2 | Black Souls |
@@ -258,14 +272,16 @@
 | 875 | [Gas Mask](#875-gas-mask) | 2.2 | Satisfactory |
 | 958 | [Pickaxe](#958-pickaxe) | 2.2 | Deep Rock Galactic |
 | 992 | [Powered Rail](#992-powered-rail) | 2.2 | Minecraft |
+| 1176 | [Zora Armor](#1176-zora-armor) | 2.2 | The Legend of Zelda |
 | 27 | [Dragon Ball](#27-dragon-ball) | 2.3 | Dragon Ball |
 | 65 | [Trinket of Chi](#65-trinket-of-chi) | 2.3 | Calamity Mod |
 | 126 | [Stimpack](#126-stimpack) | 2.3 | Fallout |
-| 129 | [Super Crown - Mario](#129-super-crown-mario) | 2.3 | Generic |
+| 129 | [Super Crown](#129-super-crown) | 2.3 | Generic |
 | 582 | [Dimensional Courier](#582-dimensional-courier) | 2.3 | Generic |
 | 600 | [Universal Rations](#600-universal-rations) | 2.3 | Generic |
 | 674 | [Whip of Ecstasy](#674-whip-of-ecstasy) | 2.3 | Generic |
 | 1013 | [Gambler's Silver Die](#1013-gamblers-silver-die) | 2.3 | Generic |
+| 1218 | [Spell Card: Hinotama](#1218-spell-card-hinotama) | 2.3 | Yugioh |
 | 93 | [Cloranthy Ring](#93-cloranthy-ring) | 2.4 | Dark Souls |
 | 95 | [Blue Stoneplate Ring](#95-blue-stoneplate-ring) | 2.4 | Dark Souls |
 | 131 | [Gold Apple](#131-gold-apple) | 2.4 | Minecraft |
@@ -290,6 +306,8 @@
 | 907 | [Ultra Glide Fins](#907-ultra-glide-fins) | 2.4 | Subnautica |
 | 959 | [Flare Gun](#959-flare-gun) | 2.4 | Deep Rock Galactic |
 | 963 | [Spiked Baseball Bat](#963-spiked-baseball-bat) | 2.4 | Project Zomboid |
+| 1133 | [Flying Ship](#1133-flying-ship) | 2.4 | Generic |
+| 1174 | [Dante’s Jacket](#1174-dantes-jacket) | 2.4 | Devil May Cry |
 | 54 | [Furniture Catalog](#54-furniture-catalog) | 2.5 | Generic |
 | 94 | [Red Stoneplate Ring](#94-red-stoneplate-ring) | 2.5 | Dark Souls |
 | 102 | [Sakuya Fumo](#102-sakuya-fumo) | 2.5 | Generic |
@@ -306,12 +324,13 @@
 | 610 | [One Million Buzzsaws](#610-one-million-buzzsaws) | 2.5 | Hollow Knight |
 | 692 | [Clergy Ring](#692-clergy-ring) | 2.5 | Generic |
 | 740 | [Ejaculatte](#740-ejaculatte) | 2.5 | Generic |
+| 1134 | [Lasgun](#1134-lasgun) | 2.5 | Warhammer 40k |
 | 99 | [Energy Drink](#99-energy-drink) | 2.6 | Generic |
 | 207 | [Golden Cross](#207-golden-cross) | 2.6 | Generic |
 | 216 | [Infinity Gauntlet](#216-infinity-gauntlet) | 2.6 | Marvel |
 | 329 | [Aerolite Bar](#329-aerolite-bar) | 2.6 | Calamity Mod |
 | 371 | [Dragon Slayer](#371-dragon-slayer) | 2.6 | Berserk |
-| 392 | [Holy Antidote](#392-holy-antidote) | 2.6 | Generic |
+| 392 | [Universal Antidote](#392-universal-antidote) | 2.6 | Generic |
 | 423 | [T-51b Power Armor](#423-t-51b-power-armor) | 2.6 | Fallout |
 | 460 | [Celestial Bronze](#460-celestial-bronze) | 2.6 | Percy Jackson |
 | 566 | [Venom Vial](#566-venom-vial) | 2.6 | Batman |
@@ -324,6 +343,8 @@
 | 898 | [Heavy Pistol](#898-heavy-pistol) | 2.6 | Tomb Raider |
 | 900 | [Seaglide](#900-seaglide) | 2.6 | Subnautica |
 | 949 | [Signalscope](#949-signalscope) | 2.6 | Outer Wilds |
+| 1145 | [Magicians Cape](#1145-magicians-cape) | 2.6 | Generic |
+| 1146 | [Heavenly Cheque](#1146-heavenly-cheque) | 2.6 | Generic |
 | 109 | [The Collar of Obedience](#109-the-collar-of-obedience) | 2.7 | Generic |
 | 180 | [IX - The Hermit](#180-ix-the-hermit) | 2.7 | Generic |
 | 221 | [Goku Uniform 1star](#221-goku-uniform-1star) | 2.7 | Kill La Kill |
@@ -335,7 +356,7 @@
 | 578 | [Rivers of Blood](#578-rivers-of-blood) | 2.7 | Elden Ring |
 | 611 | [Instant Death Soup](#611-instant-death-soup) | 2.7 | Generic |
 | 660 | [Sunlight Sword](#660-sunlight-sword) | 2.7 | Dark Souls |
-| 58 | [Sand Cloak](#58-sand-cloak) | 2.8 | Generic |
+| 58 | [Desperado Coat](#58-desperado-coat) | 2.8 | Generic |
 | 96 | [Yellow Stoneplate Ring](#96-yellow-stoneplate-ring) | 2.8 | Dark Souls |
 | 98 | [Ring of Steel Protection](#98-ring-of-steel-protection) | 2.8 | Dark Souls |
 | 193 | [Volcano](#193-volcano) | 2.8 | Terraria |
@@ -352,14 +373,15 @@
 | 788 | [Blood Vial](#788-blood-vial) | 2.8 | Bloodborne |
 | 872 | [Object Scanner](#872-object-scanner) | 2.8 | Satisfactory |
 | 880 | [Boltcaster](#880-boltcaster) | 2.8 | No Man's Sky |
-| 895 | [Xen Grenade](#895-xen-grenade) | 2.8 | Half-Life |
+| 895 | [Xen Grenade Pod](#895-xen-grenade-pod) | 2.8 | Half-Life |
 | 897 | [Recurve Bow](#897-recurve-bow) | 2.8 | Tomb Raider |
 | 925 | [Zenith 10mm Pistol](#925-zenith-10mm-pistol) | 2.8 | Deus Ex |
 | 948 | [Scout Launcher](#948-scout-launcher) | 2.8 | Outer Wilds |
 | 954 | [Super Computer](#954-super-computer) | 2.8 | Oxygen Not Included |
 | 960 | [Terrain Tool](#960-terrain-tool) | 2.8 | Astroneer |
 | 964 | [Sledgehammer](#964-sledgehammer) | 2.8 | Project Zomboid |
-| 87 | [Sanctus - Dark souls](#87-sanctus-dark-souls) | 2.9 | Dark Souls |
+| 1156 | [Crocea Mors](#1156-crocea-mors) | 2.8 | RWBY |
+| 87 | [Sanctus](#87-sanctus) | 2.9 | Dark Souls |
 | 92 | [Slumbering Dragoncrest Ring](#92-slumbering-dragoncrest-ring) | 2.9 | Dark Souls |
 | 153 | [Witch's Rejuvenation Potion](#153-witchs-rejuvenation-potion) | 2.9 | Hunter x Hunter |
 | 202 | [Onyx Blaster](#202-onyx-blaster) | 2.9 | Terraria |
@@ -369,7 +391,7 @@
 | 540 | [Myrtenaster](#540-myrtenaster) | 2.9 | RWBY |
 | 718 | [Surplus Stockpile](#718-surplus-stockpile) | 2.9 | Generic |
 
-### Rare (229)
+### Rare (249)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -405,6 +427,10 @@
 | 589 | [Emperor's New Clothes](#589-emperors-new-clothes) | 3.1 | Generic |
 | 612 | [Very Hot Soup](#612-very-hot-soup) | 3.1 | Generic |
 | 625 | [Sword of St. Trina](#625-sword-of-st-trina) | 3.1 | Elden Ring |
+| 1149 | [Frost Pain](#1149-frost-pain) | 3.1 | Overlord |
+| 1175 | [Vergil’s Jacket](#1175-vergils-jacket) | 3.1 | Devil May Cry |
+| 1183 | [Robes of Humility](#1183-robes-of-humility) | 3.1 | Generic |
+| 1193 | [Gallu's Snare](#1193-gallus-snare) | 3.1 | Generic |
 | 60 | [Bloom Stone](#60-bloom-stone) | 3.2 | Calamity Mod |
 | 97 | [Speckled Stoneplate Ring](#97-speckled-stoneplate-ring) | 3.2 | Dark Souls |
 | 143 | [Mystery Pond](#143-mystery-pond) | 3.2 | Hunter x Hunter |
@@ -430,11 +456,15 @@
 | 953 | [Atmo Suit](#953-atmo-suit) | 3.2 | Oxygen Not Included |
 | 985 | [Cargo Wagon](#985-cargo-wagon) | 3.2 | Factorio |
 | 990 | [Ishimura Tram](#990-ishimura-tram) | 3.2 | Dead Space |
+| 1136 | [Dryad Ring](#1136-dryad-ring) | 3.2 | Generic |
+| 1137 | [Morne's Ring](#1137-mornes-ring) | 3.2 | Dark Souls |
+| 1165 | [Demon Arm - Artemis](#1165-demon-arm-artemis) | 3.2 | Devil May Cry |
+| 1220 | [Spell Card: Torrential Tribute](#1220-spell-card-torrential-tribute) | 3.2 | Yugioh |
 | 21 | [Pokeball Set](#21-pokeball-set) | 3.3 | Pokemon |
 | 47 | [Pokedex](#47-pokedex) | 3.3 | Pokemon |
 | 114 | [Monstergirls and You](#114-monstergirls-and-you) | 3.3 | Generic |
 | 168 | [Wind Gods Ring](#168-wind-gods-ring) | 3.3 | Black Souls |
-| 236 | [Tvirus](#236-tvirus) | 3.3 | Resident Evil |
+| 236 | [T-virus](#236-t-virus) | 3.3 | Resident Evil |
 | 258 | [Beginners Guide to Runecraft](#258-beginners-guide-to-runecraft) | 3.3 | Fate |
 | 275 | [Sword of Hellfire](#275-sword-of-hellfire) | 3.3 | Hota |
 | 332 | [Roxcalibur](#332-roxcalibur) | 3.3 | Calamity Mod |
@@ -443,6 +473,9 @@
 | 524 | [Canto](#524-canto) | 3.3 | Cyberpunk 2077 |
 | 810 | [Yuugi Fumo](#810-yuugi-fumo) | 3.3 | Touhou |
 | 1014 | [Gambler's Gold Die](#1014-gamblers-gold-die) | 3.3 | Generic |
+| 1163 | [Demon Arm - Cerberus](#1163-demon-arm-cerberus) | 3.3 | Devil May Cry |
+| 1178 | [Two in One Deal](#1178-two-in-one-deal) | 3.3 | Generic |
+| 1203 | [Pot of Greed](#1203-pot-of-greed) | 3.3 | Yugioh |
 | 132 | [Enchanted Golden Apple](#132-enchanted-golden-apple) | 3.4 | Minecraft |
 | 140 | [Skin Care Hot Springs](#140-skin-care-hot-springs) | 3.4 | Generic |
 | 176 | [V - The Hierophant](#176-v-the-hierophant) | 3.4 | Generic |
@@ -474,6 +507,8 @@
 | 940 | [Passenger Blimp](#940-passenger-blimp) | 3.4 | Cities Skylines |
 | 979 | [Photostatic Veil](#979-photostatic-veil) | 3.4 | MCU |
 | 983 | [Freight Wagon](#983-freight-wagon) | 3.4 | Satisfactory |
+| 1177 | [Spear of Envy](#1177-spear-of-envy) | 3.4 | Generic |
+| 1219 | [Spell Card: Rain of Mercy](#1219-spell-card-rain-of-mercy) | 3.4 | Yugioh |
 | 7 | [Astral Injection](#7-astral-injection) | 3.5 | Calamity Mod |
 | 76 | [Hypnos' Mask](#76-hypnos-mask) | 3.5 | Generic |
 | 107 | [Magical Beans](#107-magical-beans) | 3.5 | Generic |
@@ -497,7 +532,9 @@
 | 851 | [Undo Stone](#851-undo-stone) | 3.5 | Generic |
 | 857 | [Recall](#857-recall) | 3.5 | Generic |
 | 1125 | [Scent Hound Whistle](#1125-scent-hound-whistle) | 3.5 | Generic |
-| 35 | [Alchemilia](#35-alchemilia) | 3.6 | Generic |
+| 1181 | [Matter to Energy Propulsion System](#1181-matter-to-energy-propulsion-system) | 3.5 | Ultrakill |
+| 1208 | [Spell Card: Mystical Space Typhoon](#1208-spell-card-mystical-space-typhoon) | 3.5 | Yugioh |
+| 35 | [Alchemilia Vol 1 - 3](#35-alchemilia-vol-1-3) | 3.6 | Generic |
 | 69 | [Tome of Vector Magic](#69-tome-of-vector-magic) | 3.6 | Soul Eater |
 | 80 | [Alchemist's Cauldron](#80-alchemists-cauldron) | 3.6 | Generic |
 | 89 | [Ring of Favor and Protection](#89-ring-of-favor-and-protection) | 3.6 | Dark Souls |
@@ -533,6 +570,7 @@
 | 957 | [Wishbone](#957-wishbone) | 3.6 | Valheim |
 | 1001 | [Orient Express](#1001-orient-express) | 3.6 | Agatha Christie |
 | 1009 | [LLM Workstation Laptop](#1009-llm-workstation-laptop) | 3.6 | Generic |
+| 1216 | [Spell Card: Soul Exchange](#1216-spell-card-soul-exchange) | 3.6 | Yugioh |
 | 53 | [Tome of Hands](#53-tome-of-hands) | 3.7 | Generic |
 | 66 | [Evasion Scarf](#66-evasion-scarf) | 3.7 | Calamity Mod |
 | 72 | [Belt of Giant Strength](#72-belt-of-giant-strength) | 3.7 | DnD |
@@ -589,6 +627,8 @@
 | 1008 | [Sea Railway](#1008-sea-railway) | 3.8 | Studio Ghibli |
 | 1033 | [Fishing Rod](#1033-fishing-rod) | 3.8 | Hades |
 | 1092 | [Purrpetual Petz](#1092-purrpetual-petz) | 3.8 | M3GAN |
+| 1169 | [Demon Arm - Cavaliere](#1169-demon-arm-cavaliere) | 3.8 | Devil May Cry |
+| 1214 | [Spell Card: Limiter Removal](#1214-spell-card-limiter-removal) | 3.8 | Yugioh |
 | 23 | [Cornucopia](#23-cornucopia) | 3.9 | Generic |
 | 88 | [Altar of Earth](#88-altar-of-earth) | 3.9 | Hota |
 | 138 | [Movement Ring](#138-movement-ring) | 3.9 | Generic |
@@ -602,8 +642,10 @@
 | 765 | [Absordex](#765-absordex) | 3.9 | Akame ga Kill |
 | 778 | [Mastema](#778-mastema) | 3.9 | Akame ga Kill |
 | 799 | [Remilia Fumo](#799-remilia-fumo) | 3.9 | Touhou |
+| 1191 | [Efreet's Avarice](#1191-efreets-avarice) | 3.9 | Generic |
+| 1198 | [Shikai - Tenken](#1198-shikai-tenken) | 3.9 | Bleach |
 
-### Elite (216)
+### Elite (233)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -635,6 +677,9 @@
 | 968 | [SHIELD Flying Car](#968-shield-flying-car) | 4.0 | Marvel |
 | 989 | [Minecart Shotgun](#989-minecart-shotgun) | 4.0 | Dwarf Fortress |
 | 1004 | [Spatchcock](#1004-spatchcock) | 4.0 | Sunless Skies |
+| 1153 | [Hrunting](#1153-hrunting) | 4.0 | Type Moon |
+| 1158 | [Third Overlord’s Armor](#1158-third-overlords-armor) | 4.0 | Overlord |
+| 1164 | [Demon Arm - Nevan](#1164-demon-arm-nevan) | 4.0 | Devil May Cry |
 | 8 | [Yharim Stimulants](#8-yharim-stimulants) | 4.1 | Calamity Mod |
 | 31 | [Grimoire of the White Mage](#31-grimoire-of-the-white-mage) | 4.1 | Generic |
 | 46 | [Playful Cloud](#46-playful-cloud) | 4.1 | Jujutsu Kaisen |
@@ -650,26 +695,28 @@
 | 699 | [Zahkriisos](#699-zahkriisos) | 4.1 | Skyrim |
 | 701 | [Otar](#701-otar) | 4.1 | Skyrim |
 | 797 | [Reimu Fumo](#797-reimu-fumo) | 4.1 | Touhou |
+| 1187 | [Gauntlets of Diligence](#1187-gauntlets-of-diligence) | 4.1 | Generic |
+| 1209 | [Spell Card: Raigeki](#1209-spell-card-raigeki) | 4.1 | Yugioh |
 | 13 | [Gae Buidhe](#13-gae-buidhe) | 4.2 | Fate |
 | 29 | [Stone of Aja](#29-stone-of-aja) | 4.2 | JoJo |
 | 33 | [Grimoire of the Cryomancer](#33-grimoire-of-the-cryomancer) | 4.2 | Generic |
 | 40 | [Black Key Rites](#40-black-key-rites) | 4.2 | Fate |
-| 49 | [Ticket to Belethor's General Goods](#49-ticket-to-belethors-general-goods) | 4.2 | Skyrim |
+| 49 | [Belethor's General Goods Catalogue](#49-belethors-general-goods-catalogue) | 4.2 | Skyrim |
 | 55 | [Abyssal Diving Suit](#55-abyssal-diving-suit) | 4.2 | Calamity Mod |
 | 74 | [Verminshroud](#74-verminshroud) | 4.2 | DnD |
 | 81 | [Dragon Vessel Intermediate](#81-dragon-vessel-intermediate) | 4.2 | Generic |
 | 91 | [Ring of the Sun Princess](#91-ring-of-the-sun-princess) | 4.2 | Dark Souls |
 | 175 | [IV - The Emperor](#175-iv-the-emperor) | 4.2 | Generic |
-| 203 | [Death's Sickle](#203-deaths-sickle) | 4.2 | Terraria |
+| 203 | [Death Sickle](#203-death-sickle) | 4.2 | Terraria |
 | 255 | [Nights Edge](#255-nights-edge) | 4.2 | Terraria |
 | 260 | [Cape of Rebellion](#260-cape-of-rebellion) | 4.2 | Generic |
 | 265 | [Ring of the Paladin](#265-ring-of-the-paladin) | 4.2 | Generic |
-| 268 | [Mirror Blade](#268-mirror-blade) | 4.2 | Generic |
+| 268 | [Mirror Weapon](#268-mirror-weapon) | 4.2 | Generic |
 | 330 | [Astral Bar](#330-astral-bar) | 4.2 | Calamity Mod |
 | 385 | [Demon King's Longsword](#385-demon-kings-longsword) | 4.2 | Solo Leveling |
 | 390 | [Ripperdoc Ticket](#390-ripperdoc-ticket) | 4.2 | Cyberpunk 2077 |
 | 408 | [Hoarfrost Bow](#408-hoarfrost-bow) | 4.2 | Calamity Mod |
-| 424 | [Gene Seed Ticket](#424-gene-seed-ticket) | 4.2 | Warhammer 40k |
+| 424 | [Adeptus Astartes Procedure Ticket](#424-adeptus-astartes-procedure-ticket) | 4.2 | Warhammer 40k |
 | 458 | [Tome of Illusion](#458-tome-of-illusion) | 4.2 | Skyrim |
 | 559 | [Zero Point Energy Gloves](#559-zero-point-energy-gloves) | 4.2 | Incredibles |
 | 564 | [Volendrung](#564-volendrung) | 4.2 | Elder Scrolls |
@@ -692,6 +739,7 @@
 | 955 | [Drakkar](#955-drakkar) | 4.2 | Valheim |
 | 984 | [Locomotive](#984-locomotive) | 4.2 | Factorio |
 | 995 | [Molentary Express](#995-molentary-express) | 4.2 | Professor Layton |
+| 1186 | [Freezeframe](#1186-freezeframe) | 4.2 | Generic |
 | 26 | [Tricksters Book of Illusions](#26-tricksters-book-of-illusions) | 4.3 | Generic |
 | 32 | [Grimoire of the Pyromancer](#32-grimoire-of-the-pyromancer) | 4.3 | Generic |
 | 187 | [XVI - The Tower](#187-xvi-the-tower) | 4.3 | Generic |
@@ -706,6 +754,7 @@
 | 760 | [L'Arc Qui Ne Faut](#760-larc-qui-ne-faut) | 4.3 | Akame ga Kill |
 | 1015 | [Gambler's Platinum Die](#1015-gamblers-platinum-die) | 4.3 | Generic |
 | 1126 | [Monsterbane Blade](#1126-monsterbane-blade) | 4.3 | DnD |
+| 1154 | [Kanshou and Byakuya](#1154-kanshou-and-byakuya) | 4.3 | Type Moon |
 | 34 | [Grimoire of the Aeromancer](#34-grimoire-of-the-aeromancer) | 4.4 | Generic |
 | 214 | [Byakugan Jar](#214-byakugan-jar) | 4.4 | Naruto |
 | 302 | [Archmages Robes](#302-archmages-robes) | 4.4 | Generic |
@@ -719,6 +768,7 @@
 | 962 | [RTG](#962-rtg) | 4.4 | Astroneer |
 | 977 | [Yaka Arrow](#977-yaka-arrow) | 4.4 | MCU |
 | 988 | [Puffing Tom](#988-puffing-tom) | 4.4 | One Piece |
+| 1135 | [Savings Safe](#1135-savings-safe) | 4.4 | Generic |
 | 41 | [Shroud of Martin](#41-shroud-of-martin) | 4.5 | Fate |
 | 64 | [THE Stop Sign](#64-the-stop-sign) | 4.5 | Generic |
 | 90 | [Covetous Gold Serpent Ring](#90-covetous-gold-serpent-ring) | 4.5 | Dark Souls |
@@ -733,6 +783,8 @@
 | 526 | [Hsu's Cybernetic Heart](#526-hsus-cybernetic-heart) | 4.5 | Mortal Kombat |
 | 736 | [Sword of the Thundergod](#736-sword-of-the-thundergod) | 4.5 | Naruto |
 | 757 | [Rubicante](#757-rubicante) | 4.5 | Akame ga Kill |
+| 1150 | [The Hercules Method](#1150-the-hercules-method) | 4.5 | Image Comics |
+| 1190 | [Siren's Lament](#1190-sirens-lament) | 4.5 | Generic |
 | 67 | [Grimoire of Hemomancy](#67-grimoire-of-hemomancy) | 4.6 | Black Clover |
 | 235 | [Uroboros Virus](#235-uroboros-virus) | 4.6 | Resident Evil |
 | 240 | [Cloak of Levitation](#240-cloak-of-levitation) | 4.6 | Marvel |
@@ -762,9 +814,11 @@
 | 1000 | [Polar Express](#1000-polar-express) | 4.6 | The Polar Express |
 | 1021 | [Morph Ball](#1021-morph-ball) | 4.6 | Metroid |
 | 1043 | [Harpy Feather Duster](#1043-harpy-feather-duster) | 4.6 | Hades |
+| 1162 | [Demon Arm - Ifrit](#1162-demon-arm-ifrit) | 4.6 | Devil May Cry |
+| 1192 | [Djinn's Deception](#1192-djinns-deception) | 4.6 | Generic |
 | 24 | [Tome of the Erdtree](#24-tome-of-the-erdtree) | 4.7 | Elden Ring |
 | 28 | [Stone Mask](#28-stone-mask) | 4.7 | JoJo |
-| 38 | [Angel Ring](#38-angel-ring) | 4.7 | Minecraft |
+| 38 | [Ring of Flight](#38-ring-of-flight) | 4.7 | Minecraft |
 | 45 | [HF Murasama](#45-hf-murasama) | 4.7 | Metal Gear Rising Revengeance |
 | 75 | [Topaz Annihilator](#75-topaz-annihilator) | 4.7 | DnD |
 | 83 | [Absorption Line](#83-absorption-line) | 4.7 | Highschool DxD |
@@ -784,6 +838,7 @@
 | 705 | [Hephaestus' Forge Key](#705-hephaestus-forge-key) | 4.7 | Generic |
 | 735 | [Bashonen](#735-bashonen) | 4.7 | Naruto |
 | 846 | [Truants Stopwatch](#846-truants-stopwatch) | 4.7 | Generic |
+| 1196 | [Shikai - Hyōrinmaru](#1196-shikai-hyōrinmaru) | 4.7 | Bleach |
 | 4 | [Deep Sea Knight Anchor](#4-deep-sea-knight-anchor) | 4.8 | Black Souls |
 | 6 | [Demon Catalyst](#6-demon-catalyst) | 4.8 | Black Souls |
 | 14 | [Gae Dearg](#14-gae-dearg) | 4.8 | Fate |
@@ -813,6 +868,8 @@
 | 1005 | [War Rig](#1005-war-rig) | 4.8 | Mad Max |
 | 1037 | [Arachne's Cocoon](#1037-arachnes-cocoon) | 4.8 | Hades 2 |
 | 1078 | [Zat'nik'tel](#1078-zatniktel) | 4.8 | Stargate |
+| 1159 | [Rho Aias](#1159-rho-aias) | 4.8 | Type Moon |
+| 1215 | [Spell Card: Dragon's Mirror](#1215-spell-card-dragons-mirror) | 4.8 | Yugioh |
 | 84 | [Dreadon's Gaming Chair](#84-dreadons-gaming-chair) | 4.9 | Calamity Mod |
 | 85 | [Returner's Clock](#85-returners-clock) | 4.9 | Generic |
 | 281 | [Admirals Hat](#281-admirals-hat) | 4.9 | Hota |
@@ -823,8 +880,10 @@
 | 457 | [Tome of Alteration](#457-tome-of-alteration) | 4.9 | Skyrim |
 | 541 | [Sento](#541-sento) | 4.9 | Mortal Kombat |
 | 1127 | [Wyvernheart Bowgun](#1127-wyvernheart-bowgun) | 4.9 | Monster Hunter |
+| 1171 | [Demon Arm - King Cerberus](#1171-demon-arm-king-cerberus) | 4.9 | Devil May Cry |
+| 1200 | [Bakudo Manual](#1200-bakudo-manual) | 4.9 | Bleach |
 
-### Epic (194)
+### Epic (211)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -852,6 +911,9 @@
 | 1083 | [Hearthstone](#1083-hearthstone) | 5.0 | Warcraft |
 | 1085 | [Combat Stim](#1085-combat-stim) | 5.0 | StarCraft |
 | 1086 | [Plant in a Boot](#1086-plant-in-a-boot) | 5.0 | WALL-E |
+| 1140 | [Harpe](#1140-harpe) | 5.0 | Type Moon |
+| 1167 | [Demon Arm - Alastor](#1167-demon-arm-alastor) | 5.0 | Devil May Cry |
+| 1210 | [Spell Card: Call of the Haunted](#1210-spell-card-call-of-the-haunted) | 5.0 | Yugioh |
 | 37 | [Bar of Vibranium](#37-bar-of-vibranium) | 5.1 | Marvel |
 | 77 | [Blade Smith](#77-blade-smith) | 5.1 | Highschool DxD |
 | 177 | [VI - The Lovers](#177-vi-the-lovers) | 5.1 | Generic |
@@ -869,6 +931,9 @@
 | 762 | [Erastone](#762-erastone) | 5.1 | Akame ga Kill |
 | 823 | [Mirror Shield](#823-mirror-shield) | 5.1 | The Legend of Zelda |
 | 1027 | [Pithing Needle](#1027-pithing-needle) | 5.1 | MTG |
+| 1160 | [Mac an Luin](#1160-mac-an-luin) | 5.1 | Type Moon |
+| 1194 | [Shikai - Senbonzakura](#1194-shikai-senbonzakura) | 5.1 | Bleach |
+| 1201 | [Hado Manual](#1201-hado-manual) | 5.1 | Bleach |
 | 10 | [Master Key](#10-master-key) | 5.2 | Generic |
 | 36 | [The Assembly](#36-the-assembly) | 5.2 | Generic |
 | 62 | [Living Dew](#62-living-dew) | 5.2 | Calamity Mod |
@@ -896,6 +961,9 @@
 | 1046 | [Knuckle Bones](#1046-knuckle-bones) | 5.2 | Hades 2 |
 | 1084 | [Mimic Beacon](#1084-mimic-beacon) | 5.2 | XCOM |
 | 1095 | [Echo Key](#1095-echo-key) | 5.2 | Locke and Key |
+| 1161 | [Demon Arm - Beowulf](#1161-demon-arm-beowulf) | 5.2 | Devil May Cry |
+| 1168 | [Demon Arm - Gilgamesh](#1168-demon-arm-gilgamesh) | 5.2 | Devil May Cry |
+| 1180 | [Armor of Gluttony](#1180-armor-of-gluttony) | 5.2 | Generic |
 | 1 | [Gae Bolg](#1-gae-bolg) | 5.3 | Fate |
 | 16 | [Durandal](#16-durandal) | 5.3 | Highschool DxD |
 | 22 | [Inverted Spear of Heaven](#22-inverted-spear-of-heaven) | 5.3 | Jujutsu Kaisen |
@@ -915,6 +983,8 @@
 | 1040 | [Skull Earring](#1040-skull-earring) | 5.3 | Hades |
 | 1045 | [Luckier Tooth](#1045-luckier-tooth) | 5.3 | Hades 2 |
 | 1097 | [Shimmer](#1097-shimmer) | 5.3 | League of Legends / Arcane |
+| 1213 | [Spell Card: Metamorphosis](#1213-spell-card-metamorphosis) | 5.3 | Yugioh |
+| 1221 | [Mato Peach](#1221-mato-peach) | 5.3 | Chained Soldier |
 | 184 | [XIII - Death](#184-xiii-death) | 5.4 | Generic |
 | 205 | [Last Prism](#205-last-prism) | 5.4 | Terraria |
 | 274 | [The Armageddon Blade](#274-the-armageddon-blade) | 5.4 | Hota |
@@ -937,6 +1007,9 @@
 | 1088 | [Battle-Car](#1088-battle-car) | 5.4 | Rocket League |
 | 1090 | [Gift and Fiction](#1090-gift-and-fiction) | 5.4 | MTG |
 | 1100 | [Ambessa's Charm](#1100-ambessas-charm) | 5.4 | League of Legends / Arcane |
+| 1166 | [Demon Arm - Dr Faust](#1166-demon-arm-dr-faust) | 5.4 | Devil May Cry |
+| 1188 | [Item Ticket](#1188-item-ticket) | 5.4 | Generic |
+| 1199 | [Bankai - Tenken](#1199-bankai-tenken) | 5.4 | Bleach |
 | 11 | [Spear of Longinus X](#11-spear-of-longinus-x) | 5.5 | Evangelion |
 | 73 | [Blackrazor](#73-blackrazor) | 5.5 | DnD |
 | 223 | [Goku Uniform 3star](#223-goku-uniform-3star) | 5.5 | Kill La Kill |
@@ -993,6 +1066,7 @@
 | 1094 | [Anywhere Key](#1094-anywhere-key) | 5.7 | Locke and Key |
 | 1098 | [Jinx's Pow-Pow](#1098-jinxs-pow-pow) | 5.7 | League of Legends / Arcane |
 | 1102 | [Chaos's Other Shoe](#1102-chaoss-other-shoe) | 5.7 | Generic |
+| 1212 | [Spell Card: Solemn Judgement](#1212-spell-card-solemn-judgement) | 5.7 | Yugioh |
 | 59 | [Ambrosial Ampule](#59-ambrosial-ampule) | 5.8 | Calamity Mod |
 | 237 | [Modified Tvirus](#237-modified-tvirus) | 5.8 | Resident Evil |
 | 246 | [Unknown Dictator](#246-unknown-dictator) | 5.8 | Highschool DxD |
@@ -1014,6 +1088,8 @@
 | 1024 | [Birthing Pod](#1024-birthing-pod) | 5.8 | MTG |
 | 1079 | [Sarcophagus](#1079-sarcophagus) | 5.8 | Stargate |
 | 1099 | [Hexcore](#1099-hexcore) | 5.8 | League of Legends / Arcane |
+| 1170 | [Demon Arm - Lucifer](#1170-demon-arm-lucifer) | 5.8 | Devil May Cry |
+| 1172 | [Devil Arm - Pandora](#1172-devil-arm-pandora) | 5.8 | Devil May Cry |
 | 127 | [Staff of the Phoenix](#127-staff-of-the-phoenix) | 5.9 | Generic |
 | 229 | [Senzu Bean](#229-senzu-bean) | 5.9 | Dragon Ball |
 | 308 | [Dragon's Hoard](#308-dragons-hoard) | 5.9 | Generic |
@@ -1023,7 +1099,7 @@
 | 848 | [Gravitational Beam Emitter](#848-gravitational-beam-emitter) | 5.9 | Blame |
 | 1031 | [Stygius, the Stygian Blade](#1031-stygius-the-stygian-blade) | 5.9 | Hades |
 
-### Legendary (64)
+### Legendary (74)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -1037,6 +1113,7 @@
 | 855 | [Duplicate](#855-duplicate) | 6.0 | Generic |
 | 999 | [The Engine](#999-the-engine) | 6.0 | Snowpiercer |
 | 1010 | [Shake the Tree](#1010-shake-the-tree) | 6.0 | Generic |
+| 1206 | [Night Reflection](#1206-night-reflection) | 6.0 | Highschool DxD |
 | 249 | [Canis Lycaon](#249-canis-lycaon) | 6.1 | Highschool DxD |
 | 472 | [Dragon Dictionary](#472-dragon-dictionary) | 6.1 | Skyrim |
 | 498 | [1 UP](#498-1-up) | 6.1 | Mario |
@@ -1054,11 +1131,13 @@
 | 770 | [Shitoukazer](#770-shitoukazer) | 6.2 | Akame ga Kill |
 | 889 | [Antimatter Fuel Rod](#889-antimatter-fuel-rod) | 6.2 | Dyson Sphere Program |
 | 923 | [Resurrector Mech Serum](#923-resurrector-mech-serum) | 6.2 | RimWorld |
+| 1155 | [Around Round Shield](#1155-around-round-shield) | 6.2 | Type Moon |
 | 314 | [Crystal Cave](#314-crystal-cave) | 6.3 | Hota |
 | 563 | [Blue Spider Lily](#563-blue-spider-lily) | 6.3 | Demon Slayer |
 | 570 | [Gurenn Seiken](#570-gurenn-seiken) | 6.3 | Code Geass |
 | 754 | [Tobimune](#754-tobimune) | 6.3 | Kagurabachi |
 | 1017 | [Gambler's Legendary Die](#1017-gamblers-legendary-die) | 6.3 | Generic |
+| 1182 | [V1 Chassis](#1182-v1-chassis) | 6.3 | Ultrakill |
 | 354 | [Grimoire of Light Magic](#354-grimoire-of-light-magic) | 6.4 | Black Clover |
 | 414 | [Nano Machine Heart](#414-nano-machine-heart) | 6.4 | Metal Gear Rising Revengeance |
 | 463 | [Emperor's Blade](#463-emperors-blade) | 6.4 | Samurai Jack |
@@ -1066,15 +1145,21 @@
 | 731 | [The Dragon Balls](#731-the-dragon-balls) | 6.4 | Dragon Ball |
 | 903 | [Cyclops](#903-cyclops) | 6.4 | Subnautica |
 | 971 | [Ten Rings](#971-ten-rings) | 6.4 | MCU |
+| 1195 | [Bankai - Senbonzakura](#1195-bankai-senbonzakura) | 6.4 | Bleach |
 | 353 | [Grimoire of Darkness Magic](#353-grimoire-of-darkness-magic) | 6.5 | Black Clover |
 | 415 | [Danzo's Right Arm](#415-danzos-right-arm) | 6.5 | Naruto |
 | 684 | [Bankai - Minazuki](#684-bankai-minazuki) | 6.5 | Bleach |
 | 825 | [Earth Key](#825-earth-key) | 6.5 | Generic |
 | 853 | [Chaos Die](#853-chaos-die) | 6.5 | Generic |
+| 1141 | [Gae Assali](#1141-gae-assali) | 6.5 | Generic |
+| 1189 | [Lahat Ha-Cherev](#1189-lahat-ha-cherev) | 6.5 | Generic |
+| 1202 | [Kido Barrier Manual](#1202-kido-barrier-manual) | 6.5 | Bleach |
 | 410 | [Phoenix Feather](#410-phoenix-feather) | 6.6 | Black Souls |
 | 998 | [Snowpiercer](#998-snowpiercer) | 6.6 | Snowpiercer |
 | 210 | [Metal Gear Excelsus](#210-metal-gear-excelsus) | 6.7 | Metal Gear |
 | 231 | [Monster Cell](#231-monster-cell) | 6.7 | One Punch Man |
+| 1151 | [Saint Quartz](#1151-saint-quartz) | 6.7 | Type Moon |
+| 1179 | [Supremacy](#1179-supremacy) | 6.7 | Generic |
 | 313 | [Magic Forest](#313-magic-forest) | 6.8 | Hota |
 | 341 | [Flowing Water Crushing Rock Fist Manual](#341-flowing-water-crushing-rock-fist-manual) | 6.8 | One Punch Man |
 | 349 | [Grimoire of Spatial Magic](#349-grimoire-of-spatial-magic) | 6.8 | Black Clover |
@@ -1088,11 +1173,12 @@
 | 884 | [Living Ship](#884-living-ship) | 6.8 | No Man's Sky |
 | 951 | [The Generator](#951-the-generator) | 6.8 | Frostpunk |
 | 996 | [Galaxy Express 999](#996-galaxy-express-999) | 6.8 | Galaxy Express 999 |
+| 1173 | [Yamato](#1173-yamato) | 6.8 | Devil May Cry |
 | 144 | [Golden Scales](#144-golden-scales) | 6.9 | Hunter x Hunter |
 | 301 | [Horn of the Abyss](#301-horn-of-the-abyss) | 6.9 | Hota |
 | 529 | [Chaquetrix](#529-chaquetrix) | 6.9 | Ben 10 |
 
-### Mythical (48)
+### Mythical (49)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -1101,7 +1187,7 @@
 | 248 | [Star Buster Blaster](#248-star-buster-blaster) | 7.0 | Highschool DxD |
 | 471 | [Nail of Helena](#471-nail-of-helena) | 7.0 | Hellsing |
 | 487 | [Chaos Card](#487-chaos-card) | 7.0 | Binding of Isaac |
-| 511 | [Sling Ring](#511-sling-ring) | 7.0 | Marvel |
+| 511 | [Cassandra Nova's Sling Ring](#511-cassandra-novas-sling-ring) | 7.0 | Marvel |
 | 682 | [Shikai - Kyokai Suigetsu](#682-shikai-kyokai-suigetsu) | 7.0 | Bleach |
 | 734 | [Hie Hie no Mi](#734-hie-hie-no-mi) | 7.0 | One Piece |
 | 854 | [Greater Wild Roll](#854-greater-wild-roll) | 7.0 | Generic |
@@ -1109,6 +1195,7 @@
 | 51 | [Triactis True Paladinian Mage-Hammer of Might](#51-triactis-true-paladinian-mage-hammer-of-might) | 7.1 | Calamity Mod |
 | 242 | [Mehrunes Razor](#242-mehrunes-razor) | 7.1 | Skyrim |
 | 817 | [Utsuho Deka Fumo](#817-utsuho-deka-fumo) | 7.1 | Touhou |
+| 1197 | [Bankai - Hyōrinmaru](#1197-bankai-hyōrinmaru) | 7.1 | Bleach |
 | 315 | [Frozen Cliffs](#315-frozen-cliffs) | 7.2 | Hota |
 | 417 | [Rinnegan Jar](#417-rinnegan-jar) | 7.2 | Naruto |
 | 465 | [Rick's Portal Gun](#465-ricks-portal-gun) | 7.2 | Rick and Morty |
@@ -1516,7 +1603,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:enhancer)(Tag:health-regeneration+)(Tag:movement)(Tag:tech)(Tech) Power armor modeled on the God Slaying Tyrant's. Grants extreme physical boost, Rare rank regeneration, hovering, and an extremely fast dash every 10 seconds. Managed by a virtual intelligence controlling its systems.
+> (Tag:armor)(Tag:enhancer)(Tag:health-regeneration+)(Tag:movement)(Tag:tech) Power armor modeled on the God Slaying Tyrant's. Grants extreme physical boost, Rare rank regeneration, hovering, and an extremely fast dash every 10 seconds. Managed by a virtual intelligence controlling its systems.
 
 **Decision**
 
@@ -1728,7 +1815,7 @@
 
 **Description**
 
-> (Tag:grimoire)(Tag:magic)(Tome) Teaches White Magic such as healing, curing, buffs, and warding.
+> (Tag:deleted)(Tag:grimoire)(Tag:magic)(Tome) Teaches White Magic such as healing, curing, buffs, and warding.
 
 **Decision**
 
@@ -1745,7 +1832,7 @@
 
 **Description**
 
-> (Tag:fire)(Tome) Teaches Fire Magic of fire and flame.
+> (Tag:deleted)(Tag:fire)(Tome) Teaches Fire Magic of fire and flame.
 
 **Decision**
 
@@ -1762,7 +1849,7 @@
 
 **Description**
 
-> (Tag:ice)(Tome) Teaches Ice Magic of ice and cold.
+> (Tag:deleted)(Tag:ice)(Tome) Teaches Ice Magic of ice and cold.
 
 **Decision**
 
@@ -1779,7 +1866,7 @@
 
 **Description**
 
-> (Tag:grimoire)(Tag:magic)(Tome) Teaches Air Magic of wind and lightning.
+> (Tag:deleted)(Tag:grimoire)(Tag:magic)(Tome) Teaches Air Magic of wind and lightning.
 
 **Decision**
 
@@ -1788,7 +1875,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 35. Alchemilia
+## 35. Alchemilia Vol 1 - 3
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1796,7 +1883,7 @@
 
 **Description**
 
-> (Tag:magic)(Tome) Guide to brewing many minor useful potions like healing and energy recovery from mundane ingredients. Only those who have physically read it can craft its potions.
+> (Tag:magic)(Tome)Fear and Hunger - A set of books containing guides on how to make a lot of minor yet useful potions such as healing, poison, mental recovery, etc. with the recipes adapted to the native mundane and common ingredients found in the users world. Those who haven't read Alchemilia physically cannot craft the potions it gives knowledge about.
 
 **Decision**
 
@@ -1813,7 +1900,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:production)(Tag:tech)(Tech) Room-sized machine that disassembles any item into its most basic components, down to snowflake size. Can reassemble them into ingots, materials, or finished items given a blueprint.
+> (Tag:machine)(Tag:production)(Tag:tech) Room-sized machine that disassembles any item into its most basic components, down to snowflake size. Can reassemble them into ingots, materials, or finished items given a blueprint.
 
 **Flagged in reports**
 
@@ -1843,7 +1930,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 38. Angel Ring
+## 38. Ring of Flight
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1851,7 +1938,7 @@
 
 **Description**
 
-> (Tag:holy)Ornate gold ring granting flight at the wearer's running speed.
+> (Tag:holy)An ornate gold ring engraved with platinum wings, when worn, it allows the user to fly through the air at the same speed they can move on the ground.
 
 **Decision**
 
@@ -1868,7 +1955,7 @@
 
 **Description**
 
-> Gun imposing limited life on anything it hits; even absolute immortals become mortal.
+> (Tag:deleted)Gun imposing limited life on anything it hits; even absolute immortals become mortal.
 
 **Flagged in reports**
 
@@ -1974,7 +2061,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:tech)(Tag:weapon)(Tech) Crimson expert High Frequency blade, best of its kind, cutting practically any physical material. Includes a gunslash for Iai moves; sheath has infinite charge.
+> (Tag:blade)(Tag:tech)(Tag:weapon) Crimson expert High Frequency blade, best of its kind, cutting practically any physical material. Includes a gunslash for Iai moves; sheath has infinite charge.
 
 **Decision**
 
@@ -2008,7 +2095,7 @@
 
 **Description**
 
-> (Tag:divination)(Tag:tech)(Tag:tool)(Tech) Smart handheld device that scans, identifies, and analyzes any creature's race or species in under 10 seconds.
+> (Tag:divination)(Tag:tech)(Tag:tool) Smart handheld device that scans, identifies, and analyzes any creature's race or species in under 10 seconds.
 
 **Decision**
 
@@ -2034,7 +2121,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 49. Ticket to Belethor's General Goods
+## 49. Belethor's General Goods Catalogue
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2042,7 +2129,7 @@
 
 **Description**
 
-> (Tag:meta)(Tag:ticket)Teleports you to Belethor's General Goods in Skyrim, Tamriel for 1 hour. Cannot leave a 10-meter circle from arrival; can buy native goods like Soul Gems and Magic Books. Cooldown: 720 hours.
+> (Tag:meta)(Tag:ticket)A shopping catalogue that allows the user to buy items directly from Belethors General Goods from Whiterun Skyrim. Allowing them to purchase goods native to the world of Skyrim and Tamriel such as Soul Gems, Magic Books, Ingots etc. however only includes goods from Belethors General Goods Store, so the selection is rather limited and expensive. Any item bought will instantly appear before the user.
 
 **Decision**
 
@@ -2144,7 +2231,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tag:water-resistance+)(Tech) Extremely tough power armor for deep-sea exploration down to 3,000 km. Adapts flawlessly to poison, corrosion, and pressure, letting you move and live underwater with ease.
+> (Tag:armor)(Tag:tech)(Tag:water-resistance+) Extremely tough power armor for deep-sea exploration down to 3,000 km. Adapts flawlessly to poison, corrosion, and pressure, letting you move and live underwater with ease.
 
 **Decision**
 
@@ -2187,7 +2274,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 58. Sand Cloak
+## 58. Desperado Coat
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2195,7 +2282,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:earth)(Tag:stealth)Dusty brown cloak hiding your presence. Once every 8 hours, shroud yourself in a violent localized sandstorm to retreat or hide.
+> (Tag:armor)(Tag:earth)(Tag:stealth)A dusty coat belonging to a famous Desperado, when worn, increases the users Reflexes and Hand-to-Eye Coordination. In addition, once a day, this coat can cause a brief but violent sandstorm localized around it to disorient opponents and obscure the user.
 
 **Decision**
 
@@ -2212,7 +2299,7 @@
 
 **Description**
 
-> (Tag:consumable)(Tag:elixir)Ambrosia of the gods. Drinking it massively boosts vitality to near-regeneration and cures all illnesses and ailments.
+> (Tag:consumable)(Tag:deleted)(Tag:elixir)Ambrosia of the gods. Drinking it massively boosts vitality to near-regeneration and cures all illnesses and ailments.
 
 **Decision**
 
@@ -2263,7 +2350,7 @@
 
 **Description**
 
-> (Tag:consumable)Living dew from the ancient jungle's depths. Consuming it significantly increases vitality and lifespan, granting strong ailment resistance and faster healing, amplified in jungles or forests.
+> (Tag:consumable)(Tag:deleted)Living dew from the ancient jungle's depths. Consuming it significantly increases vitality and lifespan, granting strong ailment resistance and faster healing, amplified in jungles or forests.
 
 **Decision**
 
@@ -2314,7 +2401,7 @@
 
 **Description**
 
-> (Tag:accessory)Trinket of a monk who stood still until becoming a statue. Standing still over 3 seconds speeds energy/mana and health recovery.
+> (Tag:accessory)(Tag:deleted)Trinket of a monk who stood still until becoming a statue. Standing still over 3 seconds speeds energy/mana and health recovery.
 
 **Decision**
 
@@ -2556,7 +2643,7 @@
 
 **Description**
 
-> Longinus created by God granting god-level knowledge of Soul, Death, and Life, allowing manipulation of souls and life if the user withstands its mind-crushing information.
+> (Tag:divine)(Tag:life)(Tag:necro)(Tag:spirit)Longinus created by God granting god-level knowledge of Soul, Death, and Life, allowing manipulation of souls and life if the user withstands its mind-crushing information.
 
 **Decision**
 
@@ -2573,7 +2660,7 @@
 
 **Description**
 
-> (Tag:building)(Tag:magic)Large cauldron filling itself with a chosen basic potion once daily: Enhanced Strength, Enhanced Agility, Waterbreathing, Healing, Minor Regeneration, Stone Skin, etc. Must know the potion (No Elixirs), Rare rank or below.
+> (Tag:building)(Tag:deleted)(Tag:magic)Large cauldron filling itself with a chosen basic potion once daily: Enhanced Strength, Enhanced Agility, Waterbreathing, Healing, Minor Regeneration, Stone Skin, etc. Must know the potion (No Elixirs), Rare rank or below.
 
 **Decision**
 
@@ -2590,7 +2677,7 @@
 
 **Description**
 
-> (Tag:draconic)Large cauldron filling itself with a chosen intermediate potion once daily: Strength, Agility, Waterbreathing, Healing, Regeneration, Iron Skin, energy recovery, fertility, vitality, etc. Must know the potion (No Elixirs), Elite rank or below.
+> (Tag:deleted)(Tag:draconic)Large cauldron filling itself with a chosen intermediate potion once daily: Strength, Agility, Waterbreathing, Healing, Regeneration, Iron Skin, energy recovery, fertility, vitality, etc. Must know the potion (No Elixirs), Elite rank or below.
 
 **Decision**
 
@@ -2607,7 +2694,7 @@
 
 **Description**
 
-> (Tag:draconic)Large cauldron filling itself with a chosen major potion once daily: Enhanced Strength, Enhanced Agility, Waterbreathing, greater Healing, greater Regeneration, Iron Skin, dragon breath, etc. Must know the potion (No Elixirs), Epic rank or below.
+> (Tag:deleted)(Tag:draconic)Large cauldron filling itself with a chosen major potion once daily: Enhanced Strength, Enhanced Agility, Waterbreathing, greater Healing, greater Regeneration, Iron Skin, dragon breath, etc. Must know the potion (No Elixirs), Epic rank or below.
 
 **Decision**
 
@@ -2641,7 +2728,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:movement)(Tag:tech)(Tech) Incredibly powerful floating chair with more compute than the strongest supercomputers. Flies at supersonic speeds with powerful protective forcefields. The ultimate gaming chair.
+> (Tag:machine)(Tag:movement)(Tag:tech) Incredibly powerful floating chair with more compute than the strongest supercomputers. Flies at supersonic speeds with powerful protective forcefields. The ultimate gaming chair.
 
 **Decision**
 
@@ -2688,7 +2775,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 87. Sanctus - Dark souls
+## 87. Sanctus
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2696,7 +2783,7 @@
 
 **Description**
 
-> (Tag:dark)Legendary Way of White weapon once blessed with white-flame protection. Its power has faded, now granting only slight regeneration.
+> (Tag:dark)A legendary weapon of the Way of White, granted to an Undead paladin long ago. Once blessed with the protection of a white flame, but its power has all but faded, so now all that remains of it is providing its wielder a slight boost to their regeneration.
 
 **Decision**
 
@@ -3036,7 +3123,7 @@
 
 **Description**
 
-> (Tag:consumable)(Tag:magic)Pouch of magical bean seeds. Planted, they grow over 24 hours into a 50-meter-thick stem extending into space.
+> (Tag:consumable)(Tag:deleted)(Tag:magic)Pouch of magical bean seeds. Planted, they grow over 24 hours into a 50-meter-thick stem extending into space.
 
 **Decision**
 
@@ -3155,7 +3242,7 @@
 
 **Description**
 
-> (Tag:tool)(Tag:transformation)(Noncon) Monster-girl book turning any monster it touches into an attractive female version for the user. Strength and abilities unchanged; target sees the change as natural.
+> (Tag:noncon)(Tag:tool)(Tag:transformation) Monster-girl book turning any monster it touches into an attractive female version for the user. Strength and abilities unchanged; target sees the change as natural.
 
 **Flagged in reports**
 
@@ -3295,7 +3382,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:vehicle)(Tech) A 350m long, 80m wide luxury cruise ship with infinite fuel. It is crewed by automatons that can only perform their assigned ship duties.
+> (Tag:tech)(Tag:vehicle) A 350m long, 80m wide luxury cruise ship with infinite fuel. It is crewed by automatons that can only perform their assigned ship duties.
 
 **Decision**
 
@@ -3312,7 +3399,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:vehicle)(Tech) A large military tank with infinite fuel and shells. Fuel and shells cannot be removed from the vehicle.
+> (Tag:tech)(Tag:vehicle) A large military tank with infinite fuel and shells. Fuel and shells cannot be removed from the vehicle.
 
 **Decision**
 
@@ -3363,7 +3450,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:consumable)(Tag:health-recovery)(Tag:tech)(Tech) A syringe pack of modified stem cells and healing agents that drives the body's regeneration into overdrive. WARNING: Use without sufficient nutrients or minerals in the body can cause more harm than good. Restock Timer: 24 hours.
+> (Tag:bio)(Tag:consumable)(Tag:health-recovery)(Tag:tech) A syringe pack of modified stem cells and healing agents that drives the body's regeneration into overdrive. WARNING: Use without sufficient nutrients or minerals in the body can cause more harm than good. Restock Timer: 24 hours.
 
 **Decision**
 
@@ -3406,7 +3493,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 129. Super Crown - Mario
+## 129. Super Crown
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3414,7 +3501,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:command)A magical crown that turns its wearer into a pretty girl.
+> (Tag:accessory)(Tag:command)A magical crown that turns whoever wears it into a pretty girl. Removing the crown does not undo the transformation.
 
 **Decision**
 
@@ -3499,7 +3586,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:tech)(Tag:weapon)(Tech) A classic Kyber Crystal lightsaber projecting an energy blade. No Force powers needed to use it.
+> (Tag:blade)(Tag:tech)(Tag:weapon) A classic Kyber Crystal lightsaber projecting an energy blade. No Force powers needed to use it.
 
 **Decision**
 
@@ -3907,7 +3994,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:gravity)(Tag:movement)A necklace that lets the wearer slowly fly at 10 km/h.
+> (Tag:accessory)(Tag:deleted)(Tag:gravity)(Tag:movement)A necklace that lets the wearer slowly fly at 10 km/h.
 
 **Decision**
 
@@ -4043,7 +4130,7 @@
 
 **Description**
 
-> (Tag:mundane)(Tag:tech)(Tag:water)(Tech) A hydrogen bomb with a remote detonator. Try not to end up in the blast zone.
+> (Tag:mundane)(Tag:tech)(Tag:water) A hydrogen bomb with a remote detonator. Try not to end up in the blast zone.
 
 **Decision**
 
@@ -4638,7 +4725,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:machine)(Tag:space)(Tag:tech)(Tag:weapon)(Tech) A space dolphin crafted into a futuristic machine gun that shreds any mundane material. Its fire rate makes ammo consumption hard to keep up with.
+> (Tag:deleted)(Tag:gun)(Tag:machine)(Tag:space)(Tag:tech)(Tag:weapon) A space dolphin crafted into a futuristic machine gun that shreds any mundane material. Its fire rate makes ammo consumption hard to keep up with.
 
 **Decision**
 
@@ -4664,7 +4751,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 203. Death's Sickle
+## 203. Death Sickle
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4672,7 +4759,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:necro)A sickle from the Reaper's cold dead hands. Releases necrotic projections with your own energy and boosts Dark and Necrotic abilities when used as a focus.
+> (Tag:blade)(Tag:necro)A sickle taken from the cold dead hands of the reaper. While using this sickle, you can imbue your energy into it to unleash slashes of necrotic energy from the blade. In addition, using sickle as a focus for Necrotic and Spirit abilities and spells amplifies their potency.
 
 **Decision**
 
@@ -4757,7 +4844,7 @@
 
 **Description**
 
-> A sponge holding approximately 1,000,000,000 liters of water without changing size or weight.
+> (Tag:water)A sponge holding approximately 1,000,000,000 liters of water without changing size or weight.
 
 **Decision**
 
@@ -4791,7 +4878,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)(Tag:vehicle)(Tag:weapon)(Tech) A gigantic multi-city-block-sized arachnid mech with retractable blades, giant plasma cannons, and uncanny mobility and dexterity. Built to withstand advanced nuclear weaponry, constantly repaired by nanomachines, with living quarters.
+> (Tag:machine)(Tag:tech)(Tag:vehicle)(Tag:weapon) A gigantic multi-city-block-sized arachnid mech with retractable blades, giant plasma cannons, and uncanny mobility and dexterity. Built to withstand advanced nuclear weaponry, constantly repaired by nanomachines, with living quarters.
 
 **Decision**
 
@@ -4880,7 +4967,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tag:weapon)(Tech) Iron Man's iconic armored suit. Useful but not particularly powerful, and very hard to repair if broken.
+> (Tag:armor)(Tag:tech)(Tag:weapon) Iron Man's iconic armored suit. Useful but not particularly powerful, and very hard to repair if broken.
 
 **Decision**
 
@@ -5033,7 +5120,7 @@
 
 **Description**
 
-> (Tag:mundane)(Tech) Your laptop or computer from back on Earth, still connected to your Earth internet.
+> (Tag:deleted)(Tag:mundane)(Tag:tech) Your laptop or computer from back on Earth, still connected to your Earth internet.
 
 **Decision**
 
@@ -5067,7 +5154,7 @@
 
 **Description**
 
-> (Tag:vehicle)(Tech) A very fancy, fast, iconic sci-fi-ish bike.
+> (Tag:tech)(Tag:vehicle) A very fancy, fast, iconic sci-fi-ish bike.
 
 **Decision**
 
@@ -5084,7 +5171,7 @@
 
 **Description**
 
-> (Tag:ticket)(Tag:vehicle)(Tech) Exchangeable anytime for any Mundane Vehicle in your world, from supercar to cruise ship. The vehicle teleports in front of you with all legal work handled.
+> (Tag:tech)(Tag:ticket)(Tag:vehicle) Exchangeable anytime for any Mundane Vehicle in your world, from supercar to cruise ship. The vehicle teleports in front of you with all legal work handled.
 
 **Decision**
 
@@ -5229,7 +5316,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 236. Tvirus
+## 236. T-virus
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5237,7 +5324,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:consumable)(Tag:transformation)A highly viral super-virus mutating victims into enhanced zombie-like creatures with little brain activity. Rare compatible hosts gain only superhuman capabilities and regeneration without mutation, and a scientist might refine it. Or pour the vial into the ocean and watch the apocalypse.
+> (Tag:bio)(Tag:consumable)(Tag:transformation)A super virus that is capable of mutating people into zombie-like creatures with enhanced physical ability but little brain activity, it is incredibly viral and easy to spread. There is a small chance of having appropriate resistance to the virus and only gaining positives from it like superhuman capabilities and regeneration without mutation and degradation but it is an incredibly rare chance of that level of compatibility. Maybe a scientist could refine it to make it more useful, you could pour the vial into the ocean and watch the apocalypse.
 
 **Decision**
 
@@ -5322,7 +5409,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:poison)(Tag:tech)(Tech) A canister of the Plague, a self-replicating nanomachine virus devouring biomass and turning living things into mindless biomechanically enhanced zombies for its hivemind. Releasing it without sufficient biokinetic or techno mastery dooms the world, though without a core they lack a hivemind command center.
+> (Tag:bio)(Tag:poison)(Tag:tech) A canister of the Plague, a self-replicating nanomachine virus devouring biomass and turning living things into mindless biomechanically enhanced zombies for its hivemind. Releasing it without sufficient biokinetic or techno mastery dooms the world, though without a core they lack a hivemind command center.
 
 **Decision**
 
@@ -5777,7 +5864,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 268. Mirror Blade
+## 268. Mirror Weapon
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5785,7 +5872,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:weapon)A sword embodying envy that alone is only as strong as a sharp iron sword. It can temporarily become the strongest weapon within a 1 km radius for 1 hour, then enters a 24 hour cooldown.
+> (Tag:blade)(Tag:weapon)A sword that embodies envy, by its lonesome, this sword is only as strong as a sharp Iron Sword. But has the ability to temporarily turn into the strongest weapon in a 1km radius for 1 hour before going on a 24 hour cooldown.
 
 **Decision**
 
@@ -5802,7 +5889,7 @@
 
 **Description**
 
-> (Tag:accessory)An amulet that transforms you into the shape of any creature you touch while holding it until you dispel the transformation. Cooldown: 8 hours.
+> (Tag:accessory)(Tag:deleted)An amulet that transforms you into the shape of any creature you touch while holding it until you dispel the transformation. Cooldown: 8 hours.
 
 **Decision**
 
@@ -5904,7 +5991,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:infernal)A sword forged and bathed in hellfire whose blade can be wreathed in violent flames by expending energy. It boosts fire abilities when used as a focus.
+> (Tag:deleted)(Tag:fire)(Tag:infernal)A sword forged and bathed in hellfire whose blade can be wreathed in violent flames by expending energy. It boosts fire abilities when used as a focus.
 
 **Decision**
 
@@ -5972,7 +6059,7 @@
 
 **Description**
 
-> (Tag:draconic)Armor crafted from a mighty dragon's corpse that imbues great physical might and extreme magic resistance through its scales.
+> (Tag:deleted)(Tag:draconic)Armor crafted from a mighty dragon's corpse that imbues great physical might and extreme magic resistance through its scales.
 
 **Decision**
 
@@ -6473,7 +6560,7 @@
 
 **Description**
 
-> (Tag:draconic)- A cave with ideal dragon living conditions and plenty of treasure. Take its gold and gems for yourself or use it as storage for your valuables, which none can enter without your permission.
+> (Tag:deleted)(Tag:draconic)- A cave with ideal dragon living conditions and plenty of treasure. Take its gold and gems for yourself or use it as storage for your valuables, which none can enter without your permission.
 
 **Decision**
 
@@ -6490,7 +6577,7 @@
 
 **Description**
 
-> (Tag:draconic)A gigantic castle with ideal living conditions for practically any dragon, housing a horde of various loyal dragons. You can admit other dragons in exchange for servitude.
+> (Tag:deleted)(Tag:draconic)A gigantic castle with ideal living conditions for practically any dragon, housing a horde of various loyal dragons. You can admit other dragons in exchange for servitude.
 
 **Decision**
 
@@ -6507,7 +6594,7 @@
 
 **Description**
 
-> (Tag:building)A large, incredibly poisonous swampy pond populated by Hydra loyal to you as its owner.
+> (Tag:building)(Tag:deleted)A large, incredibly poisonous swampy pond populated by Hydra loyal to you as its owner.
 
 **Decision**
 
@@ -6541,7 +6628,7 @@
 
 **Description**
 
-> (Tag:command)(Tag:summon)(Tag:water)A large water whirlpool containing many dangerous seabound creatures, including the sea serpent Haspid, under your command.
+> (Tag:command)(Tag:deleted)(Tag:summon)(Tag:water)A large water whirlpool containing many dangerous seabound creatures, including the sea serpent Haspid, under your command.
 
 **Decision**
 
@@ -6779,7 +6866,7 @@
 
 **Description**
 
-> (Tag:accessory)An ornate red-and-gold ring that attracts wealth, making it easier to make money and find treasures.
+> (Tag:accessory)(Tag:deleted)An ornate red-and-gold ring that attracts wealth, making it easier to make money and find treasures.
 
 **Decision**
 
@@ -6932,7 +7019,7 @@
 
 **Description**
 
-> (Tag:resource)(Tag:storage)A bag that produces 1000 gold coins every day.
+> (Tag:deleted)(Tag:resource)(Tag:storage)A bag that produces 1000 gold coins every day.
 
 **Decision**
 
@@ -6966,7 +7053,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)(Tag:tool)(Tech) A laptop with power on par with humanity's strongest supercomputers that stays connected to the native internet regardless of location.
+> (Tag:machine)(Tag:tech)(Tag:tool) A laptop with power on par with humanity's strongest supercomputers that stays connected to the native internet regardless of location.
 
 **Decision**
 
@@ -7017,7 +7104,7 @@
 
 **Description**
 
-> (Tag:barracks)(Tag:building)(Tag:production)(Tag:tech)(Tech) An autonomous factory producing droids under your command when supplied with appropriate materials.
+> (Tag:barracks)(Tag:building)(Tag:production)(Tag:tech) An autonomous factory producing droids under your command when supplied with appropriate materials.
 
 **Decision**
 
@@ -7034,7 +7121,7 @@
 
 **Description**
 
-> (Tag:water)Bang's manual with detailed training in Flowing Water Crushing Rock Fist. Those without it cannot replicate the art.
+> (Tag:deleted)(Tag:water)Bang's manual with detailed training in Flowing Water Crushing Rock Fist. Those without it cannot replicate the art.
 
 **Decision**
 
@@ -7136,7 +7223,7 @@
 
 **Description**
 
-> (Tag:building)(Tag:tech)(Tag:tool)(Tech) A case of 20 Capsule Corp capsules holding a house, fridge, oven, large preserved food stores, boat, high-tech motorcycle, etc. Any slightly upgraded mundane appliance or vehicle counts as a capsule here. Restock Timer: 48 hours.
+> (Tag:building)(Tag:tech)(Tag:tool) A case of 20 Capsule Corp capsules holding a house, fridge, oven, large preserved food stores, boat, high-tech motorcycle, etc. Any slightly upgraded mundane appliance or vehicle counts as a capsule here. Restock Timer: 48 hours.
 
 **Decision**
 
@@ -7153,7 +7240,7 @@
 
 **Description**
 
-> (Tome) Rites of the ancient Erdtree worshippers teaching its miracles. Spell List: https://eldenring.wiki.fextralife.com/Erdtree+Incantations
+> (Tag:grimoire)(Tag:magic)(Tome) Rites of the ancient Erdtree worshippers teaching its miracles. Spell List: https://eldenring.wiki.fextralife.com/Erdtree+Incantations
 
 **Decision**
 
@@ -7425,7 +7512,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)(Tag:vehicle)(Tag:weapon)(Tech) A nuclear-armed bipedal tank modified for a human operator, armed with a high-power railgun, guided missile launchers, retractable flexible nanofiber HF blades, and independent sensory drones deploying explosives, flamethrowers, and high-caliber machine guns. Its depleted uranium armor can be enriched by its internal reactor and detonated as a nuclear explosion. Ammo and missiles restock every 24 hours, and it self-repairs via nanomachines.
+> (Tag:machine)(Tag:tech)(Tag:vehicle)(Tag:weapon) A nuclear-armed bipedal tank modified for a human operator, armed with a high-power railgun, guided missile launchers, retractable flexible nanofiber HF blades, and independent sensory drones deploying explosives, flamethrowers, and high-caliber machine guns. Its depleted uranium armor can be enriched by its internal reactor and detonated as a nuclear explosion. Ammo and missiles restock every 24 hours, and it self-repairs via nanomachines.
 
 **Decision**
 
@@ -7459,7 +7546,7 @@
 
 **Description**
 
-> (Tag:holy)A Sacred Gear created by God manifesting as glowing Magical Eyes that expend energy to increase gravity on any location or target in your line of sight. When taken from inventory, it appears as a marble that fuses with whoever swallows it.
+> (Tag:deleted)(Tag:holy)A Sacred Gear created by God manifesting as glowing Magical Eyes that expend energy to increase gravity on any location or target in your line of sight. When taken from inventory, it appears as a marble that fuses with whoever swallows it.
 
 **Decision**
 
@@ -7561,7 +7648,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:consumable)(Tag:gun)(Tag:health-recovery)(Tag:tool)(Tag:weapon)(Tech) A true courier's loadout containing Elite Riot Gear, a fully modified Anti-Material Sniper Rifle, Riot Shotgun, .44 Magnum revolver, bowie knife, 5 repair kits, 10 stim packs, 5 doctor's bags, and 200 ammo for each weapon.
+> (Tag:armor)(Tag:consumable)(Tag:gun)(Tag:health-recovery)(Tag:tech)(Tag:tool)(Tag:weapon) A true courier's loadout containing Elite Riot Gear, a fully modified Anti-Material Sniper Rifle, Riot Shotgun, .44 Magnum revolver, bowie knife, 5 repair kits, 10 stim packs, 5 doctor's bags, and 200 ammo for each weapon.
 
 **Decision**
 
@@ -7578,7 +7665,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:consumable)(Tag:gun)(Tag:health-recovery)(Tag:tool)(Tag:weapon)(Tech) A large briefcase containing lightweight metal armour, a double-barrel shotgun with 20 packs of 20 shells, 4 basic repair kits, and 5 stim packs.
+> (Tag:armor)(Tag:consumable)(Tag:gun)(Tag:health-recovery)(Tag:tech)(Tag:tool)(Tag:weapon) A large briefcase containing lightweight metal armour, a double-barrel shotgun with 20 packs of 20 shells, 4 basic repair kits, and 5 stim packs.
 
 **Decision**
 
@@ -7595,7 +7682,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:stealth)(Tag:tech)(Tech) Chinese special-unit armour for infiltration and stealth with dense armour and mesh. It emits a light-bending forcefield that renders the user invisible.
+> (Tag:armor)(Tag:stealth)(Tag:tech) Chinese special-unit armour for infiltration and stealth with dense armour and mesh. It emits a light-bending forcefield that renders the user invisible.
 
 **Decision**
 
@@ -7663,7 +7750,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tool)(Tech) A wrist-worn Personal Information Processor powered by an internal fission battery. It autonomously monitors your health, connects to networks, maps areas, shines light, and more.
+> (Tag:tech)(Tag:tool) A wrist-worn Personal Information Processor powered by an internal fission battery. It autonomously monitors your health, connects to networks, maps areas, shines light, and more.
 
 **Decision**
 
@@ -7680,7 +7767,7 @@
 
 **Description**
 
-> (Tag:fist)(Tag:tech)(Tag:weapon)(Tech) A pneumatic power fist that boosts punches to superhuman level. It offers little benefit to those already superhuman.
+> (Tag:fist)(Tag:tech)(Tag:weapon) A pneumatic power fist that boosts punches to superhuman level. It offers little benefit to those already superhuman.
 
 **Decision**
 
@@ -7850,7 +7937,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:mental)(Tag:tech)(Tech) A neural implant for two-way communication with one target at a time within your perception. It manifests as a ticket that automatically installs itself when torn.
+> (Tag:implant)(Tag:mental)(Tag:tech) A neural implant for two-way communication with one target at a time within your perception. It manifests as a ticket that automatically installs itself when torn.
 
 **Decision**
 
@@ -7867,7 +7954,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:tech)(Tag:ticket)(Tech) A ticket that transfers you to a mechanical Ripperdoc's clinic to install Cyberpunk 2077 implants or ones you bring, for the right price. His top-quality wares are expensive and may require bartering. You return upon leaving, can spend only 24 hours inside, and Restock Timer: 15 Days.
+> (Tag:implant)(Tag:tech)(Tag:ticket) A ticket that transfers you to a mechanical Ripperdoc's clinic to install Cyberpunk 2077 implants or ones you bring, for the right price. His top-quality wares are expensive and may require bartering. You return upon leaving, can spend only 24 hours inside, and Restock Timer: 15 Days.
 
 **Decision**
 
@@ -7893,7 +7980,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 392. Holy Antidote
+## 392. Universal Antidote
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7901,7 +7988,7 @@
 
 **Description**
 
-> (Tag:holy)A vial of powerful holy antidote that cures all diseases and ailments below Legendary rank. Restock Timer: 7 Days.
+> (Tag:holy)A vial containing a powerful holy antidote that can cure all diseases and ailments Epic rank and below. Restock Timer: 168 Hours.
 
 **Decision**
 
@@ -7918,7 +8005,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:perception+)(Tag:tech)(Tech) A cybernetic spine replacement that massively heightens time perception, slowing time around you while taxing your brain; overuse may cause brain damage. It manifests as a ticket installed instantly on whoever rips it.
+> (Tag:implant)(Tag:perception+)(Tag:tech) A cybernetic spine replacement that massively heightens time perception, slowing time around you while taxing your brain; overuse may cause brain damage. It manifests as a ticket installed instantly on whoever rips it.
 
 **Decision**
 
@@ -7935,7 +8022,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tool)(Tech) A mobile phone that connects to networks regardless of distance, with vast storage, an aeon-grade firewall, and supercomputer-surpassing processing power.
+> (Tag:tech)(Tag:tool) A mobile phone that connects to networks regardless of distance, with vast storage, an aeon-grade firewall, and supercomputer-surpassing processing power.
 
 **Decision**
 
@@ -7986,7 +8073,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)(Tag:ticket)(Noncon) Think of the person you want to affect and rip the ticket to make them like you slightly more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
+> (Tag:mental)(Tag:noncon)(Tag:social)(Tag:ticket) Think of the person you want to affect and rip the ticket to make them like you slightly more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
 
 **Decision**
 
@@ -8003,7 +8090,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)(Tag:ticket)(Noncon) Think of the person you want to affect and rip the ticket to make them like you more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
+> (Tag:mental)(Tag:noncon)(Tag:social)(Tag:ticket) Think of the person you want to affect and rip the ticket to make them like you more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
 
 **Decision**
 
@@ -8020,7 +8107,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)(Tag:ticket)(Noncon) Think of the person you want to affect and rip the ticket to make them like you a lot more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
+> (Tag:mental)(Tag:noncon)(Tag:social)(Tag:ticket) Think of the person you want to affect and rip the ticket to make them like you a lot more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
 
 **Decision**
 
@@ -8037,7 +8124,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)(Tag:ticket)(Noncon) Think of the person you want to affect and rip the ticket to make them like you considerably more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
+> (Tag:mental)(Tag:noncon)(Tag:social)(Tag:ticket) Think of the person you want to affect and rip the ticket to make them like you considerably more. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
 
 **Decision**
 
@@ -8054,7 +8141,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)(Tag:ticket)(Noncon) Think of the person you want to affect and rip the ticket to make them fall in love with you. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
+> (Tag:mental)(Tag:noncon)(Tag:social)(Tag:ticket) Think of the person you want to affect and rip the ticket to make them fall in love with you. It is not mind control but retroactive reality and probability bending, with no unwanted side effects.
 
 **Decision**
 
@@ -8071,7 +8158,7 @@
 
 **Description**
 
-> (Tag:health-recovery)(Tag:machine)(Tag:tech)(Tech) An autonomous advanced doctor station from Big MT. created by Doctor Mobius. This large capsule performs even the most complicated procedures with near-perfect expertise from simple instructions when hooked to sufficient power.
+> (Tag:health-recovery)(Tag:machine)(Tag:tech) An autonomous advanced doctor station from Big MT. created by Doctor Mobius. This large capsule performs even the most complicated procedures with near-perfect expertise from simple instructions when hooked to sufficient power.
 
 **Decision**
 
@@ -8088,7 +8175,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:gun)(Tag:poison)(Tag:tech)(Tag:weapon)(Tech) An advanced flamethrower spewing Plague Nanomachine clouds that seek flesh and devour it from the inside out. The nanomachines disintegrate after a few seconds as a safety precaution.
+> (Tag:bio)(Tag:gun)(Tag:poison)(Tag:tech)(Tag:weapon) An advanced flamethrower spewing Plague Nanomachine clouds that seek flesh and devour it from the inside out. The nanomachines disintegrate after a few seconds as a safety precaution.
 
 **Decision**
 
@@ -8105,7 +8192,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:gun)(Tag:necro)(Tag:tech)(Tech) A modified flamethrower converting regular burnable fuel into corrupted flames that rapidly rot whatever they burn.
+> (Tag:fire)(Tag:gun)(Tag:necro)(Tag:tech) A modified flamethrower converting regular burnable fuel into corrupted flames that rapidly rot whatever they burn.
 
 **Decision**
 
@@ -8275,7 +8362,7 @@
 
 **Description**
 
-> (Tag:electric)(Tag:enhancer)(Tag:implant)(Tag:tech)(Tech) Senator Armstrong's high-tech nanomachine heart. Implanted, it massively enhances your physiology, absorbs other nanomachines, drains electricity to charge, and hardens against physical trauma or on command.
+> (Tag:electric)(Tag:enhancer)(Tag:implant)(Tag:tech) Senator Armstrong's high-tech nanomachine heart. Implanted, it massively enhances your physiology, absorbs other nanomachines, drains electricity to charge, and hardens against physical trauma or on command.
 
 **Decision**
 
@@ -8428,7 +8515,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tech) Pre-Great War mass-produced power armour that shrugs off low-calibre bullets and lets an average man lift a car overhead. Powered by a fusion core replaced with a new one every 24 hours.
+> (Tag:armor)(Tag:tech) Pre-Great War mass-produced power armour that shrugs off low-calibre bullets and lets an average man lift a car overhead. Powered by a fusion core replaced with a new one every 24 hours.
 
 **Decision**
 
@@ -8437,7 +8524,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 424. Gene Seed Ticket
+## 424. Adeptus Astartes Procedure Ticket
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -8445,7 +8532,7 @@
 
 **Description**
 
-> (Tag:growing)(Tag:meta)(Tag:nature)(Tag:ticket)(Tech) A ticket transporting you to robotic surgeons for a perfected Transhuman Astartes creation procedure, granting Astartes augments without downsides. It will not affect your looks or body shape.
+> (Tag:growing)(Tag:meta)(Tag:nature)(Tag:tech)(Tag:ticket)A ticket that when ripped transports you to a room full of robotic surgeons that allow you to undergo the creation procedure of a Transhuman Ultramarine Adeptus Astartes, granting numerous auxiliary organs and enhacements to your bones and muscles structure. The augments and gene seed are altered so that the user does not experience explosive growth and retains their natural genetic height and stature without any decrease in the effectiveness of the results.
 
 **Decision**
 
@@ -8479,7 +8566,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:tech)(Tag:weapon)(Tech) A standard Stormtrooper rifle firing high-heat bolts that kill average light-armoured targets in one shot and blast concrete. It has Lethal, Stun, and Sting settings with a 500-shot cartridge, replaced daily.
+> (Tag:gun)(Tag:tech)(Tag:weapon) A standard Stormtrooper rifle firing high-heat bolts that kill average light-armoured targets in one shot and blast concrete. It has Lethal, Stun, and Sting settings with a 500-shot cartridge, replaced daily.
 
 **Decision**
 
@@ -8496,7 +8583,7 @@
 
 **Description**
 
-> (Tag:spirit)Brook's cane sword, extremely sharp, durable, and undulled after years of use. It is also extremely dapper.
+> (Tag:deleted)(Tag:spirit)Brook's cane sword, extremely sharp, durable, and undulled after years of use. It is also extremely dapper.
 
 **Decision**
 
@@ -8513,7 +8600,7 @@
 
 **Description**
 
-> A Wano master-crafted great-grade katana, extremely sharp and absurdly durable. Excellent at channelling energy, making abilities channelled through it cost slightly less.
+> (Tag:deleted)A Wano master-crafted great-grade katana, extremely sharp and absurdly durable. Excellent at channelling energy, making abilities channelled through it cost slightly less.
 
 **Decision**
 
@@ -8717,7 +8804,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:tech)(Tech) A heavy-duty powerful Malorian Arms double-action revolver that punches through half-borgs with each bullet. You get 30 bullets daily.
+> (Tag:gun)(Tag:tech) A heavy-duty powerful Malorian Arms double-action revolver that punches through half-borgs with each bullet. You get 30 bullets daily.
 
 **Decision**
 
@@ -8806,7 +8893,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:vehicle)(Tech) Maxwell Tennyson's large cozy RV repeatedly upgraded with Plumber Technology. An effective mobile home that flies and carries numerous offense and defense systems.
+> (Tag:tech)(Tag:vehicle) Maxwell Tennyson's large cozy RV repeatedly upgraded with Plumber Technology. An effective mobile home that flies and carries numerous offense and defense systems.
 
 **Decision**
 
@@ -8823,7 +8910,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:transformation)(Tech) A Transformer's being; imbue it into any sufficiently large technology to turn it into a Transformer registered as a familiar.
+> (Tag:summon)(Tag:tech)(Tag:transformation) A Transformer's being; imbue it into any sufficiently large technology to turn it into a Transformer registered as a familiar.
 
 **Decision**
 
@@ -8874,7 +8961,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tool)(Tech) An indestructible music player with excellent sound, built-in speakers and headphones. It plays any song the holder has heard and archives it.
+> (Tag:tech)(Tag:tool) An indestructible music player with excellent sound, built-in speakers and headphones. It plays any song the holder has heard and archives it.
 
 **Decision**
 
@@ -8925,7 +9012,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:transformation)(Tech) An industrial vat of Forced Evolutionary Virus turning any dropped-in human into a Super Mutant. Dropped-in animals gain increased abilities or die.
+> (Tag:bio)(Tag:tech)(Tag:transformation) An industrial vat of Forced Evolutionary Virus turning any dropped-in human into a Super Mutant. Dropped-in animals gain increased abilities or die.
 
 **Decision**
 
@@ -8942,7 +9029,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tool)(Tech) A handheld projector opening portals to the Null Void or banishing whatever it hits there, requiring recharge between shots. Incapacitating someone via the Null Void grants no feat.
+> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tool) A handheld projector opening portals to the Null Void or banishing whatever it hits there, requiring recharge between shots. Incapacitating someone via the Null Void grants no feat.
 
 **Decision**
 
@@ -9150,7 +9237,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tool)(Tech) A portal gun from one of the multiverse's smartest yet stupidest and drunkest inventors, opening portals to any non-spatial-blocked location including other universes if you know coordinates or specifications. Portal fluid refills every 24 hours.
+> (Tag:movement)(Tag:tech)(Tag:tool) A portal gun from one of the multiverse's smartest yet stupidest and drunkest inventors, opening portals to any non-spatial-blocked location including other universes if you know coordinates or specifications. Portal fluid refills every 24 hours.
 
 **Decision**
 
@@ -9286,7 +9373,7 @@
 
 **Description**
 
-> (Tag:command)(Tag:tool)(Noncon) An arrow making two pierced people fall in love; stab each target once, with the first stabbed falling for the second. Repeat reversed for reciprocity. Legendary rank or stronger targets can resist.
+> (Tag:command)(Tag:noncon)(Tag:tool) An arrow making two pierced people fall in love; stab each target once, with the first stabbed falling for the second. Repeat reversed for reciprocity. Legendary rank or stronger targets can resist.
 
 **Flagged in reports**
 
@@ -9379,7 +9466,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:bio)(Tag:bio+)(Tag:enhancer)(Tag:poison)(Tag:poison+)(Tag:poison-resistance+)(Tag:tech)(Tech) High-tech plague doctor armour fused with Plague Nanovirus, greatly amplifying physical stats with aiming HUD. Immune to diseases and poison below Divine Level, it greatly amplifies your poison and bio abilities and can temporarily release Nanoviruses to rot enemies from within before dissolving safely.
+> (Tag:armor)(Tag:bio)(Tag:bio+)(Tag:enhancer)(Tag:poison)(Tag:poison+)(Tag:poison-resistance+)(Tag:tech) High-tech plague doctor armour fused with Plague Nanovirus, greatly amplifying physical stats with aiming HUD. Immune to diseases and poison below Divine Level, it greatly amplifies your poison and bio abilities and can temporarily release Nanoviruses to rot enemies from within before dissolving safely.
 
 **Decision**
 
@@ -9396,7 +9483,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tech) Simple high-tech wulfrum armour with reasonable defense and comfort. An activated switch turns it into power armour with a supplied powerful machine gun; this mode has a 24-hour cooldown.
+> (Tag:armor)(Tag:tech) Simple high-tech wulfrum armour with reasonable defense and comfort. An activated switch turns it into power armour with a supplied powerful machine gun; this mode has a 24-hour cooldown.
 
 **Decision**
 
@@ -9413,7 +9500,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:light)(Tag:tool)(Tag:weapon)(Tech) Dreadon's Exo-material chainsaw projecting dozens of adjustable hard-light teeth spinning at insane speeds, shredding almost anything. Slight overkill for trees.
+> (Tag:blade)(Tag:light)(Tag:tech)(Tag:tool)(Tag:weapon) Dreadon's Exo-material chainsaw projecting dozens of adjustable hard-light teeth spinning at insane speeds, shredding almost anything. Slight overkill for trees.
 
 **Decision**
 
@@ -9464,7 +9551,7 @@
 
 **Description**
 
-> (Tag:defence+)(Tag:dexterity+)(Tag:implant)(Tag:mind+)(Tag:reflex+)(Tag:strength+)(Tag:ticket)(Tech) A ticket sending you to advanced robotic doctors for a perfected ASTER procedure turning you into a Spartan regardless of age or condition. It grants a more durable skeleton, enhanced musculature, visual acuity, reflexes, and mental clarity.
+> (Tag:defence+)(Tag:dexterity+)(Tag:implant)(Tag:mind+)(Tag:reflex+)(Tag:strength+)(Tag:tech)(Tag:ticket) A ticket sending you to advanced robotic doctors for a perfected ASTER procedure turning you into a Spartan regardless of age or condition. It grants a more durable skeleton, enhanced musculature, visual acuity, reflexes, and mental clarity.
 
 **Decision**
 
@@ -9481,7 +9568,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:enhancer)(Tag:tech)(Tech) Advanced power armour for superhumans, highly flexible without hindering mobility while enhancing physical capabilities and protecting against harm and terrain. It includes basic AI and HUD to manage features.
+> (Tag:armor)(Tag:enhancer)(Tag:tech) Advanced power armour for superhumans, highly flexible without hindering mobility while enhancing physical capabilities and protecting against harm and terrain. It includes basic AI and HUD to manage features.
 
 **Decision**
 
@@ -9498,7 +9585,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)(Tech) The Ultimate Weapon capable of destroying anything from small targets to universes and timelines, provided the user can wield it without perishing.
+> (Tag:machine)(Tag:tech) The Ultimate Weapon capable of destroying anything from small targets to universes and timelines, provided the user can wield it without perishing.
 
 **Decision**
 
@@ -9685,7 +9772,7 @@
 
 **Description**
 
-> (Tag:command)(Tag:mental)(Tag:tech)(Tag:tool)(Tech) The electro bio-mechanical neural transmitting zero synapse repositioner flashes targets to erase selected memories and leave them suggestible, with settings configurable on the device. Strong-willed or more powerful targets may resist.
+> (Tag:command)(Tag:mental)(Tag:tech)(Tag:tool) The electro bio-mechanical neural transmitting zero synapse repositioner flashes targets to erase selected memories and leave them suggestible, with settings configurable on the device. Strong-willed or more powerful targets may resist.
 
 **Decision**
 
@@ -9736,7 +9823,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tool)(Tech) An Aperture Science Portal Gun firing blue and orange pulses that each open a person-sized portal where they land, linked to the opposite colour. Only one portal of each colour can exist at once.
+> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tool) An Aperture Science Portal Gun firing blue and orange pulses that each open a person-sized portal where they land, linked to the opposite colour. Only one portal of each colour can exist at once.
 
 **Decision**
 
@@ -9936,7 +10023,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 511. Sling Ring
+## 511. Cassandra Nova's Sling Ring
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -9944,7 +10031,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:movement)A mystical ring that opens interdimensional portals for travel even across the multiverse by visualizing the destination. Magical training is needed for full use.
+> (Tag:accessory)(Tag:movement)(Tag:space)(Tag:time)A sling ring from the Void, its band set with a Time Stone and a Reality Stone. Unlike a common sling ring, it can open a door out of the Void and into other realities, not merely between known dimensions; picture the destination and step through. The stones are socketed, not wielded: they won't answer to you as Infinity Stones while set, and prying them free is the kind of project that destroys the ring, the stones, or you.
 
 **Decision**
 
@@ -10169,7 +10256,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:tech)(Tech) The Canto, a legendary mythic Cyberdeck implant functioning as a powerful brain-connected computer. Its sentient Super AI lets you interface with and easily hack even the toughest networks. Manifests as a ticket that installs itself when ripped.
+> (Tag:implant)(Tag:tech) The Canto, a legendary mythic Cyberdeck implant functioning as a powerful brain-connected computer. Its sentient Super AI lets you interface with and easily hack even the toughest networks. Manifests as a ticket that installs itself when ripped.
 
 **Decision**
 
@@ -10186,7 +10273,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:tech)(Tech) A high-tech cybernetic eye implant without the faceplate, switching between infrared, heat, electromagnetic, X-ray, and other vision modes. It fires variable-power condensed energy beams fueled by your energy reserves. Manifests as a ticket that perfectly implants itself in whoever rips it.
+> (Tag:implant)(Tag:tech) A high-tech cybernetic eye implant without the faceplate, switching between infrared, heat, electromagnetic, X-ray, and other vision modes. It fires variable-power condensed energy beams fueled by your energy reserves. Manifests as a ticket that perfectly implants itself in whoever rips it.
 
 **Decision**
 
@@ -10203,7 +10290,7 @@
 
 **Description**
 
-> (Tag:defence+)(Tag:implant)(Tag:maximum-energy+)(Tag:stamina+)(Tag:strength+)(Tag:tech)(Tech) A high-tech cybernetic heart replacement granting superhuman physical abilities plus increased stamina and energy regeneration, weaker when your energy is lower. It can fire a chest death laser if left uncovered (implanted beneath muscle by default), charging extra reserves over time for the laser. Manifests as a ticket that perfectly implants itself in whoever rips it.
+> (Tag:defence+)(Tag:implant)(Tag:maximum-energy+)(Tag:stamina+)(Tag:strength+)(Tag:tech) A high-tech cybernetic heart replacement granting superhuman physical abilities plus increased stamina and energy regeneration, weaker when your energy is lower. It can fire a chest death laser if left uncovered (implanted beneath muscle by default), charging extra reserves over time for the laser. Manifests as a ticket that perfectly implants itself in whoever rips it.
 
 **Decision**
 
@@ -10220,7 +10307,7 @@
 
 **Description**
 
-> (Tag:bound)(Tag:tech)(Tag:tool)(Tag:transformation)(Tech) The Classic Omnitrix, the first version released. This biologically-bound watch transforms the user into any of 10 aliens (possibly more with experimentation) for roughly 30 minutes before cooldown, and can capture DNA of contacted creatures to become them. Tampering requires at least Master Mechanics and Biology.
+> (Tag:bound)(Tag:tech)(Tag:tool)(Tag:transformation) The Classic Omnitrix, the first version released. This biologically-bound watch transforms the user into any of 10 aliens (possibly more with experimentation) for roughly 30 minutes before cooldown, and can capture DNA of contacted creatures to become them. Tampering requires at least Master Mechanics and Biology.
 
 **Decision**
 
@@ -10237,7 +10324,7 @@
 
 **Description**
 
-> (Tag:bound)(Tag:tech)(Tag:tool)(Tag:transformation)(Tech) The True Omnitrix, Azmuth's final version. It transforms the user into any of millions of stored aliens, from living gravity-manipulating planetoids to multiversal reality warpers.
+> (Tag:bound)(Tag:tech)(Tag:tool)(Tag:transformation) The True Omnitrix, Azmuth's final version. It transforms the user into any of millions of stored aliens, from living gravity-manipulating planetoids to multiversal reality warpers.
 
 **Decision**
 
@@ -10254,7 +10341,7 @@
 
 **Description**
 
-> (Tag:bound)(Tag:summon)(Tag:tech)(Tag:tool)(Character) (Tech) A weird Omnitrix variant that creates and summons the selected alien as a breeding-compatible companion to help or "help" you. It holds only the original 10 but includes a lifeform analyser to eventually expand the roster.
+> (Tag:bound)(Tag:summon)(Tag:tech)(Tag:tool)(Character) A weird Omnitrix variant that creates and summons the selected alien as a breeding-compatible companion to help or "help" you. It holds only the original 10 but includes a lifeform analyser to eventually expand the roster.
 
 **Decision**
 
@@ -10356,7 +10443,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:shield)(Tag:weapon)(Tech) "You will never see a cooler shield" A high-tech chainsaw-shield hybrid that blocks extremely well and is incredibly durable. Its fast-spinning blades adjust trajectory mid-flight and return to the user when thrown.
+> (Tag:blade)(Tag:shield)(Tag:tech)(Tag:weapon) "You will never see a cooler shield" A high-tech chainsaw-shield hybrid that blocks extremely well and is incredibly durable. Its fast-spinning blades adjust trajectory mid-flight and return to the user when thrown.
 
 **Decision**
 
@@ -10373,7 +10460,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:kinetic)(Tag:tech)(Tech) V1's disembodied arm as a prosthetic implant with tremendous strength and speed, able to punch bullets faster and parry energy blasts. It fuels itself by consuming the user's or others' blood, and can heal the user by stealing others' blood. Manifests as a ticket that installs the prosthetic when ripped.
+> (Tag:implant)(Tag:kinetic)(Tag:tech) V1's disembodied arm as a prosthetic implant with tremendous strength and speed, able to punch bullets faster and parry energy blasts. It fuels itself by consuming the user's or others' blood, and can heal the user by stealing others' blood. Manifests as a ticket that installs the prosthetic when ripped.
 
 **Decision**
 
@@ -10390,7 +10477,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:kinetic)(Tag:tech)(Tech) An incredibly high-tech revolver outclassing anti-tank rounds, manifesting up to 4 throwable gold coins. Hitting a coin ricochets the bullet toward the closest hittable weak point, growing stronger with each chained coin. It fires high-velocity metal shards with extreme efficiency lasting days of shooting, replenishable by adding more metal.
+> (Tag:gun)(Tag:kinetic)(Tag:tech) An incredibly high-tech revolver outclassing anti-tank rounds, manifesting up to 4 throwable gold coins. Hitting a coin ricochets the bullet toward the closest hittable weak point, growing stronger with each chained coin. It fires high-velocity metal shards with extreme efficiency lasting days of shooting, replenishable by adding more metal.
 
 **Decision**
 
@@ -10424,7 +10511,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:polearm)(Tag:tech)(Tag:weapon)(Tech) An ungodly mechashift fusion of massive scythe and high-calibre sniper rifle, compactable and shiftable between rifle, war scythe, and other combat forms. Includes a magazine of chosen dust sniper rounds every 24 hours.
+> (Tag:gun)(Tag:polearm)(Tag:tech)(Tag:weapon) An ungodly mechashift fusion of massive scythe and high-calibre sniper rifle, compactable and shiftable between rifle, war scythe, and other combat forms. Includes a magazine of chosen dust sniper rounds every 24 hours.
 
 **Decision**
 
@@ -10441,7 +10528,7 @@
 
 **Description**
 
-> (Tag:blade)(Tag:gun)(Tag:tech)(Tag:weapon)(Tech) "Don't even try to spell it." A mechashift revolver rapier with 6 dust-round slots that cuts with flames, frost, and more depending on the activated cartridge. You get 6 dust rounds per day of your chosen type.
+> (Tag:blade)(Tag:gun)(Tag:tech)(Tag:weapon) "Don't even try to spell it." A mechashift revolver rapier with 6 dust-round slots that cuts with flames, frost, and more depending on the activated cartridge. You get 6 dust rounds per day of your chosen type.
 
 **Decision**
 
@@ -10475,7 +10562,7 @@
 
 **Description**
 
-> (Tag:light)(Tag:tech)(Tag:vehicle)(Tech) A high-tech sleek sci-fi bicycle that is extremely durable, fast, and cool. It never needs recharging or fuel.
+> (Tag:light)(Tag:tech)(Tag:vehicle) A high-tech sleek sci-fi bicycle that is extremely durable, fast, and cool. It never needs recharging or fuel.
 
 **Decision**
 
@@ -10492,7 +10579,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:production)(Tag:tech)(Tech) An advanced Robot Workbench recycling raw materials into parts to assemble or upgrade any configuration the original Workbench can produce. Appropriate materials are required.
+> (Tag:machine)(Tag:production)(Tag:tech) An advanced Robot Workbench recycling raw materials into parts to assemble or upgrade any configuration the original Workbench can produce. Appropriate materials are required.
 
 **Decision**
 
@@ -10509,7 +10596,7 @@
 
 **Description**
 
-> (Tag:barracks)(Tag:building)(Tag:machine)(Tag:production)(Tag:tech)(Tech) An advanced room-sized station converting input raw materials into robot parts for assembly, limited to blueprints fed into it with Fallout Robots included by default. Part quality depends on input material quality.
+> (Tag:barracks)(Tag:building)(Tag:machine)(Tag:production)(Tag:tech) An advanced room-sized station converting input raw materials into robot parts for assembly, limited to blueprints fed into it with Fallout Robots included by default. Part quality depends on input material quality.
 
 **Decision**
 
@@ -10526,7 +10613,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tool)(Tech) "Don't forget the hyphen!" A vial of patented web fluid and wrist-equippable webshooters, with one full vial granted every 24 hours.
+> (Tag:bio)(Tag:tech)(Tag:tool) "Don't forget the hyphen!" A vial of patented web fluid and wrist-equippable webshooters, with one full vial granted every 24 hours.
 
 **Decision**
 
@@ -10543,7 +10630,7 @@
 
 **Description**
 
-> (Tag:vehicle)(Tag:weapon)(Tech) A high-tech mind-controlled glider flying at great speeds with bladed weapon edges and some storage space. It refuels every 8 hours and slowly self-repairs unless completely damaged.
+> (Tag:tech)(Tag:vehicle)(Tag:weapon) A high-tech mind-controlled glider flying at great speeds with bladed weapon edges and some storage space. It refuels every 8 hours and slowly self-repairs unless completely damaged.
 
 **Decision**
 
@@ -10560,7 +10647,7 @@
 
 **Description**
 
-> (Tag:implant)(Tag:tech)(Tech) A high-tech harness with 4 mechanical tentacle arms moved by thought or independently per commands. The arms have supernatural strength and task-dependent integrated tools.
+> (Tag:implant)(Tag:tech) A high-tech harness with 4 mechanical tentacle arms moved by thought or independently per commands. The arms have supernatural strength and task-dependent integrated tools.
 
 **Decision**
 
@@ -10721,7 +10808,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:tech)(Tech) Skippy, a Smart Handgun firing homing bullets with onboard AI that aims on the fly and distinguishes ally from enemy, while judging your actions. You get 5 magazines every 24 hours.
+> (Tag:gun)(Tag:tech) Skippy, a Smart Handgun firing homing bullets with onboard AI that aims on the fly and distinguishes ally from enemy, while judging your actions. You get 5 magazines every 24 hours.
 
 **Decision**
 
@@ -10738,7 +10825,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:vehicle)(Tech) The Herrera Outlaw, a stylish luxury limousine built for Night City with windows resisting anything below .50 calibre. Not the best car, but stylish wheels sure to impress.
+> (Tag:tech)(Tag:vehicle) The Herrera Outlaw, a stylish luxury limousine built for Night City with windows resisting anything below .50 calibre. Not the best car, but stylish wheels sure to impress.
 
 **Decision**
 
@@ -10755,7 +10842,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:vehicle)(Tech) This fully upgraded Regalia is a powerful, durable, self-driving, incredibly stylish supercar that converts into a flying vehicle. Fuel refills automatically every 8 hours.
+> (Tag:tech)(Tag:vehicle) This fully upgraded Regalia is a powerful, durable, self-driving, incredibly stylish supercar that converts into a flying vehicle. Fuel refills automatically every 8 hours.
 
 **Decision**
 
@@ -10772,7 +10859,7 @@
 
 **Description**
 
-> (Tag:kinetic)(Tag:tech)(Tag:tool)(Tech) High-tech gloves firing energy beams on point that immobilize on hit while letting you move victims as desired. Strong targets can resist or break free; the gloves draw on your energy reserves.
+> (Tag:kinetic)(Tag:tech)(Tag:tool) High-tech gloves firing energy beams on point that immobilize on hit while letting you move victims as desired. Strong targets can resist or break free; the gloves draw on your energy reserves.
 
 **Decision**
 
@@ -10942,7 +11029,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:draconic)(Tag:tech)(Tag:vehicle)(Tech) The Lancelot Albion, among the strongest, most advanced Britannian Knightmares. It carries reinforced armour, super high-speed energy-wing flight, slash harkens, advanced Factsphere detection, wing energy projectiles, Blaze Luminous energy shields, Super V.A.R.I.S. Rifle blasts or Hadron Cannon mode, and Maser Vibration Sword. Its Yggdrasil Drive refills every 24 hours, and it is nigh impossible for regular people to operate.
+> (Tag:armor)(Tag:draconic)(Tag:tech)(Tag:vehicle) The Lancelot Albion, among the strongest, most advanced Britannian Knightmares. It carries reinforced armour, super high-speed energy-wing flight, slash harkens, advanced Factsphere detection, wing energy projectiles, Blaze Luminous energy shields, Super V.A.R.I.S. Rifle blasts or Hadron Cannon mode, and Maser Vibration Sword. Its Yggdrasil Drive refills every 24 hours, and it is nigh impossible for regular people to operate.
 
 **Decision**
 
@@ -10959,7 +11046,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tag:vehicle)(Tech) Gurenn, the strongest, most advanced Knightmare Frame: an incredibly mobile marvel of destruction with advanced armour, super high-speed energy-wing flight, slash harkens, and Radiant Wave Technology for offense and defense. It creates barriers that disintegrate or destroy projectiles and objects while blocking physically, and focuses into devastating blasts and close-range bursts. Radiation Wave ammo and Ygdrassil Drive Sakuradite replenish every 24 hours.
+> (Tag:armor)(Tag:tech)(Tag:vehicle) Gurenn, the strongest, most advanced Knightmare Frame: an incredibly mobile marvel of destruction with advanced armour, super high-speed energy-wing flight, slash harkens, and Radiant Wave Technology for offense and defense. It creates barriers that disintegrate or destroy projectiles and objects while blocking physically, and focuses into devastating blasts and close-range bursts. Radiation Wave ammo and Ygdrassil Drive Sakuradite replenish every 24 hours.
 
 **Decision**
 
@@ -10976,7 +11063,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tag:vehicle)(Tech) Gawainn, a tall Experimental Knightmare perfected by the Black Knights for one or two pilots. It carries Reinforced Armour, Floatation flight systems, 10 finger-mounted slash harkens, and 2 shoulder-mounted devastating Hadron Cannons. Its Ygdrassil Drive replenishes every 24 hours.
+> (Tag:armor)(Tag:tech)(Tag:vehicle) Gawainn, a tall Experimental Knightmare perfected by the Black Knights for one or two pilots. It carries Reinforced Armour, Floatation flight systems, 10 finger-mounted slash harkens, and 2 shoulder-mounted devastating Hadron Cannons. Its Ygdrassil Drive replenishes every 24 hours.
 
 **Decision**
 
@@ -10993,7 +11080,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:tech)(Tag:vehicle)(Tech) The Sutherland, the basic mass-produced Britannian Knightmare. It carries armour, mounted machine gun, landspinner propulsion, Factsphere sensor, two slash harkens, and basic Knightmare assault rifle. Its Ygdrassil Drive and weapon ammunition replenish every 24 hours.
+> (Tag:armor)(Tag:tech)(Tag:vehicle) The Sutherland, the basic mass-produced Britannian Knightmare. It carries armour, mounted machine gun, landspinner propulsion, Factsphere sensor, two slash harkens, and basic Knightmare assault rifle. Its Ygdrassil Drive and weapon ammunition replenish every 24 hours.
 
 **Decision**
 
@@ -11663,7 +11750,7 @@
 
 **Description**
 
-> One million 3-meter permanently spinning steel buzzsaws from the White Palace that cannot be stopped without being destroyed. Each must be taken from storage manually and can injure a careless user.
+> (Tag:weapon)One million 3-meter permanently spinning steel buzzsaws from the White Palace that cannot be stopped without being destroyed. Each must be taken from storage manually and can injure a careless user.
 
 **Decision**
 
@@ -11752,7 +11839,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:ticket)(Tech) A ticket redeemable by tearing and thinking of any commercially available gun sold in the USA in 2016. You also receive a magazine for the chosen weapon every 24 hours.
+> (Tag:gun)(Tag:tech)(Tag:ticket) A ticket redeemable by tearing and thinking of any commercially available gun sold in the USA in 2016. You also receive a magazine for the chosen weapon every 24 hours.
 
 **Decision**
 
@@ -11977,7 +12064,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:machine)(Tag:tech)(Tech) A shipment of 9 Aperture Science Sentry Turrets with twin machine guns, cheap and reliable for keeping out intruders. Bullet reserves refill every 24 hours (bullets cannot be removed). Restock Timer: 168 hours.
+> (Tag:gun)(Tag:machine)(Tag:tech) A shipment of 9 Aperture Science Sentry Turrets with twin machine guns, cheap and reliable for keeping out intruders. Bullet reserves refill every 24 hours (bullets cannot be removed). Restock Timer: 168 hours.
 
 **Decision**
 
@@ -12410,7 +12497,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:polearm)(Tag:resource)(Tag:weapon)A pure-crystal spear tougher than steel that can also serve as a magic-casting catalyst like a wand.
+> (Tag:deleted)(Tag:earth)(Tag:polearm)(Tag:resource)(Tag:weapon)A pure-crystal spear tougher than steel that can also serve as a magic-casting catalyst like a wand.
 
 **Decision**
 
@@ -12444,7 +12531,7 @@
 
 **Description**
 
-> (Tag:gun)(Tag:weapon)(Tech) The reliable, simple Glock 19 for most basic handgun needs. You get a magazine every 24 hours.
+> (Tag:gun)(Tag:tech)(Tag:weapon) The reliable, simple Glock 19 for most basic handgun needs. You get a magazine every 24 hours.
 
 **Decision**
 
@@ -12597,7 +12684,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)(Tech) Tony Stark's revolutionary Arc Reactor using a new element difficult even for tinkers to replicate. It runs indefinitely, providing over 5 gigajoules per second.
+> (Tag:machine)(Tag:tech) Tony Stark's revolutionary Arc Reactor using a new element difficult even for tinkers to replicate. It runs indefinitely, providing over 5 gigajoules per second.
 
 **Decision**
 
@@ -12699,7 +12786,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:agility+)(Tag:nsfw)(Tag:reflex+)(Nsfw) A cat-tail buttplug that when worn increases reflexes, agility, balance, and acrobatics while reducing fall damage.
+> (Tag:accessory)(Tag:agility+)(Tag:nsfw)(Tag:reflex+) A cat-tail buttplug that when worn increases reflexes, agility, balance, and acrobatics while reducing fall damage.
 
 **Decision**
 
@@ -12716,7 +12803,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:defence+)(Tag:nsfw)(Tag:stamina+)(Nsfw) Bondage ropes worn in place of clothes that boost durability and stamina regeneration and convert pain into pleasure.
+> (Tag:armor)(Tag:defence+)(Tag:nsfw)(Tag:stamina+) Bondage ropes worn in place of clothes that boost durability and stamina regeneration and convert pain into pleasure.
 
 **Decision**
 
@@ -12733,7 +12820,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:social)(Nsfw) A raunchy bunny-ears headband and bunny-tail buttplug set that slightly increases charm and appeal to others.
+> (Tag:accessory)(Tag:nsfw)(Tag:social) A raunchy bunny-ears headband and bunny-tail buttplug set that slightly increases charm and appeal to others.
 
 **Decision**
 
@@ -12750,7 +12837,7 @@
 
 **Description**
 
-> (Tag:accessory)(Tag:holy+)(Tag:nsfw)(Nsfw) Silver devotional beads that boost Holy and faith-based abilities and connection to Holy beings while all beads are inside the anal cavity.
+> (Tag:accessory)(Tag:holy+)(Tag:nsfw) Silver devotional beads that boost Holy and faith-based abilities and connection to Holy beings while all beads are inside the anal cavity.
 
 **Decision**
 
@@ -12767,7 +12854,7 @@
 
 **Description**
 
-> (Tag:flexible)(Tag:nsfw)(Tag:weapon)(Nsfw) A supernaturally durable whip that deals only superficial harm, converting the rest of its normal damage into sexual pleasure.
+> (Tag:flexible)(Tag:nsfw)(Tag:weapon) A supernaturally durable whip that deals only superficial harm, converting the rest of its normal damage into sexual pleasure.
 
 **Decision**
 
@@ -13497,7 +13584,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:production)(Tag:tech)(Tag:tool)(Tech) A simple backpack with unlimited average-hardware-store contents, retrieved by physically reaching in for a known item.
+> (Tag:machine)(Tag:production)(Tag:tech)(Tag:tool) A simple backpack with unlimited average-hardware-store contents, retrieved by physically reaching in for a known item.
 
 **Decision**
 
@@ -13514,7 +13601,7 @@
 
 **Description**
 
-> (Tag:production)(Tag:tech)(Tag:tool)(Tech) A catalogue ordering anything from any regularly accessible Base Earth store for instant delivery. Everything costs double, adjusted to your current world's economy.
+> (Tag:production)(Tag:tech)(Tag:tool) A catalogue ordering anything from any regularly accessible Base Earth store for instant delivery. Everything costs double, adjusted to your current world's economy.
 
 **Decision**
 
@@ -13531,7 +13618,7 @@
 
 **Description**
 
-> (Tag:production)(Tag:resource)(Tag:tech)(Tech) A cardboard box of seemingly infinite mundane raw materials like wood, stone, ore, and rope, with only 50 kg removable every 24 hours. If lost or destroyed, you will stumble upon it intact when searching.
+> (Tag:production)(Tag:resource)(Tag:tech) A cardboard box of seemingly infinite mundane raw materials like wood, stone, ore, and rope, with only 50 kg removable every 24 hours. If lost or destroyed, you will stumble upon it intact when searching.
 
 **Decision**
 
@@ -13548,7 +13635,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:production)(Tag:resource)(Tag:tech)(Tech) "If Tony Stark could make do with it, so can you" A box of unlimited scrapped Earth electronics the average Joe discarded, retrieved only by reaching in, no tipping.
+> (Tag:machine)(Tag:production)(Tag:resource)(Tag:tech) "If Tony Stark could make do with it, so can you" A box of unlimited scrapped Earth electronics the average Joe discarded, retrieved only by reaching in, no tipping.
 
 **Decision**
 
@@ -13565,7 +13652,7 @@
 
 **Description**
 
-> (Tag:building)(Tag:machine)(Tag:production)(Tag:resource)(Tag:tech)(Tech) A placeable 250 x 250 meter scrapyard that fills over time with scrap from Earth copies, from busted cars to discarded electronics, rarely an almost-intact military tank or a rotten bed.
+> (Tag:building)(Tag:machine)(Tag:production)(Tag:resource)(Tag:tech) A placeable 250 x 250 meter scrapyard that fills over time with scrap from Earth copies, from busted cars to discarded electronics, rarely an almost-intact military tank or a rotten bed.
 
 **Decision**
 
@@ -13599,7 +13686,7 @@
 
 **Description**
 
-> (Tag:meta)Thirty dollars in cash.
+> Thirty dollars in cash.
 
 **Decision**
 
@@ -13909,7 +13996,7 @@
 
 **Description**
 
-> (Tag:consumable)(Tag:nsfw)(Nsfw)(Noncon) A strangely branded but normal-looking can of coffee that makes the drinker orgasm intensely and uncontrollably when drunk. Restock Timer: 8 hours.
+> (Tag:consumable)(Tag:noncon)(Tag:nsfw) A strangely branded but normal-looking can of coffee that makes the drinker orgasm intensely and uncontrollably when drunk. Restock Timer: 8 hours.
 
 **Decision**
 
@@ -14215,7 +14302,7 @@
 
 **Description**
 
-> (Tag:bound)(Tag:gun)(Tag:spirit)(Tag:tech)(Tag:weapon)(Tech) Dubbed "Roman Artillery", Pumpkin is a large gun Teigu that fires energy-beam projectiles using your energy reserves in sniper, rifle, and machine-gun modes. Output amplifies with your danger and emotional state. As this item is a Teigu, it is difficult to use and can only be used by people who are compatible with it.
+> (Tag:bound)(Tag:gun)(Tag:spirit)(Tag:tech)(Tag:weapon) Dubbed "Roman Artillery", Pumpkin is a large gun Teigu that fires energy-beam projectiles using your energy reserves in sniper, rifle, and machine-gun modes. Output amplifies with your danger and emotional state. As this item is a Teigu, it is difficult to use and can only be used by people who are compatible with it.
 
 **Decision**
 
@@ -15582,7 +15669,7 @@
 
 **Description**
 
-> (Tag:social)(Tag:tool)(Tag:transformation)(Noncon) "Officially Sanctioned by the Goat herself." Pointed at a monster or creature, this permit turns them into a more humanoid attractive member of your attracted gender and grants baseline intelligence if lacking. Authority figures accept it as legitimate proof you are qualified for monster-girl cases.
+> (Tag:noncon)(Tag:social)(Tag:tool)(Tag:transformation) "Officially Sanctioned by the Goat herself." Pointed at a monster or creature, this permit turns them into a more humanoid attractive member of your attracted gender and grants baseline intelligence if lacking. Authority figures accept it as legitimate proof you are qualified for monster-girl cases.
 
 **Flagged in reports**
 
@@ -15760,7 +15847,7 @@
 
 **Description**
 
-> (Tag:electric)(Tag:holy)(Tag:ticket)"Pissing off the Heavens has never been easier." When ripped, it summons a Heavenly Tribulation of sky-aimed energized lightning equal to an Epic rank attack meant to kill you. Withstanding and tempering with it considerably improves physical abilities.
+> (Tag:electric)(Tag:enhancer)(Tag:holy)(Tag:ticket)"Pissing off the Heavens has never been easier." When ripped, it summons a Heavenly Tribulation of sky-aimed energized lightning equal to an Epic rank attack meant to kill you. Withstanding and tempering with it considerably improves physical abilities.
 
 **Decision**
 
@@ -15777,7 +15864,7 @@
 
 **Description**
 
-> (Tag:gravity)(Tag:gun)(Tag:tech)(Tag:weapon)(Tech) A super high-tech pistol-shaped device firing Condensed Graviton Energy Beams that rip through anything, with outputs from anti-personnel to anti-spacecraft. It draws energy from the user instead of ammo. Beware intense recoil.
+> (Tag:gravity)(Tag:gun)(Tag:tech)(Tag:weapon) A super high-tech pistol-shaped device firing Condensed Graviton Energy Beams that rip through anything, with outputs from anti-personnel to anti-spacecraft. It draws energy from the user instead of ammo. Beware intense recoil.
 
 **Decision**
 
@@ -15794,7 +15881,7 @@
 
 **Description**
 
-> (Tag:barracks)(Tag:growing)(Tag:machine)(Tag:production)(Tag:summon)(Tag:tech)(Tech) The City is a Dyson-sphere-origin megastructure of hyper-compressed defensive and computational layers, factories, cities, and terminals holding millions of impossibly advanced technologies and blueprints. Your key opens portals to any part and gives absolute command authority. For size it lives in a pocket universe but can open portals into your reality.
+> (Tag:barracks)(Tag:growing)(Tag:machine)(Tag:production)(Tag:summon)(Tag:tech) The City is a Dyson-sphere-origin megastructure of hyper-compressed defensive and computational layers, factories, cities, and terminals holding millions of impossibly advanced technologies and blueprints. Your key opens portals to any part and gives absolute command authority. For size it lives in a pocket universe but can open portals into your reality.
 
 **Flagged in reports**
 
@@ -16138,7 +16225,7 @@
 
 **Description**
 
-> Standard-issue electric prod; stings alien wildlife and gets stingers moving.
+> (Tag:electric)Standard-issue electric prod; stings alien wildlife and gets stingers moving.
 
 **Decision**
 
@@ -16223,7 +16310,7 @@
 
 **Description**
 
-> Packaged-fuel flight with a satisfying roar; keep an eye on the fuel gauge.
+> (Tag:movement)Packaged-fuel flight with a satisfying roar; keep an eye on the fuel gauge.
 
 **Decision**
 
@@ -16257,7 +16344,7 @@
 
 **Description**
 
-> A humming alien artifact. Research it in the MAM to unlock alien technology, starting with extra personal inventory slots.
+> (Tag:dimension)(Tag:space)A humming alien artifact. Study to unlock alien technology that uses it for mass dimensional uploading, storage, and retrieval of items. Restock Timer: 168 hours.
 
 **Decision**
 
@@ -16274,7 +16361,7 @@
 
 **Description**
 
-> An impossible looping doodad; slot it into a machine to double that machine's output.
+> An impossible looping alien doodad; slot it into a machine to increase that machine's output from the same ingredients using more power. At maximum, double the output for 4x the power. The number of Somersloops needed to reach this maximum depends on recipe complexity. Restock Timer: 720 hours.
 
 **Decision**
 
@@ -16325,7 +16412,7 @@
 
 **Description**
 
-> The standard-issue multitool rifle: rapid plasma bolts, with room for upgrades. You might be able to buy or salvage standard upgrade modules for it; it can take up to three at a time.
+> (Tag:gun)(Tag:weapon)The standard-issue multitool rifle: rapid plasma bolts, with room for upgrades. You might be able to buy or salvage standard upgrade modules for it; it can take up to three at a time.
 
 **Decision**
 
@@ -16376,7 +16463,7 @@
 
 **Description**
 
-> A piloted mech suit with mining laser, stomp jets, and a cockpit with a view.
+> (Tag:tech)(Tag:vehicle)A piloted mech suit with mining laser, stomp jets, and a cockpit with a view.
 
 **Decision**
 
@@ -16410,7 +16497,7 @@
 
 **Description**
 
-> Pave any terrain flat for building; the entire factory stands on these.
+> (Tag:building)(Tag:earth)Pave any terrain flat for building; the entire factory stands on these.
 
 **Decision**
 
@@ -16572,7 +16659,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 895. Xen Grenade
+## 895. Xen Grenade Pod
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -16580,7 +16667,7 @@
 
 **Description**
 
-> (Tag:consumable)Volatile Xen flora that detonates seconds after you grab it. Throw fast.
+> (Tag:consumable)A teal, fleshy Xen pod that grows living grenades in its belly. Rub it or snatch a grenade from its grip; hesitate and it pulls the grenade back for a few seconds. Once taken, a grenade arms with a glow and a click, so throw it fast; the pod itself never explodes.
 
 **Decision**
 
@@ -16665,7 +16752,7 @@
 
 **Description**
 
-> Handheld underwater scooter with light and sonar map; every diver's first love.
+> (Tag:movement)Handheld underwater scooter with light and sonar map; every diver's first love.
 
 **Decision**
 
@@ -16716,7 +16803,7 @@
 
 **Description**
 
-> A full submarine base with silent running, decoys, and room for a Seamoth in the belly.
+> (Tag:vehicle)A full submarine base with silent running, decoys, and room for a Seamoth in the belly.
 
 **Decision**
 
@@ -16767,7 +16854,7 @@
 
 **Description**
 
-> Superheated survival knife that cooks fish as it cuts them.
+> (Tag:blade)(Tag:weapon)Superheated survival knife that cooks fish as it cuts them.
 
 **Decision**
 
@@ -16835,7 +16922,7 @@
 
 **Description**
 
-> Pins machines down with tethers; enough ropes will tie down a Thunderjaw.
+> (Tag:tech)(Tag:weapon)Pins machines down with tethers; enough ropes will tie down a Thunderjaw.
 
 **Decision**
 
@@ -16852,7 +16939,7 @@
 
 **Description**
 
-> Lays shock, fire, and explosive tripwires for the ambush engineer.
+> (Tag:tech)(Tag:weapon)Lays shock, fire, and explosive tripwires for the ambush engineer.
 
 **Decision**
 
@@ -16886,7 +16973,7 @@
 
 **Description**
 
-> Close-range cannon blast that rips armor plates and components clean off.
+> (Tag:gun)(Tag:weapon)Close-range cannon blast that rips armor plates and components clean off.
 
 **Decision**
 
@@ -16903,7 +16990,7 @@
 
 **Description**
 
-> Sacrifice it for three mana of any color. The most famous cardboard on Earth.
+> (Tag:magic)A black lotus flower that, when crushed, releases three units of mana in any colour mix you choose - a huge burst of magical fuel for spells, items or abilities at once. The most famous card in Magic: The Gathering.
 
 **Decision**
 
@@ -16920,7 +17007,7 @@
 
 **Description**
 
-> Zero-mana artifact that taps for white. Power Nine fast mana.
+> (Tag:magic)A palm-sized pearl artifact that produces one unit of white mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 
 **Decision**
 
@@ -16937,7 +17024,7 @@
 
 **Description**
 
-> Zero-mana artifact that taps for red. Power Nine fast mana.
+> (Tag:magic)A palm-sized ruby artifact that produces one unit of red mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 
 **Decision**
 
@@ -16954,7 +17041,7 @@
 
 **Description**
 
-> Zero-mana artifact that taps for blue; the priciest of the five Moxen.
+> (Tag:magic)A palm-sized sapphire artifact that produces one unit of blue mana - magical fuel for spells, items and abilities - then recharges within a minute. The priciest of the five Moxen and, like them, part of the Power Nine.
 
 **Decision**
 
@@ -16988,7 +17075,7 @@
 
 **Description**
 
-> Zero-mana artifact that taps for green. Power Nine fast mana.
+> (Tag:magic)A palm-sized emerald artifact that produces one unit of green mana - magical fuel for spells, items and abilities - then recharges within a minute. Unlike a potion it is never consumed, making it a renewable power source; part of the Power Nine.
 
 **Decision**
 
@@ -17124,7 +17211,7 @@
 
 **Description**
 
-> The Director's shapeshifting gun: Spin, Grip, Shatter, Pierce, and Charge forms in one impossible object.
+> (Tag:gun)(Tag:weapon)The Director's shapeshifting gun: Spin, Grip, Shatter, Pierce, and Charge forms in one impossible object.
 
 **Decision**
 
@@ -17838,7 +17925,7 @@
 
 **Description**
 
-> The Book of the Damned, transcribed from Wundagore's dark dimension; every spell in it corrupts its reader.
+> (Tag:dark)(Tag:grimoire)(Tag:magic)The Book of the Damned, transcribed from Wundagore's dark dimension; every spell in it corrupts its reader.
 
 **Decision**
 
@@ -17889,7 +17976,7 @@
 
 **Description**
 
-> The Chitauri sceptre housing the Mind Stone, bending minds and firing energy alike.
+> (Tag:mental)The Chitauri sceptre housing the Mind Stone, bending minds and firing energy alike.
 
 **Decision**
 
@@ -17923,7 +18010,7 @@
 
 **Description**
 
-> A TVA time-pad that opens Time Doors to anywhen; pruning charges not included.
+> (Tag:time)A TVA time-pad that opens Time Doors to anywhen; pruning charges not included.
 
 **Decision**
 
@@ -17991,7 +18078,7 @@
 
 **Description**
 
-> The head-mounted Centaurian fin that conducts the Yaka arrow by whistle alone.
+> (Tag:weapon)The head-mounted Centaurian fin that conducts the Yaka arrow by whistle alone.
 
 **Decision**
 
@@ -18059,7 +18146,7 @@
 
 **Description**
 
-> (Tag:electric)A multi-wagon electric freight locomotive that hauls entire factories' output on your rail lines.
+> (Tag:railway)(Tag:electric)A multi-wagon electric freight locomotive that hauls entire factories' output on your rail lines.
 
 **Decision**
 
@@ -18076,7 +18163,7 @@
 
 **Description**
 
-> A cavernous freight car that follows your locomotive anywhere rails go.
+> (Tag:railway)A cavernous freight car that follows your locomotive anywhere rails go.
 
 **Decision**
 
@@ -18093,7 +18180,7 @@
 
 **Description**
 
-> A diesel workhorse locomotive for a fully automated rail network; schedule not included.
+> (Tag:railway)A diesel workhorse locomotive for a fully automated rail network; schedule not included.
 
 **Decision**
 
@@ -18110,7 +18197,7 @@
 
 **Description**
 
-> A steel cargo wagon that loads and unloads itself at smart stations.
+> (Tag:railway)A steel cargo wagon that loads and unloads itself at smart stations.
 
 **Decision**
 
@@ -18127,7 +18214,7 @@
 
 **Description**
 
-> (Tag:vehicle)A click-together rail car for the railway you really should have built sooner.
+> (Tag:railway)(Tag:vehicle)A click-together rail car for the railway you really should have built sooner.
 
 **Decision**
 
@@ -18144,7 +18231,7 @@
 
 **Description**
 
-> (Tag:vehicle)An eight-car demon fused with its own train, bound to your service as transport; its sleeping passengers never wake unless you allow it.
+> (Tag:railway)(Tag:vehicle)An eight-car demon fused with its own train, bound to your service as transport; its sleeping passengers never wake unless you allow it.
 
 **Decision**
 
@@ -18161,7 +18248,7 @@
 
 **Description**
 
-> The Sea Train that runs on water rails between Water 7 and its neighbors, rocketing through Aqua Laguna.
+> (Tag:railway)The Sea Train that runs on water rails between Water 7 and its neighbors, rocketing through Aqua Laguna.
 
 **Decision**
 
@@ -18178,7 +18265,7 @@
 
 **Description**
 
-> (Tag:gun)A shotgun rigged to a high-speed minecart loop; anything in the corridor ceases to be a problem.
+> (Tag:railway)(Tag:gun)A shotgun rigged to a high-speed minecart loop; anything in the corridor ceases to be a problem.
 
 **Decision**
 
@@ -18195,7 +18282,7 @@
 
 **Description**
 
-> A complete tram network in a box: track, cars, and stations that unfold wherever you lay them. Ship and necromorphs not included.
+> (Tag:railway)A complete tram network in a box: track, cars, and stations that unfold wherever you lay them. Ship and necromorphs not included.
 
 **Decision**
 
@@ -18212,7 +18299,7 @@
 
 **Description**
 
-> A Umbrella luxury train, delivered fumigated and horror-free, ready to run wherever you lay track.
+> (Tag:railway)A Umbrella luxury train, delivered fumigated and horror-free, ready to run wherever you lay track.
 
 **Decision**
 
@@ -18229,7 +18316,7 @@
 
 **Description**
 
-> Golden rails that boost any passing minecart, with or without redstone attached.
+> (Tag:railway)Golden rails that boost any passing minecart, with or without redstone attached.
 
 **Decision**
 
@@ -18246,7 +18333,7 @@
 
 **Description**
 
-> (Tag:spirit)(Tag:vehicle)The sacred Spirit Tracks engine, blessed rails and all; evil cannot board without an invitation.
+> (Tag:railway)(Tag:spirit)(Tag:vehicle)The sacred Spirit Tracks engine, blessed rails and all; evil cannot board without an invitation.
 
 **Decision**
 
@@ -18263,7 +18350,7 @@
 
 **Description**
 
-> (Tag:vehicle)On certain days a freight train rumbles through the valley, shaking loose coal, wood, and geodes.
+> (Tag:railway)(Tag:vehicle)On certain days a freight train rumbles through the valley, shaking loose coal, wood, and geodes.
 
 **Decision**
 
@@ -18280,7 +18367,7 @@
 
 **Description**
 
-> A luxury puzzle-box express where every passenger is lying and the dining car hides a secret.
+> (Tag:railway)A luxury puzzle-box express where every passenger is lying and the dining car hides a secret.
 
 **Decision**
 
@@ -18297,7 +18384,7 @@
 
 **Description**
 
-> A spacefaring steam locomotive bonded to you as its passenger of record, running its Andromeda circuit wherever you ask. You never pay the fare.
+> (Tag:railway)A spacefaring steam locomotive bonded to you as its passenger of record, running its Andromeda circuit wherever you ask. You never pay the fare.
 
 **Decision**
 
@@ -18314,7 +18401,7 @@
 
 **Description**
 
-> An armored steam fortress-train with a very good crane and a worse kabane problem.
+> (Tag:railway)An armored steam fortress-train with a very good crane and a worse kabane problem.
 
 **Decision**
 
@@ -18331,7 +18418,7 @@
 
 **Description**
 
-> A thousand-and-one-car perpetual-motion train, yours to command, laying its own track wherever you point it. Frozen apocalypse and class uprising not included.
+> (Tag:railway)A thousand-and-one-car perpetual-motion train, yours to command, laying its own track wherever you point it. Frozen apocalypse and class uprising not included.
 
 **Decision**
 
@@ -18348,7 +18435,7 @@
 
 **Description**
 
-> (Tag:machine)(Tag:tech)Wilford's sacred Engine, yours to install: eternal heat and power for a settlement, a ship, or a very warm room.
+> (Tag:railway)(Tag:machine)(Tag:tech)Wilford's sacred Engine, yours to install: eternal heat and power for a settlement, a ship, or a very warm room.
 
 **Decision**
 
@@ -18365,7 +18452,7 @@
 
 **Description**
 
-> A Christmas Eve steam train to the North Pole for children who still believe loudly enough.
+> (Tag:railway)A Christmas Eve steam train to the North Pole for children who still believe loudly enough.
 
 **Decision**
 
@@ -18382,7 +18469,7 @@
 
 **Description**
 
-> The Simplon-Orient luxury express, first class only, murderer probably included.
+> (Tag:railway)The Simplon-Orient luxury express: a first-class sleeper train that carries you anywhere with rails, comfortable and staffed. Its passenger list is drawn from the gacha and regularly includes at least one murderer - the train is safe, the company is not.
 
 **Decision**
 
@@ -18399,7 +18486,7 @@
 
 **Description**
 
-> (Tag:tech)A program that drops your mind into a doomed train passenger's final eight minutes, looping with memories intact until you find the bomb. Your body waits safely outside.
+> (Tag:railway)(Tag:tech)A program that drops your mind into a doomed train passenger's final eight minutes, looping with memories intact until you find the bomb. Your body waits safely outside.
 
 **Decision**
 
@@ -18416,7 +18503,7 @@
 
 **Description**
 
-> (Tag:time)Doc's flying steam-locomotive time machine, running on steam and pure showmanship.
+> (Tag:railway)(Tag:time)Doc's flying steam-locomotive time machine, running on steam and pure showmanship.
 
 **Decision**
 
@@ -18433,7 +18520,7 @@
 
 **Description**
 
-> A patchwork sky-locomotive held together by rivets, prayer, and Roger's excellent tea service.
+> (Tag:railway)A patchwork sky-locomotive held together by rivets, prayer, and Roger's excellent tea service.
 
 **Decision**
 
@@ -18450,7 +18537,7 @@
 
 **Description**
 
-> The armored tanker rig: guzzoline, mothers' milk, and one very shiny steering wheel.
+> (Tag:vehicle)The armored tanker rig: guzzoline, mothers' milk, and one very shiny steering wheel.
 
 **Decision**
 
@@ -18467,7 +18554,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:vehicle)A behemoth armored battle train bristling with cannons; the track is more of a suggestion.
+> (Tag:railway)(Tag:armor)(Tag:vehicle)A behemoth armored battle train bristling with cannons; the track is more of a suggestion.
 
 **Decision**
 
@@ -18484,7 +18571,7 @@
 
 **Description**
 
-> A working steam locomotive hauling the last livable train yards east through the radiation.
+> (Tag:railway)A working steam locomotive hauling the last livable train yards east through the radiation.
 
 **Decision**
 
@@ -18501,7 +18588,7 @@
 
 **Description**
 
-> (Tag:water)A one-way spectral rail line gliding over open ocean to Swamp Bottom, departing every dawn whether or not you are aboard. Fare is a single vivid memory paid at the gate; the train carries you and whatever you can hold, never deviates, never stops between stations, and cannot be ridden twice in the same direction.
+> (Tag:railway)(Tag:water)A one-way spectral rail line gliding over open ocean to Swamp Bottom, departing every dawn whether or not you are aboard. Fare is a single vivid memory paid at the gate; the train carries you and whatever you can hold, never deviates, never stops between stations, and cannot be ridden twice in the same direction.
 
 **Decision**
 
@@ -18722,7 +18809,7 @@
 
 **Description**
 
-> (Tag:transformation)(Tech) Compress into an armored rolling sphere a third of your height, fast and nearly silent. Lay energy bombs, three active at a time, and boost-charge for a destructive burst of speed.
+> (Tag:tech)(Tag:transformation) Compress into an armored rolling sphere a third of your height, fast and nearly silent. Lay energy bombs, three active at a time, and boost-charge for a destructive burst of speed.
 
 **Decision**
 
@@ -18739,7 +18826,7 @@
 
 **Description**
 
-> (Tag:armor)(Tech) Powered exosuit with major damage reduction, full heat and cold immunity, and an arm cannon firing charged plasma bolts. Heavy, obvious, and hungry for energy cells.
+> (Tag:armor)(Tag:tech) Powered exosuit with major damage reduction, full heat and cold immunity, and an arm cannon firing charged plasma bolts. Heavy, obvious, and hungry for energy cells.
 
 **Decision**
 
@@ -18756,7 +18843,7 @@
 
 **Description**
 
-> (Tag:armor)(Tag:gravity)(Tech) Upgraded powered exosuit that moves through liquid, lava, and crushing gravity as though they were air, with greater defense than lesser suits. Same appetite for energy cells.
+> (Tag:armor)(Tag:gravity)(Tag:tech) Upgraded powered exosuit that moves through liquid, lava, and crushing gravity as though they were air, with greater defense than lesser suits. Same appetite for energy cells.
 
 **Decision**
 
@@ -18841,7 +18928,7 @@
 
 **Description**
 
-> A humming engine that doubles the triggered effects of things you control: arrivals, deaths, thresholds, all of it firing twice. Costs are not copied, and upkeep still ticks once.
+> (Tag:machine)(Tag:tech)A humming engine that doubles the triggered effects of things you control: arrivals, deaths, thresholds, all of it firing twice. Costs are not copied, and upkeep still ticks once.
 
 **Decision**
 
@@ -18994,7 +19081,7 @@
 
 **Description**
 
-> A spool of Arachne's silk that wraps you in ablative armor cocoons, each absorbing a full hit before bursting. Three cocoons per rest; the silk itches terribly.
+> (Tag:armor)A spool of Arachne's silk that wraps you in ablative armor cocoons, each absorbing a full hit before bursting. Three cocoons per rest; the silk itches terribly.
 
 **Decision**
 
@@ -19079,7 +19166,7 @@
 
 **Description**
 
-> A feather that stacks dodge chance the longer you keep moving without stopping. Standing still resets it.
+> (Tag:movement)A feather that stacks dodge chance the longer you keep moving without stopping. Standing still resets it.
 
 **Decision**
 
@@ -19249,7 +19336,7 @@
 
 **Description**
 
-> A miniature traffic cone. Directs nothing; respected by no one.
+> A miniature traffic cone, six inches tall: it directs no traffic and commands no respect, but it marks a spot clearly and fits in a pocket.
 
 **Decision**
 
@@ -19283,7 +19370,7 @@
 
 **Description**
 
-> A balloon with no air and no squeak left. Pops only emotionally.
+> A limp, deflated balloon: it holds no air, makes no squeak, and cannot pop. It can still be tied, stuffed in a pocket, or worn as a very sad hat.
 
 **Decision**
 
@@ -19300,7 +19387,7 @@
 
 **Description**
 
-> Both ends are the wrong end. Data transfer is theoretical.
+> (Tag:tech)Both ends are the wrong end. Data transfer is theoretical.
 
 **Decision**
 
@@ -19317,7 +19404,7 @@
 
 **Description**
 
-> Menu for a restaurant that closed years ago. The pictures still look good.
+> A takeout menu from a restaurant that closed years ago: every dish pictured looks delicious and none of it can be ordered. At least it is a free source of food ideas.
 
 **Decision**
 
@@ -19368,7 +19455,7 @@
 
 **Description**
 
-> A pebble of unobtanium too small to interest anyone. Worth: one (1) pebble.
+> A pebble of unobtanium - the impossibly tough, impossibly valuable alien mineral - in a piece too small to interest anyone. It is indestructible, weighs almost nothing, and is worth exactly one pebble.
 
 **Decision**
 
@@ -19419,7 +19506,7 @@
 
 **Description**
 
-> One hyperalloy finger. Points accusingly. Cannot be bent, broken, or returned.
+> One hyperalloy finger from a Terminator endoskeleton: unbreakable, unbendable, and impossible to return. It points accusingly, and makes an indestructible pry bar for small spaces.
 
 **Decision**
 
@@ -19521,7 +19608,7 @@
 
 **Description**
 
-> (Tag:mundane)Makes toast and says nothing. The silence is the point. Probably.
+> (Tag:mundane)A toaster built from a Cylon Centurion's head: it makes perfect toast and never says a word. No beeps, no alerts, no announcements - the silence is the point.
 
 **Decision**
 
@@ -19538,7 +19625,7 @@
 
 **Description**
 
-> Abridged to one volume. Covers everything briefly and nothing usefully.
+> The Encyclopedia Galactica compressed into a single volume: an entry on every topic imaginable, each one a sentence or two long. Excellent for naming things, useless for actually doing them.
 
 **Decision**
 
@@ -19640,7 +19727,7 @@
 
 **Description**
 
-> (Tag:bio)A bone saw granting +1/+0. Rusty, loud, and eager.
+> (Tag:bio)A rusty bone saw that makes its wielder's attacks land a little harder (+1 power) without any extra protection (+0 toughness). A cheap, common weapon: loud, eager, and best used on something already down.
 
 **Decision**
 
@@ -19691,7 +19778,7 @@
 
 **Description**
 
-> Goa'uld sidearm with three settings per target: first shot stuns, second kills, third disintegrates. Resets are per target, so count your shots.
+> (Tag:weapon)Goa'uld sidearm with three settings per target: first shot stuns, second kills, third disintegrates. Resets are per target, so count your shots.
 
 **Decision**
 
@@ -19708,7 +19795,7 @@
 
 **Description**
 
-> Goa'uld healing sarcophagus that restores any wound, illness, or age on a long rest inside. Each use costs a sliver of soul and feeds a quiet hunger for more.
+> (Tag:life)(Tag:spirit)Goa'uld healing sarcophagus that restores any wound, illness, or age on a long rest inside. Each use costs a sliver of soul and feeds a quiet hunger for more.
 
 **Decision**
 
@@ -19725,7 +19812,7 @@
 
 **Description**
 
-> A cloaking puddle jumper seating four: flies, swims, squeezes through gates, and hides from nearly everything. Needs drone weapons separately; they are never included.
+> (Tag:stealth)(Tag:tech)(Tag:vehicle)A cloaking puddle jumper seating four: flies, swims, squeezes through gates, and hides from nearly everything. Needs drone weapons separately; they are never included.
 
 **Decision**
 
@@ -19742,7 +19829,7 @@
 
 **Description**
 
-> A Colonial Viper interceptor: brutally fast, manually flown, no networked systems to subvert. Lands like a brick and turns like a rumour.
+> (Tag:vehicle)A Colonial Viper interceptor: brutally fast, manually flown, no networked systems to subvert. Lands like a brick and turns like a rumour.
 
 **Decision**
 
@@ -19878,7 +19965,7 @@
 
 **Description**
 
-> A misprinted card: rip it to roll four gold tickets, keep two, and your nemesis receives the other two.
+> (Tag:card)(Tag:meta)(Tag:ticket)A misprinted card: rip it to roll four gold tickets, keep two, and your nemesis receives the other two.
 
 **Decision**
 
@@ -19895,7 +19982,7 @@
 
 **Description**
 
-> A misprinted card: rip it to gain five silver coupons; your nemesis divides them into two groups, you keep one group and they take the other.
+> (Tag:card)(Tag:meta)A misprinted card: rip it to gain five silver coupons; your nemesis divides them into two groups, you keep one group and they take the other.
 
 **Decision**
 
@@ -20014,7 +20101,7 @@
 
 **Description**
 
-> A vial of violet Shimmer granting monstrous strength and speed while it lasts, at the usual price: addiction, mutation, and purple eyes that never quite fade.
+> (Tag:consumable)(Tag:elixir)A vial of violet Shimmer granting monstrous strength and speed while it lasts, at the usual price: addiction, mutation, and purple eyes that never quite fade.
 
 **Decision**
 
@@ -20048,7 +20135,7 @@
 
 **Description**
 
-> An unstable arcane gem that powers hextech evolution and whispers equations no one taught it. Grants insights freely; mutates the bearer slowly and without asking.
+> (Tag:magic)(Tag:tech)An unstable arcane gem that powers hextech evolution and whispers equations no one taught it. Grants insights freely; mutates the bearer slowly and without asking.
 
 **Decision**
 
@@ -20082,7 +20169,7 @@
 
 **Description**
 
-> (Gacha) A nice black leather left shoe that fits you. Drop it after a gacha roll to change the result to randomly the next or previous item on the wheel.
+> (Tag:meta)(Gacha) A nice black leather left shoe that fits you. Drop it after a gacha roll to change the result to randomly the next or previous item on the wheel.
 
 **Decision**
 
@@ -20099,7 +20186,7 @@
 
 **Description**
 
-> (Gacha) A nice black leather right shoe that fits you. When rolled, it lands on your head: lose your previous roll to reroll the ticket that gave you the shoe. You get to keep the shoe.
+> (Tag:meta)(Gacha) A nice black leather right shoe that fits you. When rolled, it lands on your head: lose your previous roll to reroll the ticket that gave you the shoe. You get to keep the shoe.
 
 **Decision**
 
@@ -20252,7 +20339,7 @@
 
 **Description**
 
-> Three relics granting absolute expression of their bearer's dominant virtue: Power, Courage, Wisdom. United, one wish within the world's bounds. It arrives split across the world, you hold only what you can keep.
+> (Tag:divine)Three relics granting absolute expression of their bearer's dominant virtue: Power, Courage, Wisdom. United, one wish within the world's bounds. It arrives split across the world, you hold only what you can keep.
 
 **Decision**
 
@@ -20371,7 +20458,7 @@
 
 **Description**
 
-> The Time Lord weapon with a conscience: it can unmake anything short of a fixed point, but it judges the wielder first and shows them the cost in full. Fail its judgment and it drops you home, disarmed.
+> (Tag:time)The Time Lord weapon with a conscience: it can unmake anything short of a fixed point, but it judges the wielder first and shows them the cost in full. Fail its judgment and it drops you home, disarmed.
 
 **Decision**
 
@@ -20456,7 +20543,7 @@
 
 **Description**
 
-> An ancient URM nanotech combat body, offered as a full replacement: superhuman strength, speed, and durability, plasma discharge, and self-repair that knits wounds mid-fight. Attunement is agonizing and demands a compatible nervous system; overuse runs the furnace into berserk overload.
+> (Tag:armor)(Tag:tech)An ancient URM nanotech combat body, offered as a full replacement: superhuman strength, speed, and durability, plasma discharge, and self-repair that knits wounds mid-fight. Attunement is agonizing and demands a compatible nervous system; overuse runs the furnace into berserk overload.
 
 **Decision**
 
@@ -20559,6 +20646,1485 @@
 **Description**
 
 > (Tag:growing)(Tag:resource)(Tag:tech)A palm-sized swarm of self-copying nanobots. Once a day you give each bot one of two orders: split in two, or mint a single gold coin. Splitting doubles the swarm, so a batch told to replicate gives up today's income for a much larger one later, and the same swarm told to mint produces coins in proportion to its size. They never wear out and never stop following orders.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1133. Flying Ship
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:vehicle)A giant Galleon pirate ship that can fly through the air as well as it can sail, armed with canons and a crew of Ghosts who constantly maintain the ship and arm the canons but do little else.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1134. Lasgun
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Warhammer 40k |
+
+**Description**
+
+> (Tag:gun)(Tag:tech)(Tag:weapon)A standard issue Guardmans Lasgun, a long barreled rifle that fires pinpoint accuracy lasers strong enough to punch a hole clear through the chest of a grown man and pierce through light metal armor and concrete cover. The battery that powers this gun is incredibly robust and can be charged in a variety of adaptable ways such as sunlight and electricity.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1135. Savings Safe
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Generic |
+
+**Description**
+
+> (Tag:production)A large solid unbreakable metal safe that can only be opened by the owner and people registered by the owner. Somehow 1000 200-gram pure gold coins appear inside it every 24 hours.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1136. Dryad Ring
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Generic |
+
+**Description**
+
+> (Tag:accessory)(Tag:nature+)A ring made of still living brambles and roots, while worn it amplifies the power of the users Nature abilities and spells.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1137. Morne's Ring
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Dark Souls |
+
+**Description**
+
+> (Tag:accessory)(Tag:holy+)A malformed ring given to knights of Carim. While worn, this ring amplifies the power of all Holy abilities and spells of the user.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1140. Harpe
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Type Moon |
+
+**Description**
+
+> (Tag:anti-immortal)(Tag:anti-monster)(Tag:anti-recovery)(Tag:polearm)(Tag:weapon)The holy sword of Perseus granted to him by the gods. Despite being called a sword, the Harpe is a weapon in the form of a scythe that is especially effective against Monsters and Immortal Beings. Wounds inflicted by Harpe cannot be healed by outside intereference and can only heal naturally over time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1141. Gae Assali
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Generic |
+
+**Description**
+
+> (Tag:divine)(Tag:fire)(Tag:holy)(Tag:polearm)(Tag:weapon)The indomitable spear of the Warrior and Sun God Lugh, the Gae Assali is a bloodthirsty spear of unimaginable power, when not drenched in water, the blade of the spear is perpetually wreathed in blazing fire and when thrown with the incantation "Ibar" the spear will travel at immense speeds like lightning and track the target until it pierces their body, and chanting "Athibar" will make the spear fly back to the user. However, the Spear is filled with unimaginable bloodlust, if left to its own devices or thrown without the command words, it will fly off on its own to indiscriminately kill.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1142. Sleight of Hat
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:accessory)(Tag:movement)(Tag:tool)An otherwise unremarkable large magicians hat that has the special ability to allow anyone to plunge their hand inside and make their hand emerge from anywhere in their line of sight from a small portal. Technically, it's not limited to only hands but the opening is not that large.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1143. Quick Change Cloth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:movement)(Tag:tool)A rather ordinary looking large red cloth belonging to a stage magician. But unlike other acts, this one does not require sleight of hand. Whenever someone is completely obscured by this cape, the user can freely change their clothing to any piece of clothing or equipment the user owns... or just leave them naked. The previous clothing the target wore is swapped with the location of the clothes they are now wearing. Or the clothes are deposited as a neatly folded pile nearby if clothes were not swapped.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1144. Showman's Wand
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.3 | Common | Generic |
+
+**Description**
+
+> (Tag:illusion)(Tag:tool)A rather cheap looking wand that looks as if it would belong a street magician. But unlike those cheap items, this one has the ability to unleash colorful bright lights, leave lingering trails of colorful sparkly light, and let off firework like colorful sparkly blasts. While rather useless at combat due to them just being normal light, it is the ultimate weapon for a children's entertainer.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1145. Magicians Cape
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:illusion)(Tag:tool)A gaudy cape belonging a famous stage magician, echoes of his acts still linger in the cape. By flourishing the cape, the user can unleash a swarm of white doves that fly away from them before dissapearing shortly after. By bowing they can summon red curtains that drape down from above to cover an area for a minute By reaching into the cape, they can summon sets of metallic playing cards that disappear after a minute. By clapping, the user can summon a thunderous applause from all directions. By snapping their fingers, the user can summon blinding spotlights that last for a minute. The cape only has a limited amount of power and can only perform 7 acts per day.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1146. Heavenly Cheque
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:tool)"Agents of the Heavenly Realm are always rewarded." A paper cheque with a metallic feel, this cheque can serve as a substitute for all financial payments according to the amount of money that is stored inside. The Cheque starts with zero money and you can fill up the cheque automatically by doing good deeds or vanquishing evil.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1147. Lifetime Nuka-Cola Supply
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.1 | Common | Fallout |
+
+**Description**
+
+> (Tag:consumable)You have just earned yourself a lifetime supply of fresh Nuka-Cola delivered straight to your doorstep(or wherever is convenient for you) every day! Good for you. You receive one shipment of a box of Nuka-Cola every single day, every create contains a clipboard with which you can alter the types of Nuka Cola you receive with each shipment. You are able to request from any commercially available Nuka-Cola flavor. List of Nuka-Cola Flavors: https://fallout.fandom.com/wiki/List_of_Nuka-Cola_variants
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1148. Cuirasser
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.9 | Common | Type Moon |
+
+**Description**
+
+> (Tag:tech)(Tag:vehicle)A classy motorcyle somehow, in some way, that has been modified by the King of Knights into a motorcycle beyond human construction that is fit to be ridden by a king. This motorcycle is very powerful, fast and durable vehicle that is as mighty as it is unwieldy. Although this motorcyle needs a true skilled rider to be able to bring out its max performance, it will prove to be a great ride for anyone who can handle it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1149. Frost Pain
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Overlord |
+
+**Description**
+
+> (Tag:blade)(Tag:dagger)(Tag:ice)(Tag:ice+)(Tag:weapon)the Frost Pain is a legendary artifact of the lizardman tribe, an oddly shapen dagger carved out of mystical ice that inflicts frostbite and freezing with every cut it inflicts in addition to boosting the Ice Resistance of the user when held. And, up to 3 times a day, the wielder can unleash "Icy Burst", an abiltiy that unleashes a wave of freezing icy mist towards where the user swings or into a burst around them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1150. The Hercules Method
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Image Comics |
+
+**Description**
+
+> (Tag:grimoire)(Tag:martial)(Tag:mental)"Are you tired of being Puny?" The Hercules Method is a workout method devised by Cain, the first killer. This workout manual details a harsh yet potent workout routine and meditation method that allows the user to grow their muscles and body explosively while honing their mind and spirit to achieve their maximum potential, eventually allowing them to attain perfect control over their own body down to the individual muscle strands. However, practicing the Hercules Method can decrease the users empathy while bolstering their bloodlust so caution is advised. The talent required to progress with the Hercules method is incredibly rare and needs a special kind of person to be able to achieve its full potential.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1151. Saint Quartz
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.7 | Legendary | Type Moon |
+
+**Description**
+
+> (Tag:summon)(Tag:tool)A piece of perfect Saint Quartz containing the infinite possibility of endless heroes from the Throne of Heroes. The user can break this crystal in order to bring forth a Heroic Spirit to become their servant, bound to them Holy Grail War style. The power and output of the summoned servant will be limited by the reserves of their Master, you also gain 3 Command Seals to command your servant with who replenish one by one every 24 hours. The servant you summon depends purely on the user and the kind of existence and person they are.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1152. Cookie of Pain and Misery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.5 | Common | Generic |
+
+**Description**
+
+> (Tag:consumable)An otherwise ordinary looking cookie imbued with pure pain and misery, whoever eats it will not have a great time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1153. Hrunting
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:blade)(Tag:weapon)Hrunting is the magical sword of Beowolf, a sword that can track the scent of blood and adjust itself to hit the opponent and track them with each swing, helping launch optimal slashes even with a lackluster wielder. It is nigh impossible to miss a slash while in range while using this sword.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1154. Kanshou and Byakuya
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.3 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:anti-monster)(Tag:blade)(Tag:dagger)(Tag:weapon)Kanshou and Byakuya are a pair of “married” swords, one Black and One white, they are excellent swords that are made with exceptional material, skill and sacrifice. These blades are very effective against monstrous opponents and have the ability to return to the user when thrown as long as the other blade is held.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1155. Around Round Shield
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.2 | Legendary | Type Moon |
+
+**Description**
+
+> (Tag:light)(Tag:shield)(Tag:summon)The Legendary Shield of Galahad made from the roundtable itself, the shield itself is nigh unbreakable and enhanced so that anyone who touches it other than the wielder will be pierced by spears of light. In addition, the true name of this shield can be unleashed to invoke “Lord Camelot” , a projection of the Castle of Camelot whose durability scales with the willpower of the user, able to turn into a wall that can withstand anything in the right hands.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1156. Crocea Mors
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.8 | Uncommon | RWBY |
+
+**Description**
+
+> (Tag:blade)(Tag:meta)(Tag:shield)(Tag:weapon)The Sword and Shield combo that belonged to the warrior Jaune Arc. The sword is exceptionally well made and durable, and its sheath has the ability to transform into a durable heather shield. In addition, this shield can enhance itself by expending a dust crystal, such as using a Gravity Crystal to repel attacks, or a Light Crystal to extend its defensive range. This set comes with a single expendable dust crystal with the element of the user's choice per day.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1157. Dragon Tooth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Dark Souls |
+
+**Description**
+
+> (Tag:bludgeon)(Tag:draconic)(Tag:fire-resistance+)(Tag:magic-resistance+)(Tag:weapon)A large blunt weapon carved out of the fang of an eternal dragon. In addition to being nigh unbreakable, holding this club enhances the wielder's resistance to Fire and Magical effects.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1158. Third Overlord’s Armor
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Overlord |
+
+**Description**
+
+> (Tag:armor)(Tag:dark+)(Tag:infernal+)(Tag:summon+)The imposing armor of the legendary Third Overlord, a fearsome conqueror with his legion of minions. In addition to possessing great defensive power, this armor amplifies the power of the wearers Dark and Infernal abilities, and Empowers all troops and familiars under them who are of Infernal or Dark.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1159. Rho Aias
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.8 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:shield)Rho Aias is a conceptual shield formed in the shape of seven layered barriers that are conjured in front of the user when they imbue energy into it, forming into the shape of a flower-like projection with strength similar to that of a fortress wall. The amount of petals that can be conjured at once depends on the amount of energy the user expends.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1160. Mac an Luin
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.1 | Epic | Type Moon |
+
+**Description**
+
+> (Tag:polearm)(Tag:water)(Tag:water+)(Tag:weapon)Mac an Luin is the legendary spear of Fionn mac Cumhaill, a very long spear of great power that has the ability to unleash tremendous volumes of water, either as a straight beam of pressurized beam, or as a large flood. In addition, it amplifies the power of Water abilities channeled through it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1161. Demon Arm - Beowulf
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:armor)(Tag:fist)(Tag:infernal)(Tag:light)(Tag:light+)(Tag:weapon)The Beowulf is a Demon Arm made out of the Lightbeast, as a Demon Arm, Beowulf takes the form of a set of Greaves and Gauntlets. In addition being nigh unbreakable, this Demon Arm is imbued with the power of light, releasing harmful explosions of light with every attack that uses them, and the light of the Demon Can be condensed into projectiles too. This Demon Arm also empowers all Light Abilities of the user while equipped.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1162. Demon Arm - Ifrit
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Devil May Cry |
+
+**Description**
+
+> (Tag:anti-holy)(Tag:armor)(Tag:fire)(Tag:fire+)(Tag:fist)(Tag:infernal)(Tag:infernal+)(Tag:weapon)The Ifrit is a set of Gauntlets that carries the spirit of a demonic fire elemental, charging it with Hellfire. When worn, the Ifrit imbued the users strikes with powerful hellflames that deal additional damage to Holy targets and empowers all Fire and Infernal abilities channeled through them. But due to the power of the gauntlet and its demonic nature, it needs a user with strong willpower to be able to use them effectively.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1163. Demon Arm - Cerberus
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Devil May Cry |
+
+**Description**
+
+> (Tag:bludgeon)(Tag:flexible)(Tag:ice)(Tag:ice+)(Tag:infernal)(Tag:weapon)The Cerberus is a triple nunchaku based on a Sanhokon, this Devil Arm has the ability to stretch to incredible lengths and is perpetually supercool to the touch for everyone but the user, in addition, it can further release its frosty aura and create chunks of ice by expending the users energy. The Demon Arm also empowers the potency of all Ice abilities when used as a focus.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1164. Demon Arm - Nevan
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Devil May Cry |
+
+**Description**
+
+> (Tag:air)(Tag:air+)(Tag:blade)(Tag:electric)(Tag:electric+)(Tag:infernal)(Tag:infernal+)(Tag:tool)(Tag:weapon)The Nevan is a fucking badass Electrically Charged Demon Guitar with a scythe attached. The user of Nevan is capable of expending their energy to release shockwaves and electric bat projections by jamming the hell out with the guitar, the power of the electric demon bats they release and the shockwaves scales with the amount of energy they expended and the quality of the jam they jammed out. In addition, Nevan can also be used to amplify the potency of all Infernal, Air and Electric abilities by rocking out when using them, amplifying the abilities proportional to how hard you rocked out.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1165. Demon Arm - Artemis
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Devil May Cry |
+
+**Description**
+
+> (Tag:bow)(Tag:gun)(Tag:infernal)(Tag:infernal+)(Tag:weapon)The Demon Arm Artemis is a arm mounted gun crossbow that fires off volleys of Infernal Energy by using the users energy, the more energy they expend, the more beams or stronger beams Artermis can release. In addition, Artemis can also manipulate the beams it releases, turning them circular or shooting them into the air to split into several beams to rain down.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1166. Demon Arm - Dr Faust
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:accessory)(Tag:infernal)(Tag:infernal+)(Tag:weapon)The Demon Arm Dr. Faust manifests as a stylish hat and scarf that allows its user to convert their energy into Crystal Orbs and Coins of Infernal Energy that they can summon and shoot at will, the more energy they expend, the more orbs and coins they can summon and unleash. In addition, the user can throw out the hat and enhance it with energy to use it as a weapon and control it remotely, or have the hat act as a turret while siphoning the user's energy. While Dr. Faust is worn, all Infernal abilities are empowered.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1167. Demon Arm - Alastor
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:agility+)(Tag:blade)(Tag:electric)(Tag:electric+)(Tag:infernal)(Tag:weapon)The Demon Arm Alastor manifests as a longsword that increases the user's speed and is capable of wreathing itself in lightning, dealing devastating damage to targets, the power of the lightning coating the blade and the lightning they can unleash scales with the amount of energy the user expends. Amplifies the power of Electric abilities when using the sword as a focus.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1168. Demon Arm - Gilgamesh
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:armor)(Tag:enhancer)(Tag:fist)(Tag:infernal)(Tag:weapon)The Demon Arm Alastor is an armor made of Demonic Metal that covers the users arms, face, legs, and back, it is incredibly durable and enhances the users physical performance as well as possessing numerous built in weapons like blades and buzzsaws. In addition, the armor has the ability to forcefully propel the user through expending their energy to turn into infernal energy that it uses like a jet boost.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1169. Demon Arm - Cavaliere
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Devil May Cry |
+
+**Description**
+
+> (Tag:infernal)(Tag:vehicle)(Tag:weapon)The Demon Arm Cavaliere is a fucking badass demon motorycle buzzsaw hybrid. This badass motorcycle converts the user's Energy into Infernal Energy that it uses as fuel to propel itself and go at great speeds. The Cavaliere can scale even walls and can split into a pair of large buzzsaws that can tear through opponents. It is a demon buzzsaw motorcycle, expecting anything more is too much.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1170. Demon Arm - Lucifer
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.8 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:accessory)(Tag:blade)(Tag:infernal)(Tag:summon)(Tag:weapon)The Demon Arm Lucifer is a backpack-like attachment bound to the user that can summon floating blades supercharged with Infernal Power that it draws and converts from the user's energy. The user can control these swords to either shoot them out like projectiles, or swing them like normal swords and at will, detonate the Infernal Power inside to cause an explosion. The power of the blades and their explosions scales with the amount of energy the user expends.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1171. Demon Arm - King Cerberus
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.9 | Elite | Devil May Cry |
+
+**Description**
+
+> (Tag:bludgeon)(Tag:electric)(Tag:fire)(Tag:flexible)(Tag:ice)(Tag:infernal)(Tag:polearm)(Tag:weapon)The Demon Arm King Cerberus takes the form of a three sectioned staff that can take multiple forms. First Form - Ice Nunchaku: A triple nunchaku that has the ability to convert the user's energy into a frosty aura and ice. Second Form - Lightning Three Sectioned Staff: A flexible three sectioned staff that converts the users energy into electricity that covers the staff. Third Form - Fire Staff: A long straight staff that converts the users energy into fire that covers the staff. King Cerberus can also switch between these forms rapidly.(Cannot be reverted to the original demon form, only functions as an inanimate Devil Arm)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1172. Devil Arm - Pandora
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.8 | Epic | Devil May Cry |
+
+**Description**
+
+> (Tag:growing)(Tag:infernal)(Tag:meta)(Tag:weapon)One of the strongest demonic armaments known as Calamitous Ordnance capable of assuming 666 different forms, however, due to the amount of times it has been used to store frozen pizza or been sold off to pay debts, it is locked into only 6 transformations(Epidemic, Jealousy, Hatred, Revenge, Argument, Grief), mainly ranged ones and needs familiarity and experience from the user to be able to re-unlock the other forms.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1173. Yamato
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.8 | Legendary | Devil May Cry |
+
+**Description**
+
+> (Tag:blade)(Tag:infernal)(Tag:space)(Tag:weapon)The Yamato is one of the legendary swords wielded by Sparda. It has the ability to separate, the Yamato is a sword that is capable of cutting practically anything, material, the toughest of shields, space, and even the powers of a person. But to be able to use Yamato’s power to any meaningful extent requires extreme skill.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1174. Dante’s Jacket
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Devil May Cry |
+
+**Description**
+
+> (Tag:armor)(Tag:enhancer)(Tag:infernal+)The iconic jacket of Dante Sparda, wearing this jacket increases the power of the user's Infernal abilities and their physical abilities if they are an Infernal race. These effects are further amplified for 1 hour after consuming pizza.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1175. Vergil’s Jacket
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Devil May Cry |
+
+**Description**
+
+> (Tag:armor)(Tag:infernal+)(Tag:space+)The iconic jacket of Vergil Sparda, wearing this jacket increases the power of the user's Infernal and Space abilities, and further increases them if they are an Infernal race. It also makes the user far more effective at avoiding any blood related children they have.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1176. Zora Armor
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.2 | Uncommon | The Legend of Zelda |
+
+**Description**
+
+> (Tag:armor)(Tag:movement)(Tag:water)An armor made of hide and dragon scales by the princess of the Zora for her future husband. Wearing this armor provides considerable protection due to its great construction and allows the user to move in water extremely fast as if they were aquatic themselves.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1177. Spear of Envy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Generic |
+
+**Description**
+
+> (Tag:infernal+)(Tag:meta)(Tag:polearm)(Tag:weapon)"The most indignant weapon." The spear of envy by itself is about as strong as a regular spear, however, when up against another weapon that is more powerful than itself, the Spear of Envy becomes stronger the better it is than the base spear, and it also boosts the users Infernal abilities proportionally when boosted by its indignity.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1178. Two in One Deal
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:tool)What's better than two items? One item that is practically two items. This 2x2x2m box has the miraculous ability to combine two non consumable physical items from the gacha inserted inside into it into one item, the result of this fusion depends on the compatibility of the items put inside. If you put two totally incompatible items inside, the result may be worse than both, but if they are compatible the result may even be better than the sum of their parts. Items inside take 24 hours to combine.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1179. Supremacy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.7 | Legendary | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:meta)(Tag:weapon)"The most prideful weapon." Supremacy is the ultimate weapon of Pride, a formless weapon that turns into the weapon your opponent is wielding and boosts itself to further improve upon the capabilities of the opponents weapon. However, Supremacy is linked to the user and it drains their energy reserves to transform, the greater Supremacy becomes, the more energy it consumes and will not detransform even if you order it to when it is faced with another weapon. Supremacy returns to dormant state after the combat ends. Be careful what battle you bring it to.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1180. Armor of Gluttony
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:armor)(Tag:bio)(Tag:growing)(Tag:meta)"It hungers." This living armor embodies Gluttony, by base it is only as durable as Iron, but this armor can shapeshift and sprout mouths and maws on itself that it can use to eat. It can eat metal in order to grow tougher, more resilient and even gain new traits based on the minerals it consumes, and it can eat organic materials to fuel itself. If the armor is in use and not fed properly, it will gnaw on the users flesh to fuel itself.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1181. Matter to Energy Propulsion System
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Ultrakill |
+
+**Description**
+
+> (Tag:implant)(Tag:movement)(Tag:tech)M.E.P.S is a back mounted implant that takes on the form of eight wing like attachments made of light which allows for the user to jump great distances, briefly horizontally propel themselves instantaneously, and allows them to store physical inanimate objects inside the wings by converting their matter to energy and allows them to withdraw at any time. However, keeping the M.E.P.S system active requires blood to be supplied to it, whether from the user or from outside sources.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1182. V1 Chassis
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.3 | Legendary | Ultrakill |
+
+**Description**
+
+> (Tag:armor)(Tag:kinetic)(Tag:movement)(Tag:tech)The Chassis of the perfect murder machine that is V1 modified into an armor compatible with most living beings. While not especially durable, this armor contains a Matter to Energy storage system allowing for inanimate objects to be converted into energy and stored in the wings, Propulsion Systems for long jumps and instantaneous movements, a Vector Redirection System in the form of the Feedbacker that allows one to parry and launch back physical attacks and more. However, this armor is fueled by and repaired with blood, which leads it to constantly drain blood from the wearer if not properly fed and fueled by outside sources of blood, and tech this advanced requires a LOT of blood.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1183. Robes of Humility
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:armor)(Tag:enhancer)(Tag:holy)(Tag:holy+)(Tag:meta)"The only armor I need if my faith." A simple brown travelers robes that amplify the users physical abilities and holy abilities as long as they are not using any other supernatural items or weapons.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1184. Naruto's Swing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.6 | Trash | Naruto |
+
+**Description**
+
+> (Tag:tool)The swing often used by the legendary Shinobi, tying this iconic swing to a tree and sitting on it will automatically play melodramatic and sad music.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1185. Bag of Charity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.2 | Common | Generic |
+
+**Description**
+
+> (Tag:tool)"The Almighty's gift to the flock" An unremarkable leather pouch from which the user can withdraw up to 50 gold coins a day. However, the gold coins that are pulled out can only be used with the intent to give them out to others without expectations of being repaid or benefiting from it. Trying to withdraw money from the bag without charitable intentions will cause the user to be struck by Holy Lightning.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1186. Freezeframe
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:time)(Tag:tool)A simple looking polaroid camera that has the ability to temporarily freeze everything caught in its flash in time, the amount of time targets are frozen for scales with the amount of energy expended by the user and the power level of the targets compared to them, ranging for less than an instant to minutes. It actually functions as a camera.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1187. Gauntlets of Diligence
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Generic |
+
+**Description**
+
+> (Tag:armor)(Tag:weapon)"Faith and Diligence opens many doors, or at least breaks open their locks." These silver gauntlets augment the power of the wearers punches and suffuses them with holy energy, and they possess the unique attribute of becoming stronger and increasing the amount of holy energy they contain the more they are used and the more enemies they are used to defeat enemies with.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1188. Item Ticket
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:ticket)A ticket that acts as a 6x Advantage Platinum Item Gacha Ticket
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1189. Lahat Ha-Cherev
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Generic |
+
+**Description**
+
+> (Tag:blade)(Tag:divine)(Tag:fire)(Tag:holy)(Tag:tool)(Tag:weapon)The Turning Flaming Sword that separates paradise. This sword is a barrier of sanctified flame that can condense into the form of a blade and back at will. The barrier has the ability to separate "Paradise" from the rest of the world, it can be summoned over an area to create a nigh-impenetrable barrier of intense holy flame that resists all forms of intrusion. In the sword form, it has immense cutting power and is constantly wreathed in the same flames. However, the blade cannot be wielded by anyone with Infernal attributes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1190. Siren's Lament
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:curse)(Tag:flexible)(Tag:infernal)(Tag:water)(Tag:weapon)The Siren's Lament is a demonic whip made of ever-flowing cursed water that weighs as much as iron, and the cuts it leaves on flesh start hemorrhaging profusely. In addition, when under rainfall, the whip part of the weapon moves six times faster.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1191. Efreet's Avarice
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.9 | Rare | Generic |
+
+**Description**
+
+> (Tag:fire)(Tag:gun)(Tag:infernal)(Tag:weapon)A large rifle made of charred black steel that has the ability to shoot out bursts of powerful, high-velocity streams of Demonic Flames that explode on contact, with enough power to blow through a castle wall and melt through steel. However, instead of being loaded with bullets, the gun must be loaded with a solid gold coin for each shot.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1192. Djinn's Deception
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:polearm)(Tag:stealth)(Tag:weapon)The Djinn's Deception is a demonic spear that can only be seen by the user yet hidden from all five senses of any other living being. In addition, wounds inflicted by this spear do not cause any pain or sensation.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1193. Gallu's Snare
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:flexible)(Tag:infernal)(Tag:weapon)The Gallu's Snare is a demonic chain and hook with supernatural durability that has the ability to summon chains from the earth to bind and restrain any opponent cut or hooked by the sickle-like hook at the end of the chain.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1194. Shikai - Senbonzakura
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.1 | Epic | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:growing)(Tag:spirit)(Tag:weapon)Senbonzakura is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, Senbonzakura's blade scatters into up to a thousand tiny blades that resemble cherry blossom petals, which the user can telekinetically control to shred targets. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1195. Bankai - Senbonzakura
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.4 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:spirit)(Tag:weapon)Senbonzakura is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows Senbonzakura's blade to scatter into up to a thousand tiny blades that resemble cherry blossom petals, which the user can telekinetically control to shred targets. Bankai: The Bankai of Senbonzakura allows the user to drop the sword into the ground and manifest dozens to hundreds of giant blades, which individually scatter into thousands of tiny blades that the user can control with great precision and power. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1196. Shikai - Hyōrinmaru
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.7 | Elite | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:growing)(Tag:ice)(Tag:spirit)(Tag:weapon)Hyōrinmaru is a Zanpakuto, a spiritual armament bound to the soul in the shape of a nodachi. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, the user is capable of manipulating the water in the atmosphere and freezing it, allowing them to create ice from air and control it with great finesse while also boosting the potency of Ice abilities while active. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1197. Bankai - Hyōrinmaru
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.1 | Mythical | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:ice)(Tag:spirit)(Tag:weapon)Hyōrinmaru is a Zanpakuto, a spiritual armament bound to the soul in the shape of a nodachi. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows the user to control moisture in the air and freeze it at will to manipulate it as ice while also boosting the potency of Ice abilities. Bankai: The Bankai of this blade enhances the Cryokinetic abilities of it greatly, and allows the user to freeze targets down to the conceptual level by surrounding them in the ice it creates, nullifying their abilities and functions for as long as they are frozen. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1198. Shikai - Tenken
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.9 | Rare | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:growing)(Tag:spirit)(Tag:summon)(Tag:weapon)Tenken is a Zanpakuto, a spiritual armament bound to the soul in the shape of a Katana. The strength of this armament scales with the power of its user. When activating its shikai with the command phrase, the user is capable of conjuring a giant spectral armor that mimics their movements and whose power scales with the power of the Zanpakuto. Through enough battle, experience, and mastery, the user can potentially unlock the Bankai of this weapon by subjugating its spirit. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1199. Bankai - Tenken
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Bleach |
+
+**Description**
+
+> (Tag:blade)(Tag:bound)(Tag:spirit)(Tag:summon)(Tag:weapon)Tenken is a Zanpakuto, a spiritual armament bound to the soul in the shape of a katana. The strength of this armament scales with the power of its user. With its Bankai unlocked, it has reached its most powerful state. Shikai: The Shikai of this blade allows the user to conjure parts of a giant armor that mimics their movements and attacks. Bankai: The Bankai of this blade allows the user to conjure the full giant, a titan standing a hundred meters tall clad in armor and wielding a similarly massive weapon. And the armor of the giant can be released to empower it even further at the cost of a great energy drain. (A/N: Does not give spiritual energy)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1200. Bakudo Manual
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.9 | Elite | Bleach |
+
+**Description**
+
+> (Tag:grimoire)(Tag:illusion)(Tag:magic)(Tag:spirit)A training Manual that depicts various Bakudo spells, specializing in restraining targets, tracking them, befuddling them, or focusing on defense. By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Bakudō_Spells
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1201. Hado Manual
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.1 | Epic | Bleach |
+
+**Description**
+
+> (Tag:grimoire)(Tag:magic)(Tag:spirit)A training Manual that depicts various Hado spells, specializing in straightforward energy manipulation to unleash offensive attacks. By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Hadō_Spells
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1202. Kido Barrier Manual
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:grimoire)(Tag:magic)(Tag:spirit)A training Manual that depicts various Hado spells, specializing in creating barriers and boundaries made of energy(Some techniques may be useless due to relying on the physiology of beings native to the world which the manual originated from). By studying this manual, the user and those they allow to read it can learn and practice the spells within. Spell List: https://bleach.fandom.com/wiki/Kidō#Kidō_Barriers_&_Seals
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1203. Pot of Greed
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:meta)"How lucky." If you roll the Pot of Greed, you get to roll the ticket you rolled it with twice more. You get to keep the pot, but it doesn't have any further effects beyond being a creepy pot.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1204. Vial of Rainfall
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.8 | Common | Generic |
+
+**Description**
+
+> (Tag:tool)(Tag:water)An ornate dark blue vial of water that, when turned and poured on the ground, almost instantly starts natural rainfall on the local region that lasts around 1 - 8 hours. Restock timer: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1205. Dreamcaster
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.2 | Common | Generic |
+
+**Description**
+
+> (Tag:tool)A handheld device that can display any movie or show the user has personally watched; it can also be linked to other objects to make them project the same thing.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1206. Night Reflection
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.0 | Legendary | Highschool DxD |
+
+**Description**
+
+> (Tag:bound)(Tag:dark)Night Reflection is a Sacred Gear created by the Heavenly God, which fuses with the user's soul and grants them its abilities. The Night Reflection allows the user to manipulate and manifest their shadow and use it to reflect energy-based attacks. As a Sacred Gear, the abilities of this item are influenced by the user's growth and desires. This item manifests as a marble that bonds with whoever swallows it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1207. Forty Cakes
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.4 | Trash | DC |
+
+**Description**
+
+> (Tag:consumable)Perhaps the worst crime ever committed by Lex Luthor: these are the Forty Cakes he stole from his school's bake sale. (That's as many as four tens. And that's terrible.)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1208. Spell Card: Mystical Space Typhoon
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:magic)A spell card that, when imbued with sufficient energy, allows the user to unleash a tornado of mystical energy that does not harm living beings but is exceptionally effective against energy constructs, spells, and the effects of abilities, tearing apart their structure and dispelling them. Cooldown: 24 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1209. Spell Card: Raigeki
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:electric)A spell card that, when imbued with sufficient energy, allows the user to summon a bolt of powerful heavenly lightning from the skies to strike down where they command and cause immense destruction. This card is incredibly energy-intensive, and its effectiveness scales with the user's energy output. Cooldown: 24 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1210. Spell Card: Call of the Haunted
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:health-recovery)(Tag:necro)(Tag:spirit)A spell card that, when imbued with sufficient energy, allows the user to revive a corpse under their command for as long as it remains active; the stronger the revived corpse, the more energy Call of the Haunted consumes to stay active. Cooldown: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1211. Spell Card: Reload
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.3 | Common | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:meta)A spell card that, when imbued with sufficient energy, instantly replaces their current ability slots with other abilities in their arsenal while bypassing ability slot cooldown. Cooldown: 8 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1212. Spell Card: Solemn Judgement
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.7 | Epic | Yugioh |
+
+**Description**
+
+> (Tag:alter)(Tag:card)A spell card that, when activated, allows the user to negate any one instance of an effect, such as the effect of a punch, activation of a machine, casting of a spell, etc., at the cost of grievous harm to themselves. Cooldown: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1213. Spell Card: Metamorphosis
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:meta)A spell card that, when activated, allows the user to transform any one Ability, Trait, or Familiar into a random one of the exact same rarity. (A/N: Roll the Gacha with the range of only the rarity of the chosen entry) Cooldown: 720 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1214. Spell Card: Limiter Removal
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:tech)(Tag:tech+)A spell card that, when activated, allows the user to temporarily force any one mechanical object or machine to perform beyond their limits, increasing their power by a full rank for its duration, but permanently destroying it without any hope of repair afterwards. Cooldown: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1215. Spell Card: Dragon's Mirror
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.8 | Elite | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:draconic)(Tag:meta)(Tag:summon)A spell card that, when activated, allows the user to temporarily disable their ability slots to summon a Dragon familiar from the familiar gacha that acts as their familiar for 8 hours. 1 Ability Slot: Rare Dragon. 2 Ability Slot: Elite Dragon. 3 Ability Slot(Max)t: Epic Dragon. If a non-gacha user uses this card, the dragon they summon is instead based on how strong the ability they disable is. Cooldown: 24 Hours.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1216. Spell Card: Soul Exchange
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:meta)(Tag:spirit)(Tag:summon)A spell card that, when activated on a sufficiently powerful defeated or unresisting opponent, sacrifices their soul in order to grant the user a random Rare Familiar from the gacha. Cooldown: 720 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1217. Spell Card: Raimei
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:electric)A spell card that, when activated, summons a powerful bolt of lightning from the sky on a location in the user's line of sight. The power of the spell scales with the user's power level. Cooldown: 8 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1218. Spell Card: Hinotama
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.3 | Uncommon | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:fire)A spell card that, when activated, summons a large ball of blazing fire that gets launched in the direction the user directs it to. The power of the spell scales with the user's power level. Cooldown: 8 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1219. Spell Card: Rain of Mercy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:health-recovery)A spell card that, when imbued with sufficient energy, summons a rain cloud from the sky that heals those who stand under its rainfall. The healing effects scale with the power level of the user. Cooldown: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1220. Spell Card: Torrential Tribute
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:card)(Tag:water)A spell card that, when imbued with sufficient energy, creates an extremely destructive torrential flood of water, sweeping and damaging everything in a large radius, but the user is not immune to its effects. Cooldown: 72 Hours
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1221. Mato Peach
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | Chained Soldier |
+
+**Description**
+
+> (Tag:consumable)(Tag:elixir)(Tag:meta)A Mato Peach, a special fruit grown in the demonic Mato dimension with the extraordinary ability to awaken a powerful ability in a female who consumes it, based on her desires, personality, and disposition, ranging from Uncommon to Legendary rank at the highest. Consuming multiple peaches has no effect. Restock Timer: 2400 Hours
 
 **Decision**
 

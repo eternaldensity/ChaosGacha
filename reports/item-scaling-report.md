@@ -129,7 +129,7 @@ proposals only.
   +1.3); Kyokai Shikai 7.0 above most Bankai — confirm hypnosis-vs-power
   ordering.
 - **Jutsu scrolls** 5.2–6.0 by element — same arbitrariness as Avatar
-  benders/Waterbending question (trait report): standardize or justify.
+  benders/Waterbender question (trait report): standardize or justify.
 - **Teigu** 4.2–7.2 by scope + uniform compatibility gate — coherent;
   needs the mechanic (clarity), not repricing (except Incursio dragon
   cap? fine).

@@ -1,16 +1,16 @@
 # trait — Entry Reference
 
-720 entries. Sorted by rarity, then number.
+763 entries. Sorted by rarity, then number.
 
 | Tier | Count |
 |---|---|
 | Trash | 26 |
-| Common | 44 |
-| Uncommon | 133 |
-| Rare | 149 |
-| Elite | 148 |
-| Epic | 95 |
-| Legendary | 42 |
+| Common | 46 |
+| Uncommon | 153 |
+| Rare | 156 |
+| Elite | 157 |
+| Epic | 99 |
+| Legendary | 43 |
 | Mythical | 46 |
 | Divine | 25 |
 | Transcendent | 12 |
@@ -48,7 +48,7 @@
 | 451 | [Drunk Driver](#451-drunk-driver) | 0.9 | Generic |
 | 452 | [Ceaseless Discharge](#452-ceaseless-discharge) | 0.9 | Generic |
 
-### Common (44)
+### Common (46)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -80,6 +80,8 @@
 | 77 | [Durable](#77-durable) | 1.7 | Generic |
 | 239 | [Chronolog](#239-chronolog) | 1.7 | Generic |
 | 253 | [Flexible](#253-flexible) | 1.7 | Generic |
+| 723 | [Open Carry License](#723-open-carry-license) | 1.7 | Generic |
+| 744 | [Mental Acuity](#744-mental-acuity) | 1.7 | Generic |
 | 78 | [Strong](#78-strong) | 1.8 | Generic |
 | 101 | [Child Friendly](#101-child-friendly) | 1.8 | Generic |
 | 313 | [Paper Trail](#313-paper-trail) | 1.8 | Generic |
@@ -97,7 +99,7 @@
 | 551 | [Perfect Skin](#551-perfect-skin) | 1.9 | Generic |
 | 587 | [The Santa Clause](#587-the-santa-clause) | 1.9 | Generic |
 
-### Uncommon (133)
+### Uncommon (153)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -105,13 +107,16 @@
 | 319 | [Musk](#319-musk) | 2.0 | Generic |
 | 633 | [Prosperity +10%](#633-prosperity-10) | 2.0 | Generic |
 | 660 | [Handy](#660-handy) | 2.0 | Project Zomboid |
+| 721 | [Concealed Carry](#721-concealed-carry) | 2.0 | Generic |
+| 730 | [Equine Equity](#730-equine-equity) | 2.0 | Generic |
+| 743 | [Voyeur](#743-voyeur) | 2.0 | Generic |
 | 51 | [Silent Steps](#51-silent-steps) | 2.1 | Generic |
 | 80 | [Breathless](#80-breathless) | 2.1 | Generic |
 | 86 | [Poseidon's Kiss](#86-poseidons-kiss) | 2.1 | Generic |
 | 88 | [Hacker](#88-hacker) | 2.1 | Generic |
 | 99 | [Iron Fist](#99-iron-fist) | 2.1 | Generic |
 | 102 | [Fast Reflexes](#102-fast-reflexes) | 2.1 | Generic |
-| 117 | [Thick Skin](#117-thick-skin) | 2.1 | Generic |
+| 117 | [Tough Skin](#117-tough-skin) | 2.1 | Generic |
 | 129 | [Herbalist](#129-herbalist) | 2.1 | Generic |
 | 150 | [Scholar](#150-scholar) | 2.1 | Generic |
 | 171 | [Cuddle King](#171-cuddle-king) | 2.1 | Generic |
@@ -120,6 +125,7 @@
 | 553 | [Form Fitting](#553-form-fitting) | 2.1 | Generic |
 | 612 | [Acid Reflux](#612-acid-reflux) | 2.1 | Generic |
 | 625 | [Hard Heart](#625-hard-heart) | 2.1 | Generic |
+| 764 | [Explosion Mechanic](#764-explosion-mechanic) | 2.1 | Generic |
 | 12 | [Enhanced Stamina](#12-enhanced-stamina) | 2.2 | Generic |
 | 18 | [Headpat](#18-headpat) | 2.2 | Generic |
 | 25 | [Reward Assurance](#25-reward-assurance) | 2.2 | Generic |
@@ -138,12 +144,14 @@
 | 575 | [Dullahan's Deception](#575-dullahans-deception) | 2.2 | Generic |
 | 659 | [Keen Hearing](#659-keen-hearing) | 2.2 | Project Zomboid |
 | 662 | [MIT Graduate](#662-mit-graduate) | 2.2 | Half-Life |
+| 756 | [Kind Soul](#756-kind-soul) | 2.2 | Generic |
 | 50 | [Linguist](#50-linguist) | 2.3 | Generic |
 | 131 | [Sexual Calibration](#131-sexual-calibration) | 2.3 | Generic |
 | 177 | [Lucky Sukebe](#177-lucky-sukebe) | 2.3 | Generic |
-| 193 | [Seamster](#193-seamster) | 2.3 | Generic |
+| 193 | [Armorer](#193-armorer) | 2.3 | Generic |
+| 722 | [Animal Understanding](#722-animal-understanding) | 2.3 | Generic |
 | 34 | [Sunshine Charm](#34-sunshine-charm) | 2.4 | Generic |
-| 35 | [Bad Boy/Girl Charm](#35-bad-boygirl-charm) | 2.4 | Generic |
+| 35 | [Maverick Charm](#35-maverick-charm) | 2.4 | Generic |
 | 55 | [Magpie's Eye](#55-magpies-eye) | 2.4 | Generic |
 | 59 | [Natural Scent](#59-natural-scent) | 2.4 | Generic |
 | 62 | [Iron Man](#62-iron-man) | 2.4 | Generic |
@@ -160,6 +168,7 @@
 | 622 | [Enhanced Lungs](#622-enhanced-lungs) | 2.4 | Generic |
 | 653 | [Backtalk](#653-backtalk) | 2.4 | Life is Strange |
 | 661 | [The Factory Must Grow](#661-the-factory-must-grow) | 2.4 | Factorio |
+| 753 | [Lazy Sloth](#753-lazy-sloth) | 2.4 | Generic |
 | 10 | [Cardboard World](#10-cardboard-world) | 2.5 | Generic |
 | 15 | [Mountman](#15-mountman) | 2.5 | Generic |
 | 28 | [Kakyoin's Gift](#28-kakyoins-gift) | 2.5 | Generic |
@@ -180,6 +189,10 @@
 | 594 | [Burner](#594-burner) | 2.5 | Generic |
 | 604 | [Mice Mate](#604-mice-mate) | 2.5 | Generic |
 | 608 | [Bully](#608-bully) | 2.5 | Generic |
+| 734 | [Newton](#734-newton) | 2.5 | Generic |
+| 739 | [Minion Master](#739-minion-master) | 2.5 | Generic |
+| 746 | [Smart](#746-smart) | 2.5 | Generic |
+| 763 | [Incomprehension](#763-incomprehension) | 2.5 | Generic |
 | 32 | [Taming Specialist](#32-taming-specialist) | 2.6 | Generic |
 | 67 | [Raphael Ambrosius Costeau](#67-raphael-ambrosius-costeau) | 2.6 | Disco Elysium |
 | 125 | [Persuasive](#125-persuasive) | 2.6 | Generic |
@@ -198,6 +211,8 @@
 | 628 | [Thermal Adaptor](#628-thermal-adaptor) | 2.6 | Generic |
 | 645 | [Kind](#645-kind) | 2.6 | RimWorld |
 | 720 | [Canis Companion](#720-canis-companion) | 2.6 | Generic |
+| 736 | [Arousal Arousal](#736-arousal-arousal) | 2.6 | Generic |
+| 745 | [Robust Brain](#745-robust-brain) | 2.6 | Generic |
 | 2 | [Efficient Physique](#2-efficient-physique) | 2.7 | Generic |
 | 7 | [Antibody](#7-antibody) | 2.7 | Generic |
 | 70 | [Empathy](#70-empathy) | 2.7 | Generic |
@@ -212,6 +227,9 @@
 | 346 | [Rodrigues](#346-rodrigues) | 2.7 | Generic |
 | 396 | [Hunger](#396-hunger) | 2.7 | Generic |
 | 567 | [Reptilian Rapport](#567-reptilian-rapport) | 2.7 | Generic |
+| 726 | [Future Fog](#726-future-fog) | 2.7 | Generic |
+| 729 | [Seniority](#729-seniority) | 2.7 | Generic |
+| 754 | [Patient Wait](#754-patient-wait) | 2.7 | Generic |
 | 26 | [In Shining Armor](#26-in-shining-armor) | 2.8 | Generic |
 | 53 | [Chameleon](#53-chameleon) | 2.8 | Generic |
 | 61 | [Venomous](#61-venomous) | 2.8 | Generic |
@@ -229,13 +247,17 @@
 | 523 | [Rule of Cool](#523-rule-of-cool) | 2.8 | Generic |
 | 648 | [Arsonist](#648-arsonist) | 2.8 | RimWorld |
 | 651 | [Zoning Intuition](#651-zoning-intuition) | 2.8 | Cities Skylines |
+| 738 | [Nutcracker](#738-nutcracker) | 2.8 | Generic |
+| 742 | [Sage Time](#742-sage-time) | 2.8 | Generic |
+| 750 | [Sniper](#750-sniper) | 2.8 | Generic |
 | 33 | [Bitch Breaker](#33-bitch-breaker) | 2.9 | Generic |
 | 130 | [Feline Friend](#130-feline-friend) | 2.9 | Generic |
 | 309 | [Library Mind](#309-library-mind) | 2.9 | Generic |
 | 352 | [Sensor](#352-sensor) | 2.9 | Generic |
 | 529 | [Nakiri](#529-nakiri) | 2.9 | Shokugeki no Souma |
+| 737 | [Eternal Youth](#737-eternal-youth) | 2.9 | Generic |
 
-### Rare (149)
+### Rare (156)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -256,6 +278,7 @@
 | 462 | [Pugilist Apprentice](#462-pugilist-apprentice) | 3.1 | Generic |
 | 571 | [Darkwraith](#571-darkwraith) | 3.1 | Dark Souls |
 | 602 | [Emergency Responder](#602-emergency-responder) | 3.1 | Generic |
+| 755 | [Tempered Soul](#755-tempered-soul) | 3.1 | Generic |
 | 41 | [Water Resistance](#41-water-resistance) | 3.2 | Generic |
 | 115 | [Aware](#115-aware) | 3.2 | Generic |
 | 121 | [Nature's Child](#121-natures-child) | 3.2 | Generic |
@@ -270,6 +293,7 @@
 | 630 | [Castle Doctrine](#630-castle-doctrine) | 3.2 | Generic |
 | 643 | [Ocean-Born](#643-ocean-born) | 3.2 | Stellaris |
 | 650 | [Traffic Engineer](#650-traffic-engineer) | 3.2 | Cities Skylines |
+| 747 | [Robin Hood](#747-robin-hood) | 3.2 | Generic |
 | 45 | [Ice Resistance](#45-ice-resistance) | 3.3 | Generic |
 | 104 | [Mysterious Stranger](#104-mysterious-stranger) | 3.3 | Generic |
 | 134 | [Hero Candidate](#134-hero-candidate) | 3.3 | Generic |
@@ -291,7 +315,7 @@
 | 27 | [Winner's Rights](#27-winners-rights) | 3.4 | Generic |
 | 37 | [Serene Grace](#37-serene-grace) | 3.4 | Generic |
 | 63 | [Shiver](#63-shiver) | 3.4 | Disco Elysium |
-| 82 | [Blue Tear](#82-blue-tear) | 3.4 | Generic |
+| 82 | [Stalwart](#82-stalwart) | 3.4 | Generic |
 | 89 | [Empath](#89-empath) | 3.4 | Generic |
 | 108 | [Smell the Magic](#108-smell-the-magic) | 3.4 | Generic |
 | 120 | [Cryonist](#120-cryonist) | 3.4 | Generic |
@@ -305,12 +329,13 @@
 | 638 | [Intelligent](#638-intelligent) | 3.4 | Stellaris |
 | 647 | [Cannibal](#647-cannibal) | 3.4 | RimWorld |
 | 702 | [Mysterious Lover](#702-mysterious-lover) | 3.4 | Baby Cat |
+| 740 | [Kaiju Commander](#740-kaiju-commander) | 3.4 | Generic |
 | 11 | [Photosynthesis](#11-photosynthesis) | 3.5 | Generic |
 | 19 | [Greater Headpat](#19-greater-headpat) | 3.5 | Generic |
 | 40 | [Fire Resistance](#40-fire-resistance) | 3.5 | Generic |
 | 43 | [Lightning Resistance](#43-lightning-resistance) | 3.5 | Generic |
 | 52 | [Counter Curse Mantra](#52-counter-curse-mantra) | 3.5 | Generic |
-| 81 | [Red Tear](#81-red-tear) | 3.5 | Generic |
+| 81 | [Urgency](#81-urgency) | 3.5 | Generic |
 | 87 | [Tinker](#87-tinker) | 3.5 | Generic |
 | 105 | [Iron Skeleton](#105-iron-skeleton) | 3.5 | Generic |
 | 113 | [Blessed Child](#113-blessed-child) | 3.5 | Generic |
@@ -328,10 +353,13 @@
 | 533 | [Dark Resistance](#533-dark-resistance) | 3.5 | Generic |
 | 598 | [Heavyweight](#598-heavyweight) | 3.5 | Generic |
 | 623 | [Nature Lungs](#623-nature-lungs) | 3.5 | Generic |
+| 748 | [Fashionista](#748-fashionista) | 3.5 | Generic |
+| 758 | [Bulletproof](#758-bulletproof) | 3.5 | Generic |
+| 766 | [Jolly Cooperation](#766-jolly-cooperation) | 3.5 | Generic |
 | 13 | [Terrifying Presence](#13-terrifying-presence) | 3.6 | Generic |
 | 42 | [Air Resistance](#42-air-resistance) | 3.6 | Generic |
 | 72 | [White Mage](#72-white-mage) | 3.6 | Generic |
-| 111 | [Commander](#111-commander) | 3.6 | Generic |
+| 111 | [Leader](#111-leader) | 3.6 | Generic |
 | 135 | [Demon Scion](#135-demon-scion) | 3.6 | Generic |
 | 141 | [Peerless](#141-peerless) | 3.6 | Generic |
 | 168 | [Free Bird](#168-free-bird) | 3.6 | Generic |
@@ -365,6 +393,7 @@
 | 539 | [Comforting Presence](#539-comforting-presence) | 3.7 | Generic |
 | 550 | [Calcium Cultivation](#550-calcium-cultivation) | 3.7 | Generic |
 | 559 | [Harpy](#559-harpy) | 3.7 | Generic |
+| 762 | [Within Comprehension](#762-within-comprehension) | 3.7 | Generic |
 | 24 | [Hero's Reward](#24-heros-reward) | 3.8 | Generic |
 | 30 | [Mmmm Milk](#30-mmmm-milk) | 3.8 | Generic |
 | 138 | [Untraceable](#138-untraceable) | 3.8 | Generic |
@@ -389,7 +418,7 @@
 | 308 | [Vault](#308-vault) | 3.9 | Generic |
 | 312 | [All Trades](#312-all-trades) | 3.9 | Generic |
 
-### Elite (148)
+### Elite (157)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -443,6 +472,8 @@
 | 655 | [Root Access](#655-root-access) | 4.2 | Tron 2.0 |
 | 673 | [Dryad](#673-dryad) | 4.2 | Generic |
 | 679 | [Fremen](#679-fremen) | 4.2 | Dune |
+| 724 | [Technician](#724-technician) | 4.2 | Generic |
+| 752 | [Thematic Magnetism](#752-thematic-magnetism) | 4.2 | Generic |
 | 85 | [Esper](#85-esper) | 4.3 | Generic |
 | 94 | [Gambler](#94-gambler) | 4.3 | Generic |
 | 103 | [Reactive Precognition](#103-reactive-precognition) | 4.3 | Generic |
@@ -450,6 +481,7 @@
 | 245 | [Hamon](#245-hamon) | 4.3 | JoJo |
 | 504 | [Chaos Response](#504-chaos-response) | 4.3 | Generic |
 | 543 | [Necromantic Heart](#543-necromantic-heart) | 4.3 | Generic |
+| 732 | [Xenophile](#732-xenophile) | 4.3 | Generic |
 | 17 | [Energy Acceleration](#17-energy-acceleration) | 4.4 | Generic |
 | 84 | [Pugilist](#84-pugilist) | 4.4 | Generic |
 | 123 | [Polymath](#123-polymath) | 4.4 | Generic |
@@ -463,6 +495,8 @@
 | 599 | [Super Heavyweight](#599-super-heavyweight) | 4.4 | Generic |
 | 619 | [Hypertrophic Mechanic](#619-hypertrophic-mechanic) | 4.4 | Generic |
 | 649 | [Strange Mood](#649-strange-mood) | 4.4 | Dwarf Fortress |
+| 759 | [Repentance](#759-repentance) | 4.4 | Generic |
+| 760 | [Apostasy](#760-apostasy) | 4.4 | Generic |
 | 8 | [Longevity](#8-longevity) | 4.5 | Generic |
 | 16 | [Magic Resistance](#16-magic-resistance) | 4.5 | Generic |
 | 167 | [Hero](#167-hero) | 4.5 | Generic |
@@ -477,6 +511,8 @@
 | 493 | [Ork Colour Theory](#493-ork-colour-theory) | 4.5 | Warhammer 40k |
 | 497 | [Psionic](#497-psionic) | 4.5 | Generic |
 | 582 | [Vessel](#582-vessel) | 4.5 | Generic |
+| 749 | [Sharpshooter](#749-sharpshooter) | 4.5 | Generic |
+| 757 | [Sedulous](#757-sedulous) | 4.5 | Generic |
 | 14 | [Battle Continuation](#14-battle-continuation) | 4.6 | Generic |
 | 49 | [Quantum Disentanglement](#49-quantum-disentanglement) | 4.6 | Generic |
 | 66 | [Volition](#66-volition) | 4.6 | Disco Elysium |
@@ -495,7 +531,8 @@
 | 606 | [Touch of Death](#606-touch-of-death) | 4.6 | Generic |
 | 624 | [Fairy Lungs](#624-fairy-lungs) | 4.6 | Generic |
 | 701 | [Power of the Bear](#701-power-of-the-bear) | 4.6 | Baby Cat |
-| 191 | [Hero Time](#191-hero-time) | 4.7 | Generic |
+| 765 | [Indignation](#765-indignation) | 4.6 | Generic |
+| 191 | [Heroic Guardian](#191-heroic-guardian) | 4.7 | Generic |
 | 215 | [Ancestry](#215-ancestry) | 4.7 | Generic |
 | 265 | [Conflict Drive](#265-conflict-drive) | 4.7 | Generic |
 | 278 | [21 Leaf Clover](#278-21-leaf-clover) | 4.7 | Generic |
@@ -508,6 +545,7 @@
 | 496 | [Insurance Policy](#496-insurance-policy) | 4.7 | Generic |
 | 515 | [Elder Lich](#515-elder-lich) | 4.7 | Generic |
 | 535 | [Blessing of the Omnissiah](#535-blessing-of-the-omnissiah) | 4.7 | Generic |
+| 741 | [Friendship is Magic](#741-friendship-is-magic) | 4.7 | Generic |
 | 119 | [Pyromaniac](#119-pyromaniac) | 4.8 | Generic |
 | 127 | [Thinker](#127-thinker) | 4.8 | Generic |
 | 211 | [Shapesmith](#211-shapesmith) | 4.8 | Generic |
@@ -535,14 +573,14 @@
 | 671 | [Dhampir](#671-dhampir) | 4.8 | Generic |
 | 133 | [Ygdar Orus Li Ox](#133-ygdar-orus-li-ox) | 4.9 | Generic |
 | 148 | [Surging Magic Power](#148-surging-magic-power) | 4.9 | Generic |
-| 179 | [Immortal Soul](#179-immortal-soul) | 4.9 | Generic |
+| 179 | [Resilient Soul](#179-resilient-soul) | 4.9 | Generic |
 | 331 | [Nightkin](#331-nightkin) | 4.9 | Fate |
 | 408 | [Psyker(Telekinesis)](#408-psykertelekinesis) | 4.9 | Warhammer 40k |
 | 424 | [Fiend](#424-fiend) | 4.9 | Generic |
 | 491 | [Gift of Nyar](#491-gift-of-nyar) | 4.9 | Generic |
 | 614 | [Variable Gene](#614-variable-gene) | 4.9 | Generic |
 
-### Epic (95)
+### Epic (99)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -557,19 +595,21 @@
 | 680 | [Furyan](#680-furyan) | 5.0 | Riddick |
 | 699 | [On Fire](#699-on-fire) | 5.0 | Overwatch |
 | 700 | [What a Save!](#700-what-a-save) | 5.0 | Rocket League |
+| 761 | [Royal Authority](#761-royal-authority) | 5.0 | Generic |
 | 227 | [Recoilless](#227-recoilless) | 5.1 | Generic |
 | 315 | [No Peeking](#315-no-peeking) | 5.1 | Generic |
 | 324 | [Hyuga](#324-hyuga) | 5.1 | Naruto |
 | 409 | [Psyker(Telepathy)](#409-psykertelepathy) | 5.1 | Warhammer 40k |
 | 546 | [The Real Familiars](#546-the-real-familiars) | 5.1 | Generic |
-| 615 | [Firebending](#615-firebending) | 5.1 | Avatar |
+| 615 | [Firebender](#615-firebender) | 5.1 | Avatar |
 | 332 | [Nightmare](#332-nightmare) | 5.2 | Tsukihime |
 | 503 | [Silkheart](#503-silkheart) | 5.2 | Silksong |
 | 545 | [Full Coverage Insurance Plan](#545-full-coverage-insurance-plan) | 5.2 | Generic |
 | 577 | [Fair Use](#577-fair-use) | 5.2 | Generic |
-| 616 | [Earthbending](#616-earthbending) | 5.2 | Avatar |
+| 616 | [Earthbender](#616-earthbender) | 5.2 | Avatar |
 | 668 | [Fated Authority](#668-fated-authority) | 5.2 | Hades |
 | 678 | [T-800](#678-t-800) | 5.2 | Terminator |
+| 751 | [Deadeye](#751-deadeye) | 5.2 | Generic |
 | 152 | [Constant](#152-constant) | 5.3 | Generic |
 | 160 | [High Capacity](#160-high-capacity) | 5.3 | Generic |
 | 212 | [Non-Binding Clause](#212-non-binding-clause) | 5.3 | Generic |
@@ -603,6 +643,7 @@
 | 511 | [Gravelord](#511-gravelord) | 5.5 | Generic |
 | 585 | [Adamantine Fist](#585-adamantine-fist) | 5.5 | Generic |
 | 589 | [Blessing of Atlas](#589-blessing-of-atlas) | 5.5 | Generic |
+| 767 | [High Human](#767-high-human) | 5.5 | Generic |
 | 22 | [Blessing of Fae](#22-blessing-of-fae) | 5.6 | Generic |
 | 199 | [Zenkai Boost](#199-zenkai-boost) | 5.6 | Generic |
 | 254 | [Demon King](#254-demon-king) | 5.6 | Generic |
@@ -622,6 +663,7 @@
 | 482 | [Noble Beastkin](#482-noble-beastkin) | 5.7 | Generic |
 | 537 | [Kyubi](#537-kyubi) | 5.7 | Generic |
 | 565 | [Kyoi no Hado](#565-kyoi-no-hado) | 5.7 | Street Fighter |
+| 735 | [E Pluribus Unum](#735-e-pluribus-unum) | 5.7 | Generic |
 | 201 | [Energy Heart](#201-energy-heart) | 5.8 | Generic |
 | 225 | [Untired](#225-untired) | 5.8 | Generic |
 | 255 | [True Hero](#255-true-hero) | 5.8 | Generic |
@@ -633,7 +675,7 @@
 | 516 | [Night Lich](#516-night-lich) | 5.8 | Generic |
 | 561 | [Thunderbird](#561-thunderbird) | 5.8 | Generic |
 | 566 | [Satsui no Hado](#566-satsui-no-hado) | 5.8 | Street Fighter |
-| 618 | [Airbending](#618-airbending) | 5.8 | Avatar |
+| 618 | [Airbender](#618-airbender) | 5.8 | Avatar |
 | 666 | [Death Defiance](#666-death-defiance) | 5.8 | Hades |
 | 676 | [Yautja Hunter](#676-yautja-hunter) | 5.8 | Predator |
 | 695 | [Cylon Resurrection](#695-cylon-resurrection) | 5.8 | Battlestar Galactica |
@@ -642,7 +684,7 @@
 | 470 | [Sea Serpent](#470-sea-serpent) | 5.9 | Generic |
 | 586 | [Regenerator](#586-regenerator) | 5.9 | Hellsing |
 
-### Legendary (42)
+### Legendary (43)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -655,7 +697,7 @@
 | 122 | [Mind Palace](#122-mind-palace) | 6.2 | Generic |
 | 249 | [Earthbound Ancient](#249-earthbound-ancient) | 6.2 | Generic |
 | 330 | [Lunarian](#330-lunarian) | 6.2 | One Piece |
-| 617 | [Waterbending](#617-waterbending) | 6.2 | Avatar |
+| 617 | [Waterbender](#617-waterbender) | 6.2 | Avatar |
 | 200 | [Black Heart](#200-black-heart) | 6.3 | Solo Leveling |
 | 411 | [Old Blood](#411-old-blood) | 6.3 | Bloodborne |
 | 449 | [Midi-Chlorians](#449-midi-chlorians) | 6.3 | Star Wars |
@@ -680,6 +722,7 @@
 | 333 | [Dead Apostle](#333-dead-apostle) | 6.7 | Tsukihime |
 | 434 | [Mechlord](#434-mechlord) | 6.7 | Generic |
 | 517 | [Overlord](#517-overlord) | 6.7 | Generic |
+| 725 | [Sparda](#725-sparda) | 6.7 | Devil May Cry |
 | 226 | [Infinite Stamina](#226-infinite-stamina) | 6.8 | Generic |
 | 246 | [Gaia's Child](#246-gaias-child) | 6.8 | Generic |
 | 325 | [Senju](#325-senju) | 6.8 | Naruto |
@@ -705,7 +748,7 @@
 | 272 | [Father Time](#272-father-time) | 7.2 | Generic |
 | 363 | [Seraphim](#363-seraphim) | 7.2 | Generic |
 | 377 | [Monster of God](#377-monster-of-god) | 7.2 | Hellsing |
-| 387 | [Avaricious Greed](#387-avaricious-greed) | 7.2 | Generic |
+| 387 | [Infinite Avarice](#387-infinite-avarice) | 7.2 | Generic |
 | 513 | [Ruin Tyrant](#513-ruin-tyrant) | 7.2 | Generic |
 | 163 | [Fire Monarch](#163-fire-monarch) | 7.3 | Generic |
 | 223 | [Warlord](#223-warlord) | 7.3 | Generic |
@@ -882,7 +925,7 @@
 
 **Description**
 
-> (Tag:social)(Noncon) Your potential partners accept your harem without questioning the logistics or logic of multiple lovers.
+> (Tag:noncon)(Tag:social) Your potential partners accept your harem without questioning the logistics or logic of multiple lovers.
 
 **Flagged in reports**
 
@@ -1039,7 +1082,7 @@
 
 **Description**
 
-> You ride any vehicle as if you have years of experience with it.
+> (Tag:deleted)You ride any vehicle as if you have years of experience with it.
 
 **Decision**
 
@@ -1336,7 +1379,7 @@
 
 **Description**
 
-> You are skilled at turning wild animals into domesticated ones.
+> (Tag:deleted)You are skilled at turning wild animals into domesticated ones.
 
 **Decision**
 
@@ -1353,7 +1396,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:social)(Nsfw) You expertly correct bad attitudes through sex.
+> (Tag:nsfw)(Tag:social) You expertly correct bad attitudes through sex.
 
 **Flagged in reports**
 
@@ -1383,7 +1426,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 35. Bad Boy/Girl Charm
+## 35. Maverick Charm
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1391,7 +1434,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:social)You carry a raw bad boy/girl edge that attracts emos and edgy people, and your rudeness more often comes across as cool.
+> (Tag:mental)(Tag:social)You have that raw bad boy/girl edge, it is easier for you to earn the affection and admiration of rebellious people and goths. In addition, acts of rudeness are more likely to come across as cool or charming.
 
 **Decision**
 
@@ -1408,7 +1451,7 @@
 
 **Description**
 
-> Once every 30 days, you retroactively rewrite reality to know someone who can help with your current situation. That person must already exist and not be a full tier above you in power. You do not choose who they are, only that you learn you know someone who can help.
+> (Tag:deleted)Once every 30 days, you retroactively rewrite reality to know someone who can help with your current situation. That person must already exist and not be a full tier above you in power. You do not choose who they are, only that you learn you know someone who can help.
 
 **Decision**
 
@@ -1459,7 +1502,7 @@
 
 **Description**
 
-> (Tag:body)(Tag:defence+)Your skin is abnormally tough, enhancing your durability beyond the norm.
+> (Tag:body)(Tag:defence+)(Tag:deleted)Your skin is abnormally tough, enhancing your durability beyond the norm.
 
 **Decision**
 
@@ -1731,7 +1774,7 @@
 
 **Description**
 
-> (Tag:ocular)(Tag:sense)You spot treasure and valuables very easily, with treasures in sight highlighted.
+> (Tag:deleted)(Tag:ocular)(Tag:sense)You spot treasure and valuables very easily, with treasures in sight highlighted.
 
 **Decision**
 
@@ -1765,7 +1808,7 @@
 
 **Description**
 
-> (Tag:divination)(Tag:time)You see the future in your dreams, with or without your consent.
+> (Tag:deleted)(Tag:divination)(Tag:time)You see the future in your dreams, with or without your consent.
 
 **Decision**
 
@@ -2165,7 +2208,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 81. Red Tear
+## 81. Urgency
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2173,7 +2216,7 @@
 
 **Description**
 
-> Whenever you are near death, your energy output and strength increase considerably until you are no longer in danger or are healed.
+> "Hurry up or die" the closer to death you are, the faster and more agile you become. In addition, injuries are less likely to be able to hinder your mobility.
 
 **Decision**
 
@@ -2182,7 +2225,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 82. Blue Tear
+## 82. Stalwart
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2190,7 +2233,7 @@
 
 **Description**
 
-> Whenever you are near death, your energy output, defense, and resistance increase considerably until you are no longer in danger or are healed.
+> "I can do this all day" the closer to death you are, the greater your physical resilience. In addition, your vital organs are less likely to shut down from injuries.
 
 **Decision**
 
@@ -2275,7 +2318,7 @@
 
 **Description**
 
-> (Tag:talent)(Tag:tech+)(Tech) You are a natural at building technology with more potent Tinker abilities, easier innovation and building, and further-pushed specializations. (A/N: If you pulled this perk without having a Tinker ability, reroll the ticket) 4/28288.
+> (Tag:talent)(Tag:tech)(Tag:tech+) You are a natural at building technology with more potent Tinker abilities, easier innovation and building, and further-pushed specializations. (A/N: If you pulled this perk without having a Tinker ability, reroll the ticket) 4/28288.
 
 **Decision**
 
@@ -2292,7 +2335,7 @@
 
 **Description**
 
-> (Tag:talent)(Tag:tech)(Tech) You have heightened intuition for interfacing with technology, bypassing code and technological defenses, infiltrating networks, and exploiting faults.
+> (Tag:talent)(Tag:tech) You have heightened intuition for interfacing with technology, bypassing code and technological defenses, infiltrating networks, and exploiting faults.
 
 **Decision**
 
@@ -2377,7 +2420,7 @@
 
 **Description**
 
-> (Tag:talent)(Tag:tech)(Tech) You are the supreme Tinker who innovates wondrous constructs on your own merits without needing specializations, which now only boost your natural prowess. You cannot utilize Tinker abilities that are not from your native world.
+> (Tag:talent)(Tag:tech) You are the supreme Tinker who innovates wondrous constructs on your own merits without needing specializations, which now only boost your natural prowess. You cannot utilize Tinker abilities that are not from your native world.
 
 **Decision**
 
@@ -2657,7 +2700,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Nsfw) Your partners feel no discomfort from your physical features; your anatomy somehow fits them even at ludicrous sizes.
+> (Tag:nsfw)(Tag:rule) Your partners feel no discomfort from your physical features; your anatomy somehow fits them even at ludicrous sizes.
 
 **Flagged in reports**
 
@@ -2687,7 +2730,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 111. Commander
+## 111. Leader
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2695,7 +2738,7 @@
 
 **Description**
 
-> (Tag:command)You exert authority and receive obedience from subordinates more effectively, and you organize, manage, command, and sustain their morale better.
+> (Tag:command)You are a natural leader, you are better at exerting your authority and receiving obedience from your subordinates. In addition, you are better at organizing, managing, and commanding personnel as well as managing their morale.
 
 **Decision**
 
@@ -2793,7 +2836,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 117. Thick Skin
+## 117. Tough Skin
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2801,7 +2844,7 @@
 
 **Description**
 
-> (Tag:body)Your skin is far denser and tougher than average yet smooth and pleasant to touch, scaling with your physical stats to serve as natural armor at higher levels.
+> (Tag:body)Your skin is way denser and tougher than the average persons, yet it is very smooth and nice to touch. This toughness scales with your physical stats, being able to serve as natural armor at higher levels.
 
 **Decision**
 
@@ -3005,7 +3048,7 @@
 
 **Description**
 
-> You hold vast knowledge of plants, discerning a plant's function and origin by sight, and you can make basic medicines.
+> (Tag:deleted)You hold vast knowledge of plants, discerning a plant's function and origin by sight, and you can make basic medicines.
 
 **Decision**
 
@@ -3039,7 +3082,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Tag:talent)(Nsfw) You eliminate sex's minor inconveniences, adjusting how STDs, hygiene, and unwanted pregnancy affect you. You are also very talented in the tantric arts.
+> (Tag:nsfw)(Tag:rule)(Tag:talent) You eliminate sex's minor inconveniences, adjusting how STDs, hygiene, and unwanted pregnancy affect you. You are also very talented in the tantric arts.
 
 **Decision**
 
@@ -3056,7 +3099,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Noncon) Your swimmers are the strongest in the world; anyone you cum inside WILL get pregnant, even if they are more barren than arid deserts. (If you lack the right equipment, you gain it should you choose to. If not, reroll this trait.)
+> (Tag:noncon)(Tag:nsfw)(Tag:rule) Your swimmers are the strongest in the world; anyone you cum inside WILL get pregnant, even if they are more barren than arid deserts. (If you lack the right equipment, you gain it should you choose to. If not, reroll this trait.)
 
 **Decision**
 
@@ -3417,7 +3460,7 @@
 
 **Description**
 
-> You master riding any mount; when mounted, your senses link and you communicate your intentions to your mount instantly.
+> (Tag:deleted)You master riding any mount; when mounted, your senses link and you communicate your intentions to your mount instantly.
 
 **Decision**
 
@@ -3825,7 +3868,7 @@
 
 **Description**
 
-> (Tag:luck+)(Tag:nsfw)(Nsfw)(Noncon) You often stumble into lucky perverted or lewd situations, as the chaos of infinity distills into making you more likely to find someone changing.
+> (Tag:luck+)(Tag:noncon)(Tag:nsfw) You often stumble into lucky perverted or lewd situations, as the chaos of infinity distills into making you more likely to find someone changing.
 
 **Decision**
 
@@ -3851,7 +3894,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 179. Immortal Soul
+## 179. Resilient Soul
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3859,7 +3902,7 @@
 
 **Description**
 
-> (Tag:spirit)Your soul is immortal; it can be wounded and shattered but never annihilated while you possess energy.
+> (Tag:spirit)Your soul is unsually tough and resilient, capable of enduring extreme amounts of punishment, even if torn apart, it can still somehow endure as long as it is not completely broken. This also has the affect of allowing you to persist for some time longer even if your vitals are damaged.
 
 **Decision**
 
@@ -4055,7 +4098,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 191. Hero Time
+## 191. Heroic Guardian
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4063,7 +4106,7 @@
 
 **Description**
 
-> (Tag:time)You can activate this only once a week; when fighting to protect someone, all your enhancement abilities receive a full rank boost.
+> (Tag:time)Whenever you are fighting to protect one or more people weaker than you, all physical abilities are increased, and physical and magic resistance is further increased.
 
 **Decision**
 
@@ -4080,7 +4123,7 @@
 
 **Description**
 
-> (Tag:time)-A Hero arises. Once every 120 hours, you restore your stamina and energy to full, but hours afterward you become extremely exhausted.
+> (Tag:deleted)(Tag:time)-A Hero arises. Once every 120 hours, you restore your stamina and energy to full, but hours afterward you become extremely exhausted.
 
 **Decision**
 
@@ -4089,7 +4132,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 193. Seamster
+## 193. Armorer
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4097,7 +4140,7 @@
 
 **Description**
 
-> You are naturally talented at sewing; you spot flaws in clothing and easily make or fix garments.
+> You have the makings of an armorer about you. Your natural talent in creating armor with your skills is increased. In addition, any armor you wear no longer inhibits your mobility or flexibility and also automatically adjusts to a perfect fit on your body.
 
 **Decision**
 
@@ -4114,7 +4157,7 @@
 
 **Description**
 
-> You are wrath given form; all your physical stats increase the angrier you get, capping at Epic Rank.
+> (Tag:deleted)You are wrath given form; all your physical stats increase the angrier you get, capping at Epic Rank.
 
 **Decision**
 
@@ -4165,7 +4208,7 @@
 
 **Description**
 
-> You master flight; flying is as natural as walking or breathing while you are capable of flight, and your ability-based flight costs less energy.
+> (Tag:deleted)You master flight; flying is as natural as walking or breathing while you are capable of flight, and your ability-based flight costs less energy.
 
 **Decision**
 
@@ -5116,7 +5159,7 @@
 
 **Description**
 
-> (Tag:talent)(Tag:tech)(Tech) All Tinker abilities are easier for you to use and innovate with, and you interface with any existing machine and network with greater ease. (A/N: Reroll if you don't have a tinker ability)
+> (Tag:talent)(Tag:tech) All Tinker abilities are easier for you to use and innovate with, and you interface with any existing machine and network with greater ease. (A/N: Reroll if you don't have a tinker ability)
 
 **Decision**
 
@@ -5201,7 +5244,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:talent)(Nsfw) You possess a smooth, alluring top-tier singing voice that impresses even the pickiest listeners and sounds more convincing. It enhances your voice-based abilities.
+> (Tag:nsfw)(Tag:talent) You possess a smooth, alluring top-tier singing voice that impresses even the pickiest listeners and sounds more convincing. It enhances your voice-based abilities.
 
 **Decision**
 
@@ -5218,7 +5261,7 @@
 
 **Description**
 
-> (Tag:social)You project a charismatic aura that draws people in and elevates you in their eyes.
+> (Tag:deleted)(Tag:social)You project a charismatic aura that draws people in and elevates you in their eyes.
 
 **Decision**
 
@@ -5235,7 +5278,7 @@
 
 **Description**
 
-> (Nsfw) You project a subtle sensual presence that increasingly attracts and arouses those exposed to it. It only affects people friendly to you.
+> (Tag:nsfw) You project a subtle sensual presence that increasingly attracts and arouses those exposed to it. It only affects people friendly to you.
 
 **Flagged in reports**
 
@@ -5511,7 +5554,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:stamina+)(Nsfw) During sexual activity, your stamina recovery, endurance, and resilience are massively boosted, letting you continue for literal days without rest.
+> (Tag:nsfw)(Tag:stamina+) During sexual activity, your stamina recovery, endurance, and resilience are massively boosted, letting you continue for literal days without rest.
 
 **Decision**
 
@@ -5936,7 +5979,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Noncon) You freely adjust your own fertility from absolute sterility to extreme potency. You can impregnate even the completely infertile, or match the Goat of a Thousand Young.
+> (Tag:noncon)(Tag:nsfw)(Tag:rule) You freely adjust your own fertility from absolute sterility to extreme potency. You can impregnate even the completely infertile, or match the Goat of a Thousand Young.
 
 **Decision**
 
@@ -5987,7 +6030,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Nsfw)(Noncon) Your fate draws you into "erotic" situations, such as meeting a hot single mom next door, that often lead to sexual encounters. Others are also far more affected by sexual situations involving you.
+> (Tag:noncon)(Tag:nsfw)(Tag:rule) Your fate draws you into "erotic" situations, such as meeting a hot single mom next door, that often lead to sexual encounters. Others are also far more affected by sexual situations involving you.
 
 **Decision**
 
@@ -6004,7 +6047,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Nsfw)(Noncon) Your path is shaped by the Ecchi genre, drawing you into situations like walking in on someone changing, joining a dorm of attractive people, or getting locked in a closet with someone hot.
+> (Tag:noncon)(Tag:nsfw)(Tag:rule) Your path is shaped by the Ecchi genre, drawing you into situations like walking in on someone changing, joining a dorm of attractive people, or getting locked in a closet with someone hot.
 
 **Decision**
 
@@ -6140,7 +6183,7 @@
 
 **Description**
 
-> You hold basic mastery over all mundane skills and mild talent in every field, cooking without burning eggs, basic mechanics, dancing without tripping, wielding a sword without cutting yourself.
+> (Tag:deleted)You hold basic mastery over all mundane skills and mild talent in every field, cooking without burning eggs, basic mechanics, dancing without tripping, wielding a sword without cutting yourself.
 
 **Decision**
 
@@ -6174,7 +6217,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:social)(Nsfw) People do not mind your open displays of affection, so long as you are not too overt.
+> (Tag:nsfw)(Tag:social) People do not mind your open displays of affection, so long as you are not too overt.
 
 **Decision**
 
@@ -6242,7 +6285,7 @@
 
 **Description**
 
-> (Nsfw) The more monstrous a member of the opposite sex is, the more attracted they are to you. This only affects those you would find attractive yourself.
+> (Tag:nsfw) The more monstrous a member of the opposite sex is, the more attracted they are to you. This only affects those you would find attractive yourself.
 
 **Decision**
 
@@ -6259,7 +6302,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:social)(Nsfw) Your scent smells very good and slightly arousing.
+> (Tag:nsfw)(Tag:social) Your scent smells very good and slightly arousing.
 
 **Decision**
 
@@ -6276,7 +6319,7 @@
 
 **Description**
 
-> Everyone you meet forms a good impression of you once they get to know you, even evil dictators, violent murderers, or mindless beasts. This only works on named characters.
+> (Tag:deleted)Everyone you meet forms a good impression of you once they get to know you, even evil dictators, violent murderers, or mindless beasts. This only works on named characters.
 
 **Decision**
 
@@ -6293,7 +6336,7 @@
 
 **Description**
 
-> Everyone you meet starts friendly toward you unless they already hold a preconceived opinion of you. You can share a drink with even Thanos or Death itself.
+> (Tag:deleted)Everyone you meet starts friendly toward you unless they already hold a preconceived opinion of you. You can share a drink with even Thanos or Death itself.
 
 **Decision**
 
@@ -7096,7 +7139,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:rule)(Nsfw) Hybrid girls and those of the opposite gender with monster or beast traits like you more and build relationships with you more easily. Some monsters you encounter seem oddly humanoid and compatible.
+> (Tag:nsfw)(Tag:rule) Hybrid girls and those of the opposite gender with monster or beast traits like you more and build relationships with you more easily. Some monsters you encounter seem oddly humanoid and compatible.
 
 **Decision**
 
@@ -7411,7 +7454,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 387. Avaricious Greed
+## 387. Infinite Avarice
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7419,7 +7462,7 @@
 
 **Description**
 
-> (Tag:meta)More, more, more: you cannot get enough, as the restock timers and cooldown of all your items drop by 100x.
+> (Tag:meta)More. More! MORE!!! You just can't get enough. Restock timers and the cooldown of all Items are reduced by 100x.
 
 **Decision**
 
@@ -7436,7 +7479,7 @@
 
 **Description**
 
-> (Tag:blood)(Tag:infernal)You are a demon transformed by Muzan's blood with a superhuman physique and biological immortality. You suffer lethal harm from sunlight and the light attribute, develop your own demon blood art equal to an Uncommon rank ability, and must consume humans or starve to death.
+> (Tag:blood)(Tag:deleted)(Tag:infernal)You are a demon transformed by Muzan's blood with a superhuman physique and biological immortality. You suffer lethal harm from sunlight and the light attribute, develop your own demon blood art equal to an Uncommon rank ability, and must consume humans or starve to death.
 
 **Decision**
 
@@ -7895,7 +7938,7 @@
 
 **Description**
 
-> (Tag:electric)(Tag:electric+)(Tag:nsfw)(Tag:social)(Tag:talent)(Tag:transformation+)(Nsfw) You are a child blessed by Zeus who can bed anyone, with increased charisma, fertility, and talent in the carnal arts. Your Changer abilities are easier and cheaper to use and maintain, and your lightning-based abilities are stronger too.
+> (Tag:electric)(Tag:electric+)(Tag:nsfw)(Tag:social)(Tag:talent)(Tag:transformation+) You are a child blessed by Zeus who can bed anyone, with increased charisma, fertility, and talent in the carnal arts. Your Changer abilities are easier and cheaper to use and maintain, and your lightning-based abilities are stronger too.
 
 **Decision**
 
@@ -8133,7 +8176,7 @@
 
 **Description**
 
-> (Tag:maximum-energy+)(Tag:physical+)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tech) Race Change - You are a convert, half flesh and half machine. You gain increased physical stats and energy reserves and increased affinity for Tinker abilities, technology, and interfacing, but you gain vulnerability to Electricity and Interfacing.
+> (Tag:maximum-energy+)(Tag:physical+)(Tag:race-change)(Tag:tech)(Tag:tech+) Race Change - You are a convert, half flesh and half machine. You gain increased physical stats and energy reserves and increased affinity for Tinker abilities, technology, and interfacing, but you gain vulnerability to Electricity and Interfacing.
 
 **Decision**
 
@@ -8150,7 +8193,7 @@
 
 **Description**
 
-> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+)(Tech) Race Change - You are an Android, a higher-class machine-flesh hybrid. You gain increased physical abilities and energy reserves, but your natural energy regeneration lessens and you can charge yourself like a machine. You gain increased effectiveness with Tinker abilities and technology, but you gain vulnerability to Electricity and Interfacing. You possess basic augments such as a head computer and retractable mantis blades in your arms and legs (Cyberpunk). You can tinker with yourself to alter your body to an extent (You still have fleshy bits).
+> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+) Race Change - You are an Android, a higher-class machine-flesh hybrid. You gain increased physical abilities and energy reserves, but your natural energy regeneration lessens and you can charge yourself like a machine. You gain increased effectiveness with Tinker abilities and technology, but you gain vulnerability to Electricity and Interfacing. You possess basic augments such as a head computer and retractable mantis blades in your arms and legs (Cyberpunk). You can tinker with yourself to alter your body to an extent (You still have fleshy bits).
 
 **Decision**
 
@@ -8167,7 +8210,7 @@
 
 **Description**
 
-> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+)(Tech) Race Change - You are an Advanced Model Android. You gain superhuman physical abilities and increased energy reserves, but your natural energy regeneration lessens and you can charge yourself like a machine. Your Tinker abilities progress faster and work more efficiently, and your capacity to handle technology greatly increases, but you gain vulnerability to Electricity and Interfacing. You possess a powerful integrated computer and combat implants such as Projectile Launcher System, Gorilla Arms, and Mantis Blades from Cyberpunk. You can tinker with yourself to alter your body to an extent (You still have fleshy bits).
+> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+) Race Change - You are an Advanced Model Android. You gain superhuman physical abilities and increased energy reserves, but your natural energy regeneration lessens and you can charge yourself like a machine. Your Tinker abilities progress faster and work more efficiently, and your capacity to handle technology greatly increases, but you gain vulnerability to Electricity and Interfacing. You possess a powerful integrated computer and combat implants such as Projectile Launcher System, Gorilla Arms, and Mantis Blades from Cyberpunk. You can tinker with yourself to alter your body to an extent (You still have fleshy bits).
 
 **Decision**
 
@@ -8184,7 +8227,7 @@
 
 **Description**
 
-> (Tag:energy-regeneration+)(Tag:maximum-energy+)(Tag:physical+)(Tag:race-change)(Tag:tech+)(Tag:tinker+)(Tech) Race Change - You are a Biodroid, a seamless merging of technology and flesh. You gain increased physical abilities, increased energy reserves, and a natural healing factor. You gain increased affinity for Tinker abilities and machines, and you can converse and interface with machines.
+> (Tag:energy-regeneration+)(Tag:maximum-energy+)(Tag:physical+)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+) Race Change - You are a Biodroid, a seamless merging of technology and flesh. You gain increased physical abilities, increased energy reserves, and a natural healing factor. You gain increased affinity for Tinker abilities and machines, and you can converse and interface with machines.
 
 **Decision**
 
@@ -8201,7 +8244,7 @@
 
 **Description**
 
-> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech+)(Tag:tinker+)(Tech) Race Change - You are a fully converted Cyborg with minimal flesh. You do not regenerate energy naturally, and instead absorb compatible outside energy sources to recharge. Your Tinker abilities become far more efficient, and you seamlessly interface with technology. You possess multiple augments such as a basic supercomputer and VI, can integrate compatible technology into your body, and carry basic combat implants such as hidden machine guns and a pair of mantis blades in each limb. You can tinker with yourself to alter your body to an extent (You still have fleshy bits), but you cannot benefit from biology-based abilities.
+> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+) Race Change - You are a fully converted Cyborg with minimal flesh. You do not regenerate energy naturally, and instead absorb compatible outside energy sources to recharge. Your Tinker abilities become far more efficient, and you seamlessly interface with technology. You possess multiple augments such as a basic supercomputer and VI, can integrate compatible technology into your body, and carry basic combat implants such as hidden machine guns and a pair of mantis blades in each limb. You can tinker with yourself to alter your body to an extent (You still have fleshy bits), but you cannot benefit from biology-based abilities.
 
 **Decision**
 
@@ -8218,7 +8261,7 @@
 
 **Description**
 
-> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech+)(Tag:tinker+)(Tech) Race Change - You are a Mechlord, a higher-class machine-flesh hybrid. You gain superhuman stats and incredible energy storage. Your natural energy regeneration is lacking, but you can absorb energy reserves from nearby machines. Your Tinker efficiency is incredible, and any machine or technology you wield gains performance scaling with your capabilities. You can convert and command technology and AI below your rank, with effectiveness depending on the power difference. You can integrate outside technology into your body as augments. You also gain 3 Silver-tier Tech item rolls as starting augments.
+> (Tag:energy-recovery)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:tech)(Tag:tech+)(Tag:tinker+) Race Change - You are a Mechlord, a higher-class machine-flesh hybrid. You gain superhuman stats and incredible energy storage. Your natural energy regeneration is lacking, but you can absorb energy reserves from nearby machines. Your Tinker efficiency is incredible, and any machine or technology you wield gains performance scaling with your capabilities. You can convert and command technology and AI below your rank, with effectiveness depending on the power difference. You can integrate outside technology into your body as augments. You also gain 3 Silver-tier Tech item rolls as starting augments.
 
 **Decision**
 
@@ -8235,7 +8278,7 @@
 
 **Description**
 
-> (Tag:energy-recovery)(Tag:growth+)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:social)(Tag:talent)(Tag:tinker+)(Tech) Race Change - You are the Prime Unit, the highest tier of machine-flesh hybrid. You gain massively increased physical stats and energy reserves. You can absorb energy from machines and compatible sources. All Tinker abilities become incredibly more efficient, you can reconfigure your body to emulate tech from your Tinker abilities, and you decipher and learn other tech incredibly fast. All Technology and Virtuals below your rank bend to your will and cannot contest your authority as the Prime Unit. You can seamlessly absorb and integrate outside technology of your rank or below. You also gain 3 Gold-tier Tech item rolls as starting augments.
+> (Tag:energy-recovery)(Tag:growth+)(Tag:maximum-energy+)(Tag:physical+)(Tag:power)(Tag:race-change)(Tag:social)(Tag:talent)(Tag:tech)(Tag:tinker+) Race Change - You are the Prime Unit, the highest tier of machine-flesh hybrid. You gain massively increased physical stats and energy reserves. You can absorb energy from machines and compatible sources. All Tinker abilities become incredibly more efficient, you can reconfigure your body to emulate tech from your Tinker abilities, and you decipher and learn other tech incredibly fast. All Technology and Virtuals below your rank bend to your will and cannot contest your authority as the Prime Unit. You can seamlessly absorb and integrate outside technology of your rank or below. You also gain 3 Gold-tier Tech item rolls as starting augments.
 
 **Decision**
 
@@ -8524,7 +8567,7 @@
 
 **Description**
 
-> (Tag:body)(Tag:nsfw)(Nsfw) "Not the one you are thinking of" Your cum refills almost instantly, and your ejaculation volume substantially increases.
+> (Tag:body)(Tag:nsfw) "Not the one you are thinking of" Your cum refills almost instantly, and your ejaculation volume substantially increases.
 
 **Decision**
 
@@ -8983,7 +9026,7 @@
 
 **Description**
 
-> You are perfectly ambidextrous. You use both arms and hands as if both were dominant, and the same balance applies to all limbs, perfectly balanced, as all things should be.
+> (Tag:body)You are perfectly ambidextrous. You use both arms and hands as if both were dominant, and the same balance applies to all limbs, perfectly balanced, as all things should be.
 
 **Decision**
 
@@ -9000,7 +9043,7 @@
 
 **Description**
 
-> You have received a body tune-up. Every aspect of your body upgrades, slightly increasing all physical stats and energy reserves and, most importantly, fixing all physical or genetic problems afflicting your body at the moment you roll this trait.
+> (Tag:body)You have received a body tune-up. Every aspect of your body upgrades, slightly increasing all physical stats and energy reserves and, most importantly, fixing all physical or genetic problems afflicting your body at the moment you roll this trait.
 
 **Decision**
 
@@ -9310,7 +9353,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:social)(Nsfw) You are a Netoranger; no relationship is sacred to you. You more easily persuade people to betray their loved ones for you, and people in relationships find themselves more attracted to you.
+> (Tag:nsfw)(Tag:social) You are a Netoranger; no relationship is sacred to you. You more easily persuade people to betray their loved ones for you, and people in relationships find themselves more attracted to you.
 
 **Decision**
 
@@ -9930,7 +9973,7 @@
 
 **Description**
 
-> (Tag:growth+)(Tag:social)(Tag:tech)(Tech) Praise the Omnissiah! You pray and perform rituals that actually appease the machine spirit dwelling in machines. By burning incense, dancing, singing, drawing it, etc., you please it, and its pleasure increases the machine's power and efficiency. With enough worship you develop a relationship with the machine that endures through thick and thin.
+> (Tag:growth+)(Tag:social)(Tag:tech) Praise the Omnissiah! You pray and perform rituals that actually appease the machine spirit dwelling in machines. By burning incense, dancing, singing, drawing it, etc., you please it, and its pleasure increases the machine's power and efficiency. With enough worship you develop a relationship with the machine that endures through thick and thin.
 
 **Decision**
 
@@ -9947,7 +9990,7 @@
 
 **Description**
 
-> (Tag:buff)(Tech) You are blessed by the Omnissiah; they praise you. Any machine you handle or encounter eagerly favors you unless you lose that favor: charges deplete slower, cars go faster and handle better, slot machines give better odds, etc., because their machine spirit naturally likes you.
+> (Tag:buff)(Tag:tech) You are blessed by the Omnissiah; they praise you. Any machine you handle or encounter eagerly favors you unless you lose that favor: charges deplete slower, cars go faster and handle better, slot machines give better odds, etc., because their machine spirit naturally likes you.
 
 **Decision**
 
@@ -10066,7 +10109,7 @@
 
 **Description**
 
-> (Tag:growth+)(Tag:rule)(Tag:tech)(Tech) You are a special mechanic: whatever sufficiently advanced technology you make contains a newborn Machine Spirit. It passively improves the machine's quality and performance over time. Depending on its mood, it works more efficiently or worse and can even deny access. More mature spirits can operate their tech autonomously and independently. All spirits you create naturally see you as their creator.
+> (Tag:growth+)(Tag:rule)(Tag:tech) You are a special mechanic: whatever sufficiently advanced technology you make contains a newborn Machine Spirit. It passively improves the machine's quality and performance over time. Depending on its mood, it works more efficiently or worse and can even deny access. More mature spirits can operate their tech autonomously and independently. All spirits you create naturally see you as their creator.
 
 **Decision**
 
@@ -10100,7 +10143,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:social)(Nsfw) There is nothing morally wrong with keeping it in the family, and society does not find you marrying your kin particularly wrong. All genetic problems from inbreeding are resolved. Any biological children you conceive inherit your traits far better and inherit at least two of your abilities. You more easily earn your family's affection, platonically or romantically. This trait can be rerolled for free.
+> (Tag:nsfw)(Tag:social) There is nothing morally wrong with keeping it in the family, and society does not find you marrying your kin particularly wrong. All genetic problems from inbreeding are resolved. Any biological children you conceive inherit your traits far better and inherit at least two of your abilities. You more easily earn your family's affection, platonically or romantically. This trait can be rerolled for free.
 
 **Flagged in reports**
 
@@ -10856,7 +10899,7 @@
 
 **Description**
 
-> (Tag:growth+)(Tag:nsfw)(Nsfw) Sexual activity functions as a very efficient, comprehensive full-body workout for you. Its effects apply only after the activity ends and scale with its effectiveness.
+> (Tag:growth+)(Tag:nsfw) Sexual activity functions as a very efficient, comprehensive full-body workout for you. Its effects apply only after the activity ends and scale with its effectiveness.
 
 **Decision**
 
@@ -10924,7 +10967,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:power)(Tag:rule)(Nsfw) You are the CEO of Sex, chosen by sex. It is conceptually impossible for you to be an unsatisfying partner, no matter who you face. You tell someone's kinks and preferred partners at a glance, and all your sexual actions are greatly enhanced. You finger the earth to spurt a geyser and thrust into the ocean to let the waves carry you where you need to be.
+> (Tag:nsfw)(Tag:power)(Tag:rule) You are the CEO of Sex, chosen by sex. It is conceptually impossible for you to be an unsatisfying partner, no matter who you face. You tell someone's kinks and preferred partners at a glance, and all your sexual actions are greatly enhanced. You finger the earth to spurt a geyser and thrust into the ocean to let the waves carry you where you need to be.
 
 **Flagged in reports**
 
@@ -11217,7 +11260,7 @@
 
 **Description**
 
-> (Tag:anti-tech)(Tag:tech)(Tech) No machine takes your job or life. Whenever you face an opponent relying on high-level technology, you gain augmented reflexes, comprehension, and combat instincts against them, and attacks from high-technology constructs are less effective against you.
+> (Tag:anti-tech)(Tag:tech) No machine takes your job or life. Whenever you face an opponent relying on high-level technology, you gain augmented reflexes, comprehension, and combat instincts against them, and attacks from high-technology constructs are less effective against you.
 
 **Decision**
 
@@ -11234,7 +11277,7 @@
 
 **Description**
 
-> (Tag:anti-tech)(Tag:tech)(Tech) You are the bane of Man and Machine. Against a high-technology target, all your abilities are greatly augmented and you gain massively increased combat instincts. You massively resist any effect from high technology, to the point a railgun hits like a slingshot. These effects amplify further if your opponent is an artificial high-tech lifeform.
+> (Tag:anti-tech)(Tag:tech) You are the bane of Man and Machine. Against a high-technology target, all your abilities are greatly augmented and you gain massively increased combat instincts. You massively resist any effect from high technology, to the point a railgun hits like a slingshot. These effects amplify further if your opponent is an artificial high-tech lifeform.
 
 **Decision**
 
@@ -11315,7 +11358,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 615. Firebending
+## 615. Firebender
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11323,7 +11366,7 @@
 
 **Description**
 
-> (Tag:electric)You have natural talent as a Firebender, naturally producing and bending fire. Its potency depends on your natural attunement, martial-arts skill, and energy levels. Skilled enough users generate and direct electricity. Potency follows the sun: weaker at night, stronger by day, unusable during an eclipse.
+> (Tag:electric)(Tag:fire)(Tag:martial)(Tag:power)You have natural talent as a Firebender, naturally producing and bending fire. Its potency depends on your natural attunement, martial-arts skill, and energy levels. Skilled enough users generate and direct electricity. Potency follows the sun: weaker at night, stronger by day, unusable during an eclipse.
 
 **Decision**
 
@@ -11332,7 +11375,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 616. Earthbending
+## 616. Earthbender
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11340,7 +11383,7 @@
 
 **Description**
 
-> (Tag:earth)You have natural talent as an Earthbender, bending and controlling Earth. Its potency scales with your attunement to Earth, martial-arts skill, and energy levels. Skilled enough users sense Earth through tremors and manipulate impure metals and lava.
+> (Tag:earth)(Tag:martial)(Tag:power)You have natural talent as an Earthbender, allowing you to bend and control Earth through Earthbending; the potency of your Earthbending scales with your attunement with the Earth, your skill in martial arts, and your energy levels. Skilled enough users of Earthbending can sense the Earth through tremors and even manipulate impure metals and lava.
 
 **Decision**
 
@@ -11349,7 +11392,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 617. Waterbending
+## 617. Waterbender
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11357,7 +11400,7 @@
 
 **Description**
 
-> (Tag:healing)You have natural talent as a Waterbender, bending and controlling Water. Its potency scales with your attunement to Water, martial-arts skill and finesse, and energy levels. Skilled enough Waterbenders transform water into ice and heal wounds with bending, and some bend the blood of those weaker than them. Potency follows the moon: strongest at night and full moon, weaker by day.
+> (Tag:healing)(Tag:ice)(Tag:martial)(Tag:power)(Tag:water)You have natural talent as a Waterbender, allowing you to bend and control Water through Waterbending; the potency of your Waterbending; the potency of your waterbending scales with your attunement with Water, your skill in martial arts and finesse, and your energy levels. Skilled enough Waterbenders can even transform water into ice and heal wounds with their bending... and some might even be able to bend the blood of those weaker than them. The potency of Waterbending is also affected by the position of the moon; it is at its strongest during the night and a full moon and weaker during day.
 
 **Decision**
 
@@ -11366,7 +11409,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 618. Airbending
+## 618. Airbender
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11374,7 +11417,7 @@
 
 **Description**
 
-> You have natural talent as an Airbender, manipulating and bending Air. Its potency scales with your attunement to Air, martial-arts skill, mentality, and energy levels. Skilled enough Airbenders achieve flight, bend air from lungs, and sense vibrations through air.
+> (Tag:air)(Tag:martial)(Tag:power)You have natural talent as an Airbender, allowing you to manipulate and bend Air through Airbending, the potency of your Airbending scales with your attunement to Air, your skill in martial arts, your mentality, and your energy levels. Skilled enough Airbenders can achieve flight and even bend air out of someone's lungs; they can also sense vibrations through the air.
 
 **Decision**
 
@@ -11391,7 +11434,7 @@
 
 **Description**
 
-> (Tag:growth+)(Tag:tech)(Tech) Whenever you use machinery or sufficiently complex technology, it develops hypertrophy. After use, letting it rest or repairing it makes it slightly more robust and powerful. Slow and steady wins the race.
+> (Tag:growth+)(Tag:tech) Whenever you use machinery or sufficiently complex technology, it develops hypertrophy. After use, letting it rest or repairing it makes it slightly more robust and powerful. Slow and steady wins the race.
 
 **Decision**
 
@@ -11714,7 +11757,7 @@
 
 **Description**
 
-> Your mind learns fast: research, engineering, and study all come noticeably easier.
+> (Tag:mental)Your mind learns fast: research, engineering, and study all come noticeably easier.
 
 **Decision**
 
@@ -11731,7 +11774,7 @@
 
 **Description**
 
-> Your kind multiplies quickly; growth, recovery, and repopulation outpace everyone.
+> (Tag:growth)Your kind multiplies quickly; growth, recovery, and repopulation outpace everyone.
 
 **Decision**
 
@@ -11782,7 +11825,7 @@
 
 **Description**
 
-> You are a node in a greater gestalt, sharing senses and purpose with the whole.
+> (Tag:mind)You are a node in a greater gestalt, sharing senses and purpose with the whole.
 
 **Decision**
 
@@ -11850,7 +11893,7 @@
 
 **Description**
 
-> No empathy, no problem: organ harvesting, butchering, and horror leave you untouched.
+> (Tag:mental)No empathy, no problem: organ harvesting, butchering, and horror leave you untouched.
 
 **Decision**
 
@@ -11867,7 +11910,7 @@
 
 **Description**
 
-> Human meat is a delicacy and butchering people is honest work; corpses are groceries.
+> (Tag:necro)Human meat is a delicacy and butchering people is honest work; corpses are groceries.
 
 **Decision**
 
@@ -11884,7 +11927,7 @@
 
 **Description**
 
-> You love fire a little too much and will occasionally go start one on purpose. Sorry.
+> (Tag:fire)You love fire a little too much and will occasionally go start one on purpose. Sorry.
 
 **Decision**
 
@@ -12139,7 +12182,7 @@
 
 **Description**
 
-> (Tag:stealth)You simply never speak, and somehow this only makes everyone trust you more.
+> (Tag:stealth)You simply never speak, and people fill the silence with their own assumptions, which makes them trust you more. You cannot give verbal orders or warnings, but anyone trying to read your intentions reads them generously.
 
 **Decision**
 
@@ -13109,6 +13152,737 @@
 **Description**
 
 > (Tag:sense+)(Tag:social)You have great affinity with dogs, canines, wolves, and aligned creatures, making it easier to earn their affection and favor and form relationships with them. Thanks to your Canis affinity, your sense-based abilities and traits are more potent, and you control your own senses more easily.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 721. Concealed Carry
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:rule)Allows you to fit so many weapons under your clothes and appropriate body parts, do not ask how. You can fit the Buster Blade under your skirt, put a Katana in your pocket, fit an M1 Garand in between your chest, or even pull a literal weapon out your ass. The amount you can conceal carry is equal to your carry weight and do not weigh you down.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 722. Animal Understanding
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.3 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:nature)(Tag:social)When it comes to animals, beasts and monsters, you have a natural grasp of their intent and actions, understanding their body language and attitude as if you were the same species as them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 723. Open Carry License
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.7 | Common | Generic |
+
+**Description**
+
+> (Tag:social)What? Going into a hospital with a sword or a gun is illegal? Preposterous. You are now allowed to take your weapons anywhere with you, it is legally allowed for you and you specifically. However this license does not cover the consequences of using the weapons.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 724. Technician
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:power+)The power of your abilities ranked Common and below are greatly empowered.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 725. Sparda
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.7 | Legendary | Devil May Cry |
+
+**Description**
+
+> (Tag:bloodline)(Tag:infernal)(Tag:infernal+)(Tag:talent)The blood of Sparda runs through your veins, marking you as one his Descendants. As a Sparda, your natural potential is massively enhanced and you can naturally convert your energy into Infernal Energy. In addition, with training and the proper awakening, you can further unlock the powers of your bloodline and unlock your very own Devil Trigger(Epic Ability).
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 726. Future Fog
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:divination-resistance+)You are immune to your future getting seen, as it is obscured by a fog of chaos. All forms of precognition, prophecy and future telling that targets you specifically is denied. The more the future someone is trying to tell involves you, the more unreliable it is.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 729. Seniority
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:social)You are their senior. When interacting with someone younger than you, they are more likely to see you as reliable and trustworthy. It is also easier to exert authority over people who are less experienced than you in a particular field.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 730. Equine Equity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:social)(Tag:summon+)You are a friend to Horse and Equine folk alike, making it easier to build rapport and relationhips with them. In addition, when riding an Equine, the stats of that equine are slightly increased and you can instinctually communicate with them without speaking while mounted.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 732. Xenophile
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.3 | Elite | Generic |
+
+**Description**
+
+> (Tag:social)You are a Xenophile, making it easier for you to understand and reason better with beings of species other than yours that have Sapience and High Order Cognition. In addition, it is easier to build rapport and relationships with them and earn their affection and companionship.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 734. Newton
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:gravity+)"Watch out for apples!" The potency of all Gravity abilities are increased and consuming an apple strengthens Gravity abilities even further for 10 minutes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 735. E Pluribus Unum
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.7 | Epic | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:physical+)(Tag:power+)”From Many to One” for every Familiar that you possess that you do not have manifested, you receive a boost to your Physical abilities and the potency of all of your abilities are raised slightly scaling with the rarity of the familiars you do not have manifested.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 736. Arousal Arousal
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:nsfw)(Tag:social)You are able to project your sexual arousal loud and clear like an aura around yourself, allowing the people around you to simply instinctively feel just simply how aroused you are and it may also affect their excitement in return.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 737. Eternal Youth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.9 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:lifestyle)You have eternal youth, meaning you will never age past your peak, regardless of your age, you will always have the appearance and physical abilities of your biological peak age. But this does not extend your lifespan or longevity and you can still die of old age. If you are older than your biological peak, you are aged down, and if you are younger, you will age normally until you reach your biological peak.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 738. Nutcracker
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.8 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:anti-defence)”Crack the shell.” Your attacks are more effective against armor and defensive equipment, the stronger the armor the more damage your attack deals against it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 739. Minion Master
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:summon+)"Minions, tonight we steal the moon!" All Small Size minions under your command are empowered and have better co-ordination.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 740. Kaiju Commander
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:summon)"Mr. Gigantomachia" All Large and Titan Size Familiars are empowered and you can command and co-ordinate them better. Large and Titan size familiar can shrink down to weaker and smaller forms.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 741. Friendship is Magic
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.7 | Elite | Generic |
+
+**Description**
+
+> (Tag:growth+)(Tag:maximum-energy+)"The true magic was the friends we made along the way." Whenever you consider someone a genuine friend and they consider you a friend too, or a relationship surpassing that bond, your Maximum Energy Reserves are permanently increased by a small amount.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 742. Sage Time
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.8 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:mind+)(Tag:nsfw)Whenever you reach climax with a partner during sexual intercourse, the moment you leave sexual intercourse, your mental clarity, memory retention, and mental processing speeds are augmented for one hour.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 743. Voyeur
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:nsfw)(Tag:rule)(Tag:social)You're a little creep aren't you? No? Well, people don't seem to think so anymore, at least not as much. You seem to be unnaturally good at spying and peeking on people, or at least very lucky at not being caught doing so. And even if you are caught doing so, you are far less likely to be reprimanded for it. In addition, people seem to far more likely to be aroused if they are aware of you watching them perform a sexual act.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 744. Mental Acuity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.7 | Common | Generic |
+
+**Description**
+
+> (Tag:mind+)Your mind is slightly more efficient and robust compared to that of the average person. You are able to digest and recall information slightly better and are better at handling mental stress and burden.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 745. Robust Brain
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:mind+)Your brain is quite the marvel, it is far more robust than it should be, having pliability like rubber yet being as tough as bone, protecting you greatly from all forms of brain damage and concussions. Your brain can even regenerate on its own without real lasting damage. In addition, the robust composition of your brain allows it to handle mental stress and burden far better.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 746. Smart
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:mind+)You are pretty smart, your mind is good at digesting and internalizing information, you can reason faster with the information you have. But just because your mind works better doesn’t change who you are, or stop you from using information incorrectly.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 747. Robin Hood
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Generic |
+
+**Description**
+
+> (Tag:agility+)(Tag:dexterity+)(Tag:martial)(Tag:talent)You are the successor to Robin Hood, enemy of the powerful and friend to the weak. Against opponents of great wealth or status, your Agility, Dexterity and accuracy with all Ranged Weapons is greatly increased.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 748. Fashionista
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:defence+)(Tag:talent)"Style IS substance.” Whenever you wear clothing or light armor, their defensive capabilities are increased proportionally to how well they fit you and look on you, regular fabric may act like chainmail if you can pull it off well enough. In addition, you naturally have an excellent sense of fashion and clothing.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 749. Sharpshooter
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:talent)You are a natural Sharpshooter, naturally having great talent with all forms of ranged combat whether that is with guns, bows, throwing weapons, or improvised projectiles. In addition, you naturally have enhanced accuracy with any ranged weapon regardless of your familiarity with the weapon.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 750. Sniper
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.8 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:martial)When using Ranged weapons, the longer the time between your attacks and the longer you take to attack, the faster and more accurate your projectiles are.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 751. Deadeye
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:martial)Your natural talent with all forms of Ranged Weapons is incredible, allowing you to wield any kind of ranged weapon whether guns, bows, throwing weapons, or improvised projectiles with incredible accuracy and familiarity. In addition, you can naturally enhance any ranged weapon you are wielding with your own energy, increasing the power and speed behind their projectiles.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 752. Thematic Magnetism
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:meta)(Gacha) Every entry you can roll is twice as likely per thematic tag it shares with an entry you already own. Only distinct tags count, not how many owned entries carry them. This trait can be toggled.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 753. Lazy Sloth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:physical+)"Can't be bothered." Your physical stats are increased proportionally to how many Tickets you have in your possession that you have yet to roll and their rarities.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 754. Patient Wait
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:energy-regeneration+)(Tag:meta)"The fruitful wait." If all of your ability slots are empty, your energy recovery speeds are enhanced according to how many ability slots you have.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 755. Tempered Soul
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:mental-resistance+)(Tag:spirit)"A steadfast soul that rejects temptation." You are naturally more resistant towards all Mental and Command effects, scaling with the power of your Soul and your Holy affinity.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 756. Kind Soul
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.2 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:recovery+)You are one kind soul, or at least your soul is, which doesn't say anything about your personality actually. Recovery abilities cost less energy when using them on others.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 757. Sedulous
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:growth+)"Hard work makes the dream work." The longer you practice or train in something, the better you get at practicing and training at it as long as you don't give up training it for more than a week. The first day of going to the gym compared to the first month will have a substantial difference. Practicing the same more over and over will become easier and easier the more you use it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 758. Bulletproof
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:defence+)Increases the user's resistance to all non-magical or non-esoteric physical projectiles, such as bullets, arrows, thrown weapons, etc. that are launched towards them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 759. Repentance
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:holy+)(Tag:meta)Converts any Infernal ability and trait the user has or rolls into the Holy attribute instead. Slightly boosts the potency of Holy abilities. Can be rerolled for free if it has not yet been activated.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 760. Apostasy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:infernal+)(Tag:meta)Converts all Holy abilities and traits of the user into the Infernal attribute instead. Slightly boosts the potency of Infernal abilities. Can be rerolled for free if it has not yet been activated.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 761. Royal Authority
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:rule)(Tag:social)(Tag:summon+)"The right of the ruler." Whenever someone willingly swears fealty to you, they receive the same benefits as your familiars as though they were your familiars other than the Familiar Space and Enforced Loyalty & Obedience. And all effects and abilities that affect familiars apply to them too.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 762. Within Comprehension
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.7 | Rare | Generic |
+
+**Description**
+
+> (Tag:meta-resistance+)(Tag:mind)"Yeah, I think I get it." You are immune to cognitohazards and are fully able to comprehend entities and horrors that would normally be beyond your comprehension such as being shown the true form of a god, meeting Yog-Sothoth and otherwise mind breaking information that would drive people insane is legible to you.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 763. Incomprehension
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:meta-resistance+)(Tag:mind)"I don't get it." You are resistant to cognitohazards because when you try to comprehend some entity or horror that would normally be beyond your comprehension, such as being shown the true form of a god, meeting Yog-Sothoth, and otherwise mind-breaking information that would drive people insane, your brain and mind will instinctively shut out, preventing even an attempt at understanding them and rendering them a blind spot in your perception, protecting you from most Cognitohazards. This trait is rerolled if the user acquires Adept level comprehension or higher or Within Comprehension.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 764. Explosion Mechanic
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:fire)(Tag:rule)(Tag:tech)"What do you mean most machines don't explode when destroyed?" That is no longer true! At least when it comes to you, any sufficiently advanced machine that you destroy, whether it be a car, an atm, or even a smartphone, will detonate into a fiery explosion. The scale of the explosion scales with how powerful the item was and its mass.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 765. Indignation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:meta)(Tag:rule)Whenever a part of your capabilities gets weakened, disabled or otherwise crippled, another part of your capabilities gets proportionally enhanced to compensate. If you lose your eyes, your other senses will improve to compensate; a curse that weakens your muscles will also make you faster or more resilient, if you lose an arm the rest of your body will become stronger. But beware, the greater the enhancements Indignation provides, the faster you expend energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 766. Jolly Cooperation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:rule)(Tag:social)"Time to engage in some Jolly Cooperation." You are supernaturally good at cooperating with others, whether that is performing a combo with them without ever practicing beforehand, vaguely grasping their intentions instinctively, understanding them and getting more easily understood etc.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 767. High Human
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.5 | Epic | Generic |
+
+**Description**
+
+> (Tag:health-regeneration+)(Tag:meta)(Tag:physical+)(Tag:race-change)(Tag:talent)The natural evolution of the human race, the ace of all trades of all races. As a High Human, you get increased physical abilities and a naturally weak healing factor, as well as a special adaptability unique to High Humans, granting you the ability to develop your physical abilities without limits(but not any faster) and bypass racial restrictions. High Human race overrules other race changes.
 
 **Decision**
 

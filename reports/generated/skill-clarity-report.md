@@ -101,7 +101,7 @@ pull), or explicitly include? What do Gears 1–3 grant numerically?
 - **102/103/126/127/149 (+228)** — "low-level Tinker ability / Tinkertech /
   generalized Tinker Tech" requires Worm knowledge, undefined in-repo.
   Define buildable tech per tier without the external reference.
-- **[124. Master Shooting](entries/skill.md#124-master-shooting) — 5.3 Epic (Generic)** — "You have … or you could with enough training":
+- **124. Master Shooting** — "You have … or you could with enough training":
   have it now or train to it? Baseline hit/dodge? Orion/Arash needs context.
 - **128/129/130. Master Biology/Physics/Chemistry** — "need study to digest"
   contradicts instant-grant; invention (hybrids, anti-gravity, serum) needs

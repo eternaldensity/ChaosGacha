@@ -1,23 +1,23 @@
 # ability — Entry Reference
 
-1507 entries. Sorted by rarity, then number.
+1633 entries. Sorted by rarity, then number.
 
 | Tier | Count |
 |---|---|
-| Trash | 39 |
-| Common | 80 |
-| Uncommon | 207 |
-| Rare | 329 |
-| Elite | 295 |
-| Epic | 234 |
-| Legendary | 163 |
-| Mythical | 85 |
+| Trash | 40 |
+| Common | 86 |
+| Uncommon | 226 |
+| Rare | 360 |
+| Elite | 331 |
+| Epic | 256 |
+| Legendary | 172 |
+| Mythical | 87 |
 | Divine | 49 |
 | Transcendent | 26 |
 
 ## Index by tier
 
-### Trash (39)
+### Trash (40)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -60,8 +60,9 @@
 | 657 | [Weather](#657-weather) | 0.9 | Generic |
 | 752 | [Bear Manipulation](#752-bear-manipulation) | 0.9 | Generic |
 | 1477 | [Rewind (3 seconds)](#1477-rewind-3-seconds) | 0.9 | Life is Strange |
+| 1656 | [Bad Apple!!](#1656-bad-apple) | 0.9 | Touhou |
 
-### Common (80)
+### Common (86)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -91,6 +92,7 @@
 | 830 | [Measure King](#830-measure-king) | 1.3 | Generic |
 | 1061 | [Aid](#1061-aid) | 1.3 | Generic |
 | 1249 | [Fight Mode](#1249-fight-mode) | 1.3 | Generic |
+| 1648 | [Human Form](#1648-human-form) | 1.3 | Generic |
 | 130 | [Megaphone](#130-megaphone) | 1.4 | Generic |
 | 145 | [Taser](#145-taser) | 1.4 | Generic |
 | 177 | [Rock Throw](#177-rock-throw) | 1.4 | Generic |
@@ -107,6 +109,7 @@
 | 1113 | [Tinker - Ranged Weapon (I)](#1113-tinker-ranged-weapon-i) | 1.5 | Generic |
 | 1250 | [Induce Lactation](#1250-induce-lactation) | 1.5 | Generic |
 | 1255 | [Tonguelash](#1255-tonguelash) | 1.5 | Generic |
+| 1545 | [Horse Form](#1545-horse-form) | 1.5 | Generic |
 | 56 | [Sprinkle](#56-sprinkle) | 1.6 | Generic |
 | 114 | [Gust](#114-gust) | 1.6 | Generic |
 | 230 | [Dowsing](#230-dowsing) | 1.6 | Generic |
@@ -117,6 +120,7 @@
 | 1253 | [Hormone Regulation](#1253-hormone-regulation) | 1.6 | Generic |
 | 1265 | [Soul Arrow](#1265-soul-arrow) | 1.6 | Dark Souls |
 | 1296 | [Root](#1296-root) | 1.6 | Generic |
+| 1551 | [Teleporthrow](#1551-teleporthrow) | 1.6 | Generic |
 | 86 | [Chill](#86-chill) | 1.7 | Generic |
 | 286 | [Illumination](#286-illumination) | 1.7 | Generic |
 | 370 | [Four Arms](#370-four-arms) | 1.7 | Generic |
@@ -127,11 +131,13 @@
 | 862 | [Bountiful Harvest](#862-bountiful-harvest) | 1.7 | Generic |
 | 1089 | [Tinker - Vehicles (I)](#1089-tinker-vehicles-i) | 1.7 | Generic |
 | 1167 | [Hustle](#1167-hustle) | 1.7 | Generic |
+| 1558 | [Shufle](#1558-shufle) | 1.7 | Generic |
+| 1640 | [Due Diligence](#1640-due-diligence) | 1.7 | Generic |
 | 27 | [Heat Object](#27-heat-object) | 1.8 | Generic |
 | 225 | [Sand Veil](#225-sand-veil) | 1.8 | Generic |
 | 241 | [Shadow Dart](#241-shadow-dart) | 1.8 | Generic |
 | 289 | [Flash Grenade](#289-flash-grenade) | 1.8 | Generic |
-| 377 | [Blood Manipulation](#377-blood-manipulation) | 1.8 | Generic |
+| 377 | [Blood Regeneration](#377-blood-regeneration) | 1.8 | Generic |
 | 472 | [Super Jump](#472-super-jump) | 1.8 | Generic |
 | 759 | [Route](#759-route) | 1.8 | Generic |
 | 874 | [Stone Skin](#874-stone-skin) | 1.8 | Generic |
@@ -142,11 +148,12 @@
 | 1251 | [Anchor Back](#1251-anchor-back) | 1.8 | Generic |
 | 1291 | [Trial](#1291-trial) | 1.8 | Generic |
 | 1366 | [Condor Candle](#1366-condor-candle) | 1.8 | Deadman Wonderland |
+| 1539 | [Blood Stain](#1539-blood-stain) | 1.8 | Generic |
 | 749 | [Adhesion](#749-adhesion) | 1.9 | Generic |
 | 1272 | [Highlight](#1272-highlight) | 1.9 | Generic |
 | 1381 | [Focused Strikes](#1381-focused-strikes) | 1.9 | Generic |
 
-### Uncommon (207)
+### Uncommon (226)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -161,6 +168,9 @@
 | 1362 | [Ganta Gun](#1362-ganta-gun) | 2.0 | Deadman Wonderland |
 | 1385 | [Perfect Interface](#1385-perfect-interface) | 2.0 | Generic |
 | 1387 | [Sight +1](#1387-sight-1) | 2.0 | Generic |
+| 1533 | [Shadow Crush](#1533-shadow-crush) | 2.0 | Generic |
+| 1561 | [Vermin bane](#1561-vermin-bane) | 2.0 | Overlord |
+| 1630 | [Nil Humility](#1630-nil-humility) | 2.0 | Generic |
 | 188 | [Stonesprout](#188-stonesprout) | 2.1 | Generic |
 | 222 | [Crystals](#222-crystals) | 2.1 | Generic |
 | 408 | [Low Gravity](#408-low-gravity) | 2.1 | Generic |
@@ -173,6 +183,8 @@
 | 1200 | [Elemental Sight](#1200-elemental-sight) | 2.1 | Generic |
 | 1289 | [Barbs](#1289-barbs) | 2.1 | Generic |
 | 1380 | [Dash](#1380-dash) | 2.1 | Generic |
+| 1555 | [Sense Weapon](#1555-sense-weapon) | 2.1 | Generic |
+| 1608 | [Blood Manipulation](#1608-blood-manipulation) | 2.1 | Generic |
 | 6 | [Micro Pyrokinesis](#6-micro-pyrokinesis) | 2.2 | Generic |
 | 14 | [Fireball](#14-fireball) | 2.2 | Generic |
 | 28 | [Heat Metal](#28-heat-metal) | 2.2 | DnD |
@@ -185,7 +197,7 @@
 | 146 | [Arc](#146-arc) | 2.2 | Generic |
 | 172 | [Electromagnetic Sight](#172-electromagnetic-sight) | 2.2 | Generic |
 | 192 | [Fissure](#192-fissure) | 2.2 | Generic |
-| 201 | [Sandstream](#201-sandstream) | 2.2 | Generic |
+| 201 | [Desperado's Cloak](#201-desperados-cloak) | 2.2 | Generic |
 | 219 | [Crystal Spikes](#219-crystal-spikes) | 2.2 | Generic |
 | 298 | [Disc of Light](#298-disc-of-light) | 2.2 | Elden Ring |
 | 339 | [Organ Spikes](#339-organ-spikes) | 2.2 | Generic |
@@ -194,6 +206,7 @@
 | 434 | [Gearbox](#434-gearbox) | 2.2 | Generic |
 | 1161 | [Void Shadow](#1161-void-shadow) | 2.2 | Legendary Mechanic |
 | 1258 | [Rebake](#1258-rebake) | 2.2 | Generic |
+| 1564 | [Snipe](#1564-snipe) | 2.2 | Generic |
 | 2 | [Ember](#2-ember) | 2.3 | Generic |
 | 57 | [Create Water](#57-create-water) | 2.3 | Konosuba |
 | 101 | [Snow Warning](#101-snow-warning) | 2.3 | Generic |
@@ -208,9 +221,10 @@
 | 890 | [Cat Form](#890-cat-form) | 2.3 | Generic |
 | 1266 | [Great Soul Arrow](#1266-great-soul-arrow) | 2.3 | Dark Souls |
 | 1364 | [Whip Wing](#1364-whip-wing) | 2.3 | Deadman Wonderland |
+| 1560 | [Moonlight](#1560-moonlight) | 2.3 | Generic |
 | 115 | [Wind](#115-wind) | 2.4 | Generic |
 | 121 | [Wind Edge](#121-wind-edge) | 2.4 | Generic |
-| 123 | [Floating](#123-floating) | 2.4 | Generic |
+| 123 | [Air Float](#123-air-float) | 2.4 | Generic |
 | 132 | [View Air](#132-view-air) | 2.4 | Generic |
 | 162 | [Stun Shock](#162-stun-shock) | 2.4 | Generic |
 | 189 | [Micro Ferrokinesis](#189-micro-ferrokinesis) | 2.4 | Generic |
@@ -223,7 +237,7 @@
 | 772 | [Emotion Spectrum](#772-emotion-spectrum) | 2.4 | Generic |
 | 840 | [Outgun](#840-outgun) | 2.4 | Generic |
 | 857 | [Bow and Arrow](#857-bow-and-arrow) | 2.4 | Generic |
-| 869 | [Iron Skin](#869-iron-skin) | 2.4 | Generic |
+| 869 | [Iron Flesh](#869-iron-flesh) | 2.4 | Generic |
 | 891 | [Bat Form](#891-bat-form) | 2.4 | Generic |
 | 980 | [Marked](#980-marked) | 2.4 | Generic |
 | 1062 | [Minor Cure](#1062-minor-cure) | 2.4 | Generic |
@@ -232,6 +246,9 @@
 | 1224 | [Vinelash](#1224-vinelash) | 2.4 | Generic |
 | 1252 | [Adventure Line](#1252-adventure-line) | 2.4 | Stanley Parable |
 | 1423 | [Giant Growth](#1423-giant-growth) | 2.4 | MTG |
+| 1527 | [Ground Grasp](#1527-ground-grasp) | 2.4 | Generic |
+| 1549 | [Blood Drink](#1549-blood-drink) | 2.4 | Generic |
+| 1620 | [Gnawing Gluttony](#1620-gnawing-gluttony) | 2.4 | Generic |
 | 40 | [Flame Burst](#40-flame-burst) | 2.5 | Generic |
 | 42 | [Flamethrower](#42-flamethrower) | 2.5 | Generic |
 | 60 | [Mist](#60-mist) | 2.5 | Generic |
@@ -262,10 +279,10 @@
 | 23 | [Fire Fist](#23-fire-fist) | 2.6 | Generic |
 | 25 | [Coat Flames](#25-coat-flames) | 2.6 | Generic |
 | 166 | [Lightning Spear](#166-lightning-spear) | 2.6 | Generic |
-| 175 | [Lightning Claws](#175-lightning-claws) | 2.6 | Generic |
+| 175 | [Force Lightning](#175-force-lightning) | 2.6 | Generic |
 | 180 | [Rock Shotgun](#180-rock-shotgun) | 2.6 | Generic |
 | 202 | [Sandblast](#202-sandblast) | 2.6 | Generic |
-| 214 | [Stalagmite Burst](#214-stalagmite-burst) | 2.6 | Generic |
+| 214 | [Earth Burst](#214-earth-burst) | 2.6 | Generic |
 | 218 | [Crystal Shower](#218-crystal-shower) | 2.6 | Generic |
 | 244 | [Shadow Ball](#244-shadow-ball) | 2.6 | Generic |
 | 256 | [Deafness](#256-deafness) | 2.6 | Generic |
@@ -290,6 +307,10 @@
 | 1363 | [Crow Claw](#1363-crow-claw) | 2.6 | Deadman Wonderland |
 | 1384 | [Weapon Mode](#1384-weapon-mode) | 2.6 | Generic |
 | 1438 | [Survivalist](#1438-survivalist) | 2.6 | Tomb Raider |
+| 1522 | [Pitfall](#1522-pitfall) | 2.6 | Generic |
+| 1531 | [Shadow Stranger](#1531-shadow-stranger) | 2.6 | Generic |
+| 1578 | [Gravity Knuckles](#1578-gravity-knuckles) | 2.6 | Generic |
+| 1631 | [Humbleness](#1631-humbleness) | 2.6 | Generic |
 | 65 | [Sponge](#65-sponge) | 2.7 | Generic |
 | 120 | [Wind Blade](#120-wind-blade) | 2.7 | Generic |
 | 136 | [Wind Barrier](#136-wind-barrier) | 2.7 | Generic |
@@ -309,6 +330,9 @@
 | 828 | [Pixie Power](#828-pixie-power) | 2.7 | Generic |
 | 1081 | [Ghost Ammunition](#1081-ghost-ammunition) | 2.7 | Generic |
 | 1222 | [Sunlight](#1222-sunlight) | 2.7 | Generic |
+| 1541 | [Snake Form](#1541-snake-form) | 2.7 | Generic |
+| 1566 | [Piercing Shot](#1566-piercing-shot) | 2.7 | Generic |
+| 1602 | [Sloth's Rest](#1602-sloths-rest) | 2.7 | Generic |
 | 66 | [Dehydration](#66-dehydration) | 2.8 | Generic |
 | 87 | [Frostbite](#87-frostbite) | 2.8 | Generic |
 | 150 | [Call Lightning](#150-call-lightning) | 2.8 | Generic |
@@ -317,7 +341,7 @@
 | 229 | [Dig](#229-dig) | 2.8 | Generic |
 | 245 | [Shadow Blade](#245-shadow-blade) | 2.8 | Generic |
 | 249 | [Bottomless Swamp](#249-bottomless-swamp) | 2.8 | Generic |
-| 291 | [Light Grenade](#291-light-grenade) | 2.8 | Dragon Ball |
+| 291 | [Light Bullet](#291-light-bullet) | 2.8 | Dragon Ball |
 | 309 | [Golden Fist](#309-golden-fist) | 2.8 | Generic |
 | 310 | [Exorcism](#310-exorcism) | 2.8 | Generic |
 | 556 | [Date Scouter](#556-date-scouter) | 2.8 | Generic |
@@ -346,7 +370,7 @@
 | 38 | [Bloodflame Talons](#38-bloodflame-talons) | 2.9 | Elden Ring |
 | 44 | [Fire Breath](#44-fire-breath) | 2.9 | Generic |
 | 131 | [Sonic Blast](#131-sonic-blast) | 2.9 | Generic |
-| 184 | [Earth Spikes](#184-earth-spikes) | 2.9 | Generic |
+| 184 | [Earthen Spike](#184-earthen-spike) | 2.9 | Generic |
 | 306 | [Holy Weapon](#306-holy-weapon) | 2.9 | Generic |
 | 418 | [Soul Read](#418-soul-read) | 2.9 | JoJo |
 | 608 | [Bat Ears](#608-bat-ears) | 2.9 | Generic |
@@ -357,8 +381,10 @@
 | 1109 | [Tinker - Defence (II)](#1109-tinker-defence-ii) | 2.9 | Generic |
 | 1290 | [Equal Blood](#1290-equal-blood) | 2.9 | Generic |
 | 1293 | [Lesser Curse](#1293-lesser-curse) | 2.9 | Generic |
+| 1530 | [Shadow Spike](#1530-shadow-spike) | 2.9 | Generic |
+| 1635 | [Beneficence](#1635-beneficence) | 2.9 | Generic |
 
-### Rare (329)
+### Rare (360)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -394,25 +420,31 @@
 | 1427 | [Chicken Claw](#1427-chicken-claw) | 3.0 | Divinity Original Sin |
 | 1437 | [Silent Strike](#1437-silent-strike) | 3.0 | Horizon Zero Dawn |
 | 1460 | [Antlion Pheromones](#1460-antlion-pheromones) | 3.0 | Half-Life |
+| 1518 | [Electrify](#1518-electrify) | 3.0 | Generic |
+| 1563 | [Ricochet](#1563-ricochet) | 3.0 | Generic |
 | 106 | [Freezing Breath](#106-freezing-breath) | 3.1 | Generic |
-| 155 | [Radio Waves](#155-radio-waves) | 3.1 | MHA |
+| 155 | [EMP](#155-emp) | 3.1 | MHA |
 | 167 | [Great Lightning Spear](#167-great-lightning-spear) | 3.1 | Generic |
 | 171 | [Lightning Bolt](#171-lightning-bolt) | 3.1 | Generic |
-| 195 | [Armor](#195-armor) | 3.1 | Generic |
+| 195 | [Metal Armor](#195-metal-armor) | 3.1 | Generic |
 | 308 | [Smite](#308-smite) | 3.1 | Generic |
-| 355 | [Shape Altering](#355-shape-altering) | 3.1 | Generic |
+| 355 | [Lesser Shapeshifting](#355-lesser-shapeshifting) | 3.1 | Generic |
 | 385 | [Apport](#385-apport) | 3.1 | Generic |
 | 425 | [Glass Manipulation](#425-glass-manipulation) | 3.1 | Generic |
 | 508 | [Disguise](#508-disguise) | 3.1 | Generic |
 | 585 | [Despair Aura III](#585-despair-aura-iii) | 3.1 | Generic |
-| 605 | [Structural Analysis](#605-structural-analysis) | 3.1 | Fate |
+| 605 | [Structural Grasping](#605-structural-grasping) | 3.1 | Type Moon |
 | 618 | [Danger Rating](#618-danger-rating) | 3.1 | Generic |
-| 632 | [White Tiger Form](#632-white-tiger-form) | 3.1 | Generic |
-| 723 | [Slime Physique](#723-slime-physique) | 3.1 | Generic |
+| 632 | [Tiger Form](#632-tiger-form) | 3.1 | Generic |
+| 723 | [Slime Form](#723-slime-form) | 3.1 | Generic |
 | 1038 | [Deception](#1038-deception) | 3.1 | Generic |
 | 1227 | [Stun Spore](#1227-stun-spore) | 3.1 | Generic |
 | 1314 | [Volann Form](#1314-volann-form) | 3.1 | Ben 10 |
 | 1378 | [Terra Boost](#1378-terra-boost) | 3.1 | Generic |
+| 1580 | [Sling](#1580-sling) | 3.1 | Generic |
+| 1609 | [Rage Rush](#1609-rage-rush) | 3.1 | Generic |
+| 1625 | [Patient Strike](#1625-patient-strike) | 3.1 | Generic |
+| 1638 | [Altruism](#1638-altruism) | 3.1 | Generic |
 | 26 | [Enflame](#26-enflame) | 3.2 | Generic |
 | 64 | [Hydro Pump](#64-hydro-pump) | 3.2 | Generic |
 | 83 | [Steam Emission](#83-steam-emission) | 3.2 | Generic |
@@ -452,6 +484,9 @@
 | 1441 | [Bounce](#1441-bounce) | 3.2 | Genome Guardian |
 | 1446 | [Firewall](#1446-firewall) | 3.2 | Tron 2.0 |
 | 1457 | [Rail Gauge Setting](#1457-rail-gauge-setting) | 3.2 | Generic |
+| 1514 | [Tundra](#1514-tundra) | 3.2 | Epic Battle Fantasy |
+| 1550 | [Physical Release](#1550-physical-release) | 3.2 | Generic |
+| 1568 | [Blessing of Financial Assistance](#1568-blessing-of-financial-assistance) | 3.2 | Generic |
 | 3 | [Blaze](#3-blaze) | 3.3 | Generic |
 | 45 | [Explosive Sweat](#45-explosive-sweat) | 3.3 | MHA |
 | 84 | [Ink Manipulation](#84-ink-manipulation) | 3.3 | Generic |
@@ -473,6 +508,7 @@
 | 1171 | [Phantom Sensation](#1171-phantom-sensation) | 3.3 | Generic |
 | 1358 | [Grave Buster](#1358-grave-buster) | 3.3 | Generic |
 | 1376 | [Hydro Boost](#1376-hydro-boost) | 3.3 | Generic |
+| 1547 | [Wicker](#1547-wicker) | 3.3 | Generic |
 | 13 | [Fire Cloak](#13-fire-cloak) | 3.4 | Skyrim |
 | 62 | [Hydrosmith](#62-hydrosmith) | 3.4 | Generic |
 | 103 | [Snow Manipulation](#103-snow-manipulation) | 3.4 | Generic |
@@ -480,15 +516,15 @@
 | 187 | [Catapult](#187-catapult) | 3.4 | Generic |
 | 217 | [Mud Manipulation](#217-mud-manipulation) | 3.4 | Generic |
 | 236 | [Shadow Travel](#236-shadow-travel) | 3.4 | Generic |
-| 263 | [Void Tendril](#263-void-tendril) | 3.4 | Generic |
+| 263 | [Shadow Tendril](#263-shadow-tendril) | 3.4 | Generic |
 | 292 | [Beam](#292-beam) | 3.4 | Generic |
 | 304 | [Purification](#304-purification) | 3.4 | Generic |
 | 318 | [Pillar of Light](#318-pillar-of-light) | 3.4 | Generic |
 | 321 | [Light Trick](#321-light-trick) | 3.4 | Generic |
 | 369 | [Tentacles](#369-tentacles) | 3.4 | Generic |
 | 381 | [Blink](#381-blink) | 3.4 | Generic |
-| 447 | [Hook & Line](#447-hook-line) | 3.4 | Generic |
-| 504 | [Oni](#504-oni) | 3.4 | Generic |
+| 447 | [Threadmaker](#447-threadmaker) | 3.4 | Generic |
+| 504 | [Oni Form](#504-oni-form) | 3.4 | Generic |
 | 538 | [Dress Break](#538-dress-break) | 3.4 | Highschool DxD |
 | 617 | [Scouter](#617-scouter) | 3.4 | Generic |
 | 708 | [Soften](#708-soften) | 3.4 | Generic |
@@ -505,18 +541,20 @@
 | 1428 | [Tentacle Lash](#1428-tentacle-lash) | 3.4 | Divinity Original Sin |
 | 1440 | [Seeker Subroutine](#1440-seeker-subroutine) | 3.4 | Tron 2.0 |
 | 1442 | [Homing](#1442-homing) | 3.4 | Genome Guardian |
+| 1605 | [Shackles of Envy](#1605-shackles-of-envy) | 3.4 | Generic |
+| 1632 | [Serene Temper](#1632-serene-temper) | 3.4 | Generic |
 | 10 | [Ignite](#10-ignite) | 3.5 | Generic |
 | 29 | [Heatwave](#29-heatwave) | 3.5 | Generic |
 | 68 | [Water Manipulation](#68-water-manipulation) | 3.5 | Generic |
 | 89 | [Ice Creation](#89-ice-creation) | 3.5 | Generic |
 | 116 | [Gale](#116-gale) | 3.5 | Generic |
-| 165 | [Frozen Lightning](#165-frozen-lightning) | 3.5 | Generic |
+| 165 | [Lightning Bomb](#165-lightning-bomb) | 3.5 | Generic |
 | 227 | [Desert Weaponry](#227-desert-weaponry) | 3.5 | Generic |
 | 294 | [Blessing](#294-blessing) | 3.5 | Generic |
 | 315 | [Healing Light](#315-healing-light) | 3.5 | Generic |
 | 351 | [Conditioning](#351-conditioning) | 3.5 | Generic |
 | 413 | [Vermin Lord](#413-vermin-lord) | 3.5 | Generic |
-| 423 | [Revengence](#423-revengence) | 3.5 | Generic |
+| 423 | [Revengeance](#423-revengeance) | 3.5 | Generic |
 | 474 | [Tool Manipulation](#474-tool-manipulation) | 3.5 | Generic |
 | 665 | [Tactile Telekinesis](#665-tactile-telekinesis) | 3.5 | Generic |
 | 673 | [Tinker - Hacking](#673-tinker-hacking) | 3.5 | Generic |
@@ -540,6 +578,12 @@
 | 1351 | [Sympathetic Link](#1351-sympathetic-link) | 3.5 | Generic |
 | 1355 | [Ride on Time](#1355-ride-on-time) | 3.5 | Generic |
 | 1382 | [Familiar Arms](#1382-familiar-arms) | 3.5 | Generic |
+| 1559 | [Violent Repairs](#1559-violent-repairs) | 3.5 | Generic |
+| 1574 | [Gravity Bolt](#1574-gravity-bolt) | 3.5 | Generic |
+| 1597 | [Fists of Wrath](#1597-fists-of-wrath) | 3.5 | Generic |
+| 1611 | [Envy Complex](#1611-envy-complex) | 3.5 | Generic |
+| 1621 | [Gluttonous Appetite](#1621-gluttonous-appetite) | 3.5 | Generic |
+| 1627 | [Tardy Sloth](#1627-tardy-sloth) | 3.5 | Generic |
 | 15 | [Flame Weaponry](#15-flame-weaponry) | 3.6 | Generic |
 | 33 | [Blazing Courage](#33-blazing-courage) | 3.6 | Jujutsu Kaisen |
 | 34 | [Dark Flames](#34-dark-flames) | 3.6 | Generic |
@@ -564,7 +608,7 @@
 | 522 | [Toughness](#522-toughness) | 3.6 | Generic |
 | 523 | [False Master](#523-false-master) | 3.6 | Generic |
 | 652 | [Velocity](#652-velocity) | 3.6 | Worm |
-| 661 | [Internet Access](#661-internet-access) | 3.6 | Generic |
+| 661 | [Network Access](#661-network-access) | 3.6 | Generic |
 | 668 | [Tinker - Drones](#668-tinker-drones) | 3.6 | Generic |
 | 683 | [Tinker - Construction](#683-tinker-construction) | 3.6 | Generic |
 | 728 | [Banishing Fire](#728-banishing-fire) | 3.6 | Generic |
@@ -589,6 +633,11 @@
 | 1426 | [Chameleon Cloak](#1426-chameleon-cloak) | 3.6 | Divinity Original Sin |
 | 1443 | [Sticky](#1443-sticky) | 3.6 | Genome Guardian |
 | 1456 | [Rail Laying](#1456-rail-laying) | 3.6 | Generic |
+| 1513 | [Stoke](#1513-stoke) | 3.6 | Generic |
+| 1569 | [Flirt Inert](#1569-flirt-inert) | 3.6 | Generic |
+| 1581 | [Gravity Jail](#1581-gravity-jail) | 3.6 | Highschool DxD |
+| 1636 | [Magnanimity](#1636-magnanimity) | 3.6 | Generic |
+| 1641 | [Tenacity](#1641-tenacity) | 3.6 | Generic |
 | 73 | [Torrent](#73-torrent) | 3.7 | Generic |
 | 102 | [Blizzard](#102-blizzard) | 3.7 | Generic |
 | 134 | [Airlock](#134-airlock) | 3.7 | Generic |
@@ -598,7 +647,7 @@
 | 239 | [Shadow Puppeteer](#239-shadow-puppeteer) | 3.7 | Naruto |
 | 264 | [Shade Cloak](#264-shade-cloak) | 3.7 | Generic |
 | 312 | [Resuscitation](#312-resuscitation) | 3.7 | Generic |
-| 365 | [Vampire Physique](#365-vampire-physique) | 3.7 | Generic |
+| 365 | [Vampire Form](#365-vampire-form) | 3.7 | Generic |
 | 388 | [Dismantle](#388-dismantle) | 3.7 | Jujutsu Kaisen |
 | 401 | [Doppelganger](#401-doppelganger) | 3.7 | Generic |
 | 431 | [Copper Manipulation](#431-copper-manipulation) | 3.7 | Generic |
@@ -624,6 +673,8 @@
 | 1294 | [Curse](#1294-curse) | 3.7 | Generic |
 | 1334 | [Greater Natural Weapons](#1334-greater-natural-weapons) | 3.7 | Generic |
 | 1356 | [Force](#1356-force) | 3.7 | Generic |
+| 1552 | [Gravity Ray](#1552-gravity-ray) | 3.7 | Generic |
+| 1629 | [Unknown Humility](#1629-unknown-humility) | 3.7 | Generic |
 | 30 | [Sunny Day](#30-sunny-day) | 3.8 | Generic |
 | 43 | [Combustion](#43-combustion) | 3.8 | Generic |
 | 47 | [Detonation](#47-detonation) | 3.8 | Generic |
@@ -646,7 +697,7 @@
 | 536 | [Delay](#536-delay) | 3.8 | Generic |
 | 566 | [Inventory](#566-inventory) | 3.8 | Generic |
 | 577 | [Collaring](#577-collaring) | 3.8 | Generic |
-| 604 | [Trace On](#604-trace-on) | 3.8 | Generic |
+| 604 | [Projection](#604-projection) | 3.8 | Type Moon |
 | 619 | [Lifeblood](#619-lifeblood) | 3.8 | Generic |
 | 629 | [Infernal Chains](#629-infernal-chains) | 3.8 | Generic |
 | 764 | [Blood Burn](#764-blood-burn) | 3.8 | Generic |
@@ -657,7 +708,7 @@
 | 883 | [Masochistic Soul](#883-masochistic-soul) | 3.8 | Generic |
 | 900 | [Dangersense](#900-dangersense) | 3.8 | Generic |
 | 942 | [No Guard](#942-no-guard) | 3.8 | Generic |
-| 966 | [Blood Overdrive](#966-blood-overdrive) | 3.8 | Generic |
+| 966 | [Extreme Overdrive](#966-extreme-overdrive) | 3.8 | Generic |
 | 1099 | [Tinker - Alchemy (II)](#1099-tinker-alchemy-ii) | 3.8 | Generic |
 | 1146 | [Tinker - Robotics (II)](#1146-tinker-robotics-ii) | 3.8 | Generic |
 | 1166 | [Inanimate Interrogation](#1166-inanimate-interrogation) | 3.8 | Generic |
@@ -670,12 +721,17 @@
 | 1413 | [Psycast Skip](#1413-psycast-skip) | 3.8 | RimWorld |
 | 1422 | [Dark Ritual](#1422-dark-ritual) | 3.8 | MTG |
 | 1452 | [Astral Projection](#1452-astral-projection) | 3.8 | MCU |
+| 1577 | [Orbit Barrier](#1577-orbit-barrier) | 3.8 | Generic |
+| 1583 | [Burn](#1583-burn) | 3.8 | RWBY |
+| 1614 | [Royal Pride](#1614-royal-pride) | 3.8 | Generic |
+| 1637 | [Caritas](#1637-caritas) | 3.8 | Generic |
+| 1643 | [Inviolable Virtue](#1643-inviolable-virtue) | 3.8 | Generic |
 | 32 | [Kamino](#32-kamino) | 3.9 | Jujutsu Kaisen |
 | 164 | [Railgun](#164-railgun) | 3.9 | Generic |
 | 253 | [Shadow Chains](#253-shadow-chains) | 3.9 | Generic |
 | 270 | [Void Travel](#270-void-travel) | 3.9 | Legendary Mechanic |
 | 311 | [Blade of Light](#311-blade-of-light) | 3.9 | Generic |
-| 336 | [Immunity System](#336-immunity-system) | 3.9 | Generic |
+| 336 | [Immunity Shot](#336-immunity-shot) | 3.9 | Generic |
 | 348 | [Keratin Manipulation](#348-keratin-manipulation) | 3.9 | Generic |
 | 391 | [Dimensional Lock](#391-dimensional-lock) | 3.9 | Generic |
 | 533 | [Widen](#533-widen) | 3.9 | Generic |
@@ -691,12 +747,13 @@
 | 1185 | [Summon Lesser Demon](#1185-summon-lesser-demon) | 3.9 | Generic |
 | 1275 | [Liaison](#1275-liaison) | 3.9 | Generic |
 | 1332 | [Sing](#1332-sing) | 3.9 | Generic |
+| 1512 | [Searing Sunlight](#1512-searing-sunlight) | 3.9 | Generic |
 
-### Elite (295)
+### Elite (331)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
-| 127 | [Whirlwind](#127-whirlwind) | 4.0 | MHA |
+| 127 | [Tornado](#127-tornado) | 4.0 | MHA |
 | 152 | [Call Greater Thunder](#152-call-greater-thunder) | 4.0 | Generic |
 | 173 | [Electricity](#173-electricity) | 4.0 | Unordinary |
 | 196 | [Metal Kaiser](#196-metal-kaiser) | 4.0 | Worm |
@@ -723,6 +780,10 @@
 | 1411 | [Remote Hacking](#1411-remote-hacking) | 4.0 | Deus Ex |
 | 1424 | [Nether Swap](#1424-nether-swap) | 4.0 | Divinity Original Sin |
 | 1444 | [Flack](#1444-flack) | 4.0 | Genome Guardian |
+| 1575 | [Gravity Bomb](#1575-gravity-bomb) | 4.0 | Generic |
+| 1588 | [Spirit Sword](#1588-spirit-sword) | 4.0 | YuYu Hakusho |
+| 1644 | [Sanctify](#1644-sanctify) | 4.0 | Generic |
+| 1645 | [Cero](#1645-cero) | 4.0 | Bleach |
 | 142 | [Atmospheric Pressure Manipulation](#142-atmospheric-pressure-manipulation) | 4.1 | Generic |
 | 185 | [Meteor Strike](#185-meteor-strike) | 4.1 | Generic |
 | 305 | [Greater Purification](#305-greater-purification) | 4.1 | Generic |
@@ -742,12 +803,17 @@
 | 1159 | [Tinker - Vehicles (III)](#1159-tinker-vehicles-iii) | 4.1 | Generic |
 | 1299 | [Physical Trauma Response](#1299-physical-trauma-response) | 4.1 | Generic |
 | 1338 | [Deep Dredge](#1338-deep-dredge) | 4.1 | Generic |
+| 1565 | [Combo Shot](#1565-combo-shot) | 4.1 | Generic |
+| 1570 | [Tantric Life Creator](#1570-tantric-life-creator) | 4.1 | Generic |
+| 1584 | [Shadow](#1584-shadow) | 4.1 | RWBY |
+| 1587 | [Spirit Gun](#1587-spirit-gun) | 4.1 | YuYu Hakusho |
+| 1616 | [Sensual Whisper](#1616-sensual-whisper) | 4.1 | Generic |
 | 112 | [Typhoon](#112-typhoon) | 4.2 | Generic |
 | 138 | [Weather Manipulation](#138-weather-manipulation) | 4.2 | Generic |
 | 157 | [Godspeed](#157-godspeed) | 4.2 | Hunter x Hunter |
 | 206 | [Karura's Blessing](#206-karuras-blessing) | 4.2 | Generic |
-| 215 | [Thousand Arrows](#215-thousand-arrows) | 4.2 | Pokemon |
-| 216 | [Metal Manipulation](#216-metal-manipulation) | 4.2 | MHA |
+| 215 | [Earthen Artillery](#215-earthen-artillery) | 4.2 | Pokemon |
+| 216 | [Metalshape](#216-metalshape) | 4.2 | MHA |
 | 246 | [Shadow Scythe](#246-shadow-scythe) | 4.2 | Generic |
 | 251 | [Shadow Storage](#251-shadow-storage) | 4.2 | Generic |
 | 261 | [Dark Lance](#261-dark-lance) | 4.2 | Generic |
@@ -760,7 +826,7 @@
 | 429 | [Fabric Manipulation](#429-fabric-manipulation) | 4.2 | MHA |
 | 435 | [Mystic Eyes of Enchantment](#435-mystic-eyes-of-enchantment) | 4.2 | Generic |
 | 451 | [Lock On](#451-lock-on) | 4.2 | Generic |
-| 503 | [Wendigo](#503-wendigo) | 4.2 | Generic |
+| 503 | [Wendigo Form](#503-wendigo-form) | 4.2 | Generic |
 | 510 | [Lock](#510-lock) | 4.2 | Generic |
 | 540 | [Deduction](#540-deduction) | 4.2 | Worm |
 | 551 | [Sublimate Presence](#551-sublimate-presence) | 4.2 | Generic |
@@ -781,8 +847,18 @@
 | 1421 | [Swords to Plowshares](#1421-swords-to-plowshares) | 4.2 | MTG |
 | 1431 | [Flay Skin](#1431-flay-skin) | 4.2 | Divinity Original Sin |
 | 1454 | [Asgardian Illusions](#1454-asgardian-illusions) | 4.2 | MCU |
+| 1546 | [Retrocognition](#1546-retrocognition) | 4.2 | Generic |
+| 1548 | [Swarm](#1548-swarm) | 4.2 | Generic |
+| 1592 | [Phosphor Manipulation](#1592-phosphor-manipulation) | 4.2 | Generic |
+| 1593 | [Chlorine Manipulation](#1593-chlorine-manipulation) | 4.2 | Generic |
+| 1600 | [Instrument of Wrath](#1600-instrument-of-wrath) | 4.2 | Generic |
+| 1603 | [Idle Recovery](#1603-idle-recovery) | 4.2 | Generic |
+| 1610 | [Mighty Envy](#1610-mighty-envy) | 4.2 | Generic |
+| 1633 | [Untouchable Temperance](#1633-untouchable-temperance) | 4.2 | Generic |
+| 1642 | [Chaste Purity](#1642-chaste-purity) | 4.2 | Generic |
+| 1647 | [Prayer of Blessing](#1647-prayer-of-blessing) | 4.2 | Generic |
 | 17 | [Fire Absorption](#17-fire-absorption) | 4.3 | Generic |
-| 37 | [Blood Flames](#37-blood-flames) | 4.3 | Elden Ring |
+| 37 | [Bloodflame](#37-bloodflame) | 4.3 | Elden Ring |
 | 90 | [Iceberg](#90-iceberg) | 4.3 | Generic |
 | 99 | [Frigid Winds](#99-frigid-winds) | 4.3 | Generic |
 | 108 | [Black Ice](#108-black-ice) | 4.3 | Generic |
@@ -808,6 +884,7 @@
 | 1192 | [Call to Arms](#1192-call-to-arms) | 4.3 | Generic |
 | 1207 | [Animate Undead](#1207-animate-undead) | 4.3 | Generic |
 | 1359 | [Parthenogenesis](#1359-parthenogenesis) | 4.3 | Generic |
+| 1613 | [Triumphant Pride](#1613-triumphant-pride) | 4.3 | Generic |
 | 4 | [Pyrokinesis](#4-pyrokinesis) | 4.4 | Generic |
 | 46 | [Explosion](#46-explosion) | 4.4 | Generic |
 | 117 | [Hurricane](#117-hurricane) | 4.4 | Generic |
@@ -832,6 +909,8 @@
 | 1409 | [Glass-Shield Cloaking](#1409-glass-shield-cloaking) | 4.4 | Deus Ex |
 | 1420 | [Counterspell](#1420-counterspell) | 4.4 | MTG |
 | 1458 | [Vortessence](#1458-vortessence) | 4.4 | Half-Life |
+| 1619 | [Inescapable Lust](#1619-inescapable-lust) | 4.4 | Generic |
+| 1624 | [Staunch Patience](#1624-staunch-patience) | 4.4 | Generic |
 | 16 | [Frostflare](#16-frostflare) | 4.5 | Calamity Mod |
 | 96 | [Cryokinesis](#96-cryokinesis) | 4.5 | Generic |
 | 194 | [Terrakinesis](#194-terrakinesis) | 4.5 | Generic |
@@ -855,6 +934,11 @@
 | 1342 | [Caustic Storm](#1342-caustic-storm) | 4.5 | Generic |
 | 1390 | [Trace Name](#1390-trace-name) | 4.5 | Generic |
 | 1492 | [Solar Charge](#1492-solar-charge) | 4.5 | WALL-E |
+| 1579 | [Fall Away](#1579-fall-away) | 4.5 | Generic |
+| 1585 | [Breathlessness](#1585-breathlessness) | 4.5 | Generic |
+| 1598 | [Wrath Blast](#1598-wrath-blast) | 4.5 | Generic |
+| 1622 | [Gluttonous Response](#1622-gluttonous-response) | 4.5 | Generic |
+| 1634 | [Temple of Benignitas](#1634-temple-of-benignitas) | 4.5 | Generic |
 | 52 | [Lava](#52-lava) | 4.6 | Generic |
 | 69 | [Hydrokinesis](#69-hydrokinesis) | 4.6 | Generic |
 | 238 | [Sethan](#238-sethan) | 4.6 | JoJo |
@@ -889,26 +973,32 @@
 | 1415 | [Psycast Berserk Pulse](#1415-psycast-berserk-pulse) | 4.6 | RimWorld |
 | 1435 | [Telekinetic Blast](#1435-telekinetic-blast) | 4.6 | Life is Strange |
 | 1448 | [Eldritch Constructs](#1448-eldritch-constructs) | 4.6 | MCU |
+| 1532 | [Abyss Blade](#1532-abyss-blade) | 4.6 | Generic |
+| 1582 | [Raging Fire](#1582-raging-fire) | 4.6 | Generic |
+| 1606 | [Indignant Envy](#1606-indignant-envy) | 4.6 | Generic |
+| 1612 | [Perfectionist Pride](#1612-perfectionist-pride) | 4.6 | Generic |
+| 1628 | [Unsung Humility](#1628-unsung-humility) | 4.6 | Generic |
+| 1650 | [Mega Evolution](#1650-mega-evolution) | 4.6 | Pokemon |
 | 12 | [Mystic Eyes of Flame](#12-mystic-eyes-of-flame) | 4.7 | Generic |
-| 22 | [Shadowflames](#22-shadowflames) | 4.7 | Terraria |
+| 22 | [Shadowflame](#22-shadowflame) | 4.7 | Terraria |
 | 36 | [Godslayer Apostle Flames](#36-godslayer-apostle-flames) | 4.7 | Elden Ring |
 | 295 | [Greater Blessing](#295-greater-blessing) | 4.7 | Generic |
 | 322 | [Light Speed](#322-light-speed) | 4.7 | Generic |
-| 345 | [Ghoul Physiology](#345-ghoul-physiology) | 4.7 | Tokyo Ghoul |
+| 345 | [Ghoul Form](#345-ghoul-form) | 4.7 | Tokyo Ghoul |
 | 356 | [Shapeshifting](#356-shapeshifting) | 4.7 | Generic |
 | 380 | [Teleportation](#380-teleportation) | 4.7 | Generic |
 | 453 | [Energy Emission](#453-energy-emission) | 4.7 | Unordinary |
 | 530 | [Phase Shift](#530-phase-shift) | 4.7 | Unordinary |
 | 539 | [Multiplicity](#539-multiplicity) | 4.7 | Generic |
 | 620 | [Strength Sap](#620-strength-sap) | 4.7 | Generic |
-| 623 | [Angel Form](#623-angel-form) | 4.7 | Generic |
+| 623 | [Angel Spark](#623-angel-spark) | 4.7 | Generic |
 | 651 | [Skill Drain](#651-skill-drain) | 4.7 | Worm |
 | 679 | [Tinker - Teleportation](#679-tinker-teleportation) | 4.7 | Generic |
 | 714 | [Clay Bombs](#714-clay-bombs) | 4.7 | Naruto |
-| 726 | [Brimstone](#726-brimstone) | 4.7 | Calamity Mod |
+| 726 | [Brimstone Crag Flame](#726-brimstone-crag-flame) | 4.7 | Calamity Mod |
 | 739 | [Minimize Me](#739-minimize-me) | 4.7 | Generic |
 | 785 | [Hydra Projection](#785-hydra-projection) | 4.7 | MHA |
-| 839 | [Minotaur](#839-minotaur) | 4.7 | Generic |
+| 839 | [Minotaur Form](#839-minotaur-form) | 4.7 | Generic |
 | 852 | [Verdance](#852-verdance) | 4.7 | Generic |
 | 885 | [Level Up!](#885-level-up) | 4.7 | Generic |
 | 987 | [Metallurgy](#987-metallurgy) | 4.7 | Generic |
@@ -918,7 +1008,8 @@
 | 1191 | [Charon's Bell](#1191-charons-bell) | 4.7 | Generic |
 | 1244 | [Oil/Napalm Conduit Physiology](#1244-oilnapalm-conduit-physiology) | 4.7 | Infamous |
 | 1315 | [Vaxasaurian Form](#1315-vaxasaurian-form) | 4.7 | Ben 10 |
-| 1369 | [Shogun Ceanatour](#1369-shogun-ceanatour) | 4.7 | Monster Hunter |
+| 1369 | [Shogun Ceanatour Form](#1369-shogun-ceanatour-form) | 4.7 | Monster Hunter |
+| 1618 | [Irresistible Lust](#1618-irresistible-lust) | 4.7 | Generic |
 | 5 | [Hellflames](#5-hellflames) | 4.8 | MHA |
 | 11 | [Conflagration](#11-conflagration) | 4.8 | Generic |
 | 93 | [Ice Manipulation](#93-ice-manipulation) | 4.8 | MHA |
@@ -927,15 +1018,15 @@
 | 139 | [Wind Alteration](#139-wind-alteration) | 4.8 | Generic |
 | 158 | [Electrokinesis](#158-electrokinesis) | 4.8 | Generic |
 | 265 | [Cursecraft](#265-cursecraft) | 4.8 | Generic |
-| 279 | [Shadow Beast Form](#279-shadow-beast-form) | 4.8 | Generic |
+| 279 | [Beast In Darkness](#279-beast-in-darkness) | 4.8 | Generic |
 | 281 | [Umbrakinesis](#281-umbrakinesis) | 4.8 | Generic |
 | 319 | [Judgement Call](#319-judgement-call) | 4.8 | Epic Battle Fantasy |
 | 338 | [Bone Manipulation](#338-bone-manipulation) | 4.8 | Worm |
 | 360 | [High Speed Regeneration](#360-high-speed-regeneration) | 4.8 | Generic |
 | 416 | [Blast Mark](#416-blast-mark) | 4.8 | Generic |
 | 424 | [Metallica](#424-metallica) | 4.8 | Generic |
-| 426 | [Oil Manipulation](#426-oil-manipulation) | 4.8 | Generic |
-| 441 | [Conqueror's Haki](#441-conquerors-haki) | 4.8 | One Piece |
+| 426 | [Hydrocarbon Manipulation](#426-hydrocarbon-manipulation) | 4.8 | Generic |
+| 441 | [Conquerors Haki](#441-conquerors-haki) | 4.8 | One Piece |
 | 445 | [Vitality Drain](#445-vitality-drain) | 4.8 | Generic |
 | 449 | [Density Manipulation](#449-density-manipulation) | 4.8 | Generic |
 | 586 | [Despair Aura IV](#586-despair-aura-iv) | 4.8 | Generic |
@@ -969,6 +1060,7 @@
 | 1283 | [Lightning Flames](#1283-lightning-flames) | 4.8 | Katekyo Hitman Reborn |
 | 1410 | [Titan Shield](#1410-titan-shield) | 4.8 | Deus Ex |
 | 1455 | [Rune Magic](#1455-rune-magic) | 4.8 | MCU |
+| 1519 | [Surge](#1519-surge) | 4.8 | Generic |
 | 48 | [Explosion!](#48-explosion) | 4.9 | Konosuba |
 | 104 | [Snow Logia](#104-snow-logia) | 4.9 | One Piece |
 | 119 | [Aerokinesis](#119-aerokinesis) | 4.9 | Generic |
@@ -991,8 +1083,9 @@
 | 1150 | [Kudoku](#1150-kudoku) | 4.9 | Generic |
 | 1186 | [Summon Demon](#1186-summon-demon) | 4.9 | Generic |
 | 1336 | [Chargeback](#1336-chargeback) | 4.9 | Ultrakill |
+| 1594 | [Calcium Manipulation](#1594-calcium-manipulation) | 4.9 | Generic |
 
-### Epic (234)
+### Epic (256)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -1017,6 +1110,10 @@
 | 1396 | [Source Compass](#1396-source-compass) | 5.0 | Generic |
 | 1439 | [Loop Memory](#1439-loop-memory) | 5.0 | I Was a Teenage Exocolonist |
 | 1451 | [Probability Hex](#1451-probability-hex) | 5.0 | MCU |
+| 1515 | [Big Brother](#1515-big-brother) | 5.0 | Generic |
+| 1562 | [Vanished Flames](#1562-vanished-flames) | 5.0 | Generic |
+| 1607 | [Ruinous Envy](#1607-ruinous-envy) | 5.0 | Generic |
+| 1651 | [Miracle Care](#1651-miracle-care) | 5.0 | Chained Soldier |
 | 140 | [Oxidiser](#140-oxidiser) | 5.1 | Generic |
 | 271 | [Chaos Entity Release](#271-chaos-entity-release) | 5.1 | Legendary Mechanic |
 | 282 | [Abyss Barrier](#282-abyss-barrier) | 5.1 | Generic |
@@ -1031,11 +1128,12 @@
 | 1361 | [Flame Bone of the Starving](#1361-flame-bone-of-the-starving) | 5.1 | Kagurabachi |
 | 1368 | [Voljang Form](#1368-voljang-form) | 5.1 | Monster Hunter |
 | 1464 | [Flash Shift](#1464-flash-shift) | 5.1 | Metroid |
+| 1623 | [Ravenous Revenant](#1623-ravenous-revenant) | 5.1 | Generic |
 | 31 | [Desolate Land](#31-desolate-land) | 5.2 | Generic |
 | 74 | [Primordial Sea](#74-primordial-sea) | 5.2 | Generic |
 | 198 | [Extinction Meteors](#198-extinction-meteors) | 5.2 | Generic |
 | 233 | [Pika](#233-pika) | 5.2 | One Piece |
-| 274 | [Abyssal Jail](#274-abyssal-jail) | 5.2 | Generic |
+| 274 | [Abyssal Chains](#274-abyssal-chains) | 5.2 | Generic |
 | 302 | [Sky Fracture](#302-sky-fracture) | 5.2 | Terraria |
 | 379 | [Greater Hemokinesis](#379-greater-hemokinesis) | 5.2 | Generic |
 | 396 | [Clockblocker](#396-clockblocker) | 5.2 | Worm |
@@ -1066,6 +1164,13 @@
 | 1462 | [Space Jump](#1462-space-jump) | 5.2 | Metroid |
 | 1466 | [Populate](#1466-populate) | 5.2 | MTG |
 | 1495 | [Supersonic](#1495-supersonic) | 5.2 | Rocket League |
+| 1528 | [Sand of Stagnation](#1528-sand-of-stagnation) | 5.2 | Generic |
+| 1553 | [Absorption Blade](#1553-absorption-blade) | 5.2 | Generic |
+| 1567 | [Sharpshooter of Reversal](#1567-sharpshooter-of-reversal) | 5.2 | Generic |
+| 1576 | [Gravity Collapse](#1576-gravity-collapse) | 5.2 | Generic |
+| 1590 | [Cellulose Manipulation](#1590-cellulose-manipulation) | 5.2 | Generic |
+| 1604 | [Sloth's Immovable Apathy](#1604-sloths-immovable-apathy) | 5.2 | Generic |
+| 1617 | [Traitorous Lust](#1617-traitorous-lust) | 5.2 | Generic |
 | 118 | [Tempest](#118-tempest) | 5.3 | Generic |
 | 409 | [Burden Breaker](#409-burden-breaker) | 5.3 | Calamity Mod |
 | 495 | [Grand Theft](#495-grand-theft) | 5.3 | Generic |
@@ -1081,6 +1186,9 @@
 | 967 | [Limit Break](#967-limit-break) | 5.3 | Generic |
 | 968 | [Phosphorus](#968-phosphorus) | 5.3 | Creature Commandos |
 | 1271 | [Inner Gate](#1271-inner-gate) | 5.3 | Re:Zero |
+| 1511 | [Dragon of the Darkness Flame](#1511-dragon-of-the-darkness-flame) | 5.3 | YuYu Hakusho |
+| 1572 | [Sacred Purification](#1572-sacred-purification) | 5.3 | Generic |
+| 1615 | [Light of Pride](#1615-light-of-pride) | 5.3 | Generic |
 | 323 | [Sanctuary](#323-sanctuary) | 5.4 | Generic |
 | 386 | [Swap](#386-swap) | 5.4 | Worm |
 | 454 | [Kinetic Energy Absorption](#454-kinetic-energy-absorption) | 5.4 | Generic |
@@ -1101,16 +1209,17 @@
 | 1449 | [Mirror Dimension](#1449-mirror-dimension) | 5.4 | MCU |
 | 1468 | [Cipher](#1468-cipher) | 5.4 | MTG |
 | 1488 | [Witcher Signs](#1488-witcher-signs) | 5.4 | The Witcher |
+| 1654 | [Chained Soldier Form](#1654-chained-soldier-form) | 5.4 | Chained Soldier |
 | 137 | [Heavy Wind](#137-heavy-wind) | 5.5 | Generic |
-| 317 | [Divine Healing Light](#317-divine-healing-light) | 5.5 | Generic |
-| 346 | [hybrid Ghoul Physiology](#346-hybrid-ghoul-physiology) | 5.5 | Tokyo Ghoul |
+| 317 | [Sacred Healing Light](#317-sacred-healing-light) | 5.5 | Generic |
+| 346 | [Hybrid Ghoul Form](#346-hybrid-ghoul-form) | 5.5 | Tokyo Ghoul |
 | 357 | [Gene Refinement](#357-gene-refinement) | 5.5 | Generic |
 | 361 | [Super Regeneration](#361-super-regeneration) | 5.5 | Generic |
 | 439 | [Superpower](#439-superpower) | 5.5 | Generic |
 | 469 | [Portal Creation](#469-portal-creation) | 5.5 | Generic |
 | 490 | [Immune](#490-immune) | 5.5 | Generic |
 | 513 | [Energization](#513-energization) | 5.5 | Generic |
-| 543 | [Gravity](#543-gravity) | 5.5 | Generic |
+| 543 | [Gravity Field](#543-gravity-field) | 5.5 | Generic |
 | 559 | [Soul Marriage](#559-soul-marriage) | 5.5 | Generic |
 | 634 | [Idle Death Gamble](#634-idle-death-gamble) | 5.5 | Jujutsu Kaisen |
 | 721 | [Tetramand Transformation](#721-tetramand-transformation) | 5.5 | Ben 10 |
@@ -1134,6 +1243,8 @@
 | 1485 | [Asgard Beam](#1485-asgard-beam) | 5.5 | Stargate |
 | 1487 | [Thermoptic Camouflage](#1487-thermoptic-camouflage) | 5.5 | Ghost in the Shell |
 | 1489 | [Heroism](#1489-heroism) | 5.5 | Warcraft |
+| 1537 | [Greater Shapeshifting](#1537-greater-shapeshifting) | 5.5 | Generic |
+| 1639 | [Blood Donation](#1639-blood-donation) | 5.5 | Generic |
 | 94 | [Half Hot Half Cold](#94-half-hot-half-cold) | 5.6 | MHA |
 | 204 | [Primordial Earth](#204-primordial-earth) | 5.6 | Generic |
 | 430 | [String Manipulation](#430-string-manipulation) | 5.6 | Generic |
@@ -1156,10 +1267,12 @@
 | 1486 | [FTL Jump](#1486-ftl-jump) | 5.6 | Battlestar Galactica |
 | 1490 | [Psionics](#1490-psionics) | 5.6 | XCOM |
 | 1493 | [Transcendence](#1493-transcendence) | 5.6 | Overwatch |
+| 1599 | [Wrathful Asura](#1599-wrathful-asura) | 5.6 | Generic |
+| 1626 | [Immovable Patience](#1626-immovable-patience) | 5.6 | Generic |
 | 19 | [Unholy Flames](#19-unholy-flames) | 5.7 | Generic |
 | 91 | [Ice Age](#91-ice-age) | 5.7 | Generic |
 | 260 | [Gate of Nightmares](#260-gate-of-nightmares) | 5.7 | Generic |
-| 296 | [Divine Blessing](#296-divine-blessing) | 5.7 | Generic |
+| 296 | [Grand Blessing](#296-grand-blessing) | 5.7 | Generic |
 | 364 | [Biological Adaptation](#364-biological-adaptation) | 5.7 | Worm |
 | 390 | [Reality Slash](#390-reality-slash) | 5.7 | Generic |
 | 397 | [The Hand](#397-the-hand) | 5.7 | JoJo |
@@ -1182,6 +1295,7 @@
 | 1298 | [Tower Down](#1298-tower-down) | 5.7 | Generic |
 | 1322 | [Hoard](#1322-hoard) | 5.7 | Generic |
 | 1386 | [Adamantine Sealing Chains](#1386-adamantine-sealing-chains) | 5.7 | Naruto |
+| 1655 | [Eternal Chains](#1655-eternal-chains) | 5.7 | Chained Soldier |
 | 153 | [Storm Call](#153-storm-call) | 5.8 | Generic |
 | 247 | [Reaper's Scythe](#247-reapers-scythe) | 5.8 | Generic |
 | 415 | [Resurrection](#415-resurrection) | 5.8 | DnD |
@@ -1215,6 +1329,7 @@
 | 1467 | [Overload](#1467-overload) | 5.8 | MTG |
 | 1470 | [Moon Hex](#1470-moon-hex) | 5.8 | Hades 2 |
 | 1491 | [Psionic Storm](#1491-psionic-storm) | 5.8 | StarCraft |
+| 1586 | [Glyph](#1586-glyph) | 5.8 | RWBY |
 | 79 | [Hydrofreeze](#79-hydrofreeze) | 5.9 | Unordinary |
 | 273 | [Void Distorter Form](#273-void-distorter-form) | 5.9 | Legendary Mechanic |
 | 524 | [Atlas](#524-atlas) | 5.9 | Generic |
@@ -1231,7 +1346,7 @@
 | 1461 | [Screw Attack](#1461-screw-attack) | 5.9 | Metroid |
 | 1494 | [Graviton Surge](#1494-graviton-surge) | 5.9 | Overwatch |
 
-### Legendary (163)
+### Legendary (172)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -1251,7 +1366,7 @@
 | 1119 | [Tinker - Resident Evil](#1119-tinker-resident-evil) | 6.0 | Resident Evil |
 | 1230 | [Vanish](#1230-vanish) | 6.0 | Generic |
 | 467 | [Hydra Form](#467-hydra-form) | 6.1 | Generic |
-| 636 | [Perfect Mangekyo Sharingan - Sasuke](#636-perfect-mangekyo-sharingan-sasuke) | 6.1 | Naruto |
+| 636 | [Eternal Mangekyo Sharingan - Sasuke](#636-eternal-mangekyo-sharingan-sasuke) | 6.1 | Naruto |
 | 641 | [Phasing](#641-phasing) | 6.1 | Marvel |
 | 797 | [Killer Queen](#797-killer-queen) | 6.1 | JoJo |
 | 861 | [Artemis' Might](#861-artemis-might) | 6.1 | Generic |
@@ -1264,9 +1379,10 @@
 | 1309 | [Pyronite Form](#1309-pyronite-form) | 6.1 | Ben 10 |
 | 1345 | [Solver Slime Form](#1345-solver-slime-form) | 6.1 | Generic |
 | 1371 | [Velkhana Form](#1371-velkhana-form) | 6.1 | Monster Hunter |
+| 1573 | [Scary Monsters](#1573-scary-monsters) | 6.1 | JoJo |
 | 20 | [Profaned Flames](#20-profaned-flames) | 6.2 | Calamity Mod |
 | 234 | [Desert Logia](#234-desert-logia) | 6.2 | One Piece |
-| 400 | [Superhot](#400-superhot) | 6.2 | SUPER HOT |
+| 400 | [SUPER HOT](#400-super-hot) | 6.2 | SUPER HOT |
 | 557 | [Absolute Territory](#557-absolute-territory) | 6.2 | Generic |
 | 633 | [Swamp Logia](#633-swamp-logia) | 6.2 | One Piece |
 | 690 | [Tinker - RWBY](#690-tinker-rwby) | 6.2 | RWBY |
@@ -1279,12 +1395,16 @@
 | 1318 | [Amperi Form](#1318-amperi-form) | 6.2 | Ben 10 |
 | 1321 | [Comprehensive Recovery](#1321-comprehensive-recovery) | 6.2 | Generic |
 | 1339 | [Abyssal Dredge](#1339-abyssal-dredge) | 6.2 | Generic |
+| 1589 | [Dimensional Sword](#1589-dimensional-sword) | 6.2 | Generic |
+| 1595 | [Divine Healing Light](#1595-divine-healing-light) | 6.2 | Generic |
+| 1652 | [Golden Hour](#1652-golden-hour) | 6.2 | Chained Soldier |
 | 9 | [Frenzied Flame](#9-frenzied-flame) | 6.3 | Elden Ring |
 | 205 | [Primordial Ancient](#205-primordial-ancient) | 6.3 | Generic |
 | 297 | [Law of Regression](#297-law-of-regression) | 6.3 | Elden Ring |
 | 440 | [Haki](#440-haki) | 6.3 | One Piece |
 | 1245 | [Ice Conduit Physiology](#1245-ice-conduit-physiology) | 6.3 | Infamous |
 | 1372 | [Nergigante Form](#1372-nergigante-form) | 6.3 | Monster Hunter |
+| 1646 | [Hollowing](#1646-hollowing) | 6.3 | Bleach |
 | 272 | [Void Path](#272-void-path) | 6.4 | Legendary Mechanic |
 | 626 | [Word Magic](#626-word-magic) | 6.4 | Generic |
 | 774 | [Scarlet Rot](#774-scarlet-rot) | 6.4 | Elden Ring |
@@ -1304,6 +1424,7 @@
 | 1333 | [Siren's Song](#1333-sirens-song) | 6.4 | Generic |
 | 1349 | [Dissolver](#1349-dissolver) | 6.4 | Generic |
 | 1432 | [Time Warp](#1432-time-warp) | 6.4 | Divinity Original Sin |
+| 1653 | [Ephemeral](#1653-ephemeral) | 6.4 | Chained Soldier |
 | 21 | [Profaned Guardian Transformation](#21-profaned-guardian-transformation) | 6.5 | Calamity Mod |
 | 514 | [Everlasting Dragon Form](#514-everlasting-dragon-form) | 6.5 | Dark Souls |
 | 567 | [Synthesis](#567-synthesis) | 6.5 | Generic |
@@ -1325,6 +1446,7 @@
 | 1325 | [Rampart](#1325-rampart) | 6.5 | Generic |
 | 1353 | [House of Memories](#1353-house-of-memories) | 6.5 | Generic |
 | 1373 | [Amatsu Form](#1373-amatsu-form) | 6.5 | Monster Hunter |
+| 1601 | [Undying Wrath](#1601-undying-wrath) | 6.5 | Generic |
 | 404 | [King Crimson](#404-king-crimson) | 6.6 | JoJo |
 | 450 | [Star Rage](#450-star-rage) | 6.6 | Jujutsu Kaisen |
 | 493 | [Authority of Lust](#493-authority-of-lust) | 6.6 | Generic |
@@ -1339,8 +1461,9 @@
 | 1188 | [Summon Archfiend](#1188-summon-archfiend) | 6.6 | Generic |
 | 1327 | [Mystic Eyes of Slowness](#1327-mystic-eyes-of-slowness) | 6.6 | Generic |
 | 1450 | [Chaos Magic](#1450-chaos-magic) | 6.6 | MCU |
+| 1591 | [Nitrogen Manipulation](#1591-nitrogen-manipulation) | 6.6 | Generic |
 | 7 | [Disaster Flames](#7-disaster-flames) | 6.7 | Jujutsu Kaisen |
-| 283 | [Shadow Monarch](#283-shadow-monarch) | 6.7 | Solo Leveling |
+| 283 | [Shadow Extraction](#283-shadow-extraction) | 6.7 | Solo Leveling |
 | 375 | [Doku](#375-doku) | 6.7 | One Piece |
 | 410 | [Nuclear](#410-nuclear) | 6.7 | Generic |
 | 505 | [Phoenix Form](#505-phoenix-form) | 6.7 | Generic |
@@ -1357,7 +1480,7 @@
 | 933 | [Earth Dragon Slayer](#933-earth-dragon-slayer) | 6.7 | Fairy Tail |
 | 946 | [Bloody Escalation](#946-bloody-escalation) | 6.7 | Generic |
 | 1074 | [Tinker - Big MT](#1074-tinker-big-mt) | 6.7 | Fallout |
-| 1080 | [Garm Physique](#1080-garm-physique) | 6.7 | God of War |
+| 1080 | [Garm Form](#1080-garm-form) | 6.7 | God of War |
 | 1091 | [Tinker - Vehicles (IV)](#1091-tinker-vehicles-iv) | 6.7 | Generic |
 | 1124 | [Tinker - Electricity](#1124-tinker-electricity) | 6.7 | Generic |
 | 1148 | [Tinker - Robotics (IV)](#1148-tinker-robotics-iv) | 6.7 | Generic |
@@ -1373,9 +1496,9 @@
 | 546 | [Perfect Unknowable](#546-perfect-unknowable) | 6.8 | Overlord |
 | 573 | [Trajectory Manipulation](#573-trajectory-manipulation) | 6.8 | Generic |
 | 598 | [Buddha Form](#598-buddha-form) | 6.8 | One Piece |
-| 628 | [Life Fiber hybrid](#628-life-fiber-hybrid) | 6.8 | Generic |
+| 628 | [Life Fiber Merging](#628-life-fiber-merging) | 6.8 | Generic |
 | 649 | [Wood Release](#649-wood-release) | 6.8 | Naruto |
-| 706 | [Saiyan Physiology](#706-saiyan-physiology) | 6.8 | Dragon Ball |
+| 706 | [Saiyan Form](#706-saiyan-form) | 6.8 | Dragon Ball |
 | 711 | [Multiply](#711-multiply) | 6.8 | Invincible |
 | 748 | [Probability Estimation](#748-probability-estimation) | 6.8 | Worm |
 | 781 | [Hydrogen Manipulation](#781-hydrogen-manipulation) | 6.8 | Generic |
@@ -1391,6 +1514,7 @@
 | 1316 | [Aerophibian Form](#1316-aerophibian-form) | 6.8 | Ben 10 |
 | 1319 | [Florauna Form](#1319-florauna-form) | 6.8 | Ben 10 |
 | 1433 | [Apotheosis](#1433-apotheosis) | 6.8 | Divinity Original Sin |
+| 1571 | [Supreme Blessing](#1571-supreme-blessing) | 6.8 | Generic |
 | 248 | [Death's Instrument](#248-deaths-instrument) | 6.9 | Generic |
 | 362 | [Regenerative Immortality](#362-regenerative-immortality) | 6.9 | Generic |
 | 398 | [Time Manipulation](#398-time-manipulation) | 6.9 | Unordinary |
@@ -1399,7 +1523,7 @@
 | 926 | [Fire Dragon Slayer](#926-fire-dragon-slayer) | 6.9 | Fairy Tail |
 | 1379 | [Ten Shadows](#1379-ten-shadows) | 6.9 | Jujutsu Kaisen |
 
-### Mythical (85)
+### Mythical (87)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -1421,7 +1545,7 @@
 | 481 | [Full Counter](#481-full-counter) | 7.1 | Nanatsu no Taizai |
 | 519 | [Nine Eyes](#519-nine-eyes) | 7.1 | Second Coming of Gluttony |
 | 541 | [Condemnation](#541-condemnation) | 7.1 | Generic |
-| 704 | [Viltrumite Physiology](#704-viltrumite-physiology) | 7.1 | Invincible |
+| 704 | [Viltrumite Form](#704-viltrumite-form) | 7.1 | Invincible |
 | 782 | [Oxygen Manipulation](#782-oxygen-manipulation) | 7.1 | Generic |
 | 832 | [Normal World](#832-normal-world) | 7.1 | Generic |
 | 834 | [The Imp](#834-the-imp) | 7.1 | Worm |
@@ -1447,7 +1571,7 @@
 | 893 | [Idle Transfiguration](#893-idle-transfiguration) | 7.3 | Jujutsu Kaisen |
 | 913 | [Time Calibration](#913-time-calibration) | 7.3 | Generic |
 | 928 | [Sky Dragon Slayer](#928-sky-dragon-slayer) | 7.3 | Fairy Tail |
-| 624 | [Archangel Form](#624-archangel-form) | 7.4 | Generic |
+| 624 | [Sacred Angel Spark](#624-sacred-angel-spark) | 7.4 | Generic |
 | 625 | [New Order](#625-new-order) | 7.4 | MHA |
 | 957 | [Blacklight](#957-blacklight) | 7.4 | Generic |
 | 1331 | [Providence](#1331-providence) | 7.4 | Generic |
@@ -1464,7 +1588,7 @@
 | 564 | [Overhaul](#564-overhaul) | 7.6 | MHA |
 | 756 | [Phenex](#756-phenex) | 7.6 | Highschool DxD |
 | 792 | [Dead Apostle Ancestor Form](#792-dead-apostle-ancestor-form) | 7.6 | Fate/Tsukihime |
-| 835 | [Majin Physique](#835-majin-physique) | 7.6 | Dragon Ball |
+| 835 | [Majin Form](#835-majin-form) | 7.6 | Dragon Ball |
 | 1079 | [Hulk Out](#1079-hulk-out) | 7.6 | Marvel |
 | 161 | [Electromaster](#161-electromaster) | 7.7 | Toaru |
 | 320 | [Genesis](#320-genesis) | 7.7 | Epic Battle Fantasy |
@@ -1472,8 +1596,9 @@
 | 802 | [Luck Aura](#802-luck-aura) | 7.7 | Generic |
 | 810 | [Xavier](#810-xavier) | 7.7 | Generic |
 | 827 | [Kingdom Soul](#827-kingdom-soul) | 7.7 | Generic |
-| 1072 | [Tinker - One Punch Man](#1072-tinker-one-punch-man) | 7.7 | One Punch Man |
+| 1072 | [Tinker - Metal Knight](#1072-tinker-metal-knight) | 7.7 | One Punch Man |
 | 1197 | [Heavenly Gate](#1197-heavenly-gate) | 7.7 | Generic |
+| 1596 | [Divine Blessing](#1596-divine-blessing) | 7.7 | Generic |
 | 50 | [Magma Logia](#50-magma-logia) | 7.8 | One Piece |
 | 141 | [Aeromaster](#141-aeromaster) | 7.8 | Toaru |
 | 266 | [Darkness Devil](#266-darkness-devil) | 7.8 | Chainsaw Man |
@@ -1486,6 +1611,7 @@
 | 1102 | [Tinker - Alchemy (V)](#1102-tinker-alchemy-v) | 7.8 | Generic |
 | 1210 | [Exalted Necromancy](#1210-exalted-necromancy) | 7.8 | Generic |
 | 1418 | [Time Walk](#1418-time-walk) | 7.8 | MTG |
+| 1649 | [Lightning Logia](#1649-lightning-logia) | 7.8 | One Piece |
 | 794 | [Schrodinger](#794-schrodinger) | 7.9 | Hellsing |
 | 1060 | [Tinker - Time](#1060-tinker-time) | 7.9 | Generic |
 
@@ -1503,14 +1629,14 @@
 | 758 | [Number Man](#758-number-man) | 8.1 | Worm |
 | 921 | [Magic Dominion](#921-magic-dominion) | 8.1 | Generic |
 | 1497 | [Stillpoint](#1497-stillpoint) | 8.1 | Generic |
-| 485 | [Stinger](#485-stinger) | 8.2 | Generic |
+| 485 | [Sting](#485-sting) | 8.2 | Generic |
 | 548 | [Wheel of Mahoraga](#548-wheel-of-mahoraga) | 8.2 | Jujutsu Kaisen |
 | 686 | [Tinker - Mecha](#686-tinker-mecha) | 8.2 | Generic |
 | 1056 | [Tinker - Dimensions](#1056-tinker-dimensions) | 8.2 | Generic |
 | 1107 | [Tinker - Augments (V)](#1107-tinker-augments-v) | 8.2 | Generic |
 | 1510 | [Tinker - AWESOME](#1510-tinker-awesome) | 8.2 | Satisfactory |
 | 527 | [Godlike Speed](#527-godlike-speed) | 8.3 | Generic |
-| 570 | [Devil Control](#570-devil-control) | 8.3 | Generic |
+| 570 | [Conquest](#570-conquest) | 8.3 | Generic |
 | 694 | [Tinker - Dreadon](#694-tinker-dreadon) | 8.3 | Calamity Mod |
 | 713 | [Twice](#713-twice) | 8.3 | MHA |
 | 912 | [Time Stop](#912-time-stop) | 8.3 | Generic |
@@ -1536,7 +1662,7 @@
 | 456 | [Vector Manipulation](#456-vector-manipulation) | 8.8 | Toaru |
 | 614 | [True Telekinesis](#614-true-telekinesis) | 8.8 | Generic |
 | 654 | [Rinnegan](#654-rinnegan) | 8.8 | Naruto |
-| 705 | [Kryptonian Physiology](#705-kryptonian-physiology) | 8.8 | DC |
+| 705 | [Kryptonian Form](#705-kryptonian-form) | 8.8 | DC |
 | 914 | [Space Manipulation](#914-space-manipulation) | 8.8 | Generic |
 | 918 | [Wrath](#918-wrath) | 8.8 | Generic |
 | 947 | [D4C](#947-d4c) | 8.8 | JoJo |
@@ -1557,7 +1683,7 @@
 | 1500 | [Garden of Forking Paths](#1500-garden-of-forking-paths) | 9.1 | Generic |
 | 1503 | [Domain Expansion: Unlimited Void](#1503-domain-expansion-unlimited-void) | 9.1 | Jujutsu Kaisen |
 | 483 | [Ice Man](#483-ice-man) | 9.2 | Marvel |
-| 581 | [Denial of Nothingness](#581-denial-of-nothingness) | 9.2 | Fate |
+| 581 | [True Creation](#581-true-creation) | 9.2 | Fate |
 | 1506 | [Gold Experience Requiem](#1506-gold-experience-requiem) | 9.2 | JoJo |
 | 916 | [Time God](#916-time-god) | 9.3 | Generic |
 | 1501 | [Unwritten](#1501-unwritten) | 9.3 | Generic |
@@ -1898,7 +2024,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:infernal)Wield Hell flames so potent even you are not fully immune, suffering burns from overuse. They deal severe damage to Holy and Light-based beings.
+> (Tag:deleted)(Tag:fire)(Tag:infernal)Wield Hell flames so potent even you are not fully immune, suffering burns from overuse. They deal severe damage to Holy and Light-based beings.
 
 **Decision**
 
@@ -1945,7 +2071,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 22. Shadowflames
+## 22. Shadowflame
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1953,7 +2079,7 @@
 
 **Description**
 
-> (Tag:fire)Emit and control Shadowflame, soundless flames with no energy signature that burn away light, making them extremely hard to perceive. An experienced user can hide them from all senses.
+> (Tag:fire)Allows the user to create and control Shadow Flames. The Shadow Flames are unique flames that do not emit light nor sound like a shadow yet still burn like flames. The darker your surroundings, the more powerful the flames are but the flames are also weakened under direct light.
 
 **Decision**
 
@@ -2123,7 +2249,7 @@
 
 **Description**
 
-> Chant "Kamino" to manifest an immensely powerful, hot fire arrow. Its wind-up is slow, but its destructive power compensates.
+> (Tag:deleted)Chant "Kamino" to manifest an immensely powerful, hot fire arrow. Its wind-up is slow, but its destructive power compensates.
 
 **Decision**
 
@@ -2140,7 +2266,7 @@
 
 **Description**
 
-> Coat an object in flames that imitate its aspects, such as sharp or blunt flames.
+> (Tag:deleted)Coat an object in flames that imitate its aspects, such as sharp or blunt flames.
 
 **Decision**
 
@@ -2200,7 +2326,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 37. Blood Flames
+## 37. Bloodflame
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2208,7 +2334,7 @@
 
 **Description**
 
-> (Tag:blood)(Tag:fire)Wield and control Blood Flames, which cost vitality and health instead of energy. They are much more potent than regular flames, lacerate on contact, and are extremely hard to heal.
+> (Tag:blood)(Tag:fire)Allows you to conjure and control Bloodflame, a unique fire that does not expend energy but instead consumes your Vital Energy to fuel itself. In addition to being much more potent than regular flames, Bloodflame has the property of laceterating and haemorrhaging targets as they burn them. The more potent your vitality is, the more powerful the Blood Flames are. While Bloodflame is slotted in, you can also force other fire abilities to use Bloodflame and your Vital Energy.
 
 **Decision**
 
@@ -3419,7 +3545,7 @@
 
 **Description**
 
-> (Tag:ice)Create and control black ice, an incredibly durable ice highly resistant to heat and fire.
+> (Tag:deleted)(Tag:ice)Create and control black ice, an incredibly durable ice highly resistant to heat and fire.
 
 **Decision**
 
@@ -3491,7 +3617,7 @@
 
 **Description**
 
-> (Tag:air)Manifest and control typhoons at will, from miniature direct attacks to area-wide devastation.
+> (Tag:air)(Tag:deleted)Manifest and control typhoons at will, from miniature direct attacks to area-wide devastation.
 
 **Decision**
 
@@ -3670,7 +3796,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 123. Floating
+## 123. Air Float
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3678,7 +3804,7 @@
 
 **Description**
 
-> (Tag:gravity)Cloak yourself in winds that carry you, allowing you to fly.
+> (Tag:gravity)Allows the user to wrap themselves in air currents that allow them to slowly float through the air.
 
 **Decision**
 
@@ -3738,7 +3864,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 127. Whirlwind
+## 127. Tornado
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3746,7 +3872,7 @@
 
 **Description**
 
-> (Tag:air)Create and control powerful whirlwinds and air currents, though control is imprecise.
+> (Tag:air)Allows the user to conjure and control Tornadoes, violent rotating columns of air that they can use to send foes flying, decimate areas or just generally toss targets around. The power and scale of their tornadoes scales with the amount of energy they expend.
 
 **Decision**
 
@@ -4107,7 +4233,7 @@
 
 **Description**
 
-> (Tag:electric)Channel lightning through a held object to reinforce and empower it. The lightning imitates the object, becoming sharp with a sword and heavy with a hammer.
+> (Tag:deleted)(Tag:electric)Channel lightning through a held object to reinforce and empower it. The lightning imitates the object, becoming sharp with a sword and heavy with a hammer.
 
 **Decision**
 
@@ -4218,7 +4344,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 155. Radio Waves
+## 155. EMP
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4226,7 +4352,7 @@
 
 **Description**
 
-> (Tag:sound)(Tech) Emit electromagnetic waves that disable and cripple all technology with an interface. With training, you can fine-tune them to activate or control electronics instead.
+> (Tag:sound)(Tag:tech)Allows the user to directionally unleash Electromagnetic Pulses to disable and damage technology and equipment that uses electricity.
 
 **Decision**
 
@@ -4277,7 +4403,7 @@
 
 **Description**
 
-> (Tag:electric)Create and control electricity at will, from shooting lightning bolts to tweaking your own bioelectricity. You cannot control electromagnetic waves.
+> (Tag:deleted)(Tag:electric)Create and control electricity at will, from shooting lightning bolts to tweaking your own bioelectricity. You cannot control electromagnetic waves.
 
 **Decision**
 
@@ -4388,7 +4514,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 165. Frozen Lightning
+## 165. Lightning Bomb
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4396,7 +4522,7 @@
 
 **Description**
 
-> (Tag:electric)Wield and control frozen lightning. Unlike incredibly hot regular lightning, it is proportionally colder, freezing whatever it electrocutes or passes through.
+> (Tag:electric)Allows the user to condense electric energy into a circular mass that they can launch and detonate to cause an explosion of lightning. The more energy they expend and the longer they charge, the stronger the explosion.
 
 **Decision**
 
@@ -4558,7 +4684,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 175. Lightning Claws
+## 175. Force Lightning
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4566,7 +4692,7 @@
 
 **Description**
 
-> (Tag:electric)Create claws of violent lightning over your hands to sever and electrocute enemies simultaneously.
+> (Tag:electric)Allows the user to blast out surges of destructive lightning from their fingertips, the power of the lightning scales with the users current negative emotions and the amount of energy they expend. With training the user can make sure to leave targets alive or cause them even more agony with the lightning.
 
 **Decision**
 
@@ -4651,7 +4777,7 @@
 
 **Description**
 
-> (Tag:earth)Conjure multiple small rocks and launch them at lethal speeds.
+> (Tag:deleted)(Tag:earth)Conjure multiple small rocks and launch them at lethal speeds.
 
 **Decision**
 
@@ -4711,7 +4837,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 184. Earth Spikes
+## 184. Earthen Spike
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4719,7 +4845,7 @@
 
 **Description**
 
-> (Tag:earth)Create, control and launch spikes of earth and rock, including erupting them from the ground in sensory range.
+> (Tag:earth)Allows the user to strike the ground in order to make a stone spikes or blade burst out of the ground around them. The harder the blow they deliver to the earth, the stronger and more violently the earth rises up.
 
 **Decision**
 
@@ -4906,7 +5032,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 195. Armor
+## 195. Metal Armor
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4914,7 +5040,7 @@
 
 **Description**
 
-> (Tag:enhancer)Create very durable reinforced metal armour on your body that enhances endurance. Stronger users form stronger metal, and you can reshape it with concentration.
+> (Tag:enhancer)Allows the user to conjure and form metal armor around their body, the toughness and resilience as well as the type of metal the armor is made out of depends on the experience of the user and the amount of energy they expend. With training they can also freely alter the shaoe of their armor.
 
 **Decision**
 
@@ -4982,7 +5108,7 @@
 
 **Description**
 
-> (Tag:earth)Conjure and launch a handful of sand from your hands. Shouting "pocket sand!" while doing so might make it stronger.
+> (Tag:earth)Conjure and fling a handful of blinding sand into a target's face from a few steps away; the grit stings their eyes and spoils their aim for a moment. Shouting "pocket sand!" first doesn't change the effect, but it does make you feel better about it.
 
 **Decision**
 
@@ -5008,7 +5134,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 201. Sandstream
+## 201. Desperado's Cloak
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5016,7 +5142,7 @@
 
 **Description**
 
-> Launch powerful sand streams from your body to hinder vision and injure enemies like sandblasting.
+> (Tag:stealth)Allows the user to summon a cloud of blinding sand around the user that they can see through. The more energy they expend, the larger the cloud and the longer it lasts.
 
 **Decision**
 
@@ -5229,7 +5355,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 214. Stalagmite Burst
+## 214. Earth Burst
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5237,7 +5363,7 @@
 
 **Description**
 
-> (Tag:earth)Unleash stalagmite blades that erupt from the ground to impale enemies.
+> (Tag:earth)Allows the user to explode the earth around them by striking the ground, creating explosions and generating shrapnel to maim opponents. The harder they strike the ground, the greater theiy can burst the earth.
 
 **Decision**
 
@@ -5246,7 +5372,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 215. Thousand Arrows
+## 215. Earthen Artillery
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5254,7 +5380,7 @@
 
 **Description**
 
-> Create and launch spears or arrows of surrounding ground as artillery, traps or projectile bombardment.
+> (Tag:earth)Allows the user to transmute the earth around them into spears, arrows, and spikes alongside a variety of shaped projectiles that shoot upwards and act as bombardments, dealing extra damage to flying opponents. The more energy they expend, the more bombardments they can unleash with greater power.
 
 **Decision**
 
@@ -5263,7 +5389,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 216. Metal Manipulation
+## 216. Metalshape
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5271,7 +5397,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:kinesis)Control the shape and form of all metals you touch.
+> (Tag:earth)(Tag:kinesis)Allows the user to move and alter the shape of metals they are in contact with, making rebar act like a whip, a metal wall turn into a statue, turning your armor into a sword etc. the greater a mass they are trying to change the more energy they expend.
 
 **Decision**
 
@@ -5424,7 +5550,7 @@
 
 **Description**
 
-> (Tag:earth)Create a small localized sandstorm on your location that hides your presence inside it while you see through it freely.
+> (Tag:deleted)(Tag:earth)Create a small localized sandstorm on your location that hides your presence inside it while you see through it freely.
 
 **Decision**
 
@@ -5441,7 +5567,7 @@
 
 **Description**
 
-> (Tag:earth)Conjure autonomous sand that shapeshifts, attacks and defends without input to protect you, eliminate enemies or provide utility.
+> (Tag:deleted)(Tag:earth)Conjure autonomous sand that shapeshifts, attacks and defends without input to protect you, eliminate enemies or provide utility.
 
 **Decision**
 
@@ -6074,7 +6200,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 263. Void Tendril
+## 263. Shadow Tendril
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6082,7 +6208,7 @@
 
 **Description**
 
-> (Tag:dark)Conjure and control void tendrils to grapple, crush, whip, and pierce. You can share sensation with them.
+> (Tag:dark)Allows the user to conjure and control tendrils and tentacles made out of dark energy, these appendages can grapple, crush, whip and pierce to their desires and can be manipulated with proper dexterity. They can also share sensations with the tentacles.
 
 **Decision**
 
@@ -6137,7 +6263,7 @@
 
 **Description**
 
-> (Tag:dark)(Tag:infernal)As the fear of darkness incarnate, hold authority over all darkness and shadows to control them at will.
+> (Tag:dark)(Tag:deleted)(Tag:infernal)As the fear of darkness incarnate, hold authority over all darkness and shadows to control them at will.
 
 **Decision**
 
@@ -6243,7 +6369,7 @@
 
 **Description**
 
-> (Tag:dark)Open gates to the Void Dimension to traverse it, banish entities inside, or bring entities out. Use with caution.
+> (Tag:dark)(Tag:deleted)Open gates to the Void Dimension to traverse it, banish entities inside, or bring entities out. Use with caution.
 
 **Decision**
 
@@ -6260,7 +6386,7 @@
 
 **Description**
 
-> (Tag:alter)(Tag:dark)(Tag:transformation)Transform into a Void Distorter, a Void-native being that distorts and shapes void to ravage the natural world with spatial distortions. Can also use Void Travel.
+> (Tag:alter)(Tag:dark)(Tag:deleted)(Tag:transformation)Transform into a Void Distorter, a Void-native being that distorts and shapes void to ravage the natural world with spatial distortions. Can also use Void Travel.
 
 **Decision**
 
@@ -6269,7 +6395,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 274. Abyssal Jail
+## 274. Abyssal Chains
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6277,7 +6403,7 @@
 
 **Description**
 
-> (Tag:dark)Manifest Abyss in the natural world to trap entities in a localized Abyss that isolates and drains their energy and vitality. Breaking out by force is possible but incredibly difficult.
+> (Tag:dark)Allows the user to unleash chains woven out of the abyss itself that exhaust energy on contact, making them extremely resilient and hard to destroy but poor for inflicting direct damage. When wrapping living beings, they will also rapidly exhaust their energy and vitality.
 
 **Decision**
 
@@ -6328,7 +6454,7 @@
 
 **Description**
 
-> (Tag:dark)Create, control, and turn into Darkness at will. It can absorb and store anything but amplifies your sense of pain.
+> (Tag:dark)(Tag:deleted)Create, control, and turn into Darkness at will. It can absorb and store anything but amplifies your sense of pain.
 
 **Decision**
 
@@ -6354,7 +6480,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 279. Shadow Beast Form
+## 279. Beast In Darkness
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6362,7 +6488,7 @@
 
 **Description**
 
-> (Tag:dark)Turn into a giant amorphous shadow monster like Dark Shadow from MHA. Greatly vulnerable to holy and light effects.
+> (Tag:dark)Allows the user to transform into a large amorphous monster made of shadows when in darkness, greatly augmenting their physical prowess, making them able to shift their body into weapons and increasing their regenerative abilities. But in exchange, they take lethal damage from light which will turn any exposed part into ash and all wounds received in this form reflext on the real body.
 
 **Decision**
 
@@ -6422,7 +6548,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 283. Shadow Monarch
+## 283. Shadow Extraction
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6430,11 +6556,11 @@
 
 **Description**
 
-> (Tag:dark)Extract shadows from corpses as commanded minions, immortal while restored by your mana. Raisable level and stored count depend on your energy.
+> (Tag:dark)Allows the user to extract 'Shadows' from corpses and make them serve under them, Shadows are undead beings made of shadows under the users control who can always revived by the user as long as they have energy to rebuild their body with stronger shadows taking more energy. The stronger a target is compared to the user, the harder it is to extract their shadow and repeated failure prevents Shadow Extraction from being used. The user can only maintain a limited number of shadows under their command relative to their own energy reserves.
 
 **Flagged in reports**
 
-- [clarity] allow/ban lists?), 283. Shadow Monarch (count/rank caps? PC corpses?
+- [clarity] allow/ban lists?), 283. Shadow Extraction (count/rank caps? PC corpses?
 
 **Decision**
 
@@ -6562,7 +6688,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 291. Light Grenade
+## 291. Light Bullet
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6570,7 +6696,7 @@
 
 **Description**
 
-> (Tag:light)Conjure and launch a fast, powerful grenade of exploding light energy.
+> (Tag:light)Allows the user to unleash bolts of condensed light energy that travel very quickly and deal additional damage to Dark entities.
 
 **Decision**
 
@@ -6647,7 +6773,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 296. Divine Blessing
+## 296. Grand Blessing
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -6655,7 +6781,7 @@
 
 **Description**
 
-> (Tag:buff)(Tag:fire)(Tag:holy)Bestow blessings once an hour for one hour: Recovery (Rare Rank Regeneration plus cure of all non-inborn ailments), Might (increases all attributes), or Warding (cleanses curses and raises resistances). Blessings can also mimic abilities, e.g. Ignite grants fire resistance and affinity.
+> (Tag:buff)(Tag:fire)(Tag:holy)Allows the user to grant a Grand Blessing to a target by making contact and suffusing them with Holy Energy, however only one blessing may be applied to a target at a time and the duration of the blessing depends on the amount of energy the user expends. The blessings they can give are: Blessing of Life: Continuously applies rare rank Purification and Regeneration on a target. Blessing of Providence: Grants the target a powerful Holy Barrier that shields them from harm and negative afflictions. The more effects the shield blocks, the faster it fades or breaks. Blessing of Champion: Greatly Increases the physical prowess of a target. Blessing of Exorcist: Greatly increases the Energy Output of a target. Blessing of Angel: Grants the user angellic wings that allow them to freely fly and automatically protect them danger.
 
 **Decision**
 
@@ -7016,7 +7142,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 317. Divine Healing Light
+## 317. Sacred Healing Light
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7024,7 +7150,7 @@
 
 **Description**
 
-> (Tag:holy)(Tag:light)(Tag:recovery)Bathe a target in healing light to restore them from even lethal damage; any wound short of death can be healed. Scales with power; stronger targets cost more.
+> (Tag:holy)(Tag:light)(Tag:recovery)Allows the user to heal a target by bathing them in Sacred Healing Light, capable of healing even lethal wounds inflicted by esoteric effects and restoring lost vitality. Effectiveness scales with the amount of energy expended and the stronger a target is compared to the user, the more energy they will need to heal them.
 
 **Decision**
 
@@ -7343,7 +7469,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 336. Immunity System
+## 336. Immunity Shot
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7351,11 +7477,11 @@
 
 **Description**
 
-> While Immutable is in an active ability slot, you are immune to poisons, diseases, and negative biological effects.
+> Allows the user to temporarily supercharge their immune system, making them incredibly powerful and potent at countering and destroying any foreign agent in their body such as Poisons, Illnesses, etc. and allowing them to combat those foreign influnces far better afterwards even without using the ability.
 
 **Flagged in reports**
 
-- [clarity] immortality breaks?), 336. Immunity System (references non-existent
+- [clarity] immortality breaks?), 336. Immunity Shot (references non-existent
 
 **Decision**
 
@@ -7504,7 +7630,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 345. Ghoul Physiology
+## 345. Ghoul Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7512,7 +7638,7 @@
 
 **Description**
 
-> (Tag:necro)(Tag:transformation)Transform into a flesh-eating ghoul superhuman with a Special RC-Cell limb, gaining a random Kagune of the 4 types and near-immunity to conventional weapons below 9mm. You suffer ravenous hunger for human flesh and cannot eat other food; lingering hunger persists after deactivation until fed, but feeding slightly strengthens you.
+> (Tag:necro)(Tag:transformation)Allows the user to temporarily transform themselves into a Ghoul, a flesh-eating superhuman creature with a special limb made up of Special RC Cells. As a ghoul, their physical prowess and natural regeneration is considerably enhanced and they develop a Kagune, an organ that can unleash a flew weapon limb under their control, out of the 4 types. But this form also comes with a ravenous hunger for human flesh and the inability to consume any other food. Even if they turn off the form, if they got hungry in the form they still have to consume human flesh even after turning it off. But consuming human flesh also permamently makes their ghoul form stronger.
 
 **Decision**
 
@@ -7521,7 +7647,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 346. hybrid Ghoul Physiology
+## 346. Hybrid Ghoul Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7529,7 +7655,7 @@
 
 **Description**
 
-> (Tag:necro)(Tag:transformation)Transform into a hybrid ghoul, far stronger than average ghouls with none of their weaknesses. Massively amplifies physical attributes, grants powerful regeneration and a random Kagune, and removes the need to eat human flesh while retaining its benefits.
+> (Tag:necro)(Tag:transformation)Allows the user to temporarily transform themselves into a Hybrid Ghoul, a flesh-eating superhuman creature with a special limb made up of Special RC Cells, however as a Hybrid, they suffer from none of the weaknesses that come with the form. As a Hybrid Ghoul, their physical prowess and natural regeneration are greatly augmented and they develop a Kagune, an organ that can unleash a flew weapon limb under their control, out of the 4 types. While the form does not come with the craving of human flesh like a regular ghoul, devouring human flesh will permamently strengthen this ability and form.
 
 **Decision**
 
@@ -7674,7 +7800,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 355. Shape Altering
+## 355. Lesser Shapeshifting
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7682,7 +7808,7 @@
 
 **Description**
 
-> (Tag:alter)Alter your body's shape, but cannot create biological impossibilities like turning your head into tentacle whips. Larger alterations cost more energy.
+> (Tag:alter)Allows the user to alter the form of their body, such as lengthening their hair, changing their skin color, turning their nails into claws, etc. the more energy they expend, the greater the changes they can make and the faster they can make them. But at this level, they cannot shapeshift down to a cellular level, break conservation of physics, or create biological impossibilities in their body. Maintaining shapeshifed form costs energy.
 
 **Decision**
 
@@ -7716,7 +7842,7 @@
 
 **Description**
 
-> Alter and improve genetic structures by reinforcing, cutting, or overhauling them. Thereby improves the target's body and any biologically-based abilities.
+> (Tag:deleted)Alter and improve genetic structures by reinforcing, cutting, or overhauling them. Thereby improves the target's body and any biologically-based abilities.
 
 **Decision**
 
@@ -7844,7 +7970,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 365. Vampire Physique
+## 365. Vampire Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -7852,7 +7978,7 @@
 
 **Description**
 
-> (Tag:vampiric)Become a classic vampire with superhuman physical abilities, bat transformation, and bloodsucking. Retain all traditional weaknesses: crucifixes, garlic, wooden stakes, sunlight, and holy water.
+> (Tag:vampiric)Allows the user to transform into the Archetypal Vampire, granting them increased physical prowess, the ability to transform into a bat, drain blood to heal themselves and restore their energy. But you cannot transform others into vampires and deathly weak to sunlight.
 
 **Decision**
 
@@ -8052,7 +8178,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 377. Blood Manipulation
+## 377. Blood Regeneration
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -8060,7 +8186,7 @@
 
 **Description**
 
-> (Tag:blood)Telekinetically control your own blood. You cannot generate extra blood without regeneration, so spend it wisely.
+> (Tag:blood)Allows the user to rapidly regenerate and replenish the blood in their body by expending energy.
 
 **Decision**
 
@@ -8455,7 +8581,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 400. Superhot
+## 400. SUPER HOT
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -8463,7 +8589,7 @@
 
 **Description**
 
-> (Tag:time)Time moves relative to you: it slows as you slow and speeds as you speed, stopping if you stand still. Strong enough targets may resist or ignore it.
+> (Tag:time)Time moves relative to you, the slower you go the slower time moves and the faster you go, the faster time moves, if you stand still, so will the world. Strong enough targets may be able to resist or ignore the effect. Has high energy expenditure to maintain and energy drains faster the slower you go.
 
 **Decision**
 
@@ -8854,7 +8980,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 423. Revengence
+## 423. Revengeance
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -8900,7 +9026,7 @@
 
 **Description**
 
-> (Tag:kinesis)Telekinetically control glass and glass-based objects within your sensory range.
+> (Tag:deleted)(Tag:kinesis)Telekinetically control glass and glass-based objects within your sensory range.
 
 **Decision**
 
@@ -8909,7 +9035,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 426. Oil Manipulation
+## 426. Hydrocarbon Manipulation
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -8917,7 +9043,7 @@
 
 **Description**
 
-> (Tag:kinesis)Telekinetically control oil and oil-based substances such as petrol, fuel, asphalt, crude oil, and plastic within your sensory range.
+> (Tag:kinesis)Allows the user to sense and exert control over Hydrocarbon Molecules, allowing them to control Oils, most plastics, oil based substances, most natural gasses, etc. but cannot exert control over Carbon or Hydrogen individually. The more energy they expend, the greater their range and control.
 
 **Decision**
 
@@ -8951,7 +9077,7 @@
 
 **Description**
 
-> (Tag:kinesis)Telekinetically control plastic and plastic-based substances and objects within your sensory range.
+> (Tag:deleted)(Tag:kinesis)Telekinetically control plastic and plastic-based substances and objects within your sensory range.
 
 **Decision**
 
@@ -8989,7 +9115,7 @@
 
 **Description**
 
-> (Tag:kinesis)Generate and manipulate supernaturally durable strings with supernatural precision. You lose control if they lose contact with your body.
+> (Tag:deleted)(Tag:kinesis)Generate and manipulate supernaturally durable strings with supernatural precision. You lose control if they lose contact with your body.
 
 **Decision**
 
@@ -9006,7 +9132,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:kinesis)Telekinetically control copper and copper-based constructs within your sensory range.
+> (Tag:deleted)(Tag:earth)(Tag:kinesis)Telekinetically control copper and copper-based constructs within your sensory range.
 
 **Decision**
 
@@ -9057,7 +9183,7 @@
 
 **Description**
 
-> (Tag:tech)(Tech) Manipulate the output of machines you own, lowering output to preserve durability or pushing them to their very limits even without the means to do so.
+> (Tag:tech) Manipulate the output of machines you own, lowering output to preserve durability or pushing them to their very limits even without the means to do so.
 
 **Decision**
 
@@ -9168,7 +9294,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 441. Conqueror's Haki
+## 441. Conquerors Haki
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -9176,7 +9302,7 @@
 
 **Description**
 
-> (Tag:enhancer)(Tag:mental)(Tag:spirit)Exert your willpower as a wave of power that knocks unconscious those with weaker willpower.
+> (Tag:enhancer)(Tag:mental)(Tag:spirit)Allows the user to unleash their willpower as a circular wave of mental pressure that can stun or knock out targets who are weaker than the user or those of weaker willpower. Through extreme training and talent, the user can reach Advanced level which allows them to imbue their Conquerer's Haki into their body and weapons to greatly amplify their power. The power of their Haki scales with their willpower and the amount of energy they exert.
 
 **Decision**
 
@@ -9270,7 +9396,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 447. Hook & Line
+## 447. Threadmaker
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -9278,7 +9404,7 @@
 
 **Description**
 
-> Conjure an energy hook-and-line usable as a weapon. Wounding someone with the hook lets you reel them to you, one target at a time.
+> Allows the user to conjure and control threads and strings made of energy they can use to slice, retrains and weave at will. The length and strength of the strings scales with the amount of energy the user expends. Once strings lose contact with the users body, they slowly dissipate.
 
 **Decision**
 
@@ -9936,7 +10062,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 485. Stinger
+## 485. Sting
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -9944,11 +10070,11 @@
 
 **Description**
 
-> Imbues any attack with absolute inviolability, unstoppable even by dimensional boundaries or reality-warping.
+> (Tag:space)Allows the user to imbue their projectiles with 'Sting', the ultimate weapon of the entities, making their projectile a multi-dimensional attack that can pierce any defense and barrier no matter what. Anything short of reality manipulation this ability will punch through easily.
 
 **Flagged in reports**
 
-- [clarity] 485. Stinger / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
+- [clarity] 485. Sting / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
 
 **Decision**
 
@@ -10037,7 +10163,7 @@
 
 **Flagged in reports**
 
-- [clarity] 485. Stinger / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
+- [clarity] 485. Sting / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
 
 **Decision**
 
@@ -10088,7 +10214,7 @@
 
 **Description**
 
-> (Tag:command)(Tag:mental)(Tag:passive)(Noncon) When activated, everyone who can see you treats you as an object of affection, platonic or romantic, with stronger effect at larger power gaps in your favor. Mundanes may surrender life savings or spouse, while equals may only treat you as an ordinary friend.
+> (Tag:command)(Tag:mental)(Tag:noncon)(Tag:passive) When activated, everyone who can see you treats you as an object of affection, platonic or romantic, with stronger effect at larger power gaps in your favor. Mundanes may surrender life savings or spouse, while equals may only treat you as an ordinary friend.
 
 **Flagged in reports**
 
@@ -10160,7 +10286,7 @@
 
 **Description**
 
-> (Tag:alter)(Tag:nsfw)(Nsfw)(Noncon) Makes targets in your vision aroused, or climax with enough arousal. Stronger targets cost more energy, and far stronger ones notice your attempts.
+> (Tag:alter)(Tag:noncon)(Tag:nsfw) Makes targets in your vision aroused, or climax with enough arousal. Stronger targets cost more energy, and far stronger ones notice your attempts.
 
 **Flagged in reports**
 
@@ -10232,7 +10358,7 @@
 
 **Description**
 
-> You are a descendant of Alucard, the Crimson Fucker himself, sharing all his natural abilities.
+> (Tag:deleted)You are a descendant of Alucard, the Crimson Fucker himself, sharing all his natural abilities.
 
 **Decision**
 
@@ -10249,7 +10375,7 @@
 
 **Description**
 
-> (Tag:transformation)Transforms into a basilisk at will, partially or fully. Your gaze petrifies and paralyzes, your scales grant natural armor, and you highly resist curses.
+> (Tag:deleted)(Tag:transformation)Transforms into a basilisk at will, partially or fully. Your gaze petrifies and paralyzes, your scales grant natural armor, and you highly resist curses.
 
 **Decision**
 
@@ -10258,7 +10384,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 503. Wendigo
+## 503. Wendigo Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -10266,7 +10392,7 @@
 
 **Description**
 
-> (Tag:ice)Transforms into a Wendigo partially or fully. Grants increased ice affinity, enhanced physical stats, blizzard summoning, and supernatural tracking, but may instill human-flesh appetite.
+> (Tag:ice)Allows the user to transform into a Wendigo a man eating cryptid or a hybrid at will. As a wendigo, they have greatly enhanced physical prowess, immunity to ice based abilities, great ice affinity and the abiltiy summon blizzards and snowstorms into existence. However, instead of consuming energy, this ability consumes hunger, the longer it is active for and the more the user uses the ability the more their desire to eat human flesh grows. If the user grows too hungry the ability cannot be maintained, however if the hunger is sated, the next time the form is used, it will be slightly stronger.
 
 **Decision**
 
@@ -10275,7 +10401,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 504. Oni
+## 504. Oni Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -10283,7 +10409,7 @@
 
 **Description**
 
-> (Tag:infernal)Transforms into an Oni partially or fully. Grants enhanced physical stats and minor healing, but vulnerability to holy.
+> (Tag:infernal)Alllows the user to transform into an Oni or an Oni Hybrid at will, an Oni being and Eastern species of demon/ogre. As an Oni, they gain increased physical prowess and recover from injuries faster, but in exchange, they are rendered vulnerable to Holy attacks.
 
 **Decision**
 
@@ -10317,7 +10443,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Modifies existing technology in purposeless ways granting no tangible benefit, like yellowing a phone screen, adding useless car wheels, or fitting a car with a propeller too weak to lift it.
+> (Tag:tech)(Tag:tinker) Modifies existing technology in purposeless ways granting no tangible benefit, like yellowing a phone screen, adding useless car wheels, or fitting a car with a propeller too weak to lift it.
 
 **Decision**
 
@@ -10406,7 +10532,7 @@
 
 **Flagged in reports**
 
-- [clarity] 485. Stinger / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
+- [clarity] 485. Sting / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
 - [clarity] 511. Unlock / 534. Penetrate / 541. Condemnation (karma judge?) /
 
 **Decision**
@@ -10802,7 +10928,7 @@
 
 **Flagged in reports**
 
-- [clarity] 485. Stinger / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
+- [clarity] 485. Sting / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
 - [clarity] 511. Unlock / 534. Penetrate / 541. Condemnation (karma judge?) /
 
 **Decision**
@@ -10952,7 +11078,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 543. Gravity
+## 543. Gravity Field
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -10960,7 +11086,7 @@
 
 **Description**
 
-> (Tag:gravity)Creates and controls gravitational fields.
+> (Tag:gravity)Allows the user to create gravitiation fields under their contro, letting them throw targets around, fly, crush an area, increase and decrease weight etc. the more energy they expend, the greater their control over the gravitational fields they create.
 
 **Decision**
 
@@ -11096,7 +11222,7 @@
 
 **Description**
 
-> Melds your presence with the environment while still, making you nigh-impossible to discern from foliage or dirt.
+> (Tag:stealth)Melds your presence with the environment while still, making you nigh-impossible to discern from foliage or dirt.
 
 **Decision**
 
@@ -11419,7 +11545,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 570. Devil Control
+## 570. Conquest
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11427,11 +11553,11 @@
 
 **Description**
 
-> (Tag:infernal)Completely and absolutely controls any lesser being, but you must first prove they are lesser.
+> (Tag:infernal)Allows the user to completely and utterly control any being that is "lesser" than them by asserting themselves as absolutely "superior" through dominating them, whether through combat, mental domination or getting them to admit their inferiority to you. Once you establish absolute dominance over them, you can register them as your familiar and bind them to your will fully, even if they were to die, you could still manipulate their corpses.
 
 **Flagged in reports**
 
-- [clarity] theft vs copy? storage? consent?) / 570. Devil Control / 572. Contractual
+- [clarity] theft vs copy? storage? consent?) / 570. Conquest / 572. Contractual
 
 **Decision**
 
@@ -11533,7 +11659,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:spirit)(Noncon) Lets you touch a target at range, making them feel your hands or mouth on a spot of your choosing. These are phantom sensations only and cannot physically affect them.
+> (Tag:mental)(Tag:noncon)(Tag:spirit) Lets you touch a target at range, making them feel your hands or mouth on a spot of your choosing. These are phantom sensations only and cannot physically affect them.
 
 **Flagged in reports**
 
@@ -11618,7 +11744,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 581. Denial of Nothingness
+## 581. True Creation
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -11626,7 +11752,7 @@
 
 **Description**
 
-> A True Magic that lets you create anything creatable, given enough energy.
+> Allows the user to expend their energy to bring about the miracle of creation, as long as they use enough energy they can create anything in their imagination proportional to the amount of energy they expend.
 
 **Decision**
 
@@ -11915,7 +12041,7 @@
 
 **Description**
 
-> (Tag:transformation)Lets you transform into a giant golden Buddha statue, massively boosting physical abilities. Grants golden shockwaves and near-invulnerability to most damage in this form.
+> (Tag:deleted)(Tag:transformation)Lets you transform into a giant golden Buddha statue, massively boosting physical abilities. Grants golden shockwaves and near-invulnerability to most damage in this form.
 
 **Decision**
 
@@ -11966,7 +12092,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:recovery)(Nsfw) Lets you heal ailments and negative status effects through sexual intimacy, including scars, old wounds, diseases, and mitigated curses. Greater intimacy and release increases effectiveness.
+> (Tag:nsfw)(Tag:recovery) Lets you heal ailments and negative status effects through sexual intimacy, including scars, old wounds, diseases, and mitigated curses. Greater intimacy and release increases effectiveness.
 
 **Flagged in reports**
 
@@ -12013,15 +12139,15 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 604. Trace On
+## 604. Projection
 
 | Rarity | Tier | Source |
 |---|---|---|
-| 3.8 | Rare | Generic |
+| 3.8 | Rare | Type Moon |
 
 **Description**
 
-> Lets you create weapons from magical energy as long as you know their construction. Stronger weapons cost more energy.
+> (Tag:magic)Allows the user to wield the power of Projection Magic, letting them to construct the shape and form of an item that they are intimately and fully familiar with out of their Magical Energy, letting them create near replicas in the form of 'Phantasms' that start fading out of existence over time. The more powerful and complex an object is, the more energy is needed to project it.
 
 **Decision**
 
@@ -12030,15 +12156,15 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 605. Structural Analysis
+## 605. Structural Grasping
 
 | Rarity | Tier | Source |
 |---|---|---|
-| 3.1 | Rare | Fate |
+| 3.1 | Rare | Type Moon |
 
 **Description**
 
-> (Tag:sense)Lets you run energy through an object or construct to build a detailed mental blueprint, revealing weaknesses and flaws.
+> (Tag:sense)Allows the user to enact Structural Grasping, letting them run through energy through an object or an item to acquire a detailed breakdown of their structure and design as if they were viewing its blueprint.
 
 **Decision**
 
@@ -12336,7 +12462,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 623. Angel Form
+## 623. Angel Spark
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -12344,7 +12470,7 @@
 
 **Description**
 
-> (Tag:holy)Lets you transform into an angel or angel hybrid, boosting physical stats and energy. Lets you infuse abilities and items with holy energy and fly with wings.
+> (Tag:holy)Allows the user to tune into their inner Angelic Power, letting them take on the form of an angelic entity. In this form, they gain increased physical prowess, wings, and a boost to their energy output that is even further augmented when it comes to Light and Holy abilities. In addition, they possess increased magical resistance and the ability to naturally use [Smite](Rare) at will without using up an ability slot. Angel Spark can be supplemented by using Items during the transformation in order to temporarily turn them into a Holy Armament which grants them the holy element and bolsters their capabilities.
 
 **Decision**
 
@@ -12353,7 +12479,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 624. Archangel Form
+## 624. Sacred Angel Spark
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -12361,7 +12487,7 @@
 
 **Description**
 
-> (Tag:holy)Lets you transform into an archangel or archangel hybrid, massively boosting physical stats. Lets you infuse abilities and items with pure holy energy and intuitively use blessings, healing, protection, and all Holy Abilities below Elite Rank.
+> (Tag:holy)Allows the user to tune into their inner Angelic Power and push it to its limits, letting them take on the form of a Sacred Angelic being. In this form, they gain massively increased physical prowess and energy output as well as the ability to fly freely. Their true ability in this form is the ability to invoke Sacred Authority which allows them to slot in any Holy Ability Epic Rank and below into their ability slots while it is active. Sacred Angel Spark can be supplemented by using Items during the transformation in order to temporarily turn them into a Sacred Armament which grants them the holy element and greatly bolsters their capabilities.
 
 **Decision**
 
@@ -12421,7 +12547,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 628. Life Fiber hybrid
+## 628. Life Fiber Merging
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -12429,7 +12555,7 @@
 
 **Description**
 
-> (Tag:life)(Tag:transformation)Your body is infused with Life Fibers, granting massively superhuman physical abilities, incredible healing, and immense vitality. Wounds pull back together, even rejoining halves split apart.
+> (Tag:life)(Tag:transformation)Allows the user to produce Life Fibers inside of their body that merge with their flesh and temporarily transfrom them into a Life Fiber Hybrid, greatly enhancing their physical prowess and combat ability while granting them extreme regenerative ability as the Life Fibers actively regenerate and stitch their body together to the point where they can even be split in half and the fibers will still bring them together. However, maintaining this ability taxes the users vitality. When the ability is deactivated, the life fibers will rapidly dissolve back into the user before returning to regular biological material.
 
 **Decision**
 
@@ -12493,7 +12619,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 632. White Tiger Form
+## 632. Tiger Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -12501,7 +12627,7 @@
 
 **Description**
 
-> (Tag:transformation)Lets you transform into a snow tiger or hybrid, gaining enhanced senses, predatory instincts, natural weapons, increased physical stats, and tiger traits.
+> (Tag:transformation)Allows the user to transform into a Tiger or a Tiger Hybrid at will, enhancing their physical prowess, senses, and predatory instincts.
 
 **Decision**
 
@@ -12561,7 +12687,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 636. Perfect Mangekyo Sharingan - Sasuke
+## 636. Eternal Mangekyo Sharingan - Sasuke
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -12569,7 +12695,7 @@
 
 **Description**
 
-> Grants Sasuke Uchiha's Mangekyo Sharingan plus enhanced normal Sharingan abilities. Lets you summon and control Amaterasu and summon a Susanoo.
+> (Tag:mental)(Tag:ocular)Allows the user to wield the power of the Mangekyo Sharingan of Sasuke Uchiha, a sharingan which has been perfected. In addition to granting extreme visual prowess, photographic memory, and the ability to cast illusions, the Mangekyo Sharingan of Sasuke allows the user to naturally use both the Amaterasu(Epic) and Susanoo(Elite) abilities without the need for ability slots for as long it is active. However, this ability is very taxing on the eyes and consumes Stamina, Vitality and Energy to stay active.
 
 **Decision**
 
@@ -12998,7 +13124,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 661. Internet Access
+## 661. Network Access
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -13006,7 +13132,7 @@
 
 **Description**
 
-> (Tech) Lets you access your local world's internet through your mind to instantly look up information.
+> (Tag:tech)Allows the user to access the internet and connected data networks through interfacing with them through electromagnetic waves that grant them access to the networks of the devces they can reach. While connected to the network, the user can navitage that network with their mind and retreive information from those resources easily. But that can prove to be very taxing on their mind.
 
 **Decision**
 
@@ -13091,7 +13217,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build explosion-related technology and operate it, from simple explosives to time-freezing, glass-transmuting, or teleporting bombs, drawing on your abilities for inspiration.
+> (Tag:tech)(Tag:tinker) Lets you build explosion-related technology and operate it, from simple explosives to time-freezing, glass-transmuting, or teleporting bombs, drawing on your abilities for inspiration.
 
 **Decision**
 
@@ -13108,7 +13234,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build efficiency-related technology and streamlined versions of existing tech.
+> (Tag:tech)(Tag:tinker) Lets you build efficiency-related technology and streamlined versions of existing tech.
 
 **Decision**
 
@@ -13125,7 +13251,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build drone-related technology, such as surveillance, turret, or building drones.
+> (Tag:tech)(Tag:tinker) Lets you build drone-related technology, such as surveillance, turret, or building drones.
 
 **Decision**
 
@@ -13142,7 +13268,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Lets you build biology and minion-creation tech, including custom plants, drugs, clones, and homunculi from available materials. Can draw inspiration from your abilities and traits.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Lets you build biology and minion-creation tech, including custom plants, drugs, clones, and homunculi from available materials. Can draw inspiration from your abilities and traits.
 
 **Decision**
 
@@ -13159,7 +13285,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build prosthetic and limb-replacement tech like bionic arms, mecha legs, and weaponized arms with hidden guns and blades. Can draw inspiration from your abilities and traits.
+> (Tag:tech)(Tag:tinker) Lets you build prosthetic and limb-replacement tech like bionic arms, mecha legs, and weaponized arms with hidden guns and blades. Can draw inspiration from your abilities and traits.
 
 **Decision**
 
@@ -13176,7 +13302,7 @@
 
 **Description**
 
-> (Tag:ice)(Tag:tech)(Tag:tinker)(Tech) Lets you build cryonics-related tech like stasis chambers, frost grenades, ice guns, and fridges. You'd make Doctor Freeze proud.
+> (Tag:ice)(Tag:tech)(Tag:tinker) Lets you build cryonics-related tech like stasis chambers, frost grenades, ice guns, and fridges. You'd make Doctor Freeze proud.
 
 **Decision**
 
@@ -13193,7 +13319,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:tech)(Tag:tinker)(Tech) Lets you build pyrotechnics-related tech like flamethrowers, super napalm, and missiles. You'd make Firefly proud.
+> (Tag:fire)(Tag:tech)(Tag:tinker) Lets you build pyrotechnics-related tech like flamethrowers, super napalm, and missiles. You'd make Firefly proud.
 
 **Decision**
 
@@ -13210,7 +13336,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build hacking-related tech for hijacking and interfacing with other technology.
+> (Tag:tech)(Tag:tinker) Lets you build hacking-related tech for hijacking and interfacing with other technology.
 
 **Decision**
 
@@ -13227,7 +13353,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build AI-related tech, from smart assistants and sentient companions to full Ultron.
+> (Tag:tech)(Tag:tinker) Lets you build AI-related tech, from smart assistants and sentient companions to full Ultron.
 
 **Decision**
 
@@ -13244,7 +13370,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Lets you build biology-related tech for living organisms, including diseases, elixirs, clones, healing pods, and custom races.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Lets you build biology-related tech for living organisms, including diseases, elixirs, clones, healing pods, and custom races.
 
 **Decision**
 
@@ -13261,7 +13387,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build vehicle and transportation tech, like laser-cannon cloaked cars or supersonic wave-immune ships. If it is a vehicle, you can build it.
+> (Tag:tech)(Tag:tinker) Lets you build vehicle and transportation tech, like laser-cannon cloaked cars or supersonic wave-immune ships. If it is a vehicle, you can build it.
 
 **Decision**
 
@@ -13278,7 +13404,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build maintenance and repair tech. You can also spot flaws and fix almost any technology.
+> (Tag:tech)(Tag:tinker) Lets you build maintenance and repair tech. You can also spot flaws and fix almost any technology.
 
 **Decision**
 
@@ -13295,7 +13421,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tinker)(Tech) Lets you build transportation and travel tech like teleportation pods, hypersonic cars, and wingsuits. If it gets you from A to B, you can probably build it.
+> (Tag:movement)(Tag:tech)(Tag:tinker) Lets you build transportation and travel tech like teleportation pods, hypersonic cars, and wingsuits. If it gets you from A to B, you can probably build it.
 
 **Decision**
 
@@ -13312,7 +13438,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tinker)(Tech) Lets you build teleportation tech like telepads and teleportation pods.
+> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tinker) Lets you build teleportation tech like telepads and teleportation pods.
 
 **Decision**
 
@@ -13329,7 +13455,7 @@
 
 **Description**
 
-> (Tag:martial)(Tag:tech)(Tag:tinker)(Tech) Lets you build melee-weapon tech like fire swords, vibration blades, and grenade hammers. If it is a non-magical melee weapon, you can probably build it.
+> (Tag:martial)(Tag:tech)(Tag:tinker) Lets you build melee-weapon tech like fire swords, vibration blades, and grenade hammers. If it is a non-magical melee weapon, you can probably build it.
 
 **Decision**
 
@@ -13346,7 +13472,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build ranged-weapon tech like laser cannons, revolvers, and missile batteries.
+> (Tag:tech)(Tag:tinker) Lets you build ranged-weapon tech like laser cannons, revolvers, and missile batteries.
 
 **Decision**
 
@@ -13363,7 +13489,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build capture and restraint tech such as power-suppressing cuffs, containment foam, and durable cells.
+> (Tag:tech)(Tag:tinker) Lets you build capture and restraint tech such as power-suppressing cuffs, containment foam, and durable cells.
 
 **Decision**
 
@@ -13380,7 +13506,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build construction tech such as super cement, reinforced steel, and highly efficient schematics.
+> (Tag:tech)(Tag:tinker) Lets you build construction tech such as super cement, reinforced steel, and highly efficient schematics.
 
 **Decision**
 
@@ -13397,7 +13523,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build cloaking tech like invisibility fields, anti-radars, and sound suppression.
+> (Tag:tech)(Tag:tinker) Lets you build cloaking tech like invisibility fields, anti-radars, and sound suppression.
 
 **Decision**
 
@@ -13414,7 +13540,7 @@
 
 **Description**
 
-> (Tag:divination)(Tag:tinker)(Tech) Lets you build data-analysis tech like scouters, observation drones, and predictive programs.
+> (Tag:divination)(Tag:tech)(Tag:tinker) Lets you build data-analysis tech like scouters, observation drones, and predictive programs.
 
 **Decision**
 
@@ -13431,7 +13557,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build giant mechs like Evangelion, Code Geass, or Gundam.
+> (Tag:tech)(Tag:tinker) Lets you build giant mechs like Evangelion, Code Geass, or Gundam.
 
 **Decision**
 
@@ -13448,7 +13574,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build technology from the Cyberpunk 2077 universe.
+> (Tag:tech)(Tag:tinker) Lets you build technology from the Cyberpunk 2077 universe.
 
 **Decision**
 
@@ -13465,7 +13591,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build technology from the Metal Gear universe.
+> (Tag:tech)(Tag:tinker) Lets you build technology from the Metal Gear universe.
 
 **Decision**
 
@@ -13482,7 +13608,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build android and artificial-lifeform construction tech.
+> (Tag:tech)(Tag:tinker) Lets you build android and artificial-lifeform construction tech.
 
 **Decision**
 
@@ -13499,7 +13625,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Lets you build technology from the RWBY Universe, including Dust synthesis.
+> (Tag:tech)(Tag:tinker) Lets you build technology from the RWBY Universe, including Dust synthesis.
 
 **Decision**
 
@@ -13516,7 +13642,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build technological constructs or contraptions from the Code Geass universe.
+> (Tag:tech)(Tag:tinker) Build technological constructs or contraptions from the Code Geass universe.
 
 **Decision**
 
@@ -13533,7 +13659,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build tech related to personal computers, such as small supercomputers, etc.
+> (Tag:tech)(Tag:tinker) Build tech related to personal computers, such as small supercomputers, etc.
 
 **Decision**
 
@@ -13550,7 +13676,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build tech related to games or entertainment programs. You are over 100x more efficient than an average experienced full dev team at making them.
+> (Tag:tech)(Tag:tinker) Build tech related to games or entertainment programs. You are over 100x more efficient than an average experienced full dev team at making them.
 
 **Decision**
 
@@ -13567,7 +13693,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build tech emulating Dreadon from Calamity Mod, harnessing practically any energy. Includes hyper light chainsaws, black hole bombs, cosmic-energy godslaying mechs, a godslaying sword of damned souls, and an instant universe-range sniper; limits are creativity, resources, and time.
+> (Tag:tech)(Tag:tinker) Build tech emulating Dreadon from Calamity Mod, harnessing practically any energy. Includes hyper light chainsaws, black hole bombs, cosmic-energy godslaying mechs, a godslaying sword of damned souls, and an instant universe-range sniper; limits are creativity, resources, and time.
 
 **Decision**
 
@@ -13584,7 +13710,7 @@
 
 **Description**
 
-> (Tag:sense)(Tag:tech)(Tag:tinker)(Tech) Build tech related to sensors, sensing, and tracking like radars, sonars, magic sensors, trackers, etc.
+> (Tag:sense)(Tag:tech)(Tag:tinker) Build tech related to sensors, sensing, and tracking like radars, sonars, magic sensors, trackers, etc.
 
 **Decision**
 
@@ -13601,7 +13727,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build technological constructs or contraptions from the Star Wars universe, including Kyber Crystal synthesis.
+> (Tag:tech)(Tag:tinker) Build technological constructs or contraptions from the Star Wars universe, including Kyber Crystal synthesis.
 
 **Decision**
 
@@ -13618,7 +13744,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build tech related to defense or securement, like barrier projectors, reinforced chassis, turrets, etc.
+> (Tag:tech)(Tag:tinker) Build tech related to defense or securement, like barrier projectors, reinforced chassis, turrets, etc.
 
 **Decision**
 
@@ -13635,7 +13761,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build armored suits or power armor such as Iron Man Suit or Fallout Power Armor. Any powered suit up to 5x your size; larger counts as a mech.
+> (Tag:tech)(Tag:tinker) Build armored suits or power armor such as Iron Man Suit or Fallout Power Armor. Any powered suit up to 5x your size; larger counts as a mech.
 
 **Decision**
 
@@ -13652,7 +13778,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Build constructs from the Fallout universe, such as Fusion Batteries, Chems, Power Armor, Stealth Boys, etc. Excludes Big MT Technology.
+> (Tag:tech)(Tag:tinker) Build constructs from the Fallout universe, such as Fusion Batteries, Chems, Power Armor, Stealth Boys, etc. Excludes Big MT Technology.
 
 **Decision**
 
@@ -13690,7 +13816,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:tech)(Tech) "Talk to the power" to communicate with and command machines with code or interfaces. Resistance equals firewall strength.
+> (Tag:mental)(Tag:tech) "Talk to the power" to communicate with and command machines with code or interfaces. Resistance equals firewall strength.
 
 **Decision**
 
@@ -13733,7 +13859,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 704. Viltrumite Physiology
+## 704. Viltrumite Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -13741,7 +13867,7 @@
 
 **Description**
 
-> (Tag:transformation)You are a pure-blooded Viltrumite with insane durability, space flight, incredible physical and sensory abilities, and a highly adaptable body.
+> (Tag:transformation)Allows the user to temporarily assume the abilities of a Pure Blooded Viltrumite, granting them extreme durability, resilience, great physical strength and speed, and the ability to survive even normally lethal wounds.
 
 **Decision**
 
@@ -13750,7 +13876,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 705. Kryptonian Physiology
+## 705. Kryptonian Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -13758,7 +13884,7 @@
 
 **Description**
 
-> (Tag:transformation)You are a pure-blood Kryptonian; yellow sun supercharges your cells, granting heat vision, ice breath, tactile telekinesis, flight, super physique, and all other Kryptonian abilities. Longer sunlight soak strengthens these abilities and permanently improves energy reserves.
+> (Tag:transformation)Allows you to temporarily assume the form of a pure-blood Kryptonian, a yellow sun supercharges your cells granting you numerous superpowers such as heat vision, ice breath, tactile telekinesis, flight, and super physique alongside all of the abilities a Kryptonian otherwise has. The longer you soak in sunlight the stronger these abilities are, sunlight also permanently improves your energy reserves.
 
 **Decision**
 
@@ -13767,7 +13893,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 706. Saiyan Physiology
+## 706. Saiyan Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -13775,7 +13901,7 @@
 
 **Description**
 
-> (Tag:transformation)You are a pure-blooded Saiyan with superhuman physique, rapid improvement, and abnormal energy. Your tail paralyzes you when grabbed, full moon turns you into a mindless Oozaru with massively enhanced stats, and near-death recovery makes you significantly stronger.
+> (Tag:transformation)Allows you to temporarily assume the form of a pure-blooded saiyan warrior, giving you a superhuman physique that can improve rapidly and abnormal energy levels, you also have a tail that is your weakness, paralyzing you when grabbed, under the full moon you turn into an Oozaru with massively enhanced stats but is mindless. Also, recovering from near-death injuries makes you significantly stronger. Just don't expect to bust planets too soon, it took Goku 20 years and training all his life to do so.
 
 **Decision**
 
@@ -13792,7 +13918,7 @@
 
 **Description**
 
-> Release soap bubbles that plunder a property from touched targets, like floor friction to make it slippery or hydration to cause thirst.
+> (Tag:deleted)Release soap bubbles that plunder a property from touched targets, like floor friction to make it slippery or hydration to cause thirst.
 
 **Flagged in reports**
 
@@ -14055,7 +14181,7 @@
 
 **Description**
 
-> (Tag:kinesis)Conjure and manipulate cement into constructs, walls, weapons, and back into less solid form.
+> (Tag:deleted)(Tag:kinesis)Conjure and manipulate cement into constructs, walls, weapons, and back into less solid form.
 
 **Decision**
 
@@ -14064,7 +14190,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 723. Slime Physique
+## 723. Slime Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -14072,7 +14198,7 @@
 
 **Description**
 
-> (Tag:amorphous)Transform fully or partially into slime, mostly negating physical damage and exploiting a slimy physique.
+> (Tag:amorphous)Allows the user to transform into the Archetypal Slime, either fully or partially. A slime being a gelatinous creature whose vital organs are stored in a core. As a slime, they are incredibly resistance towards all physical attacks and have a supremely malleable physique but will be inflicted with severe damage if their core is compromised.
 
 **Decision**
 
@@ -14115,7 +14241,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 726. Brimstone
+## 726. Brimstone Crag Flame
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -14123,7 +14249,7 @@
 
 **Description**
 
-> (Tag:infernal)Conjure and wield Brimstone Crag flames tempered by tortured souls' agony. Incomparably hot, incinerating everything and burning intangibles like souls.
+> (Tag:infernal)Allows the user to summon and control the Flames of the Brimstone Crag, crimson flames fueled by the souls of the damned that burn with insane heat. These flames are incredibly difficult to put out by mundane means and can even incinerate intagible entities and the mind. But also consumes a lot of energy.
 
 **Decision**
 
@@ -14246,7 +14372,7 @@
 
 **Description**
 
-> (Tag:fire)Transform into an Ifrit, a fire-born spirit. Cannot use water or water-based abilities as one, but fire abilities are much stronger with natural flame generation.
+> (Tag:deleted)(Tag:fire)Transform into an Ifrit, a fire-born spirit. Cannot use water or water-based abilities as one, but fire abilities are much stronger with natural flame generation.
 
 **Decision**
 
@@ -14263,7 +14389,7 @@
 
 **Description**
 
-> (Tag:draconic)(Tag:fire)(Tag:water)Transform into an Ifrit Sultan, ancient flame spirit ruling fire spirits with ancient-dragon-level power. Strengthens all fire abilities, disables cryo/hydrokinesis, and grants natural pyrokinesis plus fire immunity.
+> (Tag:deleted)(Tag:draconic)(Tag:fire)(Tag:water)Transform into an Ifrit Sultan, ancient flame spirit ruling fire spirits with ancient-dragon-level power. Strengthens all fire abilities, disables cryo/hydrokinesis, and grants natural pyrokinesis plus fire immunity.
 
 **Decision**
 
@@ -14794,7 +14920,7 @@
 
 **Description**
 
-> (Tag:healing)(Tag:infernal)Gain extreme regeneration regrowing limbs in seconds, fueled by others' blood rather than energy. More blood means more regeneration; a large cup restores near-death to peak.
+> (Tag:deleted)(Tag:healing)(Tag:infernal)Gain extreme regeneration regrowing limbs in seconds, fueled by others' blood rather than energy. More blood means more regeneration; a large cup restores near-death to peak.
 
 **Decision**
 
@@ -15711,7 +15837,7 @@
 
 **Description**
 
-> Makes you immune to negative mental effects while blood-drunk, trading most inhibitions for a large instinct boost.
+> (Tag:deleted)Makes you immune to negative mental effects while blood-drunk, trading most inhibitions for a large instinct boost.
 
 **Decision**
 
@@ -15881,7 +16007,7 @@
 
 **Description**
 
-> (Tag:fae)Lets you transform into a pixie at will, gaining flight, energy reserves, and agility at the cost of size and physical power.
+> (Tag:deleted)(Tag:fae)Lets you transform into a pixie at will, gaining flight, energy reserves, and agility at the cost of size and physical power.
 
 **Decision**
 
@@ -15996,7 +16122,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 835. Majin Physique
+## 835. Majin Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -16004,7 +16130,7 @@
 
 **Description**
 
-> (Tag:enhancer)Gives you a boneless, organless Majin body that freely morphs and regenerates from any piece larger than a walnut while you have energy. You gain greatly enhanced stats and can absorb others for a portion of their strength.
+> (Tag:enhancer)Allows you to temporarily turn into a kin of Majin Buu, while transformed your body is compromised of amorphous pink blob like flesh with no bones or organs, you can freely morph your body are regeneratively immortal as long a part of your body larger than a walnut remains and you have energy to fuel your regeneration. In addition, you possess greatly enhanced physical stats and the ability to absorb other people to gain a portion of their strength which will be added to this form.
 
 **Decision**
 
@@ -16064,7 +16190,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 839. Minotaur
+## 839. Minotaur Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -16072,7 +16198,7 @@
 
 **Description**
 
-> Lets you fully or partially transform into a minotaur, gaining massively enhanced strength, stamina, durability, and regeneration at the cost of inhibitions. Training improves control.
+> (Tag:transformation)Allows the user to take on the form of the Legendary Minatour, granting them tremendous strength, endurance and vitality in exchange for losing their inhibitions and greatly amplified impulses. In addition, while in this form they recover from wounds very quickly. With training the user may attain greater control over this form.
 
 **Decision**
 
@@ -16161,7 +16287,7 @@
 
 **Description**
 
-> Lets you conjure energy threads you control like limbs, with strength and number scaling with energy spent. Threads dissipate once detached from you.
+> (Tag:deleted)Lets you conjure energy threads you control like limbs, with strength and number scaling with energy spent. Threads dissipate once detached from you.
 
 **Decision**
 
@@ -16544,7 +16670,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 869. Iron Skin
+## 869. Iron Flesh
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -16552,7 +16678,7 @@
 
 **Description**
 
-> (Tag:earth)Reinforces your skin to metal-like toughness and mass, letting even a base human shrug off bats, small-caliber bullets, and survive car crashes. It can slow your movement.
+> (Tag:earth)Allows the user to reinforce their skin and flesh while increasing their toughness and density, making flesh resemble metal more than frail biology. Increasing the users durability and weight in exchange for hindering their mobility and speed. The more energy they expend, the tougher their flesh becomes.
 
 **Decision**
 
@@ -16671,7 +16797,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:transformation)(Tech) Lets you transform your body into any technology you understand, such as nanofiber muscles, weaponized prosthetics, or scanner eyes. Training can negate mass differences.
+> (Tag:bio)(Tag:tech)(Tag:transformation) Lets you transform your body into any technology you understand, such as nanofiber muscles, weaponized prosthetics, or scanner eyes. Training can negate mass differences.
 
 **Decision**
 
@@ -17134,7 +17260,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:transformation)(Tech) Lets you transform into a Galvanic Mechamorph that fuses with and upgrades technology proportional to your power.
+> (Tag:tech)(Tag:transformation) Lets you transform into a Galvanic Mechamorph that fuses with and upgrades technology proportional to your power.
 
 **Decision**
 
@@ -17720,7 +17846,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) You can build the technology of THE BAKERY. With enough time and resources, you can make assembly lines that compress universes into little balls for bowling, then turn every atom inside them into cookies for shipment across the multiverse.
+> (Tag:tech)(Tag:tinker) You can build the technology of THE BAKERY. With enough time and resources, you can make assembly lines that compress universes into little balls for bowling, then turn every atom inside them into cookies for shipment across the multiverse.
 
 **Decision**
 
@@ -17839,7 +17965,7 @@
 
 **Description**
 
-> (Tag:dark)(Tag:stealth)You can access the shadow-verse by sinking into shadows. Inside you can jump from shadow to shadow, bring people in and trap them with its monsters, or bring monsters out.
+> (Tag:dark)(Tag:deleted)(Tag:stealth)You can access the shadow-verse by sinking into shadows. Inside you can jump from shadow to shadow, bring people in and trap them with its monsters, or bring monsters out.
 
 **Decision**
 
@@ -18200,7 +18326,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 966. Blood Overdrive
+## 966. Extreme Overdrive
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -18208,7 +18334,7 @@
 
 **Description**
 
-> (Tag:blood)"Go beyond you" For 10 minutes all parameters are greatly increased and all regenerations amplified. Afterwards, all parameters and regenerations are greatly decreased for 24 hours. 5 day cooldown.
+> (Tag:blood)"Go beyond you" For 10 minutes all parameters are greatly increased, all regenerations are amplified. After the 10 minutes are up, all parameters and regenerations are greatly decreased for 24 hours. 5 Day cooldown.
 
 **Decision**
 
@@ -18603,7 +18729,7 @@
 
 **Description**
 
-> While in an active slot, you take no damage from anything below a certain level. Anything that would hurt no more than a light cut is ignored completely.
+> (Tag:deleted)While in an active slot, you take no damage from anything below a certain level. Anything that would hurt no more than a light cut is ignored completely.
 
 **Decision**
 
@@ -18671,7 +18797,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:nsfw)(Tag:transformation)(Noncon) You can turn into a hentai tentacle creature or manifest its tentacles at will. You resemble a ball with numerous tentacles that act as both limbs and reproductive organs.
+> (Tag:bio)(Tag:noncon)(Tag:nsfw)(Tag:transformation) You can turn into a hentai tentacle creature or manifest its tentacles at will. You resemble a ball with numerous tentacles that act as both limbs and reproductive organs.
 
 **Flagged in reports**
 
@@ -19363,7 +19489,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:tech)(Tag:tinker)(Tech)(Noncon) Tinker - Allows you to build technological constructs or items related to sexual events, such as aphrodisiacs, sexual instruments, contraceptives, etc.
+> (Tag:noncon)(Tag:nsfw)(Tag:tech)(Tag:tinker) Tinker - Allows you to build technological constructs or items related to sexual events, such as aphrodisiacs, sexual instruments, contraceptives, etc.
 
 **Decision**
 
@@ -19414,7 +19540,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:transformation)(Nsfw) Allows you to alter your genitals to your liking as long as the changes aren't absurd.
+> (Tag:nsfw)(Tag:transformation) Allows you to alter your genitals to your liking as long as the changes aren't absurd.
 
 **Decision**
 
@@ -19520,7 +19646,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tech) Video Travel allows you to slip into device screens and travel to other screened devices on the same network or wired together.
+> (Tag:movement)(Tag:tech) Video Travel allows you to slip into device screens and travel to other screened devices on the same network or wired together.
 
 **Decision**
 
@@ -19643,7 +19769,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build miniaturized versions of existing technology without losing quality and with reduced energy use, provided you already know how to build it.
+> (Tag:tech)(Tag:tinker) Allows you to build miniaturized versions of existing technology without losing quality and with reduced energy use, provided you already know how to build it.
 
 **Decision**
 
@@ -19660,7 +19786,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build scaled-up versions of existing technologies, such as hundred-meter warplanes, human-sized-shell cannons, or giant microwave death chambers.
+> (Tag:tech)(Tag:tinker) Allows you to build scaled-up versions of existing technologies, such as hundred-meter warplanes, human-sized-shell cannons, or giant microwave death chambers.
 
 **Decision**
 
@@ -19677,7 +19803,7 @@
 
 **Description**
 
-> (Tag:nature)(Tag:tech)(Tag:tinker)(Tech) Allows you to build nature-related contraptions that utilize, help, and benefit from it, such as Bio-Domes, efficient fertilizers, animal lures, solar panels, geothermal reactors, and terraforming equipment.
+> (Tag:nature)(Tag:tech)(Tag:tinker) Allows you to build nature-related contraptions that utilize, help, and benefit from it, such as Bio-Domes, efficient fertilizers, animal lures, solar panels, geothermal reactors, and terraforming equipment.
 
 **Decision**
 
@@ -19694,7 +19820,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build energy production and use contraptions, such as hyper-efficient solar panels and wind farms, microfusion, bio, hydro, and arc reactors.
+> (Tag:tech)(Tag:tinker) Allows you to build energy production and use contraptions, such as hyper-efficient solar panels and wind farms, microfusion, bio, hydro, and arc reactors.
 
 **Decision**
 
@@ -19711,7 +19837,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build industrialisation contraptions like factories, efficient production lines, autonomous drone workers, and assembly lines to build things for you at larger scale.
+> (Tag:tech)(Tag:tinker) Allows you to build industrialisation contraptions like factories, efficient production lines, autonomous drone workers, and assembly lines to build things for you at larger scale.
 
 **Decision**
 
@@ -19728,7 +19854,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build biology-augmenting contraptions like subdermal armour, biomonitors, hormone regulators, metal-bonded bone, and reinforced tendons and muscles.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build biology-augmenting contraptions like subdermal armour, biomonitors, hormone regulators, metal-bonded bone, and reinforced tendons and muscles.
 
 **Decision**
 
@@ -19745,7 +19871,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build nanotechnology contraptions like cell-altering nanobots, trauma-hardening nanomachines, machine-disrupting nanobots, nanocameras, and nanomachine clothes.
+> (Tag:tech)(Tag:tinker) Allows you to build nanotechnology contraptions like cell-altering nanobots, trauma-hardening nanomachines, machine-disrupting nanobots, nanocameras, and nanomachine clothes.
 
 **Decision**
 
@@ -19762,7 +19888,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tinker)(Tech) Allows you to build dimension-manipulating contraptions like pocket dimension generators, teleportation sealers, dimensional rams, interdimensional portals, unbreakable spatial barriers, and drawing energy from parallel dimensions.
+> (Tag:movement)(Tag:space)(Tag:tech)(Tag:tinker) Allows you to build dimension-manipulating contraptions like pocket dimension generators, teleportation sealers, dimensional rams, interdimensional portals, unbreakable spatial barriers, and drawing energy from parallel dimensions.
 
 **Decision**
 
@@ -19779,7 +19905,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:healing)(Tag:poison)(Tag:tech)(Tag:tinker)(Tech) Allows you to build medicine-related contraptions and production, such as poison-curing, health-bolstering, and other medicinal cures.
+> (Tag:bio)(Tag:healing)(Tag:poison)(Tag:tech)(Tag:tinker) Allows you to build medicine-related contraptions and production, such as poison-curing, health-bolstering, and other medicinal cures.
 
 **Decision**
 
@@ -19796,7 +19922,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build destruction-related contraptions like Unstable Matter Rockets, Disintegration Cannons, Black Hole Generators, and general Doomsday Devices, generally inspired by your abilities and traits.
+> (Tag:tech)(Tag:tinker) Allows you to build destruction-related contraptions like Unstable Matter Rockets, Disintegration Cannons, Black Hole Generators, and general Doomsday Devices, generally inspired by your abilities and traits.
 
 **Decision**
 
@@ -19813,7 +19939,7 @@
 
 **Description**
 
-> (Tag:command)(Tag:mental)(Tag:tech)(Tag:tinker)(Tech) Allows you to build mind-influencing and controlling contraptions like suggestion music, neuralyzers, mind control helmets, and mental reprogramming machines.
+> (Tag:command)(Tag:mental)(Tag:tech)(Tag:tinker) Allows you to build mind-influencing and controlling contraptions like suggestion music, neuralyzers, mind control helmets, and mental reprogramming machines.
 
 **Decision**
 
@@ -19830,7 +19956,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:time)(Tag:tinker)(Tech) Allows you to build time-related contraptions like aging grenades, time-dilated training rooms, time-stoppers, stasis barriers, and time-dilation FTL drives. This speciality is very expensive.
+> (Tag:tech)(Tag:time)(Tag:tinker) Allows you to build time-related contraptions like aging grenades, time-dilated training rooms, time-stoppers, stasis barriers, and time-dilation FTL drives. This speciality is very expensive.
 
 **Decision**
 
@@ -20004,7 +20130,7 @@
 
 **Description**
 
-> (Tag:gravity)(Tag:tech)(Tag:tinker)(Tech) Allows you to build gravity-manipulation technology like anti-gravity thrusters, Zero-G fields, gravity anchors, and weight training rooms. At this low rank, don't expect black hole projectors or gravitron crushers.
+> (Tag:gravity)(Tag:tech)(Tag:tinker) Allows you to build gravity-manipulation technology like anti-gravity thrusters, Zero-G fields, gravity anchors, and weight training rooms. At this low rank, don't expect black hole projectors or gravitron crushers.
 
 **Decision**
 
@@ -20021,7 +20147,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Entity technology such as Doomsday Drivers, Multiversal Travel, Time Bombs, and any Tinker specialisation from their universe.
+> (Tag:tech)(Tag:tinker) Allows you to build Entity technology such as Doomsday Drivers, Multiversal Travel, Time Bombs, and any Tinker specialisation from their universe.
 
 **Decision**
 
@@ -20030,7 +20156,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 1072. Tinker - One Punch Man
+## 1072. Tinker - Metal Knight
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -20038,7 +20164,7 @@
 
 **Description**
 
-> (Tag:kinetic)(Tech) Allows you to build and replicate Metal Knight's technology like mass-produced weapons, Drone Bodies, giant mechs, and large-scale drones, including Dragon Class Mechs with enough time.
+> (Tag:kinetic)(Tag:tech)Allows the user to design, modify and build technological constructs or contraptions by drawing inspiration from the technology of Metal Knight from One Punch Man and directly replicate his work. Such as mass producing weapons, Drone Bodies, giant mechs, large-scale drones and much, much more. You can even build Dragon Class Mechs if given enough time. Tinker abilities work as tech trees whose effectiveness and range scale with the users experience and skills, and they can also draw inspiration from the users other abilities and traits to incorporate into their tech trees.
 
 **Decision**
 
@@ -20055,7 +20181,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) - Allows you to build far more functional technology from scraps and easily jury-rig existing tech from subpar materials.
+> (Tag:tech)(Tag:tinker) - Allows you to build far more functional technology from scraps and easily jury-rig existing tech from subpar materials.
 
 **Decision**
 
@@ -20072,7 +20198,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Big Mountain Think Tank technologies including teleporters, modified monsters, pacification fields, sonic weaponry, and lobotomites.
+> (Tag:tech)(Tag:tinker) Allows you to build Big Mountain Think Tank technologies including teleporters, modified monsters, pacification fields, sonic weaponry, and lobotomites.
 
 **Decision**
 
@@ -20089,7 +20215,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build from Dr. Kuseno's knowledge base, including immensely powerful cyborg bodies scaling from city-block to continent-buster with enough time, testing, and resources.
+> (Tag:tech)(Tag:tinker) Allows you to build from Dr. Kuseno's knowledge base, including immensely powerful cyborg bodies scaling from city-block to continent-buster with enough time, testing, and resources.
 
 **Decision**
 
@@ -20170,7 +20296,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 1080. Garm Physique
+## 1080. Garm Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -20178,7 +20304,7 @@
 
 **Description**
 
-> (Tag:enhancer)You can transform into Garm or a Garm hybrid, gaining immense physical abilities and terrifying presence. Your teeth and claws tear even dimensional fabric, creating portals and breaking boundaries.
+> (Tag:enhancer)You are capable of transforming into Garm or a Hybrid at will, the Hound of Hel. While transformed, You possess immense physical abilities and a terrifying presence. In addition, your teeth and claws can tear apart anything, even the fabric of dimensions, allowing you to chew portals into existence and break dimensional boundaries.
 
 **Decision**
 
@@ -20195,7 +20321,7 @@
 
 **Description**
 
-> (Tag:spirit)(Tag:tech)(Tech) Allows you to conjure ghost ammunition for your weapons that mimics normal ammo but costs energy and disappears 1 second after hitting.
+> (Tag:spirit)(Tag:tech) Allows you to conjure ghost ammunition for your weapons that mimics normal ammo but costs energy and disappears 1 second after hitting.
 
 **Decision**
 
@@ -20212,7 +20338,7 @@
 
 **Description**
 
-> (Tag:spirit)(Tag:tech)(Tech) Allows you to conjure spectre ammunition from energy for held weapons, mimicking normal ammo. You can imbue them for more power and combine them with other abilities for special properties.
+> (Tag:spirit)(Tag:tech) Allows you to conjure spectre ammunition from energy for held weapons, mimicking normal ammo. You can imbue them for more power and combine them with other abilities for special properties.
 
 **Decision**
 
@@ -20229,7 +20355,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build gel-related technology like super lubricant, impact absorption gel, hardening gel, restraint gel, fire retardant gel, and gel bombs.
+> (Tag:tech)(Tag:tinker) Allows you to build gel-related technology like super lubricant, impact absorption gel, hardening gel, restraint gel, fire retardant gel, and gel bombs.
 
 **Decision**
 
@@ -20246,7 +20372,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Crystal-related technology like preservation crystals, self-repairing plates, high-capacity energy storage, and eventually crystal transmutation.
+> (Tag:earth)(Tag:tech)(Tag:tinker) Allows you to build Crystal-related technology like preservation crystals, self-repairing plates, high-capacity energy storage, and eventually crystal transmutation.
 
 **Decision**
 
@@ -20263,7 +20389,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Metal and Alloy-related technology like metal fabricators, wondrous alloys from mundane metals, superconductors, impossible-property metals, and metal arms and armour.
+> (Tag:earth)(Tag:tech)(Tag:tinker) Allows you to build Metal and Alloy-related technology like metal fabricators, wondrous alloys from mundane metals, superconductors, impossible-property metals, and metal arms and armour.
 
 **Decision**
 
@@ -20331,7 +20457,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tinker)(Tech) Makes you supernaturally good at designing, modifying, and building Vehicles, producing engineering marvels that cannot exceed your current world's level.
+> (Tag:movement)(Tag:tech)(Tag:tinker) Makes you supernaturally good at designing, modifying, and building Vehicles, producing engineering marvels that cannot exceed your current world's level.
 
 **Decision**
 
@@ -20348,7 +20474,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tinker)(Tech) Allows you to build vehicle-related technology like a tank-armoured sports car, all-terrain including air motorcycle, or hard-light-track train. But no Killdozers yet.
+> (Tag:movement)(Tag:tech)(Tag:tinker) Allows you to build vehicle-related technology like a tank-armoured sports car, all-terrain including air motorcycle, or hard-light-track train. But no Killdozers yet.
 
 **Decision**
 
@@ -20365,7 +20491,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tinker)(Tech) Allows you to build vehicle-related technology like space vessels, supersonic flying cars, weapons, hard-light shields, and borrowing ideas from weak minor tinker abilities.
+> (Tag:movement)(Tag:tech)(Tag:tinker) Allows you to build vehicle-related technology like space vessels, supersonic flying cars, weapons, hard-light shields, and borrowing ideas from weak minor tinker abilities.
 
 **Decision**
 
@@ -20382,7 +20508,7 @@
 
 **Description**
 
-> (Tag:movement)(Tag:tech)(Tag:tinker)(Tech) No vehicle overkill enough. Allows you to build any vehicle, from FTL starships and warp-drive motorcycles to goliath doomships, star-landing craft, or a dapper car.
+> (Tag:movement)(Tag:tech)(Tag:tinker) No vehicle overkill enough. Allows you to build any vehicle, from FTL starships and warp-drive motorcycles to goliath doomships, star-landing craft, or a dapper car.
 
 **Decision**
 
@@ -20399,7 +20525,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Makes you supernaturally good at designing, modifying, and building biological constructs. At this level, you can crossbreed and modify plants and create simple biology items like biomonitors.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Makes you supernaturally good at designing, modifying, and building biological constructs. At this level, you can crossbreed and modify plants and create simple biology items like biomonitors.
 
 **Decision**
 
@@ -20416,7 +20542,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build biology-altering technology like operating tables, shock-absorbent dense bones, regeneration-granting artificial hearts, seamless replacement limbs, and homunculi.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build biology-altering technology like operating tables, shock-absorbent dense bones, regeneration-granting artificial hearts, seamless replacement limbs, and homunculi.
 
 **Decision**
 
@@ -20433,7 +20559,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build biology-related constructs like homunculi vats, full biological overhauls, genetic alteration, scratch-built beings, and potent viruses.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build biology-related constructs like homunculi vats, full biological overhauls, genetic alteration, scratch-built beings, and potent viruses.
 
 **Decision**
 
@@ -20450,7 +20576,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build biology-related constructs like Cloning Vats, biological powers, cracking inherited-power genetics, full genetic overhauls, and sentient assimilating viruses.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build biology-related constructs like Cloning Vats, biological powers, cracking inherited-power genetics, full genetic overhauls, and sentient assimilating viruses.
 
 **Decision**
 
@@ -20467,7 +20593,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build biology-related constructs like decoding and granting scanned genetics-based abilities, scratch-building powerful creatures, and fabricating and assimilating Legendary rank and below biology abilities.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build biology-related constructs like decoding and granting scanned genetics-based abilities, scratch-building powerful creatures, and fabricating and assimilating Legendary rank and below biology abilities.
 
 **Decision**
 
@@ -20484,7 +20610,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build alchemy-related technology for reagents and potions like minor healing, stamina, toughening, or combat acids.
+> (Tag:tech)(Tag:tinker) Allows you to build alchemy-related technology for reagents and potions like minor healing, stamina, toughening, or combat acids.
 
 **Decision**
 
@@ -20501,7 +20627,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build alchemy-related technology like healing, stamina, energy, disease-curing, minor permanent-buff, explosive gas, and incendiary acid potions. Stronger consumers weaken effects and vice versa, and more potent potions need better materials.
+> (Tag:tech)(Tag:tinker) Allows you to build alchemy-related technology like healing, stamina, energy, disease-curing, minor permanent-buff, explosive gas, and incendiary acid potions. Stronger consumers weaken effects and vice versa, and more potent potions need better materials.
 
 **Decision**
 
@@ -20518,7 +20644,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build alchemy-related technology like body-altering, gunpowder, flesh-eating acid, Healing, mana, and Ironskin potions with notable potency. Stronger consumers weaken effects and vice versa, and more potent potions need better materials.
+> (Tag:tech)(Tag:tinker) Allows you to build alchemy-related technology like body-altering, gunpowder, flesh-eating acid, Healing, mana, and Ironskin potions with notable potency. Stronger consumers weaken effects and vice versa, and more potent potions need better materials.
 
 **Decision**
 
@@ -20535,7 +20661,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build alchemy-related technology like limb-restoring healing, mana-boosting, ultra-steroid, and Epic Tier physical-trait permanent-buff potions plus many reagents.
+> (Tag:tech)(Tag:tinker) Allows you to build alchemy-related technology like limb-restoring healing, mana-boosting, ultra-steroid, and Epic Tier physical-trait permanent-buff potions plus many reagents.
 
 **Decision**
 
@@ -20552,7 +20678,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build alchemy-related miracles with enough resources, from Panaceas, Elixirs, and Ichor to Elixirs granting Legendary rank physical traits.
+> (Tag:tech)(Tag:tinker) Allows you to build alchemy-related miracles with enough resources, from Panaceas, Elixirs, and Ichor to Elixirs granting Legendary rank physical traits.
 
 **Decision**
 
@@ -20569,7 +20695,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Augment and Implant technology limited at this level to replacement limbs, metal bone plating, camera eyes, and metal teeth. You can surgically install them.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Augment and Implant technology limited at this level to replacement limbs, metal bone plating, camera eyes, and metal teeth. You can surgically install them.
 
 **Decision**
 
@@ -20586,7 +20712,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Augment and Implant technology like enhanced camera eyes, subdermal armour, reinforced tendons, hormone regulators, and hidden blades and guns. You can surgically install them.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Augment and Implant technology like enhanced camera eyes, subdermal armour, reinforced tendons, hormone regulators, and hidden blades and guns. You can surgically install them.
 
 **Decision**
 
@@ -20603,7 +20729,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Augment and Implant technology like mechanical bones, full-body augments enough for Augmented (trait), combat augments, transforming robotic arms, and metabolism regulators. You could make Robocops or Astartes-lites.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Augment and Implant technology like mechanical bones, full-body augments enough for Augmented (trait), combat augments, transforming robotic arms, and metabolism regulators. You could make Robocops or Astartes-lites.
 
 **Decision**
 
@@ -20620,7 +20746,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Augment and Implant technology for full-body conversions into tank-flipping, bullet-dodging Cyborgs, fitting impossibly many implants into one body. Go build your Adam Smashers.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Augment and Implant technology for full-body conversions into tank-flipping, bullet-dodging Cyborgs, fitting impossibly many implants into one body. Go build your Adam Smashers.
 
 **Decision**
 
@@ -20637,7 +20763,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Augment and Implant technology to raise regular people to near-demigods, from brain supercomputers and time-dilating spines to million-ton-suplexing skeletons and laser eyes. Go build a Genos or Raiden.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Augment and Implant technology to raise regular people to near-demigods, from brain supercomputers and time-dilating spines to million-ton-suplexing skeletons and laser eyes. Go build a Genos or Raiden.
 
 **Decision**
 
@@ -20654,7 +20780,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Defence-related technology, at this level limited to reinforcing existing things plus basic shields and bulletproof glass.
+> (Tag:tech)(Tag:tinker) Allows you to build Defence-related technology, at this level limited to reinforcing existing things plus basic shields and bulletproof glass.
 
 **Decision**
 
@@ -20671,7 +20797,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Defence-related technology like sturdier protection constructs, limited fireproof coating, impact suits, EMP threading, and bulletproof fabric.
+> (Tag:tech)(Tag:tinker) Allows you to build Defence-related technology like sturdier protection constructs, limited fireproof coating, impact suits, EMP threading, and bulletproof fabric.
 
 **Decision**
 
@@ -20688,7 +20814,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Defence-related technology like shield projectors, reinforced chassis, bullet-ignoring skintight suits, elemental coatings, and highly durable machines.
+> (Tag:tech)(Tag:tinker) Allows you to build Defence-related technology like shield projectors, reinforced chassis, bullet-ignoring skintight suits, elemental coatings, and highly durable machines.
 
 **Decision**
 
@@ -20705,7 +20831,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Defence-related technology like city-covering forcefields, trauma-hardening cloth outfits, anti-teleport Spatial Locks, and elemental hyper-paint. With effort you could make a bicycle survive ocean depths, space, and volcanoes, or a phone survive nuclear war.
+> (Tag:tech)(Tag:tinker) Allows you to build Defence-related technology like city-covering forcefields, trauma-hardening cloth outfits, anti-teleport Spatial Locks, and elemental hyper-paint. With effort you could make a bicycle survive ocean depths, space, and volcanoes, or a phone survive nuclear war.
 
 **Decision**
 
@@ -20722,7 +20848,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build Defence-related technology like nigh-unbreakable space-time-bending forcefields, sun-resistant alloys, and nuclear-surviving suits. With time, resources, and experience, even gods cannot dent them.
+> (Tag:tech)(Tag:tinker) Allows you to build Defence-related technology like nigh-unbreakable space-time-bending forcefields, sun-resistant alloys, and nuclear-surviving suits. With time, resources, and experience, even gods cannot dent them.
 
 **Decision**
 
@@ -20739,7 +20865,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build ranged-weapon technology, at this level mostly mundane but supernaturally well-made pistols, snipers, bows, and slingshots.
+> (Tag:tech)(Tag:tinker) Allows you to build ranged-weapon technology, at this level mostly mundane but supernaturally well-made pistols, snipers, bows, and slingshots.
 
 **Decision**
 
@@ -20756,7 +20882,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build supernaturally efficient ranged weapons and ammo like steel-piercing revolvers and rudimentary railguns.
+> (Tag:tech)(Tag:tinker) Allows you to build supernaturally efficient ranged weapons and ammo like steel-piercing revolvers and rudimentary railguns.
 
 **Decision**
 
@@ -20773,7 +20899,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build supernaturally powerful gunpowder, electromagnetic, and laser weapons and ammo, each with tradeoffs, such as bolter-rivaling thermite pistols or Gustav-dwarfing cannons.
+> (Tag:tech)(Tag:tinker) Allows you to build supernaturally powerful gunpowder, electromagnetic, and laser weapons and ammo, each with tradeoffs, such as bolter-rivaling thermite pistols or Gustav-dwarfing cannons.
 
 **Decision**
 
@@ -20790,7 +20916,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build supernaturally powerful gunpowder, laser, plasma, and electromagnetic guns and ammo, from army-mowing machine guns and block-wiping blasters to city-busting cannons and tank-ripping scrap guns.
+> (Tag:tech)(Tag:tinker) Allows you to build supernaturally powerful gunpowder, laser, plasma, and electromagnetic guns and ammo, from army-mowing machine guns and block-wiping blasters to city-busting cannons and tank-ripping scrap guns.
 
 **Decision**
 
@@ -20807,7 +20933,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build god-rivaling ranged weapons limited only by resources and time, like space-ripping sniper rifles, nuclear-pistols, and Death Star-dwarfing cannons.
+> (Tag:tech)(Tag:tinker) Allows you to build god-rivaling ranged weapons limited only by resources and time, like space-ripping sniper rifles, nuclear-pistols, and Death Star-dwarfing cannons.
 
 **Decision**
 
@@ -20824,7 +20950,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build fortification technology like self-repairing walls, hidden turrets, proximity sensors, missile batteries, laser traps, and spatial locks. Tech only works attached to a large enough building or area.
+> (Tag:tech)(Tag:tinker) Allows you to build fortification technology like self-repairing walls, hidden turrets, proximity sensors, missile batteries, laser traps, and spatial locks. Tech only works attached to a large enough building or area.
 
 **Decision**
 
@@ -20841,7 +20967,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Resident Evil technology, specifically cultivating viruses like Tyrant, Uroboros, Progenitor, and parasites. It is time-intensive and can eventually remove side effects with much trial and error.
+> (Tag:bio)(Tag:tech)(Tag:tinker) Allows you to build Resident Evil technology, specifically cultivating viruses like Tyrant, Uroboros, Progenitor, and parasites. It is time-intensive and can eventually remove side effects with much trial and error.
 
 **Decision**
 
@@ -20858,7 +20984,7 @@
 
 **Description**
 
-> (Tag:space)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Aperture Science technology including turrets, portal guns, speed and jump gel, anti-fall boots, basic non-combat robots, and strong AI. Breadth over raw power.
+> (Tag:space)(Tag:tech)(Tag:tinker) Allows you to build Aperture Science technology including turrets, portal guns, speed and jump gel, anti-fall boots, basic non-combat robots, and strong AI. Breadth over raw power.
 
 **Decision**
 
@@ -20892,7 +21018,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:tech)(Tag:tinker)(Tech) (Nsfw) Allows you to research and build Taimanin technology like advanced prosthetics, genetic modification, basic cloning, augments, brainwashing, demonization, and lewd tech plus the basic sci-fi package.
+> (Tag:nsfw)(Tag:tech)(Tag:tinker) Allows you to research and build Taimanin technology like advanced prosthetics, genetic modification, basic cloning, augments, brainwashing, demonization, and lewd tech plus the basic sci-fi package.
 
 **Decision**
 
@@ -20909,7 +21035,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build cosmetics-related technology like hyper-realistic masks, machine beautification, holograms, beauty cream, and perfumes.
+> (Tag:tech)(Tag:tinker) Allows you to build cosmetics-related technology like hyper-realistic masks, machine beautification, holograms, beauty cream, and perfumes.
 
 **Decision**
 
@@ -20926,7 +21052,7 @@
 
 **Description**
 
-> (Tag:electric)(Tag:tech)(Tag:tinker)(Tech) Allows you to build electricity-related technology like Ultra Tesla coils and thunder-harnessing constructs, separate from magnetism.
+> (Tag:electric)(Tag:tech)(Tag:tinker) Allows you to build electricity-related technology like Ultra Tesla coils and thunder-harnessing constructs, separate from magnetism.
 
 **Decision**
 
@@ -20943,7 +21069,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Allows you to build dungeon-creation constructs, magical or technological, like bigger-inside rooms, indescrutable walls, dungeon-only traps, and utility rooms. Your dungeon needs an accessible entrance and plausible path to the core, tech only works inside, and inside tech is boosted.
+> (Tag:tech)(Tag:tinker) Allows you to build dungeon-creation constructs, magical or technological, like bigger-inside rooms, indescrutable walls, dungeon-only traps, and utility rooms. Your dungeon needs an accessible entrance and plausible path to the core, tech only works inside, and inside tech is boosted.
 
 **Decision**
 
@@ -20960,7 +21086,7 @@
 
 **Description**
 
-> (Tag:nature)(Tag:tech)(Tag:tinker)(Tech) Allows you to build sustenance-related constructs like efficient farms, water purifiers and condensers, vampire blood alternatives, food bars, consumable life-force alternatives, and plant light projectors. More encountered sustenance needs unlock more varied tech.
+> (Tag:nature)(Tag:tech)(Tag:tinker) Allows you to build sustenance-related constructs like efficient farms, water purifiers and condensers, vampire blood alternatives, food bars, consumable life-force alternatives, and plant light projectors. More encountered sustenance needs unlock more varied tech.
 
 **Decision**
 
@@ -21283,7 +21409,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Robotics technology, at this level only simple and mostly mundane robots like autonomous claw arms or butter-robots.
+> (Tag:summon)(Tag:tech)(Tag:tinker) Allows you to build Robotics technology, at this level only simple and mostly mundane robots like autonomous claw arms or butter-robots.
 
 **Decision**
 
@@ -21300,7 +21426,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Allows you to build Robotics technology like simple average-man-capable robots, gun-bots, up to B-1 Droids or B-2s with training.
+> (Tag:summon)(Tag:tech)(Tag:tinker) Allows you to build Robotics technology like simple average-man-capable robots, gun-bots, up to B-1 Droids or B-2s with training.
 
 **Decision**
 
@@ -21317,7 +21443,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Allows you to build complex capable robots like combat, maid, or worker bots, up to Sentry Bots, Executor Droids, or GLaDOS with mind and resources.
+> (Tag:summon)(Tag:tech)(Tag:tinker) Allows you to build complex capable robots like combat, maid, or worker bots, up to Sentry Bots, Executor Droids, or GLaDOS with mind and resources.
 
 **Decision**
 
@@ -21334,7 +21460,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Allows you to build powerful useful robots like army-wasting giants, moving castles, and dust-sized repair bots. Go build your Metal Gears.
+> (Tag:summon)(Tag:tech)(Tag:tinker) Allows you to build powerful useful robots like army-wasting giants, moving castles, and dust-sized repair bots. Go build your Metal Gears.
 
 **Decision**
 
@@ -21351,7 +21477,7 @@
 
 **Description**
 
-> (Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Allows you to build nearly any autonomous mechanical unit, from Metal Gear armies and ninja clans to human-like 100x-strong biorobots and nuke-proof superintelligent machines. Integrated other-branch Tinker tech is significantly boosted.
+> (Tag:summon)(Tag:tech)(Tag:tinker) Allows you to build nearly any autonomous mechanical unit, from Metal Gear armies and ninja clans to human-like 100x-strong biorobots and nuke-proof superintelligent machines. Integrated other-branch Tinker tech is significantly boosted.
 
 **Decision**
 
@@ -21576,7 +21702,7 @@
 
 **Description**
 
-> (Tag:alter)(Tag:dark)Pull on the Void Dimension to cause spatial disruptions in the material world. It inflicts massive devastation and damage in exchange for incredibly taxing energy expenditure.
+> (Tag:alter)(Tag:dark)(Tag:deleted)Pull on the Void Dimension to cause spatial disruptions in the material world. It inflicts massive devastation and damage in exchange for incredibly taxing energy expenditure.
 
 **Decision**
 
@@ -21610,7 +21736,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) This Tinker speciality lets you design, modify, and build technology related to acquiring materials.
+> (Tag:tech)(Tag:tinker) This Tinker speciality lets you design, modify, and build technology related to acquiring materials.
 
 **Decision**
 
@@ -21733,7 +21859,7 @@
 
 **Description**
 
-> (Tag:illusion)(Tag:spirit)(Noncon) Project sensations of actions onto someone in your line of sight without physically affecting them. You can project groping, licking, scratching, choking, burning, stabbing, hanging, etc., provided you could do those things without the ability.
+> (Tag:illusion)(Tag:noncon)(Tag:spirit) Project sensations of actions onto someone in your line of sight without physically affecting them. You can project groping, licking, scratching, choking, burning, stabbing, hanging, etc., provided you could do those things without the ability.
 
 **Flagged in reports**
 
@@ -22213,7 +22339,7 @@
 
 **Description**
 
-> (Tag:tech)(Tech) "The End of Machine" enforces "Kill Process" on any technology eclipsing Mundane Earth, forcing ruin upon it: chips torn apart, processors melted, chassis shredded, code mangled, and non-souls sent to oblivion. Potency scales with divergence from Mundane Earth tech and your power difference to the target, but even a normal person could down a spaceship with a glare. Can only affect technology and tech-based targets.
+> (Tag:tech) "The End of Machine" enforces "Kill Process" on any technology eclipsing Mundane Earth, forcing ruin upon it: chips torn apart, processors melted, chassis shredded, code mangled, and non-souls sent to oblivion. Potency scales with divergence from Mundane Earth tech and your power difference to the target, but even a normal person could down a spaceship with a glare. Can only affect technology and tech-based targets.
 
 **Flagged in reports**
 
@@ -22489,7 +22615,7 @@
 
 **Description**
 
-> (Tag:nature)(Tag:tech)(Tag:tinker)(Tech) Design, build, modify, and construct technology for creating and maintaining Arcologies, self-sufficient megastructures housing people as self-contained cities. Includes construction drones, self-recycling soil, maintenance robots, surveillance, farming, recyclers, and all else needed for function. Such technology only works when creating or inside an Arcology.
+> (Tag:nature)(Tag:tech)(Tag:tinker) Design, build, modify, and construct technology for creating and maintaining Arcologies, self-sufficient megastructures housing people as self-contained cities. Includes construction drones, self-recycling soil, maintenance robots, surveillance, farming, recyclers, and all else needed for function. Such technology only works when creating or inside an Arcology.
 
 **Decision**
 
@@ -22710,7 +22836,7 @@
 
 **Description**
 
-> (Tag:enhancer)(Tag:tech)(Tech) Overclock technology with your own energy to push it beyond limits. It performs better but burns durability faster and risks damage. More energy means greater boost and greater potential damage.
+> (Tag:enhancer)(Tag:tech) Overclock technology with your own energy to push it beyond limits. It performs better but burns durability faster and risks damage. More energy means greater boost and greater potential damage.
 
 **Decision**
 
@@ -22727,7 +22853,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Give technology you create or modify heavy redundancies, making it frustratingly hard to disable. You can make a fragile phone work flawlessly with shattered screen, exposed wires, water immersion, and half-melted chassis.
+> (Tag:tech)(Tag:tinker) Give technology you create or modify heavy redundancies, making it frustratingly hard to disable. You can make a fragile phone work flawlessly with shattered screen, exposed wires, water immersion, and half-melted chassis.
 
 **Decision**
 
@@ -22969,7 +23095,7 @@
 
 **Description**
 
-> (Tag:light)(Tag:movement)(Tag:recovery)(Tag:transformation)(Tech) Wield Neon Conduit powers with a mild physical boost. Absorb, generate, manipulate, emit, and briefly become Neon, greatly augmenting speed, and absorb Neon Light to augment regeneration. Conduit abilities use absorbed element, not your energy. Note: You do not move at or near light speed. You start with basics and must train for complex techniques.
+> (Tag:light)(Tag:movement)(Tag:recovery)(Tag:tech)(Tag:transformation) Wield Neon Conduit powers with a mild physical boost. Absorb, generate, manipulate, emit, and briefly become Neon, greatly augmenting speed, and absorb Neon Light to augment regeneration. Conduit abilities use absorbed element, not your energy. Note: You do not move at or near light speed. You start with basics and must train for complex techniques.
 
 **Decision**
 
@@ -23054,7 +23180,7 @@
 
 **Description**
 
-> (Tag:enhancer)(Tag:light)(Tag:recovery)(Tag:summon)(Tag:transformation)(Tech) Wield Video Conduit powers with a mild physical boost. Absorb artificial light from video displays to fuel Hard Light Constructs like weapons, armor, and temporary minions, angels, and demons, and with practice bend light for invisibility, absorbing Video to augment regeneration. Conduit abilities use absorbed element, not your energy. You start with basics and must train for complex techniques. Note: You can't pull people into Video worlds.
+> (Tag:enhancer)(Tag:light)(Tag:recovery)(Tag:summon)(Tag:tech)(Tag:transformation) Wield Video Conduit powers with a mild physical boost. Absorb artificial light from video displays to fuel Hard Light Constructs like weapons, armor, and temporary minions, angels, and demons, and with practice bend light for invisibility, absorbing Video to augment regeneration. Conduit abilities use absorbed element, not your energy. You start with basics and must train for complex techniques. Note: You can't pull people into Video worlds.
 
 **Decision**
 
@@ -23088,7 +23214,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:nsfw)(Nsfw)(Noncon) Induce lactation on targets in your line of sight, provided they are biologically capable.
+> (Tag:bio)(Tag:noncon)(Tag:nsfw) Induce lactation on targets in your line of sight, provided they are biologically capable.
 
 **Decision**
 
@@ -23275,7 +23401,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Tag:stealth)(Nsfw) Erect an aura around yourself and your partner making actions inside not perceived as sexual or indecent. You could have sex in public and no one would bat an eye.
+> (Tag:nsfw)(Tag:stealth) Erect an aura around yourself and your partner making actions inside not perceived as sexual or indecent. You could have sex in public and no one would bat an eye.
 
 **Decision**
 
@@ -23445,7 +23571,7 @@
 
 **Description**
 
-> (Tag:space)You hold an inner gate converting energy into elemental mana for varied elemental magic depending on aptitude.
+> (Tag:deleted)(Tag:space)You hold an inner gate converting energy into elemental mana for varied elemental magic depending on aptitude.
 
 **Decision**
 
@@ -23942,7 +24068,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Mech tech and large piloted armors. At this level, create basic mechs like construction exosuits or clunky mechs with standard armor and machine guns.
+> (Tag:tech)(Tag:tinker) Design, modify, and build Mech tech and large piloted armors. At this level, create basic mechs like construction exosuits or clunky mechs with standard armor and machine guns.
 
 **Decision**
 
@@ -23959,7 +24085,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Mech tech and large piloted armors. At this level, create proper combat-ready mechs, sleek agile briefly-flying types, armored low-mobility types, or easily-repaired modular ones. Can also design mech-only weaponry/modules based on your other abilities and traits.
+> (Tag:tech)(Tag:tinker) Design, modify, and build Mech tech and large piloted armors. At this level, create proper combat-ready mechs, sleek agile briefly-flying types, armored low-mobility types, or easily-repaired modular ones. Can also design mech-only weaponry/modules based on your other abilities and traits.
 
 **Decision**
 
@@ -23976,7 +24102,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Mech tech and large piloted armors. At this level, create powerful versatile mechs rivaling Knightmares, e.g. large mechs enduring missile barrages with street-demolishing cannons and guns. Can also design mech-only weaponry/modules based on your other abilities and traits.
+> (Tag:tech)(Tag:tinker) Design, modify, and build Mech tech and large piloted armors. At this level, create powerful versatile mechs rivaling Knightmares, e.g. large mechs enduring missile barrages with street-demolishing cannons and guns. Can also design mech-only weaponry/modules based on your other abilities and traits.
 
 **Decision**
 
@@ -23993,7 +24119,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Mech tech and large piloted armors. With enough resources and time, create skyscraper-sized esoteric energy-harnessing forcefield-protected Mecha with dozens of modules that withstand nuclear warfare and annihilate city blocks and cities with cannons.
+> (Tag:tech)(Tag:tinker) Design, modify, and build Mech tech and large piloted armors. With enough resources and time, create skyscraper-sized esoteric energy-harnessing forcefield-protected Mecha with dozens of modules that withstand nuclear warfare and annihilate city blocks and cities with cannons.
 
 **Decision**
 
@@ -24010,7 +24136,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Mech tech and large piloted armors. With resources, knowledge, and time, create your dream Mecha to shame Gundams, antimatter-powered Hadron cannons, planet-sized spacefaring mechs with Death Star cannons. Can also design mech-only weaponry/modules based on your other abilities and traits.
+> (Tag:tech)(Tag:tinker) Design, modify, and build Mech tech and large piloted armors. With resources, knowledge, and time, create your dream Mecha to shame Gundams, antimatter-powered Hadron cannons, planet-sized spacefaring mechs with Death Star cannons. Can also design mech-only weaponry/modules based on your other abilities and traits.
 
 **Decision**
 
@@ -24027,7 +24153,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tag:water)(Tech) Design, modify, and build Water-based tech, from dehydration guns, sprinklers, hydro cannons, and efficient irrigation up to 100-meter-radius water-ripping bombs and water-fueled engines, depending on skills, experience, and materials.
+> (Tag:tech)(Tag:tinker)(Tag:water) Design, modify, and build Water-based tech, from dehydration guns, sprinklers, hydro cannons, and efficient irrigation up to 100-meter-radius water-ripping bombs and water-fueled engines, depending on skills, experience, and materials.
 
 **Decision**
 
@@ -24044,7 +24170,7 @@
 
 **Description**
 
-> (Tag:air)(Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Air/atmosphere tech, from blow dryers, efficient turbines, wind bombs, flying machines, and blimps up to weather devices, tornado grenades, and vacuum bombs, depending on skills, experience, and materials.
+> (Tag:air)(Tag:tech)(Tag:tinker) Design, modify, and build Air/atmosphere tech, from blow dryers, efficient turbines, wind bombs, flying machines, and blimps up to weather devices, tornado grenades, and vacuum bombs, depending on skills, experience, and materials.
 
 **Decision**
 
@@ -24061,7 +24187,7 @@
 
 **Description**
 
-> (Tag:tech)(Tag:tinker)(Tag:transformation)(Tech) Design, modify, and build transformation tech, e.g. armor-donning belts, car-to-jet transformers, combining jets forming a mech, lion-pen, anti-transformation bands, and stylish mandatory themed armors harnessing exotic materials, depending on skills, experience, and materials.
+> (Tag:tech)(Tag:tinker)(Tag:transformation) Design, modify, and build transformation tech, e.g. armor-donning belts, car-to-jet transformers, combining jets forming a mech, lion-pen, anti-transformation bands, and stylish mandatory themed armors harnessing exotic materials, depending on skills, experience, and materials.
 
 **Decision**
 
@@ -24078,7 +24204,7 @@
 
 **Description**
 
-> (Tag:bio)(Tag:life)(Tag:summon)(Tag:tech)(Tag:tinker)(Tech) Design, modify, and build Ultrakill tech, specializing in robots from hyper-mobile units to mobile artillery to skyscraper-sized ones with overwhelming weapons and defenses. Built tech must be fueled primarily by Blood.
+> (Tag:bio)(Tag:life)(Tag:summon)(Tag:tech)(Tag:tinker) Design, modify, and build Ultrakill tech, specializing in robots from hyper-mobile units to mobile artillery to skyscraper-sized ones with overwhelming weapons and defenses. Built tech must be fueled primarily by Blood.
 
 **Decision**
 
@@ -25115,7 +25241,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 1369. Shogun Ceanatour
+## 1369. Shogun Ceanatour Form
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -25123,7 +25249,7 @@
 
 **Description**
 
-> (Tag:water)Transform into and maintain a Shogun Ceanatour or hybrid for energy: a massive bladed crustacean beast. Gain tough exoskeleton, large bladed arm-limbs, and underwater breathing/movement, but vulnerable when dry.
+> (Tag:water)Allows you to transform into and maintain the form of a Shogun Ceanatour, or a hybrid by expending energy. A Shogun Caenatour is a massive bladed crustacean-like beast. In the Ceanatour form, you are able to cover your body in an incredibly tough exoskeleton and transform their arms into large bladed limbs. You are also able to breathe and move underwater, but are vulnerable to being dry.
 
 **Decision**
 
@@ -25395,7 +25521,7 @@
 
 **Description**
 
-> (Tag:mental)(Tag:tech)(Tech) Manipulate any machine interface as if wired to your nerves and brain via physical contact.
+> (Tag:mental)(Tag:tech) Manipulate any machine interface as if wired to your nerves and brain via physical contact.
 
 **Decision**
 
@@ -25837,7 +25963,7 @@
 
 **Description**
 
-> Breach cameras, turrets, robots, and door panels from a distance without ever touching a terminal.
+> (Tag:tech)Breach cameras, turrets, robots, and door panels from a distance without ever touching a terminal.
 
 **Decision**
 
@@ -25939,7 +26065,7 @@
 
 **Description**
 
-> Speak with irresistible calm that ends mental breaks on the spot and steadies volatile colonists.
+> (Tag:mental)Speak with irresistible calm that ends mental breaks on the spot and steadies volatile colonists.
 
 **Decision**
 
@@ -25973,7 +26099,7 @@
 
 **Description**
 
-> Target player draws three cards. One blue mana for the most efficient draw spell ever printed.
+> (Tag:magic)Target player draws three cards. One blue mana for the most efficient draw spell ever printed.
 
 **Decision**
 
@@ -26109,7 +26235,7 @@
 
 **Description**
 
-> Polymorph an enemy into a clucking chicken that wanders helplessly for its turn.
+> (Tag:transformation)Polymorph an enemy into a clucking chicken that wanders helplessly for its turn.
 
 **Decision**
 
@@ -26296,7 +26422,7 @@
 
 **Description**
 
-> Hunter vision that highlights enemies, animals, traps, and salvage through the environment.
+> (Tag:sense)Hunter vision that highlights enemies, animals, traps, and salvage through the environment.
 
 **Decision**
 
@@ -26432,7 +26558,7 @@
 
 **Description**
 
-> Equip a defensive subroutine that hardens your disc against hostile code and viral attacks.
+> (Tag:tech)Equip a defensive subroutine that hardens your disc against hostile code and viral attacks.
 
 **Decision**
 
@@ -26602,7 +26728,7 @@
 
 **Description**
 
-> Lay finished railway track behind you as you walk, sleepers ballast and all, on any terrain that holds still.
+> (Tag:railway)Lay finished railway track behind you as you walk, sleepers ballast and all, on any terrain that holds still.
 
 **Decision**
 
@@ -26619,7 +26745,7 @@
 
 **Description**
 
-> Telekinetically true up any visible rails to a perfect gauge of your choosing, down to the millimetre.
+> (Tag:railway)Telekinetically true up any visible rails to a perfect gauge of your choosing, down to the millimetre.
 
 **Decision**
 
@@ -26653,7 +26779,7 @@
 
 **Description**
 
-> Slip between Earth and the border world Xen, stepping across like the Nihilanth shuffled you there.
+> (Tag:space)Slip between Earth and the border world Xen, stepping across like the Nihilanth shuffled you there.
 
 **Decision**
 
@@ -26670,7 +26796,7 @@
 
 **Description**
 
-> Exude the scent-command that turns nearby antlions into your obedient swarm.
+> (Tag:command)Exude the scent-command that turns nearby antlions into your obedient swarm.
 
 **Decision**
 
@@ -26721,7 +26847,7 @@
 
 **Description**
 
-> Store a full sprint's momentum, then launch yourself as an invincible supersonic projectile in a chosen direction until something very solid stops you. Charging takes a few seconds of uninterrupted running.
+> (Tag:kinetic)(Tag:movement)Store a full sprint's momentum, then launch yourself as an invincible supersonic projectile in a chosen direction until something very solid stops you. Charging takes a few seconds of uninterrupted running.
 
 **Decision**
 
@@ -26772,7 +26898,7 @@
 
 **Description**
 
-> Create a copy of a token, summon, or other expendable minion you own, identical down to its remaining duration. One copy per use.
+> (Tag:summon)Create a copy of a token, summon, or other expendable minion you own, identical down to its remaining duration. One copy per use.
 
 **Decision**
 
@@ -26891,7 +27017,7 @@
 
 **Description**
 
-> Inflict a mild itch on a target once per day. Somehow they always know it was you.
+> Inflict a mild itch on one target in sight, once per day. It lasts an hour and nothing short of magic cures it early; the victim always knows it was you, which is the price of the trick.
 
 **Decision**
 
@@ -27010,7 +27136,7 @@
 
 **Description**
 
-> Plant a jingle in someone's head for about an hour. They will hum it. Everyone will know why.
+> (Tag:mental)(Tag:sound)Plant a jingle in someone's head for about an hour. They will hum it. Everyone will know why.
 
 **Decision**
 
@@ -27044,7 +27170,7 @@
 
 **Description**
 
-> Give someone the hiccups for about a minute. No cure assists.
+> (Tag:debuff)Give someone the hiccups for about a minute. No cure assists.
 
 **Decision**
 
@@ -27061,7 +27187,7 @@
 
 **Description**
 
-> Your shoes squeak on command. Stealth is not an option while shod.
+> (Tag:sound)Your shoes squeak on command. Stealth is not an option while shod.
 
 **Decision**
 
@@ -27163,7 +27289,7 @@
 
 **Description**
 
-> Drive allies into a mass battle frenzy: greatly quickened strikes and movement for under a minute, then exhaustion. One chorus per battle; the drums remember.
+> (Tag:sound)Drive allies into a mass battle frenzy: greatly quickened strikes and movement for under a minute, then exhaustion. One chorus per battle; the drums remember.
 
 **Decision**
 
@@ -27367,7 +27493,7 @@
 
 **Description**
 
-> Erase yourself from one written record, memory, or contract across a whole world: every copy, every mind. It undoes nothing that happened, only all record and recall of it. One record-set per 30 days.
+> (Tag:mental)Erase yourself from one written record, memory, or contract across a whole world: every copy, every mind. It undoes nothing that happened, only all record and recall of it. One record-set per 30 days.
 
 **Decision**
 
@@ -27384,7 +27510,7 @@
 
 **Description**
 
-> While you look unblinkingly at a target, their powers stop working: quirks, and by extension most supernatural abilities below Divine rank, simply switch off. Blink and it lapses; dry eye is the occupational hazard.
+> (Tag:ocular)While you look unblinkingly at a target, their powers stop working: quirks, and by extension most supernatural abilities below Divine rank, simply switch off. Blink and it lapses; dry eye is the occupational hazard.
 
 **Decision**
 
@@ -27418,7 +27544,7 @@
 
 **Description**
 
-> Dissolve the boundaries between all souls in range into one gestalt consciousness, held or released at your decision. Anyone with sufficient sense of self can reject it.
+> (Tag:spirit)Dissolve the boundaries between all souls in range into one gestalt consciousness, held or released at your decision. Anyone with sufficient sense of self can reject it.
 
 **Decision**
 
@@ -27520,7 +27646,2149 @@
 
 **Description**
 
-> (Tech) Allows you to build the AWESOME Shop and AWESOME Sink wherever you settle, given materials and a 30-megawatt power feed for the Sink. The Sink recycles anything you feed it into FICSIT coupons, raw ores worth least, complex tech most, each further coupon costing progressively more feedstock. The Shop spends coupons on Satisfactory gacha entries (10 coupons per rarity level), building-part blueprints and customizations, and small shipments of consumables, equipment, and parts; pioneering awards and statues arrive with tickets attached. For more info: https://satisfactory.wiki.gg/wiki/AWESOME_Shop
+> (Tag:tech) Allows you to build the AWESOME Shop and AWESOME Sink wherever you settle, given materials and a 30-megawatt power feed for the Sink. The Sink recycles anything you feed it into FICSIT coupons, raw ores worth least, complex tech most, each further coupon costing progressively more feedstock. The Shop spends coupons on Satisfactory gacha entries (10 coupons per rarity level), building-part blueprints and customizations, and small shipments of consumables, equipment, and parts; pioneering awards and statues arrive with tickets attached. For more info: https://satisfactory.wiki.gg/wiki/AWESOME_Shop
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1511. Dragon of the Darkness Flame
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | YuYu Hakusho |
+
+**Description**
+
+> (Tag:dark)(Tag:draconic)(Tag:fire)(Tag:infernal)The Dragon of the Darkness Flame allows the user to summon black flames from the deepest depths of the Demonic Realm in the form of vicious dragons that incinerate anything in their path with tremendous destructive power. However, this power is so destructive and uncontrollable that it will burn the user too upon use and can even cause them to lose control over it or even turn on the user without sufficent control. However with sufficent mastery these side effects can be mitigated and overcomed.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1512. Searing Sunlight
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.9 | Rare | Generic |
+
+**Description**
+
+> (Tag:alter)(Tag:fire)(Tag:light)Allows the user to amplify the potency in their sensory range, turning natural sunlight into searing light that can set targets and large areas on fire. The more they expend, the larger the area they can affect and the more potent the sunlight they can amplify.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1513. Stoke
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Generic |
+
+**Description**
+
+> (Tag:alter)(Tag:fire)Allows you to increase the power and explosiveness of existing fires and fire sources in your sensory range. Such as turning a candle into a bonfire, or making a torchfire explode. The more you stoke a flame, the more energy you have to expend.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1514. Tundra
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Epic Battle Fantasy |
+
+**Description**
+
+> (Tag:ice)Allows the user to strike or stab the ground in order make ice blades and constructs of ice violently burst out of the ground, the power of the ice burst they unleash scales with the amount of power they struck the ground with.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1515. Big Brother
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Generic |
+
+**Description**
+
+> (Tag:divination)(Tag:mental)(Tag:sense)"He is watching” when activated, allows the user to sense all targets in a massive radius and allows them to see through the eyes of all sapient beings in their range. The default range is 500m which increases depending on the level of the users Management and Leadership Skills.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1518. Electrify
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.0 | Rare | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:electric)(Tag:martial)Allows the user to channel violent currents of electricity and lightning though their weapon, enhancing their destructive power and allowing them to electrocute targets on contact. This current conforms to the weapon it is channeled through, appearing sharp in bladed weapons while appearing blunt and heavy with bludgeons. The more energy they expend, the greater the amplification and current.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1519. Surge
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.8 | Elite | Generic |
+
+**Description**
+
+> (Tag:electric)Allows you to create and control powerful surges of electricity and lightning, allowing you shoot bolts of lightning, unleash currents of electricity like a certain sith lord, electrocute opponents on contact, etc. With training you can improve your control and accuracy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1522. Pitfall
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:earth)Allows the user to stomp on the ground to create pitfalls on the ground of anywhere within sensory range. The pitfalls are temporary and slowly close themselves.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1527. Ground Grasp
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:earth)Allows the user to unleash hands and arms from the earth that can burst out and grab, crush and strike their targets. The more energy they expend, the larger and stronger the hands are.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1528. Sand of Stagnation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:earth)Allows the user to conjure and control translucent sand that has the ability to slow down time on a target that they touch, the greater the surface area of a target they make contact with, the more the sands can slow them down. If you stop putting energy into it, the sands stop slowing targets down.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1530. Shadow Spike
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.9 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:dark)Allows the user to summon spikes and blades out of shadows and darkness in their sensory vision to impale their targets. The Shadows Spikes cannot exist in light. The more energy they expend, the stronger the spikes and blades and the more violently they can summon them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1531. Shadow Stranger
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:dark)(Tag:stealth)While Shadow Stranger is maintained, the users body and clothing absorbs all light and sound that comes into contact with them, making them appear as a living shadow and completely muffling all sounds they make with their physical body.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1532. Abyss Blade
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:dark)(Tag:martial)Allows the user to wreathe their weapon or fists in the Abyss, while this does not increase the destructive power of the weapon, Abyss has the ability to continously exhaust and drain energy on contact, allowing their weapons and equipment to more effectivelly cut through or defend against attacks while exhausting the Energy and Vitality of enemies upon contact. The more energy the user expends, the faster they exhaust.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1533. Shadow Crush
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:dark)(Tag:gravity)Allows the user to summon crushing attractive force through shadows and darkened surfaces they are in contact with, forcing the shadows to exert a powerful attractive force that crushes objects that contact with them and stops them from moving. The more energy they expend, the stronger the force.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1537. Greater Shapeshifting
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.5 | Epic | Generic |
+
+**Description**
+
+> (Tag:bio)(Tag:transformation)Allows the user to freely alter and morph their flesh to change their form and appearance at will, such as turning their arms into armored blades, changing their appearance completely, and shifting and altering their organs. At this level, the user can alter their body down to the cellular level(Not DNA), being able to freely shape their body to their will, granted that form that still maintain their vital functions and does not break the conservation of mass. Shapeshifted form can be maintained at a constant small energy cost or be made into their 'true' form by expending great amounts of energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1539. Blood Stain
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.8 | Common | Generic |
+
+**Description**
+
+> (Tag:divination)(Tag:life)While this ability is active, you are able to accurately sense and locate your blood anywhere, allowing you to do things such as mark something with your blood to track it, or find an enemy during the fight with your blood that they spilled on themselves.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1541. Snake Form
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:poison)(Tag:transformation)Allows the user to transform into a Snake or a Snake hybrid at will, granting them increased physical abilities, unnatural flexibility, cold blood, and the ability to generate their own venom that they can inject through their bite whose potency scales with their physical stats.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1545. Horse Form
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.5 | Common | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:transformation)Allows the user to transform into a horse or a horse hybrid at will, while transformed they have greater stamina and strength as well leg strength.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1546. Retrocognition
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:divination)Allows the user to view past events that occured in an area as if rewinding the video on a tape, the longer back an event on a place they are trying to view, the more energy they have to expend. However, they can only obtain visual information.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1547. Wicker
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Generic |
+
+**Description**
+
+> (Tag:fire)(Tag:nature)(Tag:summon)Allows the user to unleash branches, brambles and twine from their body and earthen surfaces that they can control to bind and restrain targets. In addition, they can set these wickers on fire at will in order to burn targets. With enough experience and skill, the user can even bind the wicker into a burning wicker man golem to fight on their side.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1548. Swarm
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:bio)(Tag:poison)(Tag:summon)Allows the user to summon and direct swarms of flying insects that can swarm, harass and attack your targets. By expending more energy, you can summon stronger insects that have venom they can inject into targets. The larger and stronge the swarm, the more energy you need to maintain it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1549. Blood Drink
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:life)(Tag:recovery)Allows the user to drain the lifeforce and vitality of others through biting them and drinking their blood, the amount of health you recover scales with the vitality of the target you drain.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1550. Physical Release
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:mental)Allows the user to release the mental restraints of their mind and brain, letting them use 100% of their capacity such as their physical exertion or metabolism. However, this ability does not protect them from the consequences of removing mental limits that exist for a reason.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1551. Teleporthrow
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.6 | Common | Generic |
+
+**Description**
+
+> (Tag:movement)Allows the user to conjure a glowing sphere in their hand that is roughly the same mass and size as a baseball, they can throw this ball and whatever surface it impacts, they will be teleported to. Only one ball may be conjured at a time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1552. Gravity Ray
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.7 | Rare | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to create a ray of condensed violent fields of gravity that they can unleash as a super heavy and dense beam that rips through objects. The more energy the user expends and the longer they charge for, the more powerful the beam will be.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1553. Absorption Blade
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:alter)Allows you conjure a blade of pure energy that is capable of absorbing elemental effects and assuming their characteristics and charging itself by absorbing them. It can slice a fireball in half and be charged with the fire element. Or break a sealing spell and temporarily gain sealing properties.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1555. Sense Weapon
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:sense)Allows the user to sense nearby weapons through walls and any obstacles like a rader, a weapon being an object that was created with the purpose of being used in combat or hurting. The more the user trains and the greater experience they have, the greater their range.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1558. Shufle
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.7 | Common | Generic |
+
+**Description**
+
+> (Tag:movement)Allows the user to swap their location with any living target they lay their eyes on, the stronger the opponent and the greater the distance, the more energy is consumed.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1559. Violent Repairs
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:recovery)(Tag:tech)Allows you to repair any machine through physical violence just like the Omnissiah intended. While this ability is active, the harder you strike a machine or a mechanical construct, the more repaired they become as the physical force of your attack converts into Repair Energy, don't question how. The amount of repair your strike deals is proportional to how much damage you would have dealt to the machine otherwise.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1560. Moonlight
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.3 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:dark)(Tag:light)Allows the user to conjure balls of pure moonlight that emits light with the exact properties of natural moonlight, in addition, when exposed to this light, the power of Dark abilities are amplified.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1561. Vermin bane
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Overlord |
+
+**Description**
+
+> (Tag:poison)A special ability developed to deal with Vermin and Insects specifically, allows the user to release aerosol poison from their hands that while doing virtually nothing to humanoid targets, is incredibly deadly and effective against vermins like Rats, Arachnids, Insects and Insectoids and beings which posess a similar physiology.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1562. Vanished Flames
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Generic |
+
+**Description**
+
+> (Tag:fire)(Tag:illusion)(Tag:stealth)"No sound, no memory." The Vanished Flames are flames without sound, light or even an energy signature, even the trained eye would struggle to spot it. A skilled user of the Vanished Flames can even hide the flame from all senses, leaving behind only the burn it inflicts, and the ash it leaves behind.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1563. Ricochet
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.0 | Rare | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:martial)By imbuing the weapon you are holding with Ricochet, whenever a projectile fails to pierce an intended target, it will bounce off the surface it impacts and ricochet towards them without losing speed. The amount of times a projectile can richochet scales with your marksmanship skill(Novice/None = 1, Intermediate = 2, Adept = 3 etc.)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1564. Snipe
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.2 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:martial)Allows you to buff your ranged weapon with Snipe, increasing the speed and accuracy of your next shot before having to be applied again. Charging Snipe on a weapon for longer amplifies the effects.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1565. Combo Shot
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:martial)Allows you to imbue your weapon with Combo Shot, creating a phantom duplicate of your next shot with the exact same properties and effect alongside your projectile. According to your Marksmanship skill, The amount of times a projectile can be duplicated can be increased(Novice/None = +1, Intermediate = +2, Adept = +3 etc.) however each duplicate takes more energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1566. Piercing Shot
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:martial)Allows you to imbue your Ranged Weapon with Piercing Shot, adding speed and increased penetrative power to your next shot, allowing to pierce physical obstacles and barriers easier.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1567. Sharpshooter of Reversal
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:martial)When Sharpshooter of Reversal is active, the next attack you unleash with your ranged weapon becomes a "Miracle". The shot will bend causality and luck in order to find it's way to the target, whether that is your target losing their footing and getting hit, or it ricocheting off a fallen leaf to still find its mark. The miracle bullet will somehow find it's mark, even if god himself cannot predict how.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1568. Blessing of Financial Assistance
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.2 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)Allows you to pray to, or ask the Heavenly God for financial assistance. The level of financial assistance you receive from the Heavenly God depends on affinity towards Holy, your Alignment and how much you are favored by the Heavenly Realm. You could ask for 5 dollars for a cup of coffee and be granted it easily, and if you are favored enough, you could even be blessed with a pouch of gold if you need it. The financial assistance provided by the Heavenly God is tax free, using this ability in short succession greatly reduces its effectiveness.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1569. Flirt Inert
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Generic |
+
+**Description**
+
+> (Tag:command)"See that door over there? Put the moves on it." Allows you to "flirt" with inanimate objects, that being letting your charm do the speaking instead of your hands or your other skills, depending on your charisma, flirting skills and general appeal, you could talk a door into opening, a security system into shutting down, or your sword into lasting just a little longer. They are still inanimate objects who cannot respond to your flirting and you will look stupid but it can work.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1570. Tantric Life Creator
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Generic |
+
+**Description**
+
+> (Tag:nsfw)(Tag:summon)"Greek god style." Allows you to "bring life" to inanimate materials by spilling your Semen onto them, and by "bringing them to life" that means turning them into golems. The amount of seed you need to animate a golem depends on your own Vitality and the quality of the material you are using. The power of the animated golems also scales with your vitality. If you do not have the right 'Equipment' to 'spill' 'seed' you can temporarily grow one using this ability.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1571. Supreme Blessing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.8 | Legendary | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:holy)Allows the user to grant a Supreme Blessing to a target by making contact and suffusing them with Holy Energy, however only one blessing may be applied to a target at a time and the duration of the blessing depends on the amount of energy the user expends. The blessings they can give are: Blessing of Genesis: Continuously applies Elite rank Purification and Regeneration on a target. Blessing of Saint: Greatly increases the targets Energy Output and Energy Regeneration. Blessing of Sentinel: Massively increases the targets Resilience and Resistance towards all magic and negative ailments. Blessing of Champion: Greatly augments all physical attributes of a target alongside their natural vitality and energy regeneration. Blessing of Exaltation: Temporary transforms the race of the target into an Angel(Rare) and grants them all related benefits for the duration.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1572. Sacred Purification
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:recovery)Allows you to bathe a target in Sacred Puriication, which purifies and purges all foreign agents and negative ailments from the target such as illness, curses, poison, etc. The scale and potency of the purification scales with the amount of energy expended.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1573. Scary Monsters
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.1 | Legendary | JoJo |
+
+**Description**
+
+> (Tag:bio)(Tag:enhancer)(Tag:transformation)Allows the user to wield the power of the stand of Scary Monsters, allowing them to turn themselves into a Dinosaur form that enhances their physical prowess and senses or letting them turn other living beings into Dinosaurs through physical contact such as turning flies into tiny velociraptors or turning an elephant into a T-Rex and even more different shapes with training. To transform another target into a Dinosaur the user must overpower them first. The greater and larger the target you transform, the more energy they have to expend. The dinosaurs they transform automatically acknowledge them as the alpha and leader but cannot be familiars.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1574. Gravity Bolt
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to unleash bolts and rays of gravitational energy that exerts great amounts of force and can press enemies down. The power of your gravity bolts scales with the amount of energy you expend.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1575. Gravity Bomb
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to unleash spheres of compressed gravitational energy that has the ability to explode into attractive force that either crushes targets or repelling force to unleash an explosion of gravity. The power of your gravity bombs scales with the amount of energy expended.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1576. Gravity Collapse
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to create large areas of extreme gravity in their line of sight, crushing all targets towards the ground with immense gravitational force. The amount of crushing force exerted scales with the amount of energy exerted.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1577. Orbit Barrier
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to create a barrier of gravitational energy around themselves that automatically works to shift projectiles and attacks away from them by flowing gravity around them like a current. The force of the barrier scales with the amount of energy you expend, but against attacks that are too strong, the force of the barrier may not be enough to divert them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1578. Gravity Knuckles
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:gravity)(Tag:martial)Allows the user to create spheres of gravity centered on their hands that amplify the power of their blows by making them heavier and denser. The power of the knuckles scales with the amount of energy you expend.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1579. Fall Away
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to create a large field of gravity around yourself that points away from you, making everything fall away from you. The more energy you expend, the larger an area you can affect.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1580. Sling
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:gravity)Allows the user to affect inanimate objects in their line of vision and imbue them with gravity energy in order to fling them with great speeds towards targets. The more energy you expend, the larger objects you can sling and the faster you can sling them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1581. Gravity Jail
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Highschool DxD |
+
+**Description**
+
+> (Tag:gravity)(Tag:ocular)The Magic Eye that Shackles, allows the user to create zones of high gravity in their line of sight to crush targets. The more energy they expand, the larger and stronger zones of gravity.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1582. Raging Fire
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:debuff)(Tag:enhancer)(Tag:fire)”A heart afire” Allows you to set yourself ablaze to greatly increase your strength and speed, this fire will damage your body continuously for as long as it is active and consume your energy too. The more you increase the intensity of the flames, the greater your Strength and Speed increase. Using this ability in tandem with any other Fire ability will greatly augment their power but those flames will also be able to hurt you.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1583. Burn
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | RWBY |
+
+**Description**
+
+> (Tag:enhancer)(Tag:fire)Burn allows the user to store energy from the hits they receive and then use that stored energy in the form of a flame like aura to increase the power of their physical strikes, with the enhancement being stronger the more hits they have taken. This ability does not decrease the amount of damage the user takes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1584. Shadow
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | RWBY |
+
+**Description**
+
+> (Tag:dark)(Tag:meta)(Tag:movement)Allows the user to create an inert shadow like clone of themselves while propelling themselves in any direction, leaving the clone behind in their place to take a hit for them or act as a distraction for a few seconds before dissipating. In addition, using an elemental ability in tandem with Shadow Leap changes the effect of the clone you leave behind. Fire: The clone explodes into a fireball after a moment. Water: The clone bursts into an explosion of mist after a moment. Ice: The clone bursts into shards of sharp ice after a moment. Electric: The shadow clone is electrified and electrocutes targets who come into contact with it. Earth: The shadow clone is replaced by a tough stone statue Wind: The path you dash in creates a shockwave that pushes targets away. Dark: The shadow clone acts like a dense sticky substance that can slow targets down. Light: The clone explodes into a burst of bright light that can blind enemies. Gravity: The range of the leap and its speed is greatly increased.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1585. Breathlessness
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:air)(Tag:buff)(Tag:movement)”In a single breath.” While this ability is active, the user is unable to breathe and their oxygen/air is rapidly depleted, in exchange their speed and agility are greatly enhanced by violent winds cloaking, allowing them to move at immense speeds for short bursts. In addition, when Breathlessness is active, the potency of all Air abilities are greatly amplified.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1586. Glyph
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.8 | Epic | RWBY |
+
+**Description**
+
+> (Tag:meta)(Tag:neutral)(Tag:summon)Allows you to conjure and control 2d circular Glyphs that can have a variety of effects depending on how they are used. What a Glyph is capable of depends on the class of the abilities it is slotted alongside. The effects of the Glyphs you wield scale with your energy output. Neutral: Glyphs act as solid platforms that can repel on contact. Electric: Glyphs act as ethereal sigils that electrocute on contact. Fire: Glyphs act as solid platforms that can denote into explosions or set targets that touch it aflame. Ice: Glyphs act as solid platforms that rapidly freeze targets on contact or can release ice shards. Earth: Glyphs act as durable solid surfaces that can unleash stone constructs connected to the sigil such as a wall or spikes. Gravity: Glyphs act as ethereal sigils that create repelling and attracting forces. Air: Glyphs act as ethereal sigils that can unleash bursts of wind or detonate into shockwaves. Water: Glyphs act as solid slippery platforms or unleash torrents of water. Light: Glyphs act as ethereal sigils that accelerate targets in contact with them. Dark: Glyphs act as ethereal sigils that can hold targets in place. Summon: Glyphs can be used to create temporary projections of monsters in the shape of opponents that have fought before to fight for them. Multi: Using more than 3 attributes at once will instead unleash bursts of raw energy from the Glyph.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1587. Spirit Gun
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | YuYu Hakusho |
+
+**Description**
+
+> (Tag:spirit)Spirit Gun allows you to draw upon your energy and soul and concentrate it in the tip of your finger before unleashing it as a powerful blast whose power scales with your energy output. But due to its sheer power, the Spirit Gun can only be used a limited amount of times per day depending on the user's mastery over it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1588. Spirit Sword
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | YuYu Hakusho |
+
+**Description**
+
+> (Tag:martial)(Tag:spirit)The Spirit Sword allows you to draw upon your energy and soul in order to create a formless sword of energy that with training, you can control the size and shape of. The power and sharpness of the sword scales with the amount of energy you expend. With enough training and mastery, you can evolve this ability into Dimensional Sword(Legendary Ability).
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1589. Dimensional Sword
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.2 | Legendary | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:space)(Tag:spirit)The Spirit Sword allows you to draw upon your energy and soul to create a powerful sword of energy in your hands that you can control the shape and size of. The power of the sword scales with the amount of energy you expend, and with enough energy the Dimensional Sword can cut apart virtually any material and even space to cut dimensions or travel short distances.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1590. Cellulose Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:bio)(Tag:kinesis)(Tag:nature)Allows the user to sense and exert control over Cellulose, allowing them to manipulate most plant life, paper, wood, hemp, fibers, cotton, etc. but cannot exert control over the components of cellulose. The more energy they expend, the greater their range and control. However, manipulating Cellulose that are a part of an animated being is exponentially harder and has far greater energy consumption, requiring the user to be substantially stronger than the target to be able to do it effectively.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1591. Nitrogen Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.6 | Legendary | Generic |
+
+**Description**
+
+> (Tag:air)(Tag:kinesis)(Tag:water)Allows the user to sense and exert control over the element of Nitrogen, letting them control Air with great power and precision and allows them to pull Nitrogen out of the air to from pure nitrogen gas and even freezing liquid nitrogen. However, manipulating Nitrogen atoms a part of living beings is exponentially harder and has far greater energy consumption, requiring the user to be substantially stronger than the target to be able to do it effectively.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1592. Phosphor Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:fire)(Tag:kinesis)(Tag:poison)Allows the user to sense and exert control over the element of Phosphor and form it's allotropes, allowing you to form and unleash White Phosphor, an incredibly poisonous and flammable compound as well as other Phosphor based martials. However, manipulating Phosphor atoms a part of living beings is exponentially harder and has far greater energy consumption, requiring the user to be substantially stronger than the target to be able to do it effectively.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1593. Chlorine Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:kinesis)(Tag:poison)Allows the user to sense and exert control over the element of Chlorine and it's compounds such as manipulating its base poisonous gas form, forming Hydrocloric Acid, controlling most Salt and Salt rocks, etc.. However, manipulating Chlorine atoms a part of living beings is exponentially harder and has far greater energy consumption, requiring the user to be substantially stronger than the target to be able to do it effectively.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1594. Calcium Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.9 | Elite | Generic |
+
+**Description**
+
+> (Tag:bio)(Tag:earth)(Tag:kinesis)Allows the user to sense and exert control over the element of Calcium and Calcium based materials such as bones, teeth, chalk, limestone, concrete, calcite, shells etc. as well as being able to form Calcite mid air. However, manipulating Calcium atoms a part of living beings is exponentially harder and has far greater energy consumption, requiring the user to be substantially stronger than the target to be able to do it effectively.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1595. Divine Healing Light
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.2 | Legendary | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:light)(Tag:recovery)Allows the user to heal a target by bathing them in Divine Healing Light, capable of healing any wound on any being that still breathes life. Effectiveness scales with the amount of energy expended and the stronger a target is compared to the user, the more energy they will need to heal them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1596. Divine Blessing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.7 | Mythical | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:holy)Allows the user to grant a Divine Blessing to a target by making contact and suffusing them with Holy Energy, however only one blessing may be applied to a target at a time and the duration of the blessing depends on the amount of energy the user expends. The blessings they can give are: Blessing of Micheal: Massively amplifies the physical prowess and combat ability of the target. Blessing of Uriel: Massively amplifies the Energy Output and Energy Regeneration of the target. Blessing of Gabriel: Massively amplifies the targets mental prowess and heals and protects their mind. Blessing of Raphael: Constantly applies Epic level Purification and Healing on the target. Blessing of Remiel: While this blessing is applied, if the target dies, they will be revived with most of their wounds healed. Cannot be applied on corpses. Blessing of Ascendance: Temporary transforms the race of the target into an Dominion(Epic) and grants them all related benefits for the duration.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1597. Fists of Wrath
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:martial)"Anger itself cloaks your hands" allows you to cloak your hands in pure Infernal energy to boost their destructive power. The more an enemy has hurt or damaged you, the more powerful the Fists of Wrath are against them. This buff against such targets fades over time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1598. Wrath Blast
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:infernal)"A surge of impossible rage." Allows the user to unleash a blast of pure destructive Infernal energy from their hands or mouth. But instead of being charged with energy regularly, Wrath Blast builds up charge the more damage you take from enemies, the more damage you take, the more powerful the blast is. Wrath charge depletes over time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1599. Wrathful Asura
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.6 | Epic | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:enhancer)(Tag:infernal)(Tag:recovery)"Too angry to die." The more damage you take without dying, the harder it is to kill you. Whenever you take damage, your Health Regeneration and Resilience increases, and this buff still remains even if you manage to heal yourself. But the damage you take has to come from an enemy that intends to kill you or cause grave harm. The maximum buff you can receive from Wrathful Asura scales with your physical abilities. This buff fades over time.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1600. Instrument of Wrath
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:summon)"Revengeance." Allows you to summon an Instrument of Wrath onto your hands which is a unique armament in the shape and form of a weapon that suits you and your masteries. However, the instrument of Wrath can only be summoned against an enemy you genuinely wish to kill or maim. The power of the Instrument is proportional to the Hatred and Rage you feel towards that target, and the weapon can only be used to harm that target and no others. Depending on the intensity of your wrath, the summoned weapon may be as weak as a common item and as strong as an Epic one. The weapon vanishes when you leave combat and can weaken or strengthen depending on your emotions.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1601. Undying Wrath
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:infernal)(Tag:recovery)"Unfinished business." When you are killed, you are revived at peak health with a temporary great boost to your physical abilities for 1 hour, after which you will return to being dead. Unless you manage to kill the one who killed you that is, if you manage to successfully to kill the one who killed you in that frame of time, you are revived for real.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1602. Sloth's Rest
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:recovery)"Sleep is the cure for all." Allows you to instantly fall asleep into an incredibly restful slumber that greatly amplifies your Health and Energy recovery, but you won't wake up from this sleep no matter what, even if you are stabbed until your Health and Energy are full or have slept for a maximum of 8 hours.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1603. Idle Recovery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:passive)(Tag:recovery)While not engaged in combat or using any abilities, your Health and Energy Regeneration speeds are greatly increased.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1604. Sloth's Immovable Apathy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:time)"Nobody can do anything." While standing still and not using any other abilities, a barrier is erected around you that slows down enemies and attacks the closer they get to you, but the moment you make any significant movement or use an ability, the effect vanishes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1605. Shackles of Envy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Generic |
+
+**Description**
+
+> (Tag:curse)(Tag:debuff)(Tag:infernal)"Drag them down to your own level." Allows you to inflict the curse of Envy to your target, the stronger the target is compared to you, the greater the effect the Curse has, which reduces their maximum energy output and by proxy decreasing the maximum amount of power they can exert with their abilities. Maintaining shackles costs energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1606. Indignant Envy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:meta)"Can't stand the superiority." When against an opponent stronger than you, all abilities that you use which match the elements of the abilities they use are empowered greatly and cost less energy to use.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1607. Ruinous Envy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Generic |
+
+**Description**
+
+> (Tag:curse)(Tag:debuff)(Tag:infernal)(Tag:meta)"Anything to see them fall." Allows you target an enemy in your line of sight that is stronger than you, by permanently sacrificing abilities and traits, you are able to inflict permanent curses onto them that decreases their physical powers and even seals off some of their abilities. The greater the rarity of the abilities and traits you sacrifice, the greater curses you can inflict. However, the stronger an opponent, the greater sacrifice you need to make to weaken them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1608. Blood Manipulation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:bio)(Tag:kinesis)(Tag:life)Allows the you to telekinetically control their own blood, however if you have no way to replenish the blood you've lost, you should probably be careful with this ability.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1609. Rage Rush
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:martial)"Ora! Ora! Ora!" Instead of taking energy to fuel this ability, the damage you take while it is active get stored as charge for this ability. By unleashing its charge, you receive a substantial boost to the speed and power of your punches proportional to the damage you received, allowing you to unleash a barrage of powerful strikes against your opponents. The charge fades over time if not taking damage from a real enemy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1610. Mighty Envy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:curse)(Tag:debuff)(Tag:infernal)"Muscles like yours." Allows you to inflict the curse of Envied Might onto targets in your line of sight, the stronger the physical abilities of a target in relation to you, the greater the reduction to their physical abilities the curse of envy inflicts. However, the curse also increases in energy expenditure the stronger they are.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1611. Envy Complex
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:growth)(Tag:passive)"Catch up, or fall behind." While Envy Complex is active, your training growth and development is amplified when training with people stronger than you are, capping out at 10x faster when training with someone immeasurably stronger than you are.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1612. Perfectionist Pride
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:enhancer)(Tag:passive)"Untouched brilliance." While you remain undamaged while actively engaged against an opponent, your physical abilities and energy output are greatly enhanced, but these buffs vanish the moment you take damage and this ability goes on a 24 hour cooldown.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1613. Triumphant Pride
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.3 | Elite | Generic |
+
+**Description**
+
+> (Tag:passive)(Tag:recovery)Whenever you defeat an enemy, whether that is killing or incapacitating them, you regain a portion of your energy and health depending on how strong they were compared to you. With providing a full refill if the opponent was considerably stronger than you.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1614. Royal Pride
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:command)(Tag:enhancer)"Undefeatable army for an undefeatable king." While active, all soldiers and people who serve under you and consider you their superior in your sensory range, their Physical Abilities and Energy Output are raised by an amount proportionally your own abilities. However, participating in the fight yourself or using any other ability will disable this effect.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1615. Light of Pride
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:light)(Tag:meta)"The brightest star outshines them all" while active, the Light of Pride allows you to create and control searing infernal light energy that you can shape into blitzing attacks, barriers, weapons, wings, etc. however, while Light of Pride is in an active ability slot, no other ability can be used.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1616. Sensual Whisper
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Generic |
+
+**Description**
+
+> (Tag:command)(Tag:infernal)(Tag:mental)"Speak to their inner wishes" allows you to imbue your words infernal enchanting energy, letting you influence those who hear your words and making them more susceptible to your commands the longer they hear you talk. The efficiency of this ability scales with your sexual appeal, the mental state of the target and your own charisma.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1617. Traitorous Lust
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Generic |
+
+**Description**
+
+> (Tag:command)(Tag:infernal)(Tag:mental)"The most dangerous feeling." Allows you to immobilize, paralyze or hinder a target's body depending on how sexually attracted to you they are. However, the effects may be lessened on stronger targets.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1618. Irresistible Lust
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.7 | Elite | Generic |
+
+**Description**
+
+> (Tag:command)(Tag:infernal)(Tag:mental)"Can you bear to hurt me?" Allows you to amplify your sexual appeal and attractiveness in an aura around you, causing others to get infatuated or distracted. However, this effect is very noticeable.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1619. Inescapable Lust
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Generic |
+
+**Description**
+
+> (Tag:command)(Tag:infernal)(Tag:mental)(Tag:nsfw)"Slave to the flesh." By having sexual intercourse with someone which ends in mutual sexual climax, you are able to brand them with the Mark of Lust, rendering them to be unable to refuse your orders.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1620. Gnawing Gluttony
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:martial)(Tag:recovery)"Take a bite." Allows you to enhance your teeth and jaws greatly in order to bite down on your opponents, eating the flesh of living creatures while Gnawing Gluttony is active restores your Energy Reserves proportional to how powerful the target was.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1621. Gluttonous Appetite
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:recovery)"Can't resist taking a bite out of everything." While Gluttonous Appetite is active, you are able to swallow and digest energy, Whether that is sucking on a power line to drink the electricity, catching an energy attack with your mouth, or huffing magical gas like a drug. Whatever energy you digest with this active restores your own energy reserves.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1622. Gluttonous Response
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:passive)(Tag:recovery)(Tag:spirit)"Flesh for Flesh" While Gluttony Response is active, any target that lands a physical attack on you will be bitten by spectral jaws on the limb they used to strike you with, the strength of the bite scales with your own physical abilities. If the jaws manage to swallow their flesh with the bite, the wound inflicted by the target will vanish.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1623. Ravenous Revenant
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.1 | Epic | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:spirit)(Tag:summon)"The ghosts of the starved." Allows you to summon and invoke powerful revenants made of countless maws and claws that will chase down your prey to tear them apart and devour them whole. But summoning Revenants consumes your hunger, starving the more powerful revenants you summon, and if you do not have enough satiety to supply the Revenants, they will gnaw on your insides as you summon them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1624. Staunch Patience
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:passive)"Turn the other cheek." While Patience is active, you cannot launch any attacks or retaliate against any attack, but in exchange, all your Defences and Resistances are massively enhanced. If you have attacked or knowingly inflicted harm in the last 24 hours, you cannot activate Patience.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1625. Patient Strike
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:holy)(Tag:martial)"A patient fist is a sure one." Using Patient Strike, you can enhance your next strike by charging Patient Strike, but while charging, you cannot use any other ability. Landing a physical strike after charging Patient Strike will imbue the strike with radiant holy energy that boosts its power. The longer you charge for, the more powerful the strike is, reaching maximum charge at 10 seconds. This ability does not consume energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1626. Immovable Patience
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.6 | Epic | Generic |
+
+**Description**
+
+> (Tag:enhancer)"The patience to see through any hardship." While active, the user is immobilized, but in exchange, their resilience is massively amplified, to the point where an attack that might have torn off their arm previously may only end up as a shallow cut. But in order to activate the ability, the user must have a calm and grounded mind.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1627. Tardy Sloth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:passive)(Tag:time)"The power to be lazy." while this ability is active, laying down and doing nothing slows down the world around you, allowing you to rest longer while wasting less time. Could also be used for planning but using any other ability while this ability is active makes it unusable.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1628. Unsung Humility
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Generic |
+
+**Description**
+
+> (Tag:enhancer)(Tag:passive)(Tag:stealth)"The might of the unsung hero." While no one can see you with Unsung Humility is active, all of your physical abilities are enhanced and the potency of all Stealth abilities and traits are amplified.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1629. Unknown Humility
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.7 | Rare | Generic |
+
+**Description**
+
+> (Tag:stealth)"Not every hero needs to be known." While active, Unknown Humility completely conceals your presences and energy signature, making you practically blend into the enviroment but does not do anything to make your invisible to imperceptible.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1630. Nil Humility
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:meta)(Tag:stealth)"There is nothing to you." While Nil Humility is active, your energy is completely sealed, making you functionally identical to a rock or nothing when it comes to sensing energy or energy based targeting.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1631. Humbleness
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.6 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:mental)(Tag:stealth)"A humble traveler without anything." While Humbleness is active, your presence is transformed into "Nothing Special", like a civilian or an unremarkable person, making it harder for others to point you out or recognize anything exceptional about you, that is until you do something exceptional like visibly using an ability or attacking someone.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1632. Serene Temper
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:mental)(Tag:recovery)"Like a steady river stream." While active, Serene Temper creates a holy aura centered around yourself that has the effect of shielding from and cleansing negative mental effects and interferences while promoting calm and mental stability for those inside it. The more energy you imbue into the ability, the more potent the aura is.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1633. Untouchable Temperance
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:mental)"The power to resist all temptation." While Untouchable Temperance is active, the user is able to overpower all forms of Control and Compulsion trying to affect them or anyone they are targeting with this ability.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1634. Temple of Benignitas
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:command)(Tag:holy)"The kindness of mercy." Allows the user to create a zone centered on themselves that prevents any inside from engaging in attacks or actions with the intent to harm others. The zone takes energy to maintain, the larger the zone and the more people it affects, the more energy is needed to maintain it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1635. Beneficence
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.9 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:recovery)While Considerate Kindness is active, the user emanates a holy aura around them that slowly heals and restores the health and energy of those in the aura's range, whether they are friend or foe.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1636. Magnanimity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:meta)"Fight not with violence but through conviction." While Magnanimity is active, all damage you would deal to a target instead saps their willpower and energy, pacifying them instead of inflicting any injuries onto them proportional to the damage the attack would have done to them without Mercy activated.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1637. Caritas
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:meta)"A flame that burns itself to warm others." While Sympathetic Charity is an ability slot, all abilities below Rare rank in rarity are amplified to Rare level. The more abilities are affected, the more energy Charity consumes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1638. Altruism
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.1 | Rare | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:holy)(Tag:recovery)"Charity at the cost of yourself." While active, you are able to unleash a holy aura around yourself that boosts the abilities and health regeneration of all allies affected by it, but the longer you keep it active, the weaker you become. The weakness caused by Sacrificial Charity can only can only be recovered over time through natural regeneration.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1639. Blood Donation
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.5 | Epic | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:life)(Tag:recovery)"To part with even one's own flesh." Allows you to sacrifice your own vitality and health in order to heal others and purge them of their ailments, any wound and affliction short of death itself can be cured as long as you have enough health to sacrifice. The effectiveness of Sacrificial Charity scales with the amount of vitality you expend and the power level of the target and the complexity of the injury or ailment.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1640. Due Diligence
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.7 | Common | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:mental)When activated, you are able to completely and utterly focus on and devote your attention into action, subject or topic. Allowing you commit to that subject such as studying for hours straight, getting into a fighting mindset etc.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1641. Tenacity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:enhancer)(Tag:mental)"In the face of hardship, diligence shall carry you forward." When Tenacity is slotted in, the more damaged and injured you are, the greater your defences and natural regeneration is. The effectiveness of this ability scales with your willpower and mental resilience.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1642. Chaste Purity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:recovery)"Pure, untouched, untainted." While active, Chaste Purity suffuses the users body with powerful holy energy that purges their body of all foreign agents such as curses, buffs, mental control, foreign energy, toxins, etc. the effectiveness of this ability scales with the users energy output. The stronger an influence the ability has to purge, the more energy it consumes.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1643. Inviolable Virtue
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Generic |
+
+**Description**
+
+> (Tag:holy)(Tag:meta)"Abstinence at its purest." Inviolable Virtue allows the user to create an immensely powerful and durable barrier of holy energy centered around themselves, but while this ability is active, the user cannot use any abilities or spells.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1644. Sanctify
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:holy)(Tag:meta)Adds the Holy attribute to all of the user's abilities and alters their effects slightly according to the Holy attribute for as long as it is active. Infernal abilities are instead replaced entirely with holy variants.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1645. Cero
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Bleach |
+
+**Description**
+
+> (Tag:dark)(Tag:spirit)Allows the user to condense their energy and spiritual energy together into a blast of energy that they can charge up and unleash as a powerful, destructive blast or beam. The power of the Cero they unleash scales with the amount of energy they expend and the longer they charge for.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1646. Hollowing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.3 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:dark)(Tag:necro)(Tag:spirit)(Tag:summon)Allows the user to corrupt the souls of those they kill and turn them into Hollows, ravenous evil spirits who become more powerful by eating humans and each other, with the potential to evolve and develop powerful abilities. Created Hollows are under the user's command but are not registered as familiars unless they reach the level of a Vasto Lorde.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1647. Prayer of Blessing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:buff)(Tag:holy)(Tag:meta)"God, please give my sword a good blessing." Allows you to ask the God of the Heavenly Realm beyond the veil of reality to bless any item you want, but how the item gets blessed, what effects it gets, and how strong it will be depend on the Heavenly God, though if you are tight enough with the big G, maybe they'll listen to your request exactly, maybe throw in something a little more. The effect of this ability depends on your affinity with the Heavenly Realm(Holy affinity), your affinity with the Heavenly God, your actions, how often you keep asking for assistance, and your behavior. You should probably start praying regularly to make the most of it. Trying to abuse this ability may result in punishment.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1648. Human Form
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.3 | Common | Generic |
+
+**Description**
+
+> (Tag:transformation)Allows the user to transform into a mundane Human or a Human Hybrid at will. Humans have no discernible advantage other than being Human.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1649. Lightning Logia
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.8 | Mythical | One Piece |
+
+**Description**
+
+> (Tag:electric)(Tag:transformation)Allows the user to freely conjure, control and transform into Lightning by expending energy while adopting the same weaknesses and vulnerabilities that electricity possesses, temporarily turning them into a Lightning Human. This power can also be used through and amplified by storm clouds.(A/N: Does not give the ability to control Electromagnetism)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1650. Mega Evolution
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Pokemon |
+
+**Description**
+
+> (Tag:enhancer)(Tag:summon)(Tag:transformation)Allows the user to expend their energy to grant the target Familiar a surge of energy that allows them to temporarily go beyond their regular limits and evolve into a(usually) more powerful form for as long as the user keeps supplying them energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1651. Miracle Care
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Chained Soldier |
+
+**Description**
+
+> (Tag:recovery)Allows the user to expend their own energy in order to encase unresisting targets in cocoons that heal them over time and restore their vitality. The stronger a target is, the more energy Miracle Care takes, and the longer it takes to recover them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1652. Golden Hour
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.2 | Legendary | Chained Soldier |
+
+**Description**
+
+> (Tag:time)Allows the user to strike a rather boisterous and excessive pose in order to pause time for 5 seconds or rewind it by 5 seconds. However, using this ability places immense strain on the body and consumes great amounts of energy.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1653. Ephemeral
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.4 | Legendary | Chained Soldier |
+
+**Description**
+
+> (Tag:life)(Tag:recovery)Allows the user to drain the vitality of living beings such as plants, animals, and people within a short range and store it inside themselves, allowing them to use the stored vitality to heal others or themselves. The rate of drain scales with the user's energy output.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1654. Chained Soldier Form
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Chained Soldier |
+
+**Description**
+
+> (Tag:enhancer)(Tag:meta)(Tag:transformation)Allows the user to transform into an empowered monstrous form by submitting a willing "Master" and borrowing their energy. In this form, all of their physical abilities are enhanced, and they gain an extra ability based on the ability of their "Master" that is between Uncommon and Elite rarity. Maintaining this form strains the user's body and consumes their stamina greatly. Once the transformation is dispelled, the "Master" is compelled to reward the User according to their inner desires, proportional to the service they rendered to them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1655. Eternal Chains
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.7 | Epic | Chained Soldier |
+
+**Description**
+
+> (Tag:buff)(Tag:enhancer)(Tag:summon)(Tag:transformation)Allows the user to transform a defeated or submitted target into their "Slave", which is done by the target performing an act of submission. The slave will gain a great boost to their physical abilities when under the command of the User, but whenever the Slave fulfills an order or mission, the User must reward them proportionally to their service. If this ability is used on a humanoid, the target will transform into an empowered version of themselves and will be under the same stipulations as above, but their transformation is temporary and consumes the User's energy to stay active and fuel their abilities. A slave can only be released in death.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 1656. Bad Apple!!
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.9 | Trash | Touhou |
+
+**Description**
+
+> (Tag:sound)Make something you focus on that could conceivably display a changing image or make sounds play Bad Apple.
 
 **Decision**
 

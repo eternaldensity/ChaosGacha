@@ -3,7 +3,7 @@ skill	1	Water Stream Crushing Rock	5.9	Epic	One Punch Man
 skill	2	Intermediate Cooking	2.3	Uncommon	Generic					
 skill	3	Iaijutsu	3.4	Rare	Generic					
 skill	4	Intermediate Acting	2.4	Uncommon	Generic					
-skill	5	Intermediate Shooting	2.2	Uncommon	Generic					
+skill	5	Intermediate Marksmanship	2.2	Uncommon	Generic					
 skill	6	Intermediate Hand-to-Hand Combat	2.5	Uncommon	Generic					
 skill	7	Intermediate Programming	2.1	Uncommon	Generic	REF				
 skill	8	Intermediate Mechanics	2.2	Uncommon	Generic					
@@ -33,7 +33,7 @@ skill	31	Intermediate Taming	2.1	Uncommon	Generic
 skill	32	Intermediate Pressure Points	3.8	Rare	Generic	REF				
 skill	33	Intermediate Massage	2.5	Uncommon	Generic					
 skill	34	Divine Gaming	7.0	Mythical	Generic					
-skill	35	Intermediate Driving	1.8	Common	Generic					
+skill	35	Intermediate Riding	1.8	Common	Generic					
 skill	36	Intermediate Leadership	2.7	Uncommon	Generic					
 skill	37	Intermediate Charisma	3.8	Rare	Generic					
 skill	38	Throwing	2.2	Uncommon	Generic					
@@ -50,7 +50,7 @@ skill	48	Intimidation	3.3	Rare	Generic
 skill	49	Novice Cooking	1.3	Common	Generic					
 skill	50	Wilderness Survival	2.4	Uncommon	Generic					
 skill	51	Novice Acting	1.4	Common	Generic					
-skill	52	Novice Shooting	1.6	Common	Generic					
+skill	52	Novice Marksmanship	1.6	Common	Generic					
 skill	53	Novice Hand-to-Hand Combat	1.5	Common	Generic					
 skill	54	Novice Programming	1.4	Common	Generic					
 skill	55	Novice Mechanics	1.1	Common	Generic					
@@ -67,14 +67,14 @@ skill	65	Novice Item Construction	2.1	Uncommon	Generic	REF
 skill	66	Novice Kama Sutra	1.5	Common	Generic					
 skill	67	Novice Taming	1.1	Common	Generic					
 skill	68	Novice Massage	1.2	Common	Generic					
-skill	69	Novice Driving	1.1	Common	Generic					
+skill	69	Novice Riding	1.1	Common	Generic					
 skill	70	Novice Leadership	2.4	Uncommon	Generic					
 skill	71	Novice Charisma	1.9	Common	Generic					
 skill	72	Novice Medicine	1.5	Common	Generic					
 skill	73	Adept Cooking	3.3	Rare	Generic					
 skill	74	Literacy	2.2	Uncommon	Generic	REF				
 skill	75	Adept Acting	3.4	Rare	Generic					
-skill	76	Adept Shooting	3.5	Rare	Generic					
+skill	76	Adept Marksmanship	3.5	Rare	Generic					
 skill	77	Adept Hand-to-Hand Combat	3.6	Rare	Generic					
 skill	78	Adept Programming	3.1	Rare	Generic					
 skill	79	Adept Mechanics	3.2	Rare	Generic					
@@ -91,14 +91,14 @@ skill	89	Adept Item Construction	4.9	Elite	Generic
 skill	90	Adept Kama Sutra	3.3	Rare	Generic					
 skill	91	Adept Taming	3.1	Rare	Generic					
 skill	92	Adept Massage	3.6	Rare	Generic					
-skill	93	Adept Driving	3.0	Rare	Generic					
+skill	93	Adept Riding	3.0	Rare	Generic					
 skill	94	Adept Leadership	4.2	Elite	Generic					
 skill	95	Adept Charisma	4.4	Elite	Generic					
 skill	96	Adept Medicine	4.1	Elite	Generic					
 skill	97	Expert Cooking	4.4	Elite	Generic					
 skill	98	Grooming	1.9	Common	Generic	REF				
 skill	99	Expert Acting	4.4	Elite	Generic					
-skill	100	Expert Shooting	4.6	Elite	Generic					
+skill	100	Expert Marksmanship	4.6	Elite	Generic					
 skill	101	Expert Hand-to-Hand Combat	4.5	Elite	Generic					
 skill	102	Expert Programming	4.1	Elite	Generic					
 skill	103	Expert Mechanics	4.2	Elite	Generic					
@@ -115,14 +115,14 @@ skill	113	Expert Item Construction	5.7	Epic	Generic
 skill	114	Expert Kama Sutra	4.5	Elite	Generic					
 skill	115	Expert Taming	4.1	Elite	Generic					
 skill	116	Expert Massage	4.0	Elite	Generic					
-skill	117	Expert Driving	4.0	Elite	Generic					
+skill	117	Expert Riding	4.0	Elite	Generic					
 skill	118	Expert Leadership	5.3	Epic	Generic					
 skill	119	Expert Charisma	5.2	Epic	Generic					
 skill	120	Expert Medicine	4.9	Elite	Generic					
 skill	121	Master Cooking	5.6	Epic	Generic					
 skill	122	Makeup	1.2	Common	Generic					
 skill	123	Master Acting	5.2	Epic	Generic					
-skill	124	Master Shooting	5.3	Epic	Generic	REF				
+skill	124	Master Marksmanship	5.3	Epic	Generic					
 skill	125	Master Hand-to-Hand Combat	5.5	Epic	Generic					
 skill	126	Master Programming	5.7	Epic	Generic					
 skill	127	Master Mechanics	5.8	Epic	Generic					
@@ -139,12 +139,12 @@ skill	137	Master Item Construction	6.3	Legendary	Generic
 skill	138	Master Kama Sutra	6.5	Legendary	Generic					
 skill	139	Master Taming	5.1	Epic	Generic					
 skill	140	Master Massage	5.5	Epic	Generic					
-skill	141	Master Driving	5.0	Epic	Generic					
+skill	141	Master Riding	5.0	Epic	Generic					
 skill	142	Master Leadership	5.8	Epic	Generic					
 skill	143	Master Charisma	5.6	Epic	Generic					
 skill	144	Master Medicine	5.7	Epic	Generic					
 skill	145	Grandmaster Cooking	6.6	Legendary	Generic					
-skill	146	Grandmaster Shooting	6.3	Legendary	Generic					
+skill	146	Grandmaster Marksmanship	6.3	Legendary	Generic					
 skill	147	Grandmaster Hand-to-Hand Combat	6.5	Legendary	Generic	REF				
 skill	148	Grandmaster Programming	6.9	Legendary	Generic					
 skill	149	Grandmaster Mechanics	6.7	Legendary	Generic					
@@ -161,7 +161,7 @@ skill	159	Grandmaster Item Construction	6.7	Legendary	Generic
 skill	160	Grandmaster Leadership	6.4	Legendary	Generic					
 skill	161	Grandmaster Medicine	6.5	Legendary	Generic					
 skill	162	Divine Cooking	7.3	Mythical	Generic					
-skill	163	Divine Shooting	7.4	Mythical	Generic					
+skill	163	Divine Marksmanship	7.4	Mythical	Generic					
 skill	164	Divine Hand-to-Hand Combat	7.7	Mythical	Generic					
 skill	165	Divine Programming	7.6	Mythical	Generic					
 skill	166	Divine Mechanics	7.5	Mythical	Generic					
@@ -370,6 +370,25 @@ skill	368	Weirding Way	8.5	Divine	Dune
 skill	369	Vulcan Mind Meld	8.3	Divine	Star Trek					
 skill	370	Hertza Haeon	8.4	Divine	Alita: Battle Angel					
 skill	371	Panzer Kunst	8.5	Divine	Alita: Battle Angel					
+skill	372	Novice Seamstering	1.4	Common	Generic					
+skill	373	Intermediate Seamstering	2.4	Uncommon	Generic					
+skill	374	Adept Seamstering	3.6	Rare	Generic					
+skill	375	Expert Seamstering	4.5	Elite	Generic					
+skill	376	Master Seamstering	5.4	Epic	Generic					
+skill	377	Grandmaster Seamstering	6.5	Legendary	Generic					
+skill	378	Divine Seamstering	8.2	Divine	Generic					
+skill	379	Novice Flexible Weapon Mastery	1.2	Common	Generic					
+skill	380	Intermediate Flexible Weapon Mastery	2.5	Uncommon	Generic					
+skill	381	Adept Flexible Weapon Mastery	3.4	Rare	Generic					
+skill	382	Expert Flexible Weapon Mastery	4.2	Elite	Generic					
+skill	383	Master Flexible Weapon Mastery	5.8	Epic	Generic					
+skill	384	Grandmaster Flexible Weapon mastery	6.5	Legendary	Generic					
+skill	385	Divine Flexible Weapon Mastery	7.3	Mythical	Generic					
+skill	386	Herbalism	2.2	Uncommon	Generic					
+skill	387	Frontflipping	0.3	Trash	Generic					
+skill	388	Self Temperance	2.7	Uncommon	Generic					
+skill	389	Decorum	1.7	Common	Generic					
+skill	390	Sparing	2.1	Uncommon	Generic					
 trait	1	Nothing Wrong Here	4.1	Elite	Generic					
 trait	2	Efficient Physique	2.7	Uncommon	Generic					
 trait	3	Hygienic	1.9	Common	Generic					
@@ -404,7 +423,7 @@ trait	31	Animal Lover	1.9	Common	Generic
 trait	32	Taming Specialist	2.6	Uncommon	Generic					
 trait	33	Bitch Breaker	2.9	Uncommon	Generic	REF				
 trait	34	Sunshine Charm	2.4	Uncommon	Generic					
-trait	35	Bad Boy/Girl Charm	2.4	Uncommon	Generic					
+trait	35	Maverick Charm	2.4	Uncommon	Generic					
 trait	36	I Know a Guy	5.0	Epic	Generic					
 trait	37	Serene Grace	3.4	Rare	Generic					
 trait	38	Voice	3.1	Rare	Generic					
@@ -450,8 +469,8 @@ trait	77	Durable	1.7	Common	Generic
 trait	78	Strong	1.8	Common	Generic					
 trait	79	Reservoir	2.8	Uncommon	Generic					
 trait	80	Breathless	2.1	Uncommon	Generic					
-trait	81	Red Tear	3.5	Rare	Generic					
-trait	82	Blue Tear	3.4	Rare	Generic					
+trait	81	Urgency	3.5	Rare	Generic					
+trait	82	Stalwart	3.4	Rare	Generic					
 trait	83	Magician	4.1	Elite	Generic					
 trait	84	Pugilist	4.4	Elite	Generic					
 trait	85	Esper	4.3	Elite	Generic					
@@ -480,13 +499,13 @@ trait	107	Iron Nerves	2.8	Uncommon	Generic
 trait	108	Smell the Magic	3.4	Rare	Generic					
 trait	109	One Size Fits All	1.0	Common	Generic	REF				
 trait	110	Salt Detection	0.1	Trash	Generic					
-trait	111	Commander	3.6	Rare	Generic					
+trait	111	Leader	3.6	Rare	Generic					
 trait	112	Healing... Fluids	3.7	Rare	Generic	REF				
 trait	113	Blessed Child	3.5	Rare	Generic					
 trait	114	Undeniable	3.9	Rare	Generic					
 trait	115	Aware	3.2	Rare	Generic					
 trait	116	Avian Ally	2.5	Uncommon	Generic					
-trait	117	Thick Skin	2.1	Uncommon	Generic					
+trait	117	Tough Skin	2.1	Uncommon	Generic					
 trait	118	Strong Legs	2.4	Uncommon	Generic					
 trait	119	Pyromaniac	4.8	Elite	Generic					
 trait	120	Cryonist	3.4	Rare	Generic					
@@ -548,7 +567,7 @@ trait	175	Soft Hugger	2.6	Uncommon	Generic
 trait	176	Boundless Stamina	4.4	Elite	Generic					
 trait	177	Lucky Sukebe	2.3	Uncommon	Generic					
 trait	178	Spirit Affinity	3.0	Rare	Generic					
-trait	179	Immortal Soul	4.9	Elite	Generic					
+trait	179	Resilient Soul	4.9	Elite	Generic					
 trait	180	Last Stand	3.5	Rare	Generic					
 trait	181	Lord Death of Murder Mountain	4.5	Elite	Generic					
 trait	182	Enhanced Strength	2.5	Uncommon	Generic					
@@ -560,9 +579,9 @@ trait	187	Vengeful	4.2	Elite	Generic
 trait	188	Masochism	4.5	Elite	Generic					
 trait	189	Demon Lord	4.4	Elite	Generic					
 trait	190	Item Warranty	3.5	Rare	Generic					
-trait	191	Hero Time	4.7	Elite	Generic					
+trait	191	Heroic Guardian	4.7	Elite	Generic					
 trait	192	In Time of Need	4.0	Elite	Generic					
-trait	193	Seamster	2.3	Uncommon	Generic					
+trait	193	Armorer	2.3	Uncommon	Generic					
 trait	194	Wrath Made Manifest	6.6	Legendary	Generic					
 trait	195	Pride King	6.6	Legendary	Generic					
 trait	196	Gluttonous Abyss	6.6	Legendary	Generic					
@@ -756,7 +775,7 @@ trait	383	Renown	2.4	Uncommon	Generic
 trait	384	Bureaucrat's Eye	2.2	Uncommon	Generic					
 trait	385	Legal Exemption	2.5	Uncommon	Generic					
 trait	386	Hoarder	3.7	Rare	Generic					
-trait	387	Avaricious Greed	7.2	Mythical	Generic					
+trait	387	Infinite Avarice	7.2	Mythical	Generic					
 trait	388	Blood Demon	5.4	Epic	Demon Slayer					
 trait	389	Progenitor Demon	6.9	Legendary	Demon Slayer					
 trait	390	Regenerative	4.7	Elite	Generic					
@@ -984,10 +1003,10 @@ trait	611	Style	4.2	Elite	Ultrakill
 trait	612	Acid Reflux	2.1	Uncommon	Generic					
 trait	613	Sober	1.8	Common	Generic					
 trait	614	Variable Gene	4.9	Elite	Generic	REF				
-trait	615	Firebending	5.1	Epic	Avatar					
-trait	616	Earthbending	5.2	Epic	Avatar					
-trait	617	Waterbending	6.2	Legendary	Avatar					
-trait	618	Airbending	5.8	Epic	Avatar					
+trait	615	Firebender	5.1	Epic	Avatar					
+trait	616	Earthbender	5.2	Epic	Avatar					
+trait	617	Waterbender	6.2	Legendary	Avatar					
+trait	618	Airbender	5.8	Epic	Avatar					
 trait	619	Hypertrophic Mechanic	4.4	Elite	Generic					
 trait	620	Item Hypertrophy	5.3	Epic	Generic					
 trait	621	Super Sniffer	5.4	Epic	Demon Slayer					
@@ -1090,6 +1109,49 @@ trait	717	Eywa Communion	9.0	Transcendent	James Cameron's Avatar
 trait	718	Mentat	8.7	Divine	Dune					
 trait	719	Bene Gesserit Conditioning	8.8	Divine	Dune					
 trait	720	Canis Companion	2.6	Uncommon	Generic					
+trait	721	Concealed Carry	2.0	Uncommon	Generic					
+trait	722	Animal Understanding	2.3	Uncommon	Generic					
+trait	723	Open Carry License	1.7	Common	Generic					
+trait	724	Technician	4.2	Elite	Generic					
+trait	725	Sparda	6.7	Legendary	Devil May Cry					
+trait	726	Future Fog	2.7	Uncommon	Generic					
+trait	729	Seniority	2.7	Uncommon	Generic					
+trait	730	Equine Equity	2.0	Uncommon	Generic					
+trait	732	Xenophile	4.3	Elite	Generic					
+trait	734	Newton	2.5	Uncommon	Generic					
+trait	735	E Pluribus Unum	5.7	Epic	Generic					
+trait	736	Arousal Arousal	2.6	Uncommon	Generic					
+trait	737	Eternal Youth	2.9	Uncommon	Generic					
+trait	738	Nutcracker	2.8	Uncommon	Generic					
+trait	739	Minion Master	2.5	Uncommon	Generic					
+trait	740	Kaiju Commander	3.4	Rare	Generic					
+trait	741	Friendship is Magic	4.7	Elite	Generic					
+trait	742	Sage Time	2.8	Uncommon	Generic					
+trait	743	Voyeur	2.0	Uncommon	Generic					
+trait	744	Mental Acuity	1.7	Common	Generic					
+trait	745	Robust Brain	2.6	Uncommon	Generic					
+trait	746	Smart	2.5	Uncommon	Generic					
+trait	747	Robin Hood	3.2	Rare	Generic					
+trait	748	Fashionista	3.5	Rare	Generic					
+trait	749	Sharpshooter	4.5	Elite	Generic					
+trait	750	Sniper	2.8	Uncommon	Generic					
+trait	751	Deadeye	5.2	Epic	Generic					
+trait	752	Thematic Magnetism	4.2	Elite	Generic					
+trait	753	Lazy Sloth	2.4	Uncommon	Generic					
+trait	754	Patient Wait	2.7	Uncommon	Generic					
+trait	755	Tempered Soul	3.1	Rare	Generic					
+trait	756	Kind Soul	2.2	Uncommon	Generic					
+trait	757	Sedulous	4.5	Elite	Generic					
+trait	758	Bulletproof	3.5	Rare	Generic					
+trait	759	Repentance	4.4	Elite	Generic					
+trait	760	Apostasy	4.4	Elite	Generic					
+trait	761	Royal Authority	5.0	Epic	Generic					
+trait	762	Within Comprehension	3.7	Rare	Generic					
+trait	763	Incomprehension	2.5	Uncommon	Generic					
+trait	764	Explosion Mechanic	2.1	Uncommon	Generic					
+trait	765	Indignation	4.6	Elite	Generic					
+trait	766	Jolly Cooperation	3.5	Rare	Generic					
+trait	767	High Human	5.5	Epic	Generic					
 familiar	1	ORT	9.8	Transcendent	Fate	REF				
 familiar	2	Blair	4.3	Elite	Soul Eater					
 familiar	3	Overgrown Rover	6.7	Legendary	One Punch Man					
@@ -1105,7 +1167,7 @@ familiar	12	A big rat	0.3	Trash	Generic
 familiar	13	Paisley Park	4.0	Elite	JoJo					
 familiar	14	Giffany	2.8	Uncommon	Gravity Falls					
 familiar	15	Dimple	5.5	Epic	Mob Psycho					
-familiar	16	Observer	2.4	Uncommon	Generic					
+familiar	16	Observers	2.4	Uncommon	Generic					
 familiar	17	Plague Bringer Goliath	6.5	Legendary	Calamity Mod					
 familiar	18	Immortal Snail	1.0	Common	Generic					
 familiar	19	Manticore	3.2	Rare	Generic					
@@ -1135,7 +1197,7 @@ familiar	42	Rayquaza	6.7	Legendary	Pokemon
 familiar	43	Garchomp	4.2	Elite	Pokemon					
 familiar	44	Zoroark	3.5	Rare	Pokemon					
 familiar	45	Haspid	4.1	Elite	Hota					
-familiar	46	Griffon	2.4	Uncommon	Hota					
+familiar	46	Griffons	2.4	Uncommon	Hota					
 familiar	47	Tohru	7.4	Mythical	Kobayashi					
 familiar	48	Quetzalcoatl	7.8	Mythical	Kobayashi					
 familiar	49	The Golem Core	3.6	Rare	Generic					
@@ -1160,13 +1222,13 @@ familiar	67	Brown Bear	1.0	Common	Generic
 familiar	68	Undead Army	4.2	Elite	Generic					
 familiar	69	Cottonmouth	0.6	Trash	Generic					
 familiar	70	Goblin	1.2	Common	Generic	REF				
-familiar	71	Wyvern	2.3	Uncommon	Generic					
+familiar	71	Hellkite Wyvern	2.3	Uncommon	Generic					
 familiar	72	Dire Wolf	1.5	Common	Generic					
-familiar	73	Hellhound	2.1	Uncommon	Generic					
+familiar	73	Hellhound Pack	2.1	Uncommon	Generic					
 familiar	74	Cerberus	3.2	Rare	Helltaker					
 familiar	75	Crow	0.8	Trash	Generic					
 familiar	76	Ditto	3.8	Rare	Pokemon	REF				
-familiar	77	Desert Elemental	3.6	Rare	Calamity Mod					
+familiar	77	Desert Elementals	3.6	Rare	Calamity Mod					
 familiar	78	Storm Elemental	3.3	Rare	Calamity Mod					
 familiar	79	Cavern Elemental	3.1	Rare	Calamity Mod					
 familiar	80	Brimstone Elemental	4.4	Elite	Calamity Mod					
@@ -1176,7 +1238,7 @@ familiar	83	Shark	0.4	Trash	Generic
 familiar	84	Schrodinger's cat	1.7	Common	Generic					
 familiar	85	Aegislash	3.2	Rare	Pokemon					
 familiar	86	Poltergeist	2.7	Uncommon	Generic					
-familiar	87	Wraith	2.1	Uncommon	Generic					
+familiar	87	Shadow Stalker	2.1	Uncommon	Generic					
 familiar	88	Lupusregina Beta	4.0	Elite	Overlord					
 familiar	89	Solution Epsilon	4.1	Elite	Overlord					
 familiar	90	Entoma Zeta	3.2	Rare	Overlord					
@@ -1197,7 +1259,7 @@ familiar	104	Mahoraga	6.3	Legendary	Jujutsu Kaisen
 familiar	105	Power	5.8	Epic	Chainsaw Man					
 familiar	106	Bat Devil	3.7	Rare	Chainsaw Man					
 familiar	107	Pochita	6.6	Legendary	Chainsaw Man					
-familiar	108	Igris	4.5	Elite	Solo Leveling					
+familiar	108	Igris the Blood Red	4.5	Elite	Solo Leveling					
 familiar	109	Iron	3.7	Rare	Solo Leveling					
 familiar	110	Tusk	4.2	Elite	Solo Leveling					
 familiar	111	Bladewolf	5.8	Epic	Metal Gear					
@@ -1244,7 +1306,7 @@ familiar	151	King Nothing	2.5	Uncommon	JoJo
 familiar	152	Spider Demon Mother	3.8	Rare	Demon Slayer					
 familiar	153	Muzan	5.9	Epic	Demon Slayer					
 familiar	154	Mukago	3.6	Rare	Demon Slayer					
-familiar	155	Daki	4.0	Elite	Demon Slayer	REF				
+familiar	155	Gyutaro and Daki	4.0	Elite	Demon Slayer					
 familiar	156	Nakime	5.1	Epic	Demon Slayer					
 familiar	157	Kokushibo	4.6	Elite	Demon Slayer					
 familiar	158	Douma	4.2	Elite	Demon Slayer					
@@ -1293,11 +1355,11 @@ familiar	200	Libra	3.4	Rare	Fairy Tail
 familiar	201	Stray Cat	2.0	Uncommon	JoJo					
 familiar	202	Ship	4.8	Elite	Ben 10					
 familiar	203	Zs Skayr	6.7	Legendary	Ben 10	REF				
-familiar	204	Vulpimancer	3.5	Rare	Ben 10					
+familiar	204	Vulpimancers	3.5	Rare	Ben 10					
 familiar	205	Null Guardians	4.0	Elite	Ben 10					
 familiar	206	Herbie	1.2	Common	The Love Bug					
 familiar	207	Iron Golem	2.8	Uncommon	Hota					
-familiar	208	Diamond Golem	4.1	Elite	Hota					
+familiar	208	Diamond Golems	4.1	Elite	Hota					
 familiar	209	Regirock	4.6	Elite	Pokemon					
 familiar	210	Regice	4.9	Elite	Pokemon					
 familiar	211	Registeel	4.3	Elite	Pokemon					
@@ -1369,7 +1431,7 @@ familiar	276	Kaguya Otsutsuki	9.0	Transcendent	Naruto
 familiar	277	Renamon	2.8	Uncommon	Digimon					
 familiar	278	Taomon	3.9	Rare	Digimon					
 familiar	279	Skullgreymon	3.7	Rare	Digimon					
-familiar	280	Golem Worker	2.3	Uncommon	Generic					
+familiar	280	Golem Workers	2.3	Uncommon	Generic					
 familiar	281	Lilithmon	4.6	Elite	Digimon					
 familiar	282	Shademon	2.6	Uncommon	Digimon					
 familiar	283	Eyesmon	4.7	Elite	Digimon					
@@ -1691,6 +1753,65 @@ familiar	598	Biotic Vanguard	4.6	Elite	Mass Effect
 familiar	599	Blooded Yautja	4.9	Elite	Predator					
 familiar	600	Arcanaloth	5.4	Epic	DnD					
 familiar	601	Quetzalcoatl the Wizard	6.1	Legendary	Q-UP					
+familiar	602	Scarecrow Farmers	4.1	Elite	Generic					
+familiar	603	Diancie	7.8	Mythical	Pokemon					
+familiar	604	Living Armor	1.5	Common	Generic					
+familiar	605	Typewriter Monkey	1.5	Common	Generic					
+familiar	606	Princess Celestia	6.2	Legendary	My Little Pony					
+familiar	607	Princess Luna	6.1	Legendary	My Little Pony					
+familiar	608	Rarity	3.8	Rare	My Little Pony					
+familiar	609	Fluttershy	3.6	Rare	My Little Pony					
+familiar	610	Rainbow Dash	4.0	Elite	My Little Pony					
+familiar	611	Applejack	3.3	Rare	My Little Pony					
+familiar	612	Twilight Sparkle	4.8	Elite	My Little Pony					
+familiar	613	Master Tigress	2.7	Uncommon	Kung Fu Panda					
+familiar	614	Master Oogway	5.4	Epic	Kung Fu Panda					
+familiar	615	Master Viper	1.9	Common	Kung Fu Panda					
+familiar	616	Master Mantis	3.0	Rare	Kung Fu Panda					
+familiar	617	Pegasus	5.2	Epic	Type Moon					
+familiar	618	Bucephalus	4.2	Elite	Type Moon					
+familiar	619	Hippogriff	4.8	Elite	Type Moon					
+familiar	620	Trimmau	4.6	Elite	Type Moon					
+familiar	621	Ruin	3.3	Rare	Darksiders					
+familiar	622	Spectrier	5.0	Epic	Pokemon					
+familiar	623	Glastrier	4.4	Elite	Pokemon					
+familiar	624	Skaven Clan	4.2	Elite	Warhammer 40k					
+familiar	625	Lizardmen	3.3	Rare	Overlord					
+familiar	626	Skeletal Dragon	2.2	Uncommon	Overlord					
+familiar	627	Cocytus	6.0	Legendary	Overlord					
+familiar	628	Death Knights	3.0	Rare	Overlord					
+familiar	629	Eevee	3.0	Rare	Pokemon					
+familiar	630	Kiriha	4.0	Elite	Tsugumomo					
+familiar	631	Kyouka	4.7	Elite	Tsugumomo					
+familiar	632	Oni Squad	2.8	Uncommon	Generic					
+familiar	633	Chupacabra	0.8	Trash	Generic					
+familiar	634	Cumulonimbus Friend	5.0	Epic	Generic					
+familiar	635	Mender Slime	3.7	Rare	Generic					
+familiar	636	Tactical Squad	3.8	Rare	Generic					
+familiar	637	Avatar of Greed	5.3	Epic	Generic					
+familiar	638	Cleanup Crew	2.1	Uncommon	Generic					
+familiar	639	Brown Minions	2.0	Uncommon	Overlord					
+familiar	640	Red Minions	2.3	Uncommon	Overlord					
+familiar	641	Green Minions	2.5	Uncommon	Overlord					
+familiar	642	Blue Minions	3.4	Rare	Overlord					
+familiar	643	Minions	4.2	Elite	Overlord					
+familiar	644	Filth	0.5	Trash	Ultrakill					
+familiar	645	Avatar of Sloth	4.3	Elite	Generic					
+familiar	646	Capri	5.8	Epic	Cyberpunk 2077					
+familiar	647	Tier Harribel	6.5	Legendary	Bleach					
+familiar	648	Nelliel	6.7	Legendary	Bleach					
+familiar	649	Ulquiorra	7.0	Mythical	Bleach					
+familiar	650	White	6.3	Legendary	Bleach					
+familiar	651	Gillians	5.1	Epic	Bleach					
+familiar	652	Chess Set	3.5	Rare	Generic					
+familiar	653	Ancient Gear Golem	3.9	Rare	Yugioh					
+familiar	654	The Tinkers	4.7	Elite	Generic					
+familiar	655	Rabbit of Caerbannog	1.5	Common	Monty Python					
+familiar	656	Starter Egg	2.3	Uncommon	Pokemon					
+familiar	657	Venusaur	3.6	Rare	Pokemon					
+familiar	658	Blastoise	3.5	Rare	Pokemon					
+familiar	659	Rem	3.5	Rare	Deadlock					
+familiar	660	Ivy the Gargoyle	2.5	Uncommon	Deadlock					
 item	1	Gae Bolg	5.3	Epic	Fate					
 item	2	Excalibur the Sword of Promised Victory	7.0	Mythical	Fate					
 item	3	Laevatein	7.8	Mythical	Fate					
@@ -1725,10 +1846,10 @@ item	31	Grimoire of the White Mage	4.1	Elite	Generic
 item	32	Grimoire of the Pyromancer	4.3	Elite	Generic					
 item	33	Grimoire of the Cryomancer	4.2	Elite	Generic					
 item	34	Grimoire of the Aeromancer	4.4	Elite	Generic					
-item	35	Alchemilia	3.6	Rare	Generic					
+item	35	Alchemilia Vol 1 - 3	3.6	Rare	Generic					
 item	36	The Assembly	5.2	Epic	Generic	REF				
 item	37	Bar of Vibranium	5.1	Epic	Marvel					
-item	38	Angel Ring	4.7	Elite	Minecraft					
+item	38	Ring of Flight	4.7	Elite	Minecraft					
 item	39	Black Barrel	7.4	Mythical	Fate	REF				
 item	40	Black Key Rites	4.2	Elite	Fate					
 item	41	Shroud of Martin	4.5	Elite	Fate					
@@ -1739,7 +1860,7 @@ item	45	HF Murasama	4.7	Elite	Metal Gear Rising Revengeance
 item	46	Playful Cloud	4.1	Elite	Jujutsu Kaisen					
 item	47	Pokedex	3.3	Rare	Pokemon					
 item	48	The Infinite Magazine	4.0	Elite	Generic					
-item	49	Ticket to Belethor's General Goods	4.2	Elite	Skyrim					
+item	49	Belethor's General Goods Catalogue	4.2	Elite	Skyrim					
 item	50	Hito Hito no Mi	4.0	Elite	One Piece					
 item	51	Triactis True Paladinian Mage-Hammer of Might	7.1	Mythical	Calamity Mod					
 item	52	Ticket to the ITOPOD	3.0	Rare	NGU Idle					
@@ -1748,7 +1869,7 @@ item	54	Furniture Catalog	2.5	Uncommon	Generic
 item	55	Abyssal Diving Suit	4.2	Elite	Calamity Mod					
 item	56	Grand Gelatin	4.8	Elite	Calamity Mod					
 item	57	Ring of Swiftness	2.1	Uncommon	Generic					
-item	58	Sand Cloak	2.8	Uncommon	Generic					
+item	58	Desperado Coat	2.8	Uncommon	Generic					
 item	59	Ambrosial Ampule	5.8	Epic	Calamity Mod					
 item	60	Bloom Stone	3.2	Rare	Calamity Mod					
 item	61	Butcher's Bag of Infinite Meat	1.7	Common	Generic					
@@ -1777,7 +1898,7 @@ item	83	Absorption Line	4.7	Elite	Highschool DxD
 item	84	Dreadon's Gaming Chair	4.9	Elite	Calamity Mod					
 item	85	Returner's Clock	4.9	Elite	Generic	REF				
 item	86	Havel's Greatshield	2.2	Uncommon	Dark Souls					
-item	87	Sanctus - Dark souls	2.9	Uncommon	Dark Souls					
+item	87	Sanctus	2.9	Uncommon	Dark Souls					
 item	88	Altar of Earth	3.9	Rare	Hota					
 item	89	Ring of Favor and Protection	3.6	Rare	Dark Souls					
 item	90	Covetous Gold Serpent Ring	4.5	Elite	Dark Souls					
@@ -1819,7 +1940,7 @@ item	125	Servant Voucher	5.3	Epic	Fate
 item	126	Stimpack	2.3	Uncommon	Fallout					
 item	127	Staff of the Phoenix	5.9	Epic	Generic					
 item	128	Moonlight Greatsword	3.1	Rare	Dark Souls					
-item	129	Super Crown - Mario	2.3	Uncommon	Generic					
+item	129	Super Crown	2.3	Uncommon	Generic					
 item	130	Crate of Explosives	1.9	Common	Generic					
 item	131	Gold Apple	2.4	Uncommon	Minecraft					
 item	132	Enchanted Golden Apple	3.4	Rare	Minecraft					
@@ -1893,7 +2014,7 @@ item	199	Blue Moon	1.7	Common	Terraria
 item	200	Ice Blade	2.8	Uncommon	Terraria					
 item	201	Space Dolphin Machine Gun	3.8	Rare	Terraria					
 item	202	Onyx Blaster	2.9	Uncommon	Terraria					
-item	203	Death's Sickle	4.2	Elite	Terraria					
+item	203	Death Sickle	4.2	Elite	Terraria					
 item	204	Inferno Fork	4.1	Elite	Terraria					
 item	205	Last Prism	5.4	Epic	Terraria					
 item	206	Holy Water	3.2	Rare	Generic					
@@ -1926,7 +2047,7 @@ item	232	Ability Ticket	5.5	Epic	Generic
 item	233	Trait Ticket	5.2	Epic	Generic					
 item	234	Skill Ticket	5.1	Epic	Generic					
 item	235	Uroboros Virus	4.6	Elite	Resident Evil					
-item	236	Tvirus	3.3	Rare	Resident Evil					
+item	236	T-virus	3.3	Rare	Resident Evil					
 item	237	Modified Tvirus	5.8	Epic	Resident Evil					
 item	238	The Beherit	2.5	Uncommon	Berserk					
 item	239	Chekhov's Box	3.9	Rare	Generic					
@@ -1958,7 +2079,7 @@ item	264	Brass Knuckles	0.4	Trash	Generic
 item	265	Ring of the Paladin	4.2	Elite	Generic					
 item	266	Earplugs	1.0	Common	Generic					
 item	267	Second Face	2.4	Uncommon	Generic					
-item	268	Mirror Blade	4.2	Elite	Generic					
+item	268	Mirror Weapon	4.2	Elite	Generic					
 item	269	Amulet of Imitation	3.7	Rare	Generic					
 item	270	Light Sword	1.6	Common	Generic					
 item	271	Private Jet	3.7	Rare	Generic					
@@ -2082,7 +2203,7 @@ item	388	Divine Crucifix	3.8	Rare	Generic
 item	389	Telepathic Implant	3.6	Rare	Invincible					
 item	390	Ripperdoc Ticket	4.2	Elite	Cyberpunk 2077					
 item	391	Clover Amulet	4.6	Elite	Generic					
-item	392	Holy Antidote	2.6	Uncommon	Generic					
+item	392	Universal Antidote	2.6	Uncommon	Generic					
 item	393	Sandevistan	4.6	Elite	Cyberpunk 2077					
 item	394	Omni Phone	3.3	Rare	Generic					
 item	395	Ender Pearl	3.2	Rare	Minecraft					
@@ -2114,7 +2235,7 @@ item	420	Wind Release Jutsu Scroll	6.0	Legendary	Naruto
 item	421	Earth Release Jutsu Scroll	5.5	Epic	Naruto					
 item	422	Lightning Release Jutsu Scroll	5.7	Epic	Naruto					
 item	423	T-51b Power Armor	2.6	Uncommon	Fallout					
-item	424	Gene Seed Ticket	4.2	Elite	Warhammer 40k					
+item	424	Adeptus Astartes Procedure Ticket	4.2	Elite	Warhammer 40k					
 item	425	Justice's Shades	1.8	Common	Helltaker					
 item	426	E-11 medium blaster rifle	2.7	Uncommon	Star Wars					
 item	427	Soul Solid	2.4	Uncommon	One Piece					
@@ -2201,7 +2322,7 @@ item	507	Death Perception	2.0	Uncommon	Call of Duty
 item	508	Bonk!	3.4	Rare	Team Fortress 2					
 item	509	Homerun	2.0	Uncommon	Generic					
 item	510	Deeds' Bell	2.8	Uncommon	SCP-662	REF				
-item	511	Sling Ring	7.0	Mythical	Marvel					
+item	511	Cassandra Nova's Sling Ring	7.0	Mythical	Marvel					
 item	512	Psychic Paper	1.6	Common	Doctor Who					
 item	513	Holy Grail	6.8	Legendary	Fate	REF				
 item	514	Warhammer 40k	2.0	Uncommon	Generic					
@@ -2585,7 +2706,7 @@ item	891	Gravity Gloves	3.8	Rare	Half-Life
 item	892	Combine Pistol	3.0	Rare	Half-Life					
 item	893	Combine Shotgun	3.6	Rare	Half-Life					
 item	894	Combine SMG	3.4	Rare	Half-Life					
-item	895	Xen Grenade	2.8	Uncommon	Half-Life					
+item	895	Xen Grenade Pod	2.8	Uncommon	Half-Life					
 item	896	Climbing Axe	2.4	Uncommon	Tomb Raider					
 item	897	Recurve Bow	2.8	Uncommon	Tomb Raider					
 item	898	Heavy Pistol	2.6	Uncommon	Tomb Raider					
@@ -2820,6 +2941,93 @@ item	1126	Monsterbane Blade	4.3	Elite	DnD
 item	1127	Wyvernheart Bowgun	4.9	Elite	Monster Hunter					
 item	1128	Profaned Greatsword	5.6	Epic	Dark Souls					
 item	1129	Replicating Nanobot	1.8	Common	Q-UP					
+item	1133	Flying Ship	2.4	Uncommon	Generic					
+item	1134	Lasgun	2.5	Uncommon	Warhammer 40k					
+item	1135	Savings Safe	4.4	Elite	Generic					
+item	1136	Dryad Ring	3.2	Rare	Generic					
+item	1137	Morne's Ring	3.2	Rare	Dark Souls					
+item	1140	Harpe	5.0	Epic	Type Moon					
+item	1141	Gae Assali	6.5	Legendary	Generic					
+item	1142	Sleight of Hat	2.1	Uncommon	Generic					
+item	1143	Quick Change Cloth	2.0	Uncommon	Generic					
+item	1144	Showman's Wand	1.3	Common	Generic					
+item	1145	Magicians Cape	2.6	Uncommon	Generic					
+item	1146	Heavenly Cheque	2.6	Uncommon	Generic					
+item	1147	Lifetime Nuka-Cola Supply	1.1	Common	Fallout					
+item	1148	Cuirasser	1.9	Common	Type Moon					
+item	1149	Frost Pain	3.1	Rare	Overlord					
+item	1150	The Hercules Method	4.5	Elite	Image Comics					
+item	1151	Saint Quartz	6.7	Legendary	Type Moon					
+item	1152	Cookie of Pain and Misery	1.5	Common	Generic					
+item	1153	Hrunting	4.0	Elite	Type Moon					
+item	1154	Kanshou and Byakuya	4.3	Elite	Type Moon					
+item	1155	Around Round Shield	6.2	Legendary	Type Moon					
+item	1156	Crocea Mors	2.8	Uncommon	RWBY					
+item	1157	Dragon Tooth	2.0	Uncommon	Dark Souls					
+item	1158	Third Overlord’s Armor	4.0	Elite	Overlord					
+item	1159	Rho Aias	4.8	Elite	Type Moon					
+item	1160	Mac an Luin	5.1	Epic	Type Moon					
+item	1161	Demon Arm - Beowulf	5.2	Epic	Devil May Cry					
+item	1162	Demon Arm - Ifrit	4.6	Elite	Devil May Cry					
+item	1163	Demon Arm - Cerberus	3.3	Rare	Devil May Cry					
+item	1164	Demon Arm - Nevan	4.0	Elite	Devil May Cry					
+item	1165	Demon Arm - Artemis	3.2	Rare	Devil May Cry					
+item	1166	Demon Arm - Dr Faust	5.4	Epic	Devil May Cry					
+item	1167	Demon Arm - Alastor	5.0	Epic	Devil May Cry					
+item	1168	Demon Arm - Gilgamesh	5.2	Epic	Devil May Cry					
+item	1169	Demon Arm - Cavaliere	3.8	Rare	Devil May Cry					
+item	1170	Demon Arm - Lucifer	5.8	Epic	Devil May Cry					
+item	1171	Demon Arm - King Cerberus	4.9	Elite	Devil May Cry					
+item	1172	Devil Arm - Pandora	5.8	Epic	Devil May Cry					
+item	1173	Yamato	6.8	Legendary	Devil May Cry					
+item	1174	Dante’s Jacket	2.4	Uncommon	Devil May Cry					
+item	1175	Vergil’s Jacket	3.1	Rare	Devil May Cry					
+item	1176	Zora Armor	2.2	Uncommon	The Legend of Zelda					
+item	1177	Spear of Envy	3.4	Rare	Generic					
+item	1178	Two in One Deal	3.3	Rare	Generic					
+item	1179	Supremacy	6.7	Legendary	Generic					
+item	1180	Armor of Gluttony	5.2	Epic	Generic					
+item	1181	Matter to Energy Propulsion System	3.5	Rare	Ultrakill					
+item	1182	V1 Chassis	6.3	Legendary	Ultrakill					
+item	1183	Robes of Humility	3.1	Rare	Generic					
+item	1184	Naruto's Swing	0.6	Trash	Naruto					
+item	1185	Bag of Charity	1.2	Common	Generic					
+item	1186	Freezeframe	4.2	Elite	Generic					
+item	1187	Gauntlets of Diligence	4.1	Elite	Generic					
+item	1188	Item Ticket	5.4	Epic	Generic					
+item	1189	Lahat Ha-Cherev	6.5	Legendary	Generic					
+item	1190	Siren's Lament	4.5	Elite	Generic					
+item	1191	Efreet's Avarice	3.9	Rare	Generic					
+item	1192	Djinn's Deception	4.6	Elite	Generic					
+item	1193	Gallu's Snare	3.1	Rare	Generic					
+item	1194	Shikai - Senbonzakura	5.1	Epic	Bleach					
+item	1195	Bankai - Senbonzakura	6.4	Legendary	Bleach					
+item	1196	Shikai - Hyōrinmaru	4.7	Elite	Bleach					
+item	1197	Bankai - Hyōrinmaru	7.1	Mythical	Bleach					
+item	1198	Shikai - Tenken	3.9	Rare	Bleach					
+item	1199	Bankai - Tenken	5.4	Epic	Bleach					
+item	1200	Bakudo Manual	4.9	Elite	Bleach					
+item	1201	Hado Manual	5.1	Epic	Bleach					
+item	1202	Kido Barrier Manual	6.5	Legendary	Bleach					
+item	1203	Pot of Greed	3.3	Rare	Yugioh					
+item	1204	Vial of Rainfall	1.8	Common	Generic					
+item	1205	Dreamcaster	1.2	Common	Generic					
+item	1206	Night Reflection	6.0	Legendary	Highschool DxD					
+item	1207	Forty Cakes	0.4	Trash	DC					
+item	1208	Spell Card: Mystical Space Typhoon	3.5	Rare	Yugioh					
+item	1209	Spell Card: Raigeki	4.1	Elite	Yugioh					
+item	1210	Spell Card: Call of the Haunted	5.0	Epic	Yugioh					
+item	1211	Spell Card: Reload	1.3	Common	Yugioh					
+item	1212	Spell Card: Solemn Judgement	5.7	Epic	Yugioh					
+item	1213	Spell Card: Metamorphosis	5.3	Epic	Yugioh					
+item	1214	Spell Card: Limiter Removal	3.8	Rare	Yugioh					
+item	1215	Spell Card: Dragon's Mirror	4.8	Elite	Yugioh					
+item	1216	Spell Card: Soul Exchange	3.6	Rare	Yugioh					
+item	1217	Spell Card: Raimei	2.1	Uncommon	Yugioh					
+item	1218	Spell Card: Hinotama	2.3	Uncommon	Yugioh					
+item	1219	Spell Card: Rain of Mercy	3.4	Rare	Yugioh					
+item	1220	Spell Card: Torrential Tribute	3.2	Rare	Yugioh					
+item	1221	Mato Peach	5.3	Epic	Chained Soldier					
 ability	1	Tinder	1.3	Common	Generic					
 ability	2	Ember	2.3	Uncommon	Generic					
 ability	3	Blaze	3.3	Rare	Generic					
@@ -2841,7 +3049,7 @@ ability	18	Pyromaster	7.2	Mythical	Generic
 ability	19	Unholy Flames	5.7	Epic	Generic					
 ability	20	Profaned Flames	6.2	Legendary	Calamity Mod	REF				
 ability	21	Profaned Guardian Transformation	6.5	Legendary	Calamity Mod					
-ability	22	Shadowflames	4.7	Elite	Terraria					
+ability	22	Shadowflame	4.7	Elite	Terraria					
 ability	23	Fire Fist	2.6	Uncommon	Generic					
 ability	24	Fire Logia	7.6	Mythical	One Piece					
 ability	25	Coat Flames	2.6	Uncommon	Generic					
@@ -2856,7 +3064,7 @@ ability	33	Blazing Courage	3.6	Rare	Jujutsu Kaisen
 ability	34	Dark Flames	3.6	Rare	Generic					
 ability	35	Extinguish Flames	2.2	Uncommon	Generic					
 ability	36	Godslayer Apostle Flames	4.7	Elite	Elden Ring					
-ability	37	Blood Flames	4.3	Elite	Elden Ring					
+ability	37	Bloodflame	4.3	Elite	Elden Ring					
 ability	38	Bloodflame Talons	2.9	Uncommon	Elden Ring					
 ability	39	Heat Vision	3.6	Rare	DC					
 ability	40	Flame Burst	2.5	Uncommon	Generic					
@@ -2942,11 +3150,11 @@ ability	119	Aerokinesis	4.9	Elite	Generic
 ability	120	Wind Blade	2.7	Uncommon	Generic					
 ability	121	Wind Edge	2.4	Uncommon	Generic					
 ability	122	Delta Stream	3.0	Rare	Generic					
-ability	123	Floating	2.4	Uncommon	Generic					
+ability	123	Air Float	2.4	Uncommon	Generic					
 ability	124	Wind Flight	3.0	Rare	Generic					
 ability	125	Air Jet	3.3	Rare	Generic					
 ability	126	Wind Cloak	3.2	Rare	Generic					
-ability	127	Whirlwind	4.0	Elite	MHA					
+ability	127	Tornado	4.0	Elite	MHA					
 ability	128	Vacuum	4.3	Elite	Generic					
 ability	129	Louden	0.9	Trash	Generic					
 ability	130	Megaphone	1.4	Common	Generic					
@@ -2974,7 +3182,7 @@ ability	151	Call Thunder	3.2	Rare	Generic
 ability	152	Call Greater Thunder	4.0	Elite	Generic					
 ability	153	Storm Call	5.8	Epic	Generic					
 ability	154	Lightning Form	4.4	Elite	Generic					
-ability	155	Radio Waves	3.1	Rare	MHA					
+ability	155	EMP	3.1	Rare	MHA					
 ability	156	Impulse	2.0	Uncommon	Generic					
 ability	157	Godspeed	4.2	Elite	Hunter x Hunter					
 ability	158	Electrokinesis	4.8	Elite	Generic					
@@ -2984,7 +3192,7 @@ ability	161	Electromaster	7.7	Mythical	Toaru
 ability	162	Stun Shock	2.4	Uncommon	Generic					
 ability	163	Lightning Breath	3.0	Rare	Generic					
 ability	164	Railgun	3.9	Rare	Generic					
-ability	165	Frozen Lightning	3.5	Rare	Generic					
+ability	165	Lightning Bomb	3.5	Rare	Generic					
 ability	166	Lightning Spear	2.6	Uncommon	Generic					
 ability	167	Great Lightning Spear	3.1	Rare	Generic					
 ability	168	Sunlight Spear	3.7	Rare	Generic					
@@ -2994,7 +3202,7 @@ ability	171	Lightning Bolt	3.1	Rare	Generic
 ability	172	Electromagnetic Sight	2.2	Uncommon	Generic					
 ability	173	Electricity	4.0	Elite	Unordinary					
 ability	174	Attention	1.5	Common	Generic					
-ability	175	Lightning Claws	2.6	Uncommon	Generic					
+ability	175	Force Lightning	2.6	Uncommon	Generic					
 ability	176	Pebble Sling	0.3	Trash	Generic					
 ability	177	Rock Throw	1.4	Common	Generic					
 ability	178	Stone Bullet	2.3	Uncommon	Generic					
@@ -3003,7 +3211,7 @@ ability	180	Rock Shotgun	2.6	Uncommon	Generic
 ability	181	Bullet	3.3	Rare	Generic					
 ability	182	Move Earth	2.5	Uncommon	Generic					
 ability	183	Quicksand	2.0	Uncommon	Generic					
-ability	184	Earth Spikes	2.9	Uncommon	Generic					
+ability	184	Earthen Spike	2.9	Uncommon	Generic					
 ability	185	Meteor Strike	4.1	Elite	Generic					
 ability	186	Chain & Shackle	3.7	Rare	Generic					
 ability	187	Catapult	3.4	Rare	Generic					
@@ -3014,13 +3222,13 @@ ability	191	Earthquake	2.8	Uncommon	Generic	REF
 ability	192	Fissure	2.2	Uncommon	Generic					
 ability	193	Ferrokinesis	4.9	Elite	Generic	REF				
 ability	194	Terrakinesis	4.5	Elite	Generic					
-ability	195	Armor	3.1	Rare	Generic					
+ability	195	Metal Armor	3.1	Rare	Generic					
 ability	196	Metal Kaiser	4.0	Elite	Worm					
 ability	197	Iron Manipulation	3.6	Rare	Generic					
 ability	198	Extinction Meteors	5.2	Epic	Generic					
 ability	199	Pocket Sand	0.4	Trash	Generic					
 ability	200	Sandshot	1.1	Common	Generic					
-ability	201	Sandstream	2.2	Uncommon	Generic					
+ability	201	Desperado's Cloak	2.2	Uncommon	Generic					
 ability	202	Sandblast	2.6	Uncommon	Generic					
 ability	203	Death Valley Duster	3.8	Rare	Generic					
 ability	204	Primordial Earth	5.6	Epic	Generic					
@@ -3033,9 +3241,9 @@ ability	210	Conjure Greater Earth Elemental	5.0	Epic	Generic
 ability	211	Golem Creation	4.0	Elite	Generic					
 ability	212	Titan Armor	5.0	Epic	Generic					
 ability	213	Golem Armor	3.6	Rare	Generic					
-ability	214	Stalagmite Burst	2.6	Uncommon	Generic					
-ability	215	Thousand Arrows	4.2	Elite	Pokemon					
-ability	216	Metal Manipulation	4.2	Elite	MHA					
+ability	214	Earth Burst	2.6	Uncommon	Generic					
+ability	215	Earthen Artillery	4.2	Elite	Pokemon					
+ability	216	Metalshape	4.2	Elite	MHA					
 ability	217	Mud Manipulation	3.4	Rare	Generic					
 ability	218	Crystal Shower	2.6	Uncommon	Generic					
 ability	219	Crystal Spikes	2.2	Uncommon	Generic					
@@ -3082,7 +3290,7 @@ ability	259	Conjure Shadowbeast	3.8	Rare	Generic
 ability	260	Gate of Nightmares	5.7	Epic	Generic					
 ability	261	Dark Lance	4.2	Elite	Generic					
 ability	262	Abyss	6.0	Legendary	Generic					
-ability	263	Void Tendril	3.4	Rare	Generic					
+ability	263	Shadow Tendril	3.4	Rare	Generic					
 ability	264	Shade Cloak	3.7	Rare	Generic					
 ability	265	Cursecraft	4.8	Elite	Generic	REF				
 ability	266	Darkness Devil	7.8	Mythical	Chainsaw Man					
@@ -3093,16 +3301,16 @@ ability	270	Void Travel	3.9	Rare	Legendary Mechanic
 ability	271	Chaos Entity Release	5.1	Epic	Legendary Mechanic					
 ability	272	Void Path	6.4	Legendary	Legendary Mechanic					
 ability	273	Void Distorter Form	5.9	Epic	Legendary Mechanic					
-ability	274	Abyssal Jail	5.2	Epic	Generic					
+ability	274	Abyssal Chains	5.2	Epic	Generic					
 ability	275	Abyss Skin	3.8	Rare	Generic					
 ability	276	Yami	3.2	Rare	Yugioh					
 ability	277	Darkness Logia	7.0	Mythical	One Piece					
 ability	278	Shadow Eyes	3.0	Rare	Generic					
-ability	279	Shadow Beast Form	4.8	Elite	Generic					
+ability	279	Beast In Darkness	4.8	Elite	Generic					
 ability	280	Shadow Armor	4.2	Elite	Generic					
 ability	281	Umbrakinesis	4.8	Elite	Generic					
 ability	282	Abyss Barrier	5.1	Epic	Generic					
-ability	283	Shadow Monarch	6.7	Legendary	Solo Leveling	REF				
+ability	283	Shadow Extraction	6.7	Legendary	Solo Leveling	REF				
 ability	284	Flashlight	0.4	Trash	Generic					
 ability	285	Flash	1.2	Common	Generic					
 ability	286	Illumination	1.7	Common	Generic					
@@ -3110,12 +3318,12 @@ ability	287	Exorcist's Light	2.3	Uncommon	Generic
 ability	288	Invisibility	2.5	Uncommon	Generic					
 ability	289	Flash Grenade	1.8	Common	Generic					
 ability	290	Light of Glory	3.3	Rare	Generic					
-ability	291	Light Grenade	2.8	Uncommon	Dragon Ball					
+ability	291	Light Bullet	2.8	Uncommon	Dragon Ball					
 ability	292	Beam	3.4	Rare	Generic					
 ability	293	Lesser Blessing	2.6	Uncommon	Generic					
 ability	294	Blessing	3.5	Rare	Generic					
 ability	295	Greater Blessing	4.7	Elite	Generic					
-ability	296	Divine Blessing	5.7	Epic	Generic					
+ability	296	Grand Blessing	5.7	Epic	Generic					
 ability	297	Law of Regression	6.3	Legendary	Elden Ring					
 ability	298	Disc of Light	2.2	Uncommon	Elden Ring					
 ability	299	Guidance of Grace	4.2	Elite	Elden Ring					
@@ -3136,7 +3344,7 @@ ability	313	Swords of Revealing Light	5.0	Epic	Yugioh
 ability	314	Minor Healing Light	2.3	Uncommon	Generic					
 ability	315	Healing Light	3.5	Rare	Generic					
 ability	316	Greater Healing Light	4.3	Elite	Generic					
-ability	317	Divine Healing Light	5.5	Epic	Generic					
+ability	317	Sacred Healing Light	5.5	Epic	Generic					
 ability	318	Pillar of Light	3.4	Rare	Generic					
 ability	319	Judgement Call	4.8	Elite	Epic Battle Fantasy					
 ability	320	Genesis	7.7	Mythical	Epic Battle Fantasy	REF				
@@ -3155,7 +3363,7 @@ ability	332	Exoskeleton	3.2	Rare	Generic
 ability	333	Scales	2.7	Uncommon	Generic					
 ability	334	Dragon Scales	4.0	Elite	Generic					
 ability	335	Powerful Wings	2.7	Uncommon	Generic					
-ability	336	Immunity System	3.9	Rare	Generic	REF				
+ability	336	Immunity Shot	3.9	Rare	Generic	REF				
 ability	337	Monomolecular Claws	4.3	Elite	Generic					
 ability	338	Bone Manipulation	4.8	Elite	Worm	REF				
 ability	339	Organ Spikes	2.2	Uncommon	Generic					
@@ -3164,8 +3372,8 @@ ability	341	Koukaku	3.8	Rare	Tokyo Ghoul
 ability	342	Rinkaku	4.0	Elite	Tokyo Ghoul					
 ability	343	Bikaku	3.2	Rare	Tokyo Ghoul					
 ability	344	Kakuja	5.0	Epic	Tokyo Ghoul					
-ability	345	Ghoul Physiology	4.7	Elite	Tokyo Ghoul					
-ability	346	hybrid Ghoul Physiology	5.5	Epic	Tokyo Ghoul					
+ability	345	Ghoul Form	4.7	Elite	Tokyo Ghoul					
+ability	346	Hybrid Ghoul Form	5.5	Epic	Tokyo Ghoul					
 ability	347	Dragon Kakuja	7.0	Mythical	Tokyo Ghoul					
 ability	348	Keratin Manipulation	3.9	Rare	Generic					
 ability	349	Fierce Wings	4.9	Elite	MHA					
@@ -3174,7 +3382,7 @@ ability	351	Conditioning	3.5	Rare	Generic
 ability	352	Bio Armor	4.6	Elite	Generic					
 ability	353	Body Refinement	3.2	Rare	Generic					
 ability	354	Absolute Control	4.4	Elite	Generic					
-ability	355	Shape Altering	3.1	Rare	Generic					
+ability	355	Lesser Shapeshifting	3.1	Rare	Generic					
 ability	356	Shapeshifting	4.7	Elite	Generic					
 ability	357	Gene Refinement	5.5	Epic	Generic					
 ability	358	Minor Regeneration	2.7	Uncommon	Generic					
@@ -3184,7 +3392,7 @@ ability	361	Super Regeneration	5.5	Epic	Generic
 ability	362	Regenerative Immortality	6.9	Legendary	Generic					
 ability	363	Redundant Physiology	4.1	Elite	Worm					
 ability	364	Biological Adaptation	5.7	Epic	Worm					
-ability	365	Vampire Physique	3.7	Rare	Generic					
+ability	365	Vampire Form	3.7	Rare	Generic					
 ability	366	Animorph	4.4	Elite	Generic					
 ability	367	Gills	1.0	Common	Generic					
 ability	368	Hormone Manipulation	4.0	Elite	One Piece					
@@ -3196,7 +3404,7 @@ ability	373	Poison Factory	4.6	Elite	Generic
 ability	374	Poison Breath	2.5	Uncommon	Generic					
 ability	375	Doku	6.7	Legendary	One Piece					
 ability	376	Paralysis	3.0	Rare	Generic					
-ability	377	Blood Manipulation	1.8	Common	Generic					
+ability	377	Blood Regeneration	1.8	Common	Generic					
 ability	378	Hemokinesis	3.8	Rare	Generic					
 ability	379	Greater Hemokinesis	5.2	Epic	Generic					
 ability	380	Teleportation	4.7	Elite	Generic					
@@ -3219,7 +3427,7 @@ ability	396	Clockblocker	5.2	Epic	Worm
 ability	397	The Hand	5.7	Epic	JoJo					
 ability	398	Time Manipulation	6.9	Legendary	Unordinary					
 ability	399	Slow Down	5.2	Epic	Generic					
-ability	400	Superhot	6.2	Legendary	SUPER HOT					
+ability	400	SUPER HOT	6.2	Legendary	SUPER HOT					
 ability	401	Doppelganger	3.7	Rare	Generic					
 ability	402	Clone Split	4.2	Elite	Generic					
 ability	403	Divergent Avatars	5.2	Epic	Generic					
@@ -3242,10 +3450,10 @@ ability	419	Emergency Exit	2.5	Uncommon	Generic
 ability	420	Protean	4.2	Elite	Generic					
 ability	421	Sunshine	7.2	Mythical	Nanatsu no Taizai					
 ability	422	Draconic Escalation	4.0	Elite	Worm					
-ability	423	Revengence	3.5	Rare	Generic					
+ability	423	Revengeance	3.5	Rare	Generic					
 ability	424	Metallica	4.8	Elite	Generic	REF				
 ability	425	Glass Manipulation	3.1	Rare	Generic					
-ability	426	Oil Manipulation	4.8	Elite	Generic					
+ability	426	Hydrocarbon Manipulation	4.8	Elite	Generic					
 ability	427	Silicon Manipulation	5.7	Epic	Generic					
 ability	428	Plastic Manipulation	3.8	Rare	Generic					
 ability	429	Fabric Manipulation	4.2	Elite	MHA	REF				
@@ -3260,13 +3468,13 @@ ability	437	Hookwolf	4.9	Elite	Worm
 ability	438	Mystic Eyes of Death Perception	7.8	Mythical	Fate					
 ability	439	Superpower	5.5	Epic	Generic					
 ability	440	Haki	6.3	Legendary	One Piece					
-ability	441	Conqueror's Haki	4.8	Elite	One Piece					
+ability	441	Conquerors Haki	4.8	Elite	One Piece					
 ability	442	Armament Haki	4.5	Elite	One Piece					
 ability	443	Observation Haki	5.6	Epic	One Piece					
 ability	444	Elemental Lungs	4.4	Elite	Generic					
 ability	445	Vitality Drain	4.8	Elite	Generic					
 ability	446	Blood Tax	3.8	Rare	Generic					
-ability	447	Hook & Line	3.4	Rare	Generic					
+ability	447	Threadmaker	3.4	Rare	Generic					
 ability	448	Minefield	4.1	Elite	Unordinary					
 ability	449	Density Manipulation	4.8	Elite	Generic					
 ability	450	Star Rage	6.6	Legendary	Jujutsu Kaisen					
@@ -3304,7 +3512,7 @@ ability	481	Full Counter	7.1	Mythical	Nanatsu no Taizai
 ability	482	Destruction Incarnate	8.1	Divine	Generic					
 ability	483	Ice Man	9.2	Transcendent	Marvel					
 ability	484	Phoenix Force	8.5	Divine	Marvel					
-ability	485	Stinger	8.2	Divine	Generic	REF				
+ability	485	Sting	8.2	Divine	Generic	REF				
 ability	486	Rally	3.3	Rare	Generic					
 ability	487	Cybele	5.4	Epic	Fate					
 ability	488	Third Person	2.5	Uncommon	Generic					
@@ -3322,8 +3530,8 @@ ability	499	Mind Reading	4.5	Elite	Generic
 ability	500	Telepathy	4.9	Elite	Generic					
 ability	501	Crimson Fucker	6.8	Legendary	Hellsing					
 ability	502	Basilisk Form	4.1	Elite	Generic					
-ability	503	Wendigo	4.2	Elite	Generic					
-ability	504	Oni	3.4	Rare	Generic					
+ability	503	Wendigo Form	4.2	Elite	Generic					
+ability	504	Oni Form	3.4	Rare	Generic					
 ability	505	Phoenix Form	6.7	Legendary	Generic					
 ability	506	Tinker - Redundant	1.2	Common	Generic					
 ability	507	Mirror Force	5.0	Epic	Yugioh					
@@ -3362,7 +3570,7 @@ ability	539	Multiplicity	4.7	Elite	Generic
 ability	540	Deduction	4.2	Elite	Worm					
 ability	541	Condemnation	7.1	Mythical	Generic	REF				
 ability	542	Salt King	6.7	Legendary	Generic					
-ability	543	Gravity	5.5	Epic	Generic					
+ability	543	Gravity Field	5.5	Epic	Generic					
 ability	544	Gravity Manipulation	7.7	Mythical	Generic					
 ability	545	Optimization	5.2	Epic	Generic					
 ability	546	Perfect Unknowable	6.8	Legendary	Overlord					
@@ -3389,7 +3597,7 @@ ability	566	Inventory	3.8	Rare	Generic
 ability	567	Synthesis	6.5	Legendary	Generic					
 ability	568	Sonar	2.6	Uncommon	Generic					
 ability	569	Life Radar	2.8	Uncommon	Generic					
-ability	570	Devil Control	8.3	Divine	Generic	REF				
+ability	570	Conquest	8.3	Divine	Generic	REF				
 ability	571	Arbor	4.6	Elite	MHA					
 ability	572	Contractual Recreation	4.0	Elite	Jujutsu Kaisen					
 ability	573	Trajectory Manipulation	6.8	Legendary	Generic					
@@ -3400,7 +3608,7 @@ ability	577	Collaring	3.8	Rare	Generic	REF
 ability	578	Material Swim	2.4	Uncommon	Generic					
 ability	579	Kaleidoscope	9.1	Transcendent	Fate					
 ability	580	Heaven's Feel	9.0	Transcendent	Fate					
-ability	581	Denial of Nothingness	9.2	Transcendent	Fate					
+ability	581	True Creation	9.2	Transcendent	Fate					
 ability	582	Lycanthropy	5.8	Epic	Generic					
 ability	583	Despair Aura I	1.3	Common	Generic					
 ability	584	Despair Aura II	2.4	Uncommon	Generic					
@@ -3423,8 +3631,8 @@ ability	600	Sea Snake Form	5.8	Epic	Generic
 ability	601	Tantric Healing	3.3	Rare	Generic	REF				
 ability	602	Assembly	4.3	Elite	Generic					
 ability	603	Pearl Jam	3.9	Rare	Generic					
-ability	604	Trace On	3.8	Rare	Generic					
-ability	605	Structural Analysis	3.1	Rare	Fate					
+ability	604	Projection	3.8	Rare	Type Moon					
+ability	605	Structural Grasping	3.1	Rare	Type Moon					
 ability	606	Hound Nose	2.6	Uncommon	Generic					
 ability	607	Hawk Eyes	2.8	Uncommon	Generic					
 ability	608	Bat Ears	2.9	Uncommon	Generic					
@@ -3442,20 +3650,20 @@ ability	619	Lifeblood	3.8	Rare	Generic
 ability	620	Strength Sap	4.7	Elite	Generic					
 ability	621	Devil Trigger	5.6	Epic	Devil May Cry					
 ability	622	Sin Devil Trigger	7.3	Mythical	Devil May Cry					
-ability	623	Angel Form	4.7	Elite	Generic					
-ability	624	Archangel Form	7.4	Mythical	Generic					
+ability	623	Angel Spark	4.7	Elite	Generic					
+ability	624	Sacred Angel Spark	7.4	Mythical	Generic					
 ability	625	New Order	7.4	Mythical	MHA					
 ability	626	Word Magic	6.4	Legendary	Generic					
 ability	627	Life Fiber Creation	5.8	Epic	Kill La Kill					
-ability	628	Life Fiber hybrid	6.8	Legendary	Generic					
+ability	628	Life Fiber Merging	6.8	Legendary	Generic					
 ability	629	Infernal Chains	3.8	Rare	Generic					
 ability	630	Angel Style	2.7	Uncommon	Generic	REF				
 ability	631	Heavenly Restriction	5.2	Epic	Jujutsu Kaisen					
-ability	632	White Tiger Form	3.1	Rare	Generic					
+ability	632	Tiger Form	3.1	Rare	Generic					
 ability	633	Swamp Logia	6.2	Legendary	One Piece					
 ability	634	Idle Death Gamble	5.5	Epic	Jujutsu Kaisen					
 ability	635	Susanoo	4.6	Elite	Naruto					
-ability	636	Perfect Mangekyo Sharingan - Sasuke	6.1	Legendary	Naruto					
+ability	636	Eternal Mangekyo Sharingan - Sasuke	6.1	Legendary	Naruto					
 ability	637	Susanoo Ribs	3.7	Rare	Naruto					
 ability	638	Barrier	4.8	Elite	Unordinary					
 ability	639	Spider Man	5.9	Epic	Marvel					
@@ -3480,7 +3688,7 @@ ability	657	Weather	0.9	Trash	Generic
 ability	658	Weather Report	7.0	Mythical	JoJo					
 ability	659	Hurting	3.9	Rare	Fear and Hunger					
 ability	660	Dark Orb	2.8	Uncommon	Generic					
-ability	661	Internet Access	3.6	Rare	Generic					
+ability	661	Network Access	3.6	Rare	Generic					
 ability	662	Frisk	1.7	Common	Generic					
 ability	663	Ripen	1.2	Common	Generic					
 ability	664	Forced Activation	4.6	Elite	Generic					
@@ -3523,9 +3731,9 @@ ability	700	Toggle	2.5	Uncommon	Generic	REF
 ability	701	Technopathy	4.8	Elite	Generic					
 ability	702	Dark Hand	3.7	Rare	Dark Souls					
 ability	703	Polymerization	4.3	Elite	Generic					
-ability	704	Viltrumite Physiology	7.1	Mythical	Invincible					
-ability	705	Kryptonian Physiology	8.8	Divine	DC					
-ability	706	Saiyan Physiology	6.8	Legendary	Dragon Ball					
+ability	704	Viltrumite Form	7.1	Mythical	Invincible					
+ability	705	Kryptonian Form	8.8	Divine	DC					
+ability	706	Saiyan Form	6.8	Legendary	Dragon Ball					
 ability	707	Soft & Wet	5.8	Epic	JoJo	REF				
 ability	708	Soften	3.4	Rare	Generic					
 ability	709	Harden	3.5	Rare	Generic					
@@ -3542,10 +3750,10 @@ ability	719	Bloody Imitation	3.0	Rare	MHA
 ability	720	Bloody Replication	4.4	Elite	MHA					
 ability	721	Tetramand Transformation	5.5	Epic	Ben 10					
 ability	722	Cement Manipulation	3.9	Rare	MHA					
-ability	723	Slime Physique	3.1	Rare	Generic					
+ability	723	Slime Form	3.1	Rare	Generic					
 ability	724	Cursed Flames	3.4	Rare	Terraria					
 ability	725	Burning Sea	4.3	Elite	Calamity Mod					
-ability	726	Brimstone	4.7	Elite	Calamity Mod					
+ability	726	Brimstone Crag Flame	4.7	Elite	Calamity Mod					
 ability	727	Ranchor	6.7	Legendary	Calamity Mod					
 ability	728	Banishing Fire	3.6	Rare	Generic					
 ability	729	Holy Flame	4.6	Elite	Generic					
@@ -3654,11 +3862,11 @@ ability	831	Slip In	1.0	Common	Generic
 ability	832	Normal World	7.1	Mythical	Generic					
 ability	833	Nice Guy	7.2	Mythical	Worm	REF				
 ability	834	The Imp	7.1	Mythical	Worm					
-ability	835	Majin Physique	7.6	Mythical	Dragon Ball					
+ability	835	Majin Form	7.6	Mythical	Dragon Ball					
 ability	836	Disaster nature	7.3	Mythical	Jujutsu Kaisen					
 ability	837	Shark Physique	2.8	Uncommon	Generic					
 ability	838	Octopus Physique	3.2	Rare	Generic					
-ability	839	Minotaur	4.7	Elite	Generic					
+ability	839	Minotaur Form	4.7	Elite	Generic					
 ability	840	Outgun	2.4	Uncommon	Generic					
 ability	841	Capture Token	4.5	Elite	Generic	REF				
 ability	844	Crystalline	4.6	Elite	Generic					
@@ -3686,7 +3894,7 @@ ability	865	Summon Item	1.4	Common	Generic
 ability	866	Silk Weaver	3.5	Rare	Generic					
 ability	867	Lesser Physical Enhancement	2.5	Uncommon	Generic					
 ability	868	Physical Enhancement	3.5	Rare	Generic					
-ability	869	Iron Skin	2.4	Uncommon	Generic					
+ability	869	Iron Flesh	2.4	Uncommon	Generic					
 ability	870	Aura	5.9	Epic	RWBY					
 ability	871	Alexandria	7.5	Mythical	Worm					
 ability	872	Super	4.4	Elite	Generic					
@@ -3782,7 +3990,7 @@ ability	962	Spatial Displacement	5.1	Epic	Generic
 ability	963	Warp Drive	5.0	Epic	Generic					
 ability	964	Form Change	5.5	Epic	Generic					
 ability	965	Murder Swarm	3.6	Rare	Generic					
-ability	966	Blood Overdrive	3.8	Rare	Generic					
+ability	966	Extreme Overdrive	3.8	Rare	Generic					
 ability	967	Limit Break	5.3	Epic	Generic					
 ability	968	Phosphorus	5.3	Epic	Creature Commandos					
 ability	969	Restraints and Amplifications	3.0	Rare	Novel's Extra					
@@ -3888,7 +4096,7 @@ ability	1068	Super Polymerization	5.6	Epic	Yugioh
 ability	1069	Greedy Healing	5.5	Epic	Generic	REF				
 ability	1070	Tinker - Gravity	3.5	Rare	Generic					
 ability	1071	The Tinkerer	9.4	Transcendent	Worm					
-ability	1072	Tinker - One Punch Man	7.7	Mythical	One Punch Man					
+ability	1072	Tinker - Metal Knight	7.7	Mythical	One Punch Man					
 ability	1073	Tinker - Scraps	3.0	Rare	Generic					
 ability	1074	Tinker - Big MT	6.7	Legendary	Fallout					
 ability	1075	Tinker - Kuseno	7.2	Mythical	One Punch Man					
@@ -3896,7 +4104,7 @@ ability	1076	Armageddon Blade	7.2	Mythical	Generic
 ability	1077	Frozen Dawn	7.1	Mythical	Generic					
 ability	1078	World Crusher	7.0	Mythical	Generic					
 ability	1079	Hulk Out	7.6	Mythical	Marvel	REF				
-ability	1080	Garm Physique	6.7	Legendary	God of War					
+ability	1080	Garm Form	6.7	Legendary	God of War					
 ability	1081	Ghost Ammunition	2.7	Uncommon	Generic					
 ability	1082	Spectre Ammo	3.5	Rare	Generic					
 ability	1083	Tinker - Gel	5.7	Epic	Generic					
@@ -4185,7 +4393,7 @@ ability	1365	Blood Fist	3.2	Rare	Deadman Wonderland
 ability	1366	Condor Candle	1.8	Common	Deadman Wonderland					
 ability	1367	Owl's Eyeball	3.4	Rare	Deadman Wonderland					
 ability	1368	Voljang Form	5.1	Epic	Monster Hunter					
-ability	1369	Shogun Ceanatour	4.7	Elite	Monster Hunter					
+ability	1369	Shogun Ceanatour Form	4.7	Elite	Monster Hunter					
 ability	1370	Lunagaron Form	4.6	Elite	Monster Hunter					
 ability	1371	Velkhana Form	6.1	Legendary	Monster Hunter					
 ability	1372	Nergigante Form	6.3	Legendary	Monster Hunter					
@@ -4327,3 +4535,129 @@ ability	1507	Force Storm	9.0	Transcendent	Star Wars
 ability	1508	Spice Prescience	8.7	Divine	Dune					
 ability	1509	Culture Displace	8.8	Divine	Culture					
 ability	1510	Tinker - AWESOME	8.2	Divine	Satisfactory					
+ability	1511	Dragon of the Darkness Flame	5.3	Epic	YuYu Hakusho					
+ability	1512	Searing Sunlight	3.9	Rare	Generic					
+ability	1513	Stoke	3.6	Rare	Generic					
+ability	1514	Tundra	3.2	Rare	Epic Battle Fantasy					
+ability	1515	Big Brother	5.0	Epic	Generic					
+ability	1518	Electrify	3.0	Rare	Generic					
+ability	1519	Surge	4.8	Elite	Generic					
+ability	1522	Pitfall	2.6	Uncommon	Generic					
+ability	1527	Ground Grasp	2.4	Uncommon	Generic					
+ability	1528	Sand of Stagnation	5.2	Epic	Generic					
+ability	1530	Shadow Spike	2.9	Uncommon	Generic					
+ability	1531	Shadow Stranger	2.6	Uncommon	Generic					
+ability	1532	Abyss Blade	4.6	Elite	Generic					
+ability	1533	Shadow Crush	2.0	Uncommon	Generic					
+ability	1537	Greater Shapeshifting	5.5	Epic	Generic					
+ability	1539	Blood Stain	1.8	Common	Generic					
+ability	1541	Snake Form	2.7	Uncommon	Generic					
+ability	1545	Horse Form	1.5	Common	Generic					
+ability	1546	Retrocognition	4.2	Elite	Generic					
+ability	1547	Wicker	3.3	Rare	Generic					
+ability	1548	Swarm	4.2	Elite	Generic					
+ability	1549	Blood Drink	2.4	Uncommon	Generic					
+ability	1550	Physical Release	3.2	Rare	Generic					
+ability	1551	Teleporthrow	1.6	Common	Generic					
+ability	1552	Gravity Ray	3.7	Rare	Generic					
+ability	1553	Absorption Blade	5.2	Epic	Generic					
+ability	1555	Sense Weapon	2.1	Uncommon	Generic					
+ability	1558	Shufle	1.7	Common	Generic					
+ability	1559	Violent Repairs	3.5	Rare	Generic					
+ability	1560	Moonlight	2.3	Uncommon	Generic					
+ability	1561	Vermin bane	2.0	Uncommon	Overlord					
+ability	1562	Vanished Flames	5.0	Epic	Generic					
+ability	1563	Ricochet	3.0	Rare	Generic					
+ability	1564	Snipe	2.2	Uncommon	Generic					
+ability	1565	Combo Shot	4.1	Elite	Generic					
+ability	1566	Piercing Shot	2.7	Uncommon	Generic					
+ability	1567	Sharpshooter of Reversal	5.2	Epic	Generic					
+ability	1568	Blessing of Financial Assistance	3.2	Rare	Generic					
+ability	1569	Flirt Inert	3.6	Rare	Generic					
+ability	1570	Tantric Life Creator	4.1	Elite	Generic					
+ability	1571	Supreme Blessing	6.8	Legendary	Generic					
+ability	1572	Sacred Purification	5.3	Epic	Generic					
+ability	1573	Scary Monsters	6.1	Legendary	JoJo					
+ability	1574	Gravity Bolt	3.5	Rare	Generic					
+ability	1575	Gravity Bomb	4.0	Elite	Generic					
+ability	1576	Gravity Collapse	5.2	Epic	Generic					
+ability	1577	Orbit Barrier	3.8	Rare	Generic					
+ability	1578	Gravity Knuckles	2.6	Uncommon	Generic					
+ability	1579	Fall Away	4.5	Elite	Generic					
+ability	1580	Sling	3.1	Rare	Generic					
+ability	1581	Gravity Jail	3.6	Rare	Highschool DxD					
+ability	1582	Raging Fire	4.6	Elite	Generic					
+ability	1583	Burn	3.8	Rare	RWBY					
+ability	1584	Shadow	4.1	Elite	RWBY					
+ability	1585	Breathlessness	4.5	Elite	Generic					
+ability	1586	Glyph	5.8	Epic	RWBY					
+ability	1587	Spirit Gun	4.1	Elite	YuYu Hakusho					
+ability	1588	Spirit Sword	4.0	Elite	YuYu Hakusho					
+ability	1589	Dimensional Sword	6.2	Legendary	Generic					
+ability	1590	Cellulose Manipulation	5.2	Epic	Generic					
+ability	1591	Nitrogen Manipulation	6.6	Legendary	Generic					
+ability	1592	Phosphor Manipulation	4.2	Elite	Generic					
+ability	1593	Chlorine Manipulation	4.2	Elite	Generic					
+ability	1594	Calcium Manipulation	4.9	Elite	Generic					
+ability	1595	Divine Healing Light	6.2	Legendary	Generic					
+ability	1596	Divine Blessing	7.7	Mythical	Generic					
+ability	1597	Fists of Wrath	3.5	Rare	Generic					
+ability	1598	Wrath Blast	4.5	Elite	Generic					
+ability	1599	Wrathful Asura	5.6	Epic	Generic					
+ability	1600	Instrument of Wrath	4.2	Elite	Generic					
+ability	1601	Undying Wrath	6.5	Legendary	Generic					
+ability	1602	Sloth's Rest	2.7	Uncommon	Generic					
+ability	1603	Idle Recovery	4.2	Elite	Generic					
+ability	1604	Sloth's Immovable Apathy	5.2	Epic	Generic					
+ability	1605	Shackles of Envy	3.4	Rare	Generic					
+ability	1606	Indignant Envy	4.6	Elite	Generic					
+ability	1607	Ruinous Envy	5.0	Epic	Generic					
+ability	1608	Blood Manipulation	2.1	Uncommon	Generic					
+ability	1609	Rage Rush	3.1	Rare	Generic					
+ability	1610	Mighty Envy	4.2	Elite	Generic					
+ability	1611	Envy Complex	3.5	Rare	Generic					
+ability	1612	Perfectionist Pride	4.6	Elite	Generic					
+ability	1613	Triumphant Pride	4.3	Elite	Generic					
+ability	1614	Royal Pride	3.8	Rare	Generic					
+ability	1615	Light of Pride	5.3	Epic	Generic					
+ability	1616	Sensual Whisper	4.1	Elite	Generic					
+ability	1617	Traitorous Lust	5.2	Epic	Generic					
+ability	1618	Irresistible Lust	4.7	Elite	Generic					
+ability	1619	Inescapable Lust	4.4	Elite	Generic					
+ability	1620	Gnawing Gluttony	2.4	Uncommon	Generic					
+ability	1621	Gluttonous Appetite	3.5	Rare	Generic					
+ability	1622	Gluttonous Response	4.5	Elite	Generic					
+ability	1623	Ravenous Revenant	5.1	Epic	Generic					
+ability	1624	Staunch Patience	4.4	Elite	Generic					
+ability	1625	Patient Strike	3.1	Rare	Generic					
+ability	1626	Immovable Patience	5.6	Epic	Generic					
+ability	1627	Tardy Sloth	3.5	Rare	Generic					
+ability	1628	Unsung Humility	4.6	Elite	Generic					
+ability	1629	Unknown Humility	3.7	Rare	Generic					
+ability	1630	Nil Humility	2.0	Uncommon	Generic					
+ability	1631	Humbleness	2.6	Uncommon	Generic					
+ability	1632	Serene Temper	3.4	Rare	Generic					
+ability	1633	Untouchable Temperance	4.2	Elite	Generic					
+ability	1634	Temple of Benignitas	4.5	Elite	Generic					
+ability	1635	Beneficence	2.9	Uncommon	Generic					
+ability	1636	Magnanimity	3.6	Rare	Generic					
+ability	1637	Caritas	3.8	Rare	Generic					
+ability	1638	Altruism	3.1	Rare	Generic					
+ability	1639	Blood Donation	5.5	Epic	Generic					
+ability	1640	Due Diligence	1.7	Common	Generic					
+ability	1641	Tenacity	3.6	Rare	Generic					
+ability	1642	Chaste Purity	4.2	Elite	Generic					
+ability	1643	Inviolable Virtue	3.8	Rare	Generic					
+ability	1644	Sanctify	4.0	Elite	Generic					
+ability	1645	Cero	4.0	Elite	Bleach					
+ability	1646	Hollowing	6.3	Legendary	Bleach					
+ability	1647	Prayer of Blessing	4.2	Elite	Generic					
+ability	1648	Human Form	1.3	Common	Generic					
+ability	1649	Lightning Logia	7.8	Mythical	One Piece					
+ability	1650	Mega Evolution	4.6	Elite	Pokemon					
+ability	1651	Miracle Care	5.0	Epic	Chained Soldier					
+ability	1652	Golden Hour	6.2	Legendary	Chained Soldier					
+ability	1653	Ephemeral	6.4	Legendary	Chained Soldier					
+ability	1654	Chained Soldier Form	5.4	Epic	Chained Soldier					
+ability	1655	Eternal Chains	5.7	Epic	Chained Soldier					
+ability	1656	Bad Apple!!	0.9	Trash	Touhou					

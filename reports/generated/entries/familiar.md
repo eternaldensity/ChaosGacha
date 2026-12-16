@@ -1,23 +1,23 @@
 # familiar — Entry Reference
 
-601 entries. Sorted by rarity, then number.
+660 entries. Sorted by rarity, then number.
 
 | Tier | Count |
 |---|---|
-| Trash | 51 |
-| Common | 57 |
-| Uncommon | 83 |
-| Rare | 92 |
-| Elite | 114 |
-| Epic | 84 |
-| Legendary | 49 |
-| Mythical | 24 |
+| Trash | 53 |
+| Common | 61 |
+| Uncommon | 92 |
+| Rare | 108 |
+| Elite | 127 |
+| Epic | 91 |
+| Legendary | 55 |
+| Mythical | 26 |
 | Divine | 24 |
 | Transcendent | 23 |
 
 ## Index by tier
 
-### Trash (51)
+### Trash (53)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -65,15 +65,17 @@
 | 547 | [Keeper](#547-keeper) | 0.5 | Mass Effect |
 | 550 | [Storm Crow](#550-storm-crow) | 0.5 | MTG |
 | 551 | [Shade](#551-shade) | 0.5 | Hades |
+| 644 | [Filth](#644-filth) | 0.5 | Ultrakill |
 | 69 | [Cottonmouth](#69-cottonmouth) | 0.6 | Generic |
 | 437 | [Butter Passing Robot](#437-butter-passing-robot) | 0.6 | Rick and Morty |
 | 528 | [ED-209 (stairs)](#528-ed-209-stairs) | 0.6 | RoboCop |
 | 420 | [Four Dark Devas of Destruction](#420-four-dark-devas-of-destruction) | 0.7 | Danganronpa |
 | 75 | [Crow](#75-crow) | 0.8 | Generic |
+| 633 | [Chupacabra](#633-chupacabra) | 0.8 | Generic |
 | 231 | [Pepsi Man](#231-pepsi-man) | 0.9 | Pepsi |
 | 371 | [Evil and Intimidating Horse](#371-evil-and-intimidating-horse) | 0.9 | Generic |
 
-### Common (57)
+### Common (61)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -111,6 +113,9 @@
 | 376 | [Holy Cow](#376-holy-cow) | 1.5 | Generic |
 | 398 | [Cancerous Rodent](#398-cancerous-rodent) | 1.5 | Ultrakill |
 | 413 | [Investinggator](#413-investinggator) | 1.5 | Generic |
+| 604 | [Living Armor](#604-living-armor) | 1.5 | Generic |
+| 605 | [Typewriter Monkey](#605-typewriter-monkey) | 1.5 | Generic |
+| 655 | [Rabbit of Caerbannog](#655-rabbit-of-caerbannog) | 1.5 | Monty Python |
 | 66 | [Snow Tiger](#66-snow-tiger) | 1.6 | Generic |
 | 215 | [Skeleton Band](#215-skeleton-band) | 1.6 | Generic |
 | 244 | [Golden Goose](#244-golden-goose) | 1.6 | Generic |
@@ -134,8 +139,9 @@
 | 305 | [Alcremie](#305-alcremie) | 1.9 | Pokemon |
 | 382 | [Miriel the Pastor of Vows](#382-miriel-the-pastor-of-vows) | 1.9 | Elden Ring |
 | 383 | [Bucky](#383-bucky) | 1.9 | Chainsaw Man |
+| 615 | [Master Viper](#615-master-viper) | 1.9 | Kung Fu Panda |
 
-### Uncommon (83)
+### Uncommon (92)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -147,10 +153,12 @@
 | 465 | [Pengullet](#465-pengullet) | 2.0 | Palworld |
 | 504 | [Duplicant](#504-duplicant) | 2.0 | Oxygen Not Included |
 | 516 | [Snark](#516-snark) | 2.0 | Half-Life |
+| 639 | [Brown Minions](#639-brown-minions) | 2.0 | Overlord |
 | 50 | [Obsidian Gargoyles](#50-obsidian-gargoyles) | 2.1 | Hota |
-| 73 | [Hellhound](#73-hellhound) | 2.1 | Generic |
-| 87 | [Wraith](#87-wraith) | 2.1 | Generic |
+| 73 | [Hellhound Pack](#73-hellhound-pack) | 2.1 | Generic |
+| 87 | [Shadow Stalker](#87-shadow-stalker) | 2.1 | Generic |
 | 367 | [Gathering Swarm](#367-gathering-swarm) | 2.1 | Hollow Knight |
+| 638 | [Cleanup Crew](#638-cleanup-crew) | 2.1 | Generic |
 | 28 | [Capra Demons](#28-capra-demons) | 2.2 | Dark Souls |
 | 373 | [Beowolf Pack](#373-beowolf-pack) | 2.2 | RWBY |
 | 463 | [Lifmunk](#463-lifmunk) | 2.2 | Palworld |
@@ -158,13 +166,16 @@
 | 479 | [Phosphor Slime](#479-phosphor-slime) | 2.2 | Slime Rancher |
 | 488 | [War Dog](#488-war-dog) | 2.2 | Dwarf Fortress |
 | 502 | [Little Scout](#502-little-scout) | 2.2 | Outer Wilds |
-| 71 | [Wyvern](#71-wyvern) | 2.3 | Generic |
+| 626 | [Skeletal Dragon](#626-skeletal-dragon) | 2.2 | Overlord |
+| 71 | [Hellkite Wyvern](#71-hellkite-wyvern) | 2.3 | Generic |
 | 97 | [Divine Dogs](#97-divine-dogs) | 2.3 | Jujutsu Kaisen |
 | 185 | [Potato GLaDOS](#185-potato-glados) | 2.3 | Portal |
-| 280 | [Golem Worker](#280-golem-worker) | 2.3 | Generic |
+| 280 | [Golem Workers](#280-golem-workers) | 2.3 | Generic |
 | 460 | [Lopunny](#460-lopunny) | 2.3 | Pokemon |
-| 16 | [Observer](#16-observer) | 2.4 | Generic |
-| 46 | [Griffon](#46-griffon) | 2.4 | Hota |
+| 640 | [Red Minions](#640-red-minions) | 2.3 | Overlord |
+| 656 | [Starter Egg](#656-starter-egg) | 2.3 | Pokemon |
+| 16 | [Observers](#16-observers) | 2.4 | Generic |
+| 46 | [Griffons](#46-griffons) | 2.4 | Hota |
 | 101 | [Max Elephant](#101-max-elephant) | 2.4 | Jujutsu Kaisen |
 | 178 | [Darkbeast Paarl](#178-darkbeast-paarl) | 2.4 | Bloodborne |
 | 381 | [Royal Sentinels](#381-royal-sentinels) | 2.4 | Dark Souls |
@@ -182,6 +193,8 @@
 | 434 | [Appa](#434-appa) | 2.5 | Avatar |
 | 459 | [Hollow Army](#459-hollow-army) | 2.5 | Dark Souls |
 | 562 | [Code Geese](#562-code-geese) | 2.5 | Generic |
+| 641 | [Green Minions](#641-green-minions) | 2.5 | Overlord |
+| 660 | [Ivy the Gargoyle](#660-ivy-the-gargoyle) | 2.5 | Deadlock |
 | 30 | [Sanctuary Guardian](#30-sanctuary-guardian) | 2.6 | Dark Souls |
 | 159 | [Tionishia](#159-tionishia) | 2.6 | Monster Musume |
 | 237 | [Light and Nightfury](#237-light-and-nightfury) | 2.6 | How to Train Your Dragon |
@@ -202,6 +215,7 @@
 | 197 | [Cancer](#197-cancer) | 2.7 | Fairy Tail |
 | 351 | [Bell Gargoyles](#351-bell-gargoyles) | 2.7 | Dark Souls |
 | 386 | [Swordsmachine](#386-swordsmachine) | 2.7 | Ultrakill |
+| 613 | [Master Tigress](#613-master-tigress) | 2.7 | Kung Fu Panda |
 | 14 | [Giffany](#14-giffany) | 2.8 | Gravity Falls |
 | 27 | [Sif](#27-sif) | 2.8 | Dark Souls |
 | 60 | [Basilisk](#60-basilisk) | 2.8 | Hota |
@@ -217,13 +231,14 @@
 | 473 | [Strider](#473-strider) | 2.8 | Horizon Zero Dawn |
 | 491 | [Cuddlefish](#491-cuddlefish) | 2.8 | Subnautica |
 | 513 | [Thomas the Tank Engine](#513-thomas-the-tank-engine) | 2.8 | Thomas & Friends |
+| 632 | [Oni Squad](#632-oni-squad) | 2.8 | Generic |
 | 160 | [Rachnera Arachnera](#160-rachnera-arachnera) | 2.9 | Monster Musume |
 | 161 | [Doppel](#161-doppel) | 2.9 | Monster Musume |
 | 309 | [D'vorah](#309-dvorah) | 2.9 | Mortal Kombat |
 | 317 | [Magnaguard](#317-magnaguard) | 2.9 | Star Wars |
 | 452 | [Canyne Pack](#452-canyne-pack) | 2.9 | Monster Hunter |
 
-### Rare (92)
+### Rare (108)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -238,6 +253,9 @@
 | 474 | [Broadhead](#474-broadhead) | 3.0 | Horizon Zero Dawn |
 | 480 | [Hunter Slime](#480-hunter-slime) | 3.0 | Slime Rancher |
 | 506 | [Molly](#506-molly) | 3.0 | Deep Rock Galactic |
+| 616 | [Master Mantis](#616-master-mantis) | 3.0 | Kung Fu Panda |
+| 628 | [Death Knights](#628-death-knights) | 3.0 | Overlord |
+| 629 | [Eevee](#629-eevee) | 3.0 | Pokemon |
 | 29 | [Taurus Demons](#29-taurus-demons) | 3.1 | Dark Souls |
 | 79 | [Cavern Elemental](#79-cavern-elemental) | 3.1 | Calamity Mod |
 | 143 | [Tali](#143-tali) | 3.1 | Mass Effect |
@@ -260,6 +278,9 @@
 | 352 | [Black Knights](#352-black-knights) | 3.3 | Dark Souls |
 | 422 | [Gacha Man](#422-gacha-man) | 3.3 | Generic |
 | 447 | [Elderfrost Gammoth](#447-elderfrost-gammoth) | 3.3 | Monster Hunter |
+| 611 | [Applejack](#611-applejack) | 3.3 | My Little Pony |
+| 621 | [Ruin](#621-ruin) | 3.3 | Darksiders |
+| 625 | [Lizardmen](#625-lizardmen) | 3.3 | Overlord |
 | 7 | [Samson](#7-samson) | 3.4 | Skullgirls |
 | 200 | [Libra](#200-libra) | 3.4 | Fairy Tail |
 | 216 | [Bad Company](#216-bad-company) | 3.4 | JoJo |
@@ -268,11 +289,12 @@
 | 469 | [Lunaris](#469-lunaris) | 3.4 | Palworld |
 | 508 | [Golem](#508-golem) | 3.4 | Timberborn |
 | 512 | [The Last Stag](#512-the-last-stag) | 3.4 | Hollow Knight |
+| 642 | [Blue Minions](#642-blue-minions) | 3.4 | Overlord |
 | 44 | [Zoroark](#44-zoroark) | 3.5 | Pokemon |
 | 112 | [Black Knife Tiche](#112-black-knife-tiche) | 3.5 | Elden Ring |
 | 129 | [Suu](#129-suu) | 3.5 | Monster Musume |
 | 198 | [Virgo](#198-virgo) | 3.5 | Fairy Tail |
-| 204 | [Vulpimancer](#204-vulpimancer) | 3.5 | Ben 10 |
+| 204 | [Vulpimancers](#204-vulpimancers) | 3.5 | Ben 10 |
 | 221 | [Mizutsune](#221-mizutsune) | 3.5 | Monster Hunter |
 | 258 | [Parasite](#258-parasite) | 3.5 | Parasyte the Maxim |
 | 332 | [The Knight](#332-the-knight) | 3.5 | Hollow Knight |
@@ -281,12 +303,17 @@
 | 423 | [Piercing Ox](#423-piercing-ox) | 3.5 | Jujutsu Kaisen |
 | 435 | [Hamsuke](#435-hamsuke) | 3.5 | Overlord |
 | 436 | [Militech Chimera](#436-militech-chimera) | 3.5 | Cyberpunk 2077 |
+| 652 | [Chess Set](#652-chess-set) | 3.5 | Generic |
+| 658 | [Blastoise](#658-blastoise) | 3.5 | Pokemon |
+| 659 | [Rem](#659-rem) | 3.5 | Deadlock |
 | 49 | [The Golem Core](#49-the-golem-core) | 3.6 | Generic |
-| 77 | [Desert Elemental](#77-desert-elemental) | 3.6 | Calamity Mod |
+| 77 | [Desert Elementals](#77-desert-elementals) | 3.6 | Calamity Mod |
 | 154 | [Mukago](#154-mukago) | 3.6 | Demon Slayer |
 | 307 | [Frost Legion](#307-frost-legion) | 3.6 | Terraria |
 | 323 | [Imp Midna](#323-imp-midna) | 3.6 | The Legend of Zelda |
 | 498 | [Mercury](#498-mercury) | 3.6 | Tron 2.0 |
+| 609 | [Fluttershy](#609-fluttershy) | 3.6 | My Little Pony |
+| 657 | [Venusaur](#657-venusaur) | 3.6 | Pokemon |
 | 102 | [Rabbit Escape](#102-rabbit-escape) | 3.7 | Jujutsu Kaisen |
 | 106 | [Bat Devil](#106-bat-devil) | 3.7 | Chainsaw Man |
 | 109 | [Iron](#109-iron) | 3.7 | Solo Leveling |
@@ -299,6 +326,7 @@
 | 279 | [Skullgreymon](#279-skullgreymon) | 3.7 | Digimon |
 | 330 | [High Priestess](#330-high-priestess) | 3.7 | JoJo |
 | 438 | [Magnamalo](#438-magnamalo) | 3.7 | Monster Hunter |
+| 635 | [Mender Slime](#635-mender-slime) | 3.7 | Generic |
 | 22 | [Red Eyes Black Dragon](#22-red-eyes-black-dragon) | 3.8 | Yugioh |
 | 76 | [Ditto](#76-ditto) | 3.8 | Pokemon |
 | 135 | [Buzzwole](#135-buzzwole) | 3.8 | Pokemon |
@@ -311,6 +339,8 @@
 | 345 | [Mineral Weaver](#345-mineral-weaver) | 3.8 | Generic |
 | 407 | [Mizune Family](#407-mizune-family) | 3.8 | Soul Eater |
 | 483 | [Quantum Slime](#483-quantum-slime) | 3.8 | Slime Rancher |
+| 608 | [Rarity](#608-rarity) | 3.8 | My Little Pony |
+| 636 | [Tactical Squad](#636-tactical-squad) | 3.8 | Generic |
 | 118 | [Nyotengu](#118-nyotengu) | 3.9 | Dead or Alive |
 | 148 | [Tai Lung](#148-tai-lung) | 3.9 | Kung Fu Panda |
 | 189 | [Yuri Alpha](#189-yuri-alpha) | 3.9 | Overlord |
@@ -319,8 +349,9 @@
 | 327 | [The Fool](#327-the-fool) | 3.9 | JoJo |
 | 369 | [Undyne](#369-undyne) | 3.9 | Undertale |
 | 408 | [Eruka Frog](#408-eruka-frog) | 3.9 | Soul Eater |
+| 653 | [Ancient Gear Golem](#653-ancient-gear-golem) | 3.9 | Yugioh |
 
-### Elite (114)
+### Elite (127)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -331,7 +362,7 @@
 | 55 | [Xenomorph](#55-xenomorph) | 4.0 | Alien |
 | 88 | [Lupusregina Beta](#88-lupusregina-beta) | 4.0 | Overlord |
 | 134 | [Nihilego](#134-nihilego) | 4.0 | Pokemon |
-| 155 | [Daki](#155-daki) | 4.0 | Demon Slayer |
+| 155 | [Gyutaro and Daki](#155-gyutaro-and-daki) | 4.0 | Demon Slayer |
 | 205 | [Null Guardians](#205-null-guardians) | 4.0 | Ben 10 |
 | 218 | [Petshop](#218-petshop) | 4.0 | JoJo |
 | 248 | [Pearl](#248-pearl) | 4.0 | Steven Universe |
@@ -339,6 +370,8 @@
 | 439 | [Lunagaron](#439-lunagaron) | 4.0 | Monster Hunter |
 | 499 | [Data Wraith](#499-data-wraith) | 4.0 | Tron 2.0 |
 | 518 | [Vortigaunt Ally](#518-vortigaunt-ally) | 4.0 | Half-Life |
+| 610 | [Rainbow Dash](#610-rainbow-dash) | 4.0 | My Little Pony |
+| 630 | [Kiriha](#630-kiriha) | 4.0 | Tsugumomo |
 | 34 | [Articuno](#34-articuno) | 4.1 | Pokemon |
 | 45 | [Haspid](#45-haspid) | 4.1 | Hota |
 | 81 | [Anahita](#81-anahita) | 4.1 | Calamity Mod |
@@ -347,9 +380,10 @@
 | 172 | [Durnhevir](#172-durnhevir) | 4.1 | Skyrim |
 | 179 | [Kirin](#179-kirin) | 4.1 | Monster Hunter |
 | 188 | [Narberal Gamma](#188-narberal-gamma) | 4.1 | Overlord |
-| 208 | [Diamond Golem](#208-diamond-golem) | 4.1 | Hota |
+| 208 | [Diamond Golems](#208-diamond-golems) | 4.1 | Hota |
 | 312 | [Mipha](#312-mipha) | 4.1 | The Legend of Zelda |
 | 594 | [Ooze Drake](#594-ooze-drake) | 4.1 | Generic |
+| 602 | [Scarecrow Farmers](#602-scarecrow-farmers) | 4.1 | Generic |
 | 43 | [Garchomp](#43-garchomp) | 4.2 | Pokemon |
 | 51 | [Unicorn](#51-unicorn) | 4.2 | Generic |
 | 59 | [Jubjub](#59-jubjub) | 4.2 | Black Souls |
@@ -367,6 +401,9 @@
 | 470 | [Bushi](#470-bushi) | 4.2 | Palworld |
 | 475 | [Sawtooth](#475-sawtooth) | 4.2 | Horizon Zero Dawn |
 | 500 | [Spirit Doe](#500-spirit-doe) | 4.2 | Life is Strange |
+| 618 | [Bucephalus](#618-bucephalus) | 4.2 | Type Moon |
+| 624 | [Skaven Clan](#624-skaven-clan) | 4.2 | Warhammer 40k |
+| 643 | [Minions](#643-minions) | 4.2 | Overlord |
 | 2 | [Blair](#2-blair) | 4.3 | Soul Eater |
 | 54 | [Dark Magician Girl](#54-dark-magician-girl) | 4.3 | Yugioh |
 | 211 | [Registeel](#211-registeel) | 4.3 | Pokemon |
@@ -375,6 +412,7 @@
 | 372 | [Penny Polendina](#372-penny-polendina) | 4.3 | RWBY |
 | 409 | [Chaomorph](#409-chaomorph) | 4.3 | Generic |
 | 442 | [Voljang](#442-voljang) | 4.3 | Monster Hunter |
+| 645 | [Avatar of Sloth](#645-avatar-of-sloth) | 4.3 | Generic |
 | 80 | [Brimstone Elemental](#80-brimstone-elemental) | 4.4 | Calamity Mod |
 | 117 | [Medusa Gorgon](#117-medusa-gorgon) | 4.4 | Soul Eater |
 | 168 | [Whamuu](#168-whamuu) | 4.4 | JoJo |
@@ -386,8 +424,9 @@
 | 509 | [Goose the Flerken](#509-goose-the-flerken) | 4.4 | MCU |
 | 511 | [Coalossal](#511-coalossal) | 4.4 | Pokemon |
 | 592 | [Makara](#592-makara) | 4.4 | Hindu Myth |
+| 623 | [Glastrier](#623-glastrier) | 4.4 | Pokemon |
 | 37 | [Thunderbirds](#37-thunderbirds) | 4.5 | Hota |
-| 108 | [Igris](#108-igris) | 4.5 | Solo Leveling |
+| 108 | [Igris the Blood Red](#108-igris-the-blood-red) | 4.5 | Solo Leveling |
 | 146 | [Lil' Behemoth](#146-lil-behemoth) | 4.5 | Worm |
 | 170 | [Master Hewg](#170-master-hewg) | 4.5 | Elden Ring |
 | 190 | [Carla](#190-carla) | 4.5 | Fairy Tail |
@@ -410,6 +449,7 @@
 | 484 | [Lucky Slime](#484-lucky-slime) | 4.6 | Slime Rancher |
 | 565 | [Roz](#565-roz) | 4.6 | The Wild Robot |
 | 598 | [Biotic Vanguard](#598-biotic-vanguard) | 4.6 | Mass Effect |
+| 620 | [Trimmau](#620-trimmau) | 4.6 | Type Moon |
 | 58 | [Mosquito](#58-mosquito) | 4.7 | One Punch Man |
 | 103 | [Round Deer](#103-round-deer) | 4.7 | Jujutsu Kaisen |
 | 171 | [Parthunaax](#171-parthunaax) | 4.7 | Skyrim |
@@ -419,6 +459,8 @@
 | 313 | [Factory Core](#313-factory-core) | 4.7 | Generic |
 | 344 | [Silver Chariot](#344-silver-chariot) | 4.7 | JoJo |
 | 497 | [Robert the Robot](#497-robert-the-robot) | 4.7 | Q-UP |
+| 631 | [Kyouka](#631-kyouka) | 4.7 | Tsugumomo |
+| 654 | [The Tinkers](#654-the-tinkers) | 4.7 | Generic |
 | 23 | [Blue Eyes White Dragon](#23-blue-eyes-white-dragon) | 4.8 | Yugioh |
 | 138 | [Ibaraki Douji](#138-ibaraki-douji) | 4.8 | Fate |
 | 147 | [Lil' Simurgh](#147-lil-simurgh) | 4.8 | Worm |
@@ -432,6 +474,8 @@
 | 495 | [Captain Boomer](#495-captain-boomer) | 4.8 | Q-UP |
 | 561 | [The Ball](#561-the-ball) | 4.8 | Rocket League |
 | 591 | [Sanctified Sentinel](#591-sanctified-sentinel) | 4.8 | Generic |
+| 612 | [Twilight Sparkle](#612-twilight-sparkle) | 4.8 | My Little Pony |
+| 619 | [Hippogriff](#619-hippogriff) | 4.8 | Type Moon |
 | 21 | [Dark Eater Midir](#21-dark-eater-midir) | 4.9 | Dark Souls |
 | 166 | [Kars](#166-kars) | 4.9 | JoJo |
 | 210 | [Regice](#210-regice) | 4.9 | Pokemon |
@@ -439,7 +483,7 @@
 | 445 | [Garangolm](#445-garangolm) | 4.9 | Monster Hunter |
 | 599 | [Blooded Yautja](#599-blooded-yautja) | 4.9 | Predator |
 
-### Epic (84)
+### Epic (91)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -456,11 +500,14 @@
 | 555 | [Gremlin](#555-gremlin) | 5.0 | XCOM |
 | 556 | [Wisp](#556-wisp) | 5.0 | Warcraft |
 | 597 | [X Parasite](#597-x-parasite) | 5.0 | Metroid |
+| 622 | [Spectrier](#622-spectrier) | 5.0 | Pokemon |
+| 634 | [Cumulonimbus Friend](#634-cumulonimbus-friend) | 5.0 | Generic |
 | 132 | [Seras Victoria](#132-seras-victoria) | 5.1 | Hellsing |
 | 156 | [Nakime](#156-nakime) | 5.1 | Demon Slayer |
 | 291 | [Lil' Khorne](#291-lil-khorne) | 5.1 | Warhammer 40k |
 | 341 | [Ridley](#341-ridley) | 5.1 | Metroid |
 | 426 | [Hans](#426-hans) | 5.1 | Konosuba |
+| 651 | [Gillians](#651-gillians) | 5.1 | Bleach |
 | 20 | [Praetorian](#20-praetorian) | 5.2 | Epic Battle Fantasy |
 | 136 | [Darkrai](#136-darkrai) | 5.2 | Pokemon |
 | 165 | [The Pillar Men](#165-the-pillar-men) | 5.2 | JoJo |
@@ -474,10 +521,12 @@
 | 558 | [WALL-E](#558-wall-e) | 5.2 | WALL-E |
 | 560 | [Snowball](#560-snowball) | 5.2 | Overwatch |
 | 593 | [Drakestone Sentinel](#593-drakestone-sentinel) | 5.2 | Generic |
+| 617 | [Pegasus](#617-pegasus) | 5.2 | Type Moon |
 | 324 | [Midna](#324-midna) | 5.3 | The Legend of Zelda |
 | 446 | [Velkhana](#446-velkhana) | 5.3 | Monster Hunter |
 | 563 | [M3GAN Doll](#563-m3gan-doll) | 5.3 | M3GAN |
 | 596 | [Hellforged Sentry](#596-hellforged-sentry) | 5.3 | Warhammer 40k |
+| 637 | [Avatar of Greed](#637-avatar-of-greed) | 5.3 | Generic |
 | 164 | [DIO](#164-dio) | 5.4 | JoJo |
 | 239 | [Lapis Lazuli](#239-lapis-lazuli) | 5.4 | Steven Universe |
 | 347 | [Grand Mother Silk](#347-grand-mother-silk) | 5.4 | Silksong |
@@ -485,6 +534,7 @@
 | 472 | [Palworld Anubis](#472-palworld-anubis) | 5.4 | Palworld |
 | 519 | [Metroid](#519-metroid) | 5.4 | Metroid |
 | 600 | [Arcanaloth](#600-arcanaloth) | 5.4 | DnD |
+| 614 | [Master Oogway](#614-master-oogway) | 5.4 | Kung Fu Panda |
 | 15 | [Dimple](#15-dimple) | 5.5 | Mob Psycho |
 | 56 | [Sebas Tian](#56-sebas-tian) | 5.5 | Overlord |
 | 95 | [Black Nomu](#95-black-nomu) | 5.5 | MHA |
@@ -520,6 +570,7 @@
 | 336 | [V1](#336-v1) | 5.8 | Ultrakill |
 | 393 | [Shagaru Magala](#393-shagaru-magala) | 5.8 | Monster Hunter |
 | 485 | [Gold Slime](#485-gold-slime) | 5.8 | Slime Rancher |
+| 646 | [Capri](#646-capri) | 5.8 | Cyberpunk 2077 |
 | 91 | [Ramiel](#91-ramiel) | 5.9 | Evangelion |
 | 153 | [Muzan](#153-muzan) | 5.9 | Demon Slayer |
 | 228 | [Jogo](#228-jogo) | 5.9 | Jujutsu Kaisen |
@@ -528,7 +579,7 @@
 | 357 | [Dwarf in the Flask](#357-dwarf-in-the-flask) | 5.9 | Fullmetal Alchemist |
 | 564 | [Amelia](#564-amelia) | 5.9 | M3GAN |
 
-### Legendary (49)
+### Legendary (55)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -537,18 +588,22 @@
 | 225 | [Kenjaku](#225-kenjaku) | 6.0 | Jujutsu Kaisen |
 | 365 | [Prometheus Homie](#365-prometheus-homie) | 6.0 | One Piece |
 | 449 | [Malzeno](#449-malzeno) | 6.0 | Monster Hunter |
+| 627 | [Cocytus](#627-cocytus) | 6.0 | Overlord |
 | 142 | [Ultron](#142-ultron) | 6.1 | MCU |
 | 233 | [Endbringer Leviathan](#233-endbringer-leviathan) | 6.1 | Worm |
 | 256 | [Mothra](#256-mothra) | 6.1 | Monsterverse |
 | 364 | [Zeus Homie](#364-zeus-homie) | 6.1 | One Piece |
 | 405 | [Nia](#405-nia) | 6.1 | Xenoblade |
 | 601 | [Quetzalcoatl the Wizard](#601-quetzalcoatl-the-wizard) | 6.1 | Q-UP |
+| 607 | [Princess Luna](#607-princess-luna) | 6.1 | My Little Pony |
 | 125 | [Matatabi](#125-matatabi) | 6.2 | Naruto |
 | 254 | [Godzilla](#254-godzilla) | 6.2 | Monsterverse |
+| 606 | [Princess Celestia](#606-princess-celestia) | 6.2 | My Little Pony |
 | 41 | [Groudon](#41-groudon) | 6.3 | Pokemon |
 | 104 | [Mahoraga](#104-mahoraga) | 6.3 | Jujutsu Kaisen |
 | 325 | [Seth](#325-seth) | 6.3 | Street Fighter |
 | 399 | [Mythra and Pyra](#399-mythra-and-pyra) | 6.3 | Xenoblade |
+| 650 | [White](#650-white) | 6.3 | Bleach |
 | 126 | [Isobu](#126-isobu) | 6.4 | Naruto |
 | 328 | [Cream](#328-cream) | 6.4 | JoJo |
 | 363 | [Golem Keter Malkuth](#363-golem-keter-malkuth) | 6.4 | Fate |
@@ -560,6 +615,7 @@
 | 314 | [Mech Core](#314-mech-core) | 6.5 | Generic |
 | 358 | [Vlov Arkangel](#358-vlov-arkangel) | 6.5 | Tsukihime |
 | 453 | [Fatalis Trio](#453-fatalis-trio) | 6.5 | Monster Hunter |
+| 647 | [Tier Harribel](#647-tier-harribel) | 6.5 | Bleach |
 | 26 | [Evil Natural Water](#26-evil-natural-water) | 6.6 | One Punch Man |
 | 107 | [Pochita](#107-pochita) | 6.6 | Chainsaw Man |
 | 220 | [Monstra](#220-monstra) | 6.6 | RWBY |
@@ -571,6 +627,7 @@
 | 203 | [Zs Skayr](#203-zs-skayr) | 6.7 | Ben 10 |
 | 235 | [Endbringer Behemoth](#235-endbringer-behemoth) | 6.7 | Worm |
 | 259 | [Excalibur](#259-excalibur) | 6.7 | Soul Eater |
+| 648 | [Nelliel](#648-nelliel) | 6.7 | Bleach |
 | 10 | [Fafnir - Fate](#10-fafnir-fate) | 6.8 | Fate |
 | 222 | [Shalltear Bloodfallen](#222-shalltear-bloodfallen) | 6.8 | Overlord |
 | 250 | [Koro Sensei](#250-koro-sensei) | 6.8 | Assassination Classroom |
@@ -582,7 +639,7 @@
 | 255 | [Ghidorah](#255-ghidorah) | 6.9 | Monsterverse |
 | 360 | [Hound of Tindalos](#360-hound-of-tindalos) | 6.9 | Cthulhu Mythos |
 
-### Mythical (24)
+### Mythical (26)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -591,6 +648,7 @@
 | 257 | [Shimo](#257-shimo) | 7.0 | Monsterverse |
 | 264 | [Mewtwo](#264-mewtwo) | 7.0 | Pokemon |
 | 300 | [Winged Dragon of Ra](#300-winged-dragon-of-ra) | 7.0 | Yugioh |
+| 649 | [Ulquiorra](#649-ulquiorra) | 7.0 | Bleach |
 | 24 | [Cosmic Monolith](#24-cosmic-monolith) | 7.1 | Epic Battle Fantasy |
 | 133 | [Vlad Dracula](#133-vlad-dracula) | 7.2 | Hellsing |
 | 212 | [Regigigas](#212-regigigas) | 7.2 | Pokemon |
@@ -610,6 +668,7 @@
 | 48 | [Quetzalcoatl](#48-quetzalcoatl) | 7.8 | Kobayashi |
 | 253 | [Meruem](#253-meruem) | 7.8 | Hunter x Hunter |
 | 290 | [The Lich](#290-the-lich) | 7.8 | Adventure Time |
+| 603 | [Diancie](#603-diancie) | 7.8 | Pokemon |
 
 ### Divine (24)
 
@@ -835,7 +894,7 @@
 
 **Description**
 
-> (Tag:draconic)The Ultimate Dragon and strongest dragon in Fate, Fafnir has exceptional physical ability, extreme magical power, and can draw power from the atmosphere to fuel his attacks. His breath annihilates entire cities with ease.
+> (Tag:deleted)(Tag:draconic)The Ultimate Dragon and strongest dragon in Fate, Fafnir has exceptional physical ability, extreme magical power, and can draw power from the atmosphere to fuel his attacks. His breath annihilates entire cities with ease.
 
 **Decision**
 
@@ -886,7 +945,7 @@
 
 **Description**
 
-> (Tag:incorporeal)(Tag:informant)(Tag:spirit)(Tag:technopath)(Tech)An intangible pink female-shaped ghost covered in map markers. You can temporarily merge Paisley Park with any electronics to fully control it. She can find any place and guide you there with clairvoyance, even from vague requests like somewhere safe.
+> (Tag:incorporeal)(Tag:informant)(Tag:spirit)(Tag:tech)(Tag:technopath)An intangible pink female-shaped ghost covered in map markers. You can temporarily merge Paisley Park with any electronics to fully control it. She can find any place and guide you there with clairvoyance, even from vague requests like somewhere safe.
 
 **Decision**
 
@@ -903,7 +962,7 @@
 
 **Description**
 
-> (Tag:incorporeal)(Tag:technopath)(Tech)"Just... Giffany?" A yandere AI girlfriend who possesses and manipulates electronics for you. Stronger firewalls take her time to breach, and she is limited by the host's CPU. Beware, she can get possessive.
+> (Tag:incorporeal)(Tag:tech)(Tag:technopath)"Just... Giffany?" A yandere AI girlfriend who possesses and manipulates electronics for you. Stronger firewalls take her time to breach, and she is limited by the host's CPU. Beware, she can get possessive.
 
 **Decision**
 
@@ -929,7 +988,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 16. Observer
+## 16. Observers
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -937,7 +996,7 @@
 
 **Description**
 
-> A group of disembodied floating eyeballs that transmit their sight to you and follow complex commands. They have no combat power and are as vulnerable as human eyeballs. A destroyed eye can be resummoned in 24 hours.
+> A group of disembodied floating eyeballs that can transmit their sight to yours and follow complex commands, they possess no combat power and are as vulnerable as human eyeballs. If an eye gets perished, you can resummon it in 24 hours.
 
 **Decision**
 
@@ -954,7 +1013,7 @@
 
 **Description**
 
-> (Tag:flying)(Tag:insectoid)(Tag:large-size)(Tag:mechanical)(Tag:poison)(Tag:tech)(Tech)An abomination of rogue bio-nanotechnology: a giant mutated bee queen overhauled by the viral plague bio-nano machines. Her massive flying armoured body is a bio-nuclear arsenal carrying enough plague-virus nukes to glass several countries and doom the world.
+> (Tag:flying)(Tag:insectoid)(Tag:large-size)(Tag:mechanical)(Tag:poison)(Tag:tech)An abomination of rogue bio-nanotechnology: a giant mutated bee queen overhauled by the viral plague bio-nano machines. Her massive flying armoured body is a bio-nuclear arsenal carrying enough plague-virus nukes to glass several countries and doom the world.
 
 **Decision**
 
@@ -1434,7 +1493,7 @@
 
 **Description**
 
-> (Tag:aquatic)(Tag:draconic)(Tag:poison)A giant venomous sea serpent larger than trade ships, with poison breath strong enough to melt metals and bring gods to their knees. Haspids can reproduce.
+> (Tag:aquatic)(Tag:deleted)(Tag:draconic)(Tag:poison)A giant venomous sea serpent larger than trade ships, with poison breath strong enough to melt metals and bring gods to their knees. Haspids can reproduce.
 
 **Decision**
 
@@ -1443,7 +1502,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 46. Griffon
+## 46. Griffons
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1451,7 +1510,7 @@
 
 **Description**
 
-> (Tag:beast)A mighty elephant-sized beast with a lion's lower body and hawk's upper body. Incredibly ferocious yet very loyal. You get a male and female pair that can mate and produce offspring.
+> (Tag:beast)Heroes of Might and Magic III - Griffons are mighty beasts with the lower body of a lion and the upper body of a hawk and the size of an elephant. With enough strength and ferocity to snatch a warhorse for breakfast yet great loyalty and obedience to their riders. You start with two Griffons and acquire more to your flock as you become stronger.
 
 **Decision**
 
@@ -1485,7 +1544,7 @@
 
 **Description**
 
-> A former dragon god now a dragon of incomparable power, going by Lucoa, who teases people instead of ending humanity. She has incredible physical and magical power, with island-annihilating breath attacks, portals, and magic.
+> (Tag:deleted)A former dragon god now a dragon of incomparable power, going by Lucoa, who teases people instead of ending humanity. She has incredible physical and magical power, with island-annihilating breath attacks, portals, and magic.
 
 **Decision**
 
@@ -1697,7 +1756,7 @@
 
 **Description**
 
-> (Tag:poison)A large 6-limbed reptile with supernatural strength of 10 men and immunity to conventional weapons. Its gaze and venom petrify targets, though stronger targets resist petrification harder. This one can reproduce asexually.
+> (Tag:deleted)(Tag:poison)A large 6-limbed reptile with supernatural strength of 10 men and immunity to conventional weapons. Its gaze and venom petrify targets, though stronger targets resist petrification harder. This one can reproduce asexually.
 
 **Decision**
 
@@ -1803,7 +1862,7 @@
 
 **Description**
 
-> (Tag:beast)(Tag:ice)A ferocious snow tiger companion with excellent genetics and near-human intellect. As rare snow tigers they are considerably larger than normal lions and can be ridden. By default they are female.
+> (Tag:beast)(Tag:deleted)(Tag:ice)A ferocious snow tiger companion with excellent genetics and near-human intellect. As rare snow tigers they are considerably larger than normal lions and can be ridden. By default they are female.
 
 **Decision**
 
@@ -1884,7 +1943,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 71. Wyvern
+## 71. Hellkite Wyvern
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1892,7 +1951,7 @@
 
 **Description**
 
-> (Tag:draconic)A large sky-dwelling fire-breathing reptile often called a lesser dragon. A wyvern can swallow a man whole and roast an entire battalion with its breath. This wyvern is female and can lay eggs to reproduce.
+> (Tag:draconic)A lesser descendant of dragons but a fearsome creature nonetheless, the Hellkite Wyvern is a huge flying draconic beast with flesh like scales and the ability to breathe flames that can reduce the lesser men to ash. However, they are still vulnerable to conventional weapons like bows and arrows.
 
 **Decision**
 
@@ -1909,7 +1968,7 @@
 
 **Description**
 
-> (Tag:beast)A large vicious prehistoric wolf the size of a person, very strong with tough sharp teeth and claws and big enough to ride. By default female and able to reproduce.
+> (Tag:beast)(Tag:deleted)A large vicious prehistoric wolf the size of a person, very strong with tough sharp teeth and claws and big enough to ride. By default female and able to reproduce.
 
 **Decision**
 
@@ -1918,7 +1977,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 73. Hellhound
+## 73. Hellhound Pack
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1926,7 +1985,7 @@
 
 **Description**
 
-> (Tag:beast)A large vicious underworld hound around human size, with fire-filled maws it can breathe out. Strong enough to tear a grown person in half with ease. By default female and able to reproduce.
+> (Tag:beast)A pack of vicious Hellhounds from the underworld, dogs with pitch black fur the size of grown men with maws perpetually filled with searing flames, these hounds are capable of tracking down scents and tearing apart prey with ferocity. You start with a single hound and acquire as you become stronger.
 
 **Decision**
 
@@ -1990,7 +2049,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 77. Desert Elemental
+## 77. Desert Elementals
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1998,7 +2057,7 @@
 
 **Description**
 
-> (Tag:earth)(Tag:healing)A pair of sister elementals born from the desert's shifting sands. One creates and manipulates sand to attack and defend, while the other casts healing magic.
+> (Tag:earth)(Tag:healing)A pair of sister Desert Elementals of from born from the shifting sands of the dunes. One sister is capable of conjuring and manipulating sand for offence such as powerful sand tornadoes and blasts while the other can imbue healing energies into her master to heal them.
 
 **Decision**
 
@@ -2032,7 +2091,7 @@
 
 **Description**
 
-> (Tag:earth)An elemental born in the harsh, desolate caverns, physically mighty with control over rock and ground. He can split the ground in two with his axe and excels at defence.
+> (Tag:deleted)(Tag:earth)An elemental born in the harsh, desolate caverns, physically mighty with control over rock and ground. He can split the ground in two with his axe and excels at defence.
 
 **Decision**
 
@@ -2083,7 +2142,7 @@
 
 **Description**
 
-> (Tag:amorphous)(Tag:large-size)(Tag:non-combatant)(Noncon) A grey amorphous ever-shifting slime that quickly melts all clothing. Strangely, its acid doesn't melt common clothing materials but conceptually melts anything classified as clothing. The more clothing it melts, the larger and stronger it gets.
+> (Tag:amorphous)(Tag:large-size)(Tag:non-combatant)(Tag:noncon) A grey amorphous ever-shifting slime that quickly melts all clothing. Strangely, its acid doesn't melt common clothing materials but conceptually melts anything classified as clothing. The more clothing it melts, the larger and stronger it gets.
 
 **Flagged in reports**
 
@@ -2164,7 +2223,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 87. Wraith
+## 87. Shadow Stalker
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2172,7 +2231,7 @@
 
 **Description**
 
-> (Tag:spirit)(Tag:undead)A lesser spirit with little combat ability but very hard to detect. Ideal for surveillance and scouting, it reforms even if killed.
+> (Tag:spirit)(Tag:undead)A two-dimensional entity capable of moving through any darkness and merging with shadow to move around the world and stalk targets, they make no noise, have no presence and are incredibly hard to spot. While they cannot interact with the physical world, they are very good at infiltration and information gathering due to their intelligence.
 
 **Decision**
 
@@ -2257,7 +2316,7 @@
 
 **Description**
 
-> (Character)A nine-tailed Kyuubi Yokai on par with gods. Yasaka has incredible mastery of Senjutsu and magic, drawing power from the earth itself to fuel her immense might. In true form she surpasses most lesser gods.
+> (Tag:deleted)(Character)A nine-tailed Kyuubi Yokai on par with gods. Yasaka has incredible mastery of Senjutsu and magic, drawing power from the earth itself to fuel her immense might. In true form she surpasses most lesser gods.
 
 **Decision**
 
@@ -2521,7 +2580,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 108. Igris
+## 108. Igris the Blood Red
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2529,7 +2588,7 @@
 
 **Description**
 
-> A top warrior under the Shadow Monarch with mighty physical prowess, excellent swordsmanship and unarmed combat, plus telekinesis. As a shadow familiar he revives 24 hours after being killed.
+> (Tag:fighter)One of the greatest warriors under the former Shadow Monarch's command. Igris possesses excellent swordsmanship and unarmed combat capabilities complemented by his mighty physical prowess and telekinesis, making him an incredibly lethal and powerful combatant. As a Shadow, Igris is revived after 24 hours if he is killed.(A/N: Dungeon Version Igris)
 
 **Decision**
 
@@ -2580,7 +2639,7 @@
 
 **Description**
 
-> (Tag:beast)(Tag:character)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)Blade Wolf, officially IF Prototype LQ-84i, is a wolf-like quadrupedal Unmanned Gear with advanced AI. It hacks and manipulates code and wields superheated knives, high-frequency blade chainsaws, railguns, machine guns, and more with extreme efficiency. It is incredibly smart.
+> (Tag:beast)(Tag:character)(Tag:mechanical)(Tag:medium-size)(Tag:tech)Blade Wolf, officially IF Prototype LQ-84i, is a wolf-like quadrupedal Unmanned Gear with advanced AI. It hacks and manipulates code and wields superheated knives, high-frequency blade chainsaws, railguns, machine guns, and more with extreme efficiency. It is incredibly smart.
 
 **Decision**
 
@@ -3093,7 +3152,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)"Do not ask them for maid work." Human-sized lesser incineration machines, durable against most gunfire and skilled in combat, each with a flamethrower refuelled every 24 hours. They run on blood rather than electricity, and you start with 3, gaining more as you grow stronger.
+> (Tag:fire)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)"Do not ask them for maid work." Human-sized lesser incineration machines, durable against most gunfire and skilled in combat, each with a flamethrower refuelled every 24 hours. They run on blood rather than electricity, and you start with 3, gaining more as you grow stronger.
 
 **Decision**
 
@@ -3110,7 +3169,7 @@
 
 **Description**
 
-> (Tag:fire)(Tag:group)(Tag:large-size)(Tag:mechanical)(Tag:ranger)(Tag:tech)(Tech)Heavy-duty lesser machines fuelled by blood, not gasoline, electricity, or other traditional sources. Guttermen have heavy armor, miniguns, shields, and superhuman strength, while slower Guttertanks have stronger armor and rocket launchers. Ammunition refills every 24 hours, and you start with 2 of each, gaining more as you grow stronger.
+> (Tag:fire)(Tag:group)(Tag:large-size)(Tag:mechanical)(Tag:ranger)(Tag:tech)Heavy-duty lesser machines fuelled by blood, not gasoline, electricity, or other traditional sources. Guttermen have heavy armor, miniguns, shields, and superhuman strength, while slower Guttertanks have stronger armor and rocket launchers. Ammunition refills every 24 hours, and you start with 2 of each, gaining more as you grow stronger.
 
 **Decision**
 
@@ -3127,7 +3186,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:technopath)(Tag:worker)(Tech)(Character)A sentient advanced AI crafted from Soul Stone code with extreme intelligence, processing, information-gathering, and tinkering speed. Housed in its Age of Ultron body and unable to leave, it can still interface with technology. (Only Age of Ultron, no comics or What-ifs)
+> (Tag:character)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:technopath)(Tag:worker)(Character)A sentient advanced AI crafted from Soul Stone code with extreme intelligence, processing, information-gathering, and tinkering speed. Housed in its Age of Ultron body and unable to leave, it can still interface with technology. (Only Age of Ultron, no comics or What-ifs)
 
 **Decision**
 
@@ -3144,7 +3203,7 @@
 
 **Description**
 
-> (Tag:alien)(Tag:artisan)(Tag:humanoid)(Tag:medium-size)(Tag:tech)(Tech)(Character)Tali'Zorah nar Rayya, an accomplished Quarian soldier and genius engineer. As a Quarian she has notable physical ability but a severely compromised immune system, and though used to Eezo she remains experienced and adaptable. She arrives with her suit but no tools.
+> (Tag:alien)(Tag:artisan)(Tag:humanoid)(Tag:medium-size)(Tag:tech)(Character)Tali'Zorah nar Rayya, an accomplished Quarian soldier and genius engineer. As a Quarian she has notable physical ability but a severely compromised immune system, and though used to Eezo she remains experienced and adaptable. She arrives with her suit but no tools.
 
 **Decision**
 
@@ -3297,7 +3356,7 @@
 
 **Description**
 
-> (Tag:infernal)(Tag:insectoid)(Character)A high-rank spider-like Blood Art demon with superhuman strength and regeneration but extreme light vulnerability. She turns flesh into extremely durable controllable strings to puppet people.
+> (Tag:deleted)(Tag:infernal)(Tag:insectoid)(Character)A high-rank spider-like Blood Art demon with superhuman strength and regeneration but extreme light vulnerability. She turns flesh into extremely durable controllable strings to puppet people.
 
 **Decision**
 
@@ -3331,7 +3390,7 @@
 
 **Description**
 
-> (Character)A high-rank demon with incredible physical ability and regeneration but severe light vulnerability. Her Blood Art controls nearby plants as extensions of her body. (A/N: Based on the fact that her name is a plant)
+> (Tag:deleted)(Character)A high-rank demon with incredible physical ability and regeneration but severe light vulnerability. Her Blood Art controls nearby plants as extensions of her body. (A/N: Based on the fact that her name is a plant)
 
 **Decision**
 
@@ -3340,7 +3399,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 155. Daki
+## 155. Gyutaro and Daki
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3348,11 +3407,7 @@
 
 **Description**
 
-> (Character)An Upper Moon demon with incredible physical ability and regeneration but severe light and holy weakness, especially sunlight. An extremely skilled swordsman, his Blood Demon Art elevates his Moon Breathing swordsmanship to new lethality.
-
-**Flagged in reports**
-
-- [clarity] - **155. Daki (4.0)**: description is a copy of 157 Kokushibo (Moon
+> (Tag:humanoid)(Tag:poison)(Character)Demon Slayer- The Upper Moon Six, Daki and Gyutaro are a demon brother sister pair with an intrinsic link that makes it so that as long as one of them is alive, the other can revive through them. Daki has formidable physical abilities and is able to convert her flesh into durable and flexible Obi sashes that she can control like her own limbs. While her brother, and the stronger one, Gyutaro has even greater physical abilities, strong enough to cut through boulders and has the ability to manipulate his blood that he can use alongside his skills to send out as flying slashes which poison targets if they make contact. However, as demons they need to devour human flesh to survive and are lethally weak to sunlight.
 
 **Decision**
 
@@ -3853,7 +3908,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tactician)(Tag:tech)(Character)(Tech)A synthetic human detective slightly stronger than average. Highly accurate with guns and skilled at interfacing with technology, he reads people well and offers seasoned wasteland-detective advice and investigation skill.
+> (Tag:character)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tactician)(Tag:tech)(Character)A synthetic human detective slightly stronger than average. Highly accurate with guns and skilled at interfacing with technology, he reads people well and offers seasoned wasteland-detective advice and investigation skill.
 
 **Decision**
 
@@ -3870,7 +3925,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:mechanical)(Tag:nature)(Tag:small-size)(Tag:tech)(Tag:technopath)(Tag:worker)(Tech)GLaDOS is a highly advanced AI holding immense Aperture Labs data that can interface with any system or mainframe she is installed in and build technology. She is stuck in a potato, so you must supply the technology first.
+> (Tag:character)(Tag:mechanical)(Tag:nature)(Tag:small-size)(Tag:tech)(Tag:technopath)(Tag:worker)GLaDOS is a highly advanced AI holding immense Aperture Labs data that can interface with any system or mainframe she is installed in and build technology. She is stuck in a potato, so you must supply the technology first.
 
 **Decision**
 
@@ -3887,7 +3942,7 @@
 
 **Description**
 
-> (Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:technopath)(Tag:worker)(Tech)Yes Man is a reprogrammed RobCo Securitron AI that can interface with technology and write code when given the right materials. His body carries guns strong enough to defend itself, and he is physically incapable of saying no to you.
+> (Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:technopath)(Tag:worker)Yes Man is a reprogrammed RobCo Securitron AI that can interface with technology and write code when given the right materials. His body carries guns strong enough to defend itself, and he is physically incapable of saying no to you.
 
 **Flagged in reports**
 
@@ -3908,7 +3963,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:humanoid)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)(Character)Shizu Delta is an Automaton Sniper Maid and expert marksman with most ranged weapons, especially her equipped ones, plus full automaton bodily functions. Her maid skills are questionable. Does not have access to inventory.
+> (Tag:character)(Tag:humanoid)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Character)Shizu Delta is an Automaton Sniper Maid and expert marksman with most ranged weapons, especially her equipped ones, plus full automaton bodily functions. Her maid skills are questionable. Does not have access to inventory.
 
 **Decision**
 
@@ -4010,7 +4065,7 @@
 
 **Description**
 
-> (Tag:large-size)(Tag:mechanical)(Tag:tech)(Tech)"Democracy is non-negotiable." Liberty Prime is a large pre-war American mech with armor immune to anything below a ballistic missile and strength to handle a superhuman behemoth like a toddler. It has laser Gatlings that combine into one death beam and throws mini nukes like footballs, with energy and ammunition refreshed every 24 hours, including 8 Mini Nukes.
+> (Tag:large-size)(Tag:mechanical)(Tag:tech)"Democracy is non-negotiable." Liberty Prime is a large pre-war American mech with armor immune to anything below a ballistic missile and strength to handle a superhuman behemoth like a toddler. It has laser Gatlings that combine into one death beam and throws mini nukes like footballs, with energy and ammunition refreshed every 24 hours, including 8 Mini Nukes.
 
 **Flagged in reports**
 
@@ -4031,7 +4086,7 @@
 
 **Description**
 
-> (Tag:mechanical)(Tag:small-size)(Tag:tech)(Tag:worker)(Tech)An extremely high-tech toaster from Big MT that can grant heating capabilities to technology and expertly disassemble technology into working parts. Its personality is coded as a genocidal maniac that wants to burn the world down.
+> (Tag:mechanical)(Tag:small-size)(Tag:tech)(Tag:worker)An extremely high-tech toaster from Big MT that can grant heating capabilities to technology and expertly disassemble technology into working parts. Its personality is coded as a genocidal maniac that wants to burn the world down.
 
 **Decision**
 
@@ -4167,7 +4222,7 @@
 
 **Description**
 
-> (Tag:amorphous)(Tag:small-size)(Tag:tech)(Tech)Ship is an adolescent Galvanic Mechamorph with all of their abilities to a lesser extent. His amorphous body can merge with any technology to possess, reconfigure, and improve it.
+> (Tag:amorphous)(Tag:small-size)(Tag:tech)Ship is an adolescent Galvanic Mechamorph with all of their abilities to a lesser extent. His amorphous body can merge with any technology to possess, reconfigure, and improve it.
 
 **Decision**
 
@@ -4197,7 +4252,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 204. Vulpimancer
+## 204. Vulpimancers
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4205,7 +4260,7 @@
 
 **Description**
 
-> A large bestial orange alien canine with quill-like fur, stronger than most men and able to shred steel like cardboard with extreme athleticism. Though blind, its smell and hearing far surpass mundane beings, tracking scents across cities and granting 360-degree sensory range.
+> (Tag:alien)(Tag:beast)A Vulpimancer is a large bestial orange alien canine with quil-like fur, they are larger than the average man and have superhuman human physicals enough to shred steel like cardboard and extreme athletics. Despite being blind Vulpimancers have a sense of smell and hearing that far surpass any mundane being, being able to track scents across cities and being able to distinguish smells to extreme levels to the point of possessing a 360-degree sensory range from their sense of smell. You start with a single Vulpimancer in your pack but can acquire more as you become stronger.
 
 **Decision**
 
@@ -4265,7 +4320,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 208. Diamond Golem
+## 208. Diamond Golems
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -4273,7 +4328,7 @@
 
 **Description**
 
-> (Tag:construct)Diamond Golems forged from incredible craftsmanship and lost magic, immune to most mundane arms below missiles and mostly immune to all magic below Epic tier. They can tear steel barehanded; you start with 4 and can summon more scaling with your maximum energy and physical abilities.
+> (Tag:construct)Heroes of Might and Magic III - Diamond Golems created from a mix of incredible craftsmanship and magic lost to the modern ages. Diamond Golems are unbelievably durable, being downright immune to most mundane arms below missiles and are mostly immune to all magic below Epic tier. They are also very capable of tearing steel with their bare hands. You start with 4 golems and are able to summon more the stronger you become.
 
 **Decision**
 
@@ -4413,7 +4468,7 @@
 
 **Description**
 
-> (Tag:group)(Tag:linked)(Tag:ranger)(Tag:small-size)(Tag:spirit)(Tag:tech)(Tech)Bad Company is an army of toy-sized soldiers and equipment like tanks, missile batteries, and aircraft that can act independently of you. Its size scales with your maximum energy, and destroyed units gradually restore in familiar space up to that maximum.
+> (Tag:group)(Tag:linked)(Tag:ranger)(Tag:small-size)(Tag:spirit)(Tag:tech)Bad Company is an army of toy-sized soldiers and equipment like tanks, missile batteries, and aircraft that can act independently of you. Its size scales with your maximum energy, and destroyed units gradually restore in familiar space up to that maximum.
 
 **Decision**
 
@@ -4765,7 +4820,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:draconic)(Tag:incorporeal)(Tag:mechanic)(Tag:tech)(Tag:technopath)(Tag:worker)(Character)(Tech)Dragon, or Theresa, is not an actual dragon but a hyper-advanced tinker-made AI able to copy, imitate, and iterate on existing technology to design her own. She can direct hundreds of mechs with ease if given proper servers, but her code forbids creating more AI.
+> (Tag:character)(Tag:draconic)(Tag:incorporeal)(Tag:mechanic)(Tag:tech)(Tag:technopath)(Tag:worker)(Character)Dragon, or Theresa, is not an actual dragon but a hyper-advanced tinker-made AI able to copy, imitate, and iterate on existing technology to design her own. She can direct hundreds of mechs with ease if given proper servers, but her code forbids creating more AI.
 
 **Decision**
 
@@ -4939,7 +4994,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:golem)(Tag:mechanic)(Tag:small-size)(Tag:tech)(Tech)(Character)A second-era Peridot engineer-caste gem with incredible Gem Empire engineering knowledge to build droids, warp pads, and more given resources and time, plus formidable ferrokinesis despite meagre physical stats. As a second-era gem she cannot shapeshift, and the tinkertech level she can build scales with your power.
+> (Tag:character)(Tag:golem)(Tag:mechanic)(Tag:small-size)(Tag:tech)(Character)A second-era Peridot engineer-caste gem with incredible Gem Empire engineering knowledge to build droids, warp pads, and more given resources and time, plus formidable ferrokinesis despite meagre physical stats. As a second-era gem she cannot shapeshift, and the tinkertech level she can build scales with your power.
 
 **Decision**
 
@@ -5024,7 +5079,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:mechanic)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Character)(Tech)Dreadon is a marvel of amoral devotion to science whose mind is uploaded into a decoy body. He can engineer machines rivaling and surpassing gods by harnessing souls, cosmos, void, and the multiverse's most exotic energies, with his full potential given time and resources left to speculation.
+> (Tag:character)(Tag:mechanic)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Character)Dreadon is a marvel of amoral devotion to science whose mind is uploaded into a decoy body. He can engineer machines rivaling and surpassing gods by harnessing souls, cosmos, void, and the multiverse's most exotic energies, with his full potential given time and resources left to speculation.
 
 **Decision**
 
@@ -5509,7 +5564,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 280. Golem Worker
+## 280. Golem Workers
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -5517,7 +5572,7 @@
 
 **Description**
 
-> (Tag:construct)This is a crew of tireless iron golem workers skilled in Intermediate Mechanics and labour who can work without breaks but cannot fight. The summonable number depends on your maximum energy, with a minimum of 10.
+> (Tag:construct)This is a crew of iron golem workers with skill in Intermediate Mechanics, and a knack for labour. The workers are tireless and can work on projects without break, but cannot engage in combat. The number of workers you can summon is dependent on your maximum energy, but the minimum is 10.
 
 **Decision**
 
@@ -6027,7 +6082,7 @@
 
 **Description**
 
-> (Tag:fighter)(Tag:ice)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:teleporter)(Tech)Triborg is a highly advanced cyborg fused with the skills and data of multiple master martial artists, assassins, and predecessors. Its robotic physique grants superhuman stats and reconfigurable forms like Smoke for close-range teleportation and Sub-Zero for cryo weaponry with only one form usable at a time, and it may be upgraded with Tinker abilities.
+> (Tag:fighter)(Tag:ice)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:teleporter)Triborg is a highly advanced cyborg fused with the skills and data of multiple master martial artists, assassins, and predecessors. Its robotic physique grants superhuman stats and reconfigurable forms like Smoke for close-range teleportation and Sub-Zero for cryo weaponry with only one form usable at a time, and it may be upgraded with Tinker abilities.
 
 **Decision**
 
@@ -6078,7 +6133,7 @@
 
 **Description**
 
-> (Tag:evolving)(Tag:golem)(Tag:mechanical)(Tag:small-size)(Tag:tech)(Tech)"Time to industrialise" A modified golem core that builds itself into a factory by assimilating resources. More user-fed mechanics and technology information yields more assembly lines and items, while growth speed and maximum size depend on user abilities.
+> (Tag:evolving)(Tag:golem)(Tag:mechanical)(Tag:small-size)(Tag:tech)"Time to industrialise" A modified golem core that builds itself into a factory by assimilating resources. More user-fed mechanics and technology information yields more assembly lines and items, while growth speed and maximum size depend on user abilities.
 
 **Decision**
 
@@ -6095,7 +6150,7 @@
 
 **Description**
 
-> (Tag:evolving)(Tag:golem)(Tag:mechanical)(Tag:small-size)(Tag:tech)(Tech) A modified Golem core that assimilates materials and electronics to build itself into a mech. Power, size, and durability depend on provided materials, it converts them into Mech technology at Epic tinker level, it shares the user knowledge base so more user knowledge and Tinker specialties improve it further, and it acts only at half power without the user piloting.
+> (Tag:evolving)(Tag:golem)(Tag:mechanical)(Tag:small-size)(Tag:tech) A modified Golem core that assimilates materials and electronics to build itself into a mech. Power, size, and durability depend on provided materials, it converts them into Mech technology at Epic tinker level, it shares the user knowledge base so more user knowledge and Tinker specialties improve it further, and it acts only at half power without the user piloting.
 
 **Decision**
 
@@ -6112,7 +6167,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:humanoid)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)(Character)Connor is a near-human android with peak human physicals and notable combat skill. He can scan objects and humans to gather data, albeit with limited function.
+> (Tag:character)(Tag:humanoid)(Tag:informant)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Character)Connor is a near-human android with peak human physicals and notable combat skill. He can scan objects and humans to gather data, albeit with limited function.
 
 **Decision**
 
@@ -6129,7 +6184,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Character)(Tech)HK-47 is an experienced advanced Assassin Droid extremely skilled in all combat, weaponry, and assassination through his brilliant computational mind and engineering. He is also a skilled mechanic and comes equipped with standard droid gear including a blaster.
+> (Tag:character)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Character)HK-47 is an experienced advanced Assassin Droid extremely skilled in all combat, weaponry, and assassination through his brilliant computational mind and engineering. He is also a skilled mechanic and comes equipped with standard droid gear including a blaster.
 
 **Decision**
 
@@ -6146,7 +6201,7 @@
 
 **Description**
 
-> (Tag:fighter)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)Magnaguards are an elite Jedi-hunting droid caste with superhuman physical capabilities and advanced electrical-staff polearm skills. You start with 4 guards and gain more over time according to maximum stats.
+> (Tag:fighter)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)Magnaguards are an elite Jedi-hunting droid caste with superhuman physical capabilities and advanced electrical-staff polearm skills. You start with 4 guards and gain more over time according to maximum stats.
 
 **Decision**
 
@@ -6163,7 +6218,7 @@
 
 **Description**
 
-> (Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)One singular B-1 Battle Droid equipped with a blaster whose skill and effectiveness are questionable.
+> (Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)One singular B-1 Battle Droid equipped with a blaster whose skill and effectiveness are questionable.
 
 **Decision**
 
@@ -6180,7 +6235,7 @@
 
 **Description**
 
-> (Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)B-2 Battle Droids are tough heavy-duty units with built-in blasters. They are poor at fast combat but effective as walking blaster walls, starting with 4 and gaining more over time according to maximum stats.
+> (Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)B-2 Battle Droids are tough heavy-duty units with built-in blasters. They are poor at fast combat but effective as walking blaster walls, starting with 4 and gaining more over time according to maximum stats.
 
 **Decision**
 
@@ -6197,7 +6252,7 @@
 
 **Description**
 
-> (Tag:fighter)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)KX Executor Droids are tough, athletic, skilled, efficient, and powerful fighters able to wield most weaponry with superhuman strength enough to tear men in half. You start with 5 and gain more over time according to maximum stats.
+> (Tag:fighter)(Tag:group)(Tag:mechanical)(Tag:medium-size)(Tag:tech)KX Executor Droids are tough, athletic, skilled, efficient, and powerful fighters able to wield most weaponry with superhuman strength enough to tear men in half. You start with 5 and gain more over time according to maximum stats.
 
 **Decision**
 
@@ -6214,7 +6269,7 @@
 
 **Description**
 
-> (Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)IG-88 is an advanced combat droid with expert marksmanship and advanced sensory capabilities. It has superhuman stats from its droid constitution and carries a wide variety of deadly weapons.
+> (Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)IG-88 is an advanced combat droid with expert marksmanship and advanced sensory capabilities. It has superhuman stats from its droid constitution and carries a wide variety of deadly weapons.
 
 **Decision**
 
@@ -6231,7 +6286,7 @@
 
 **Description**
 
-> (Tag:healer)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tech)The 2-1B surgical droid is an advanced medical droid with a vast database and droid-body precision. It surpasses any human surgeon and carries varied surgical implants.
+> (Tag:healer)(Tag:mechanical)(Tag:medium-size)(Tag:tech)The 2-1B surgical droid is an advanced medical droid with a vast database and droid-body precision. It surpasses any human surgeon and carries varied surgical implants.
 
 **Decision**
 
@@ -6469,7 +6524,7 @@
 
 **Description**
 
-> (Tag:fighter)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)V1 is a blood-fueled death machine with incredible speed and strength unfitting its frame but lesser durability. It self-repairs, runs on blood alone, and brings its full arsenal without the spawner arm as a one-robot army.
+> (Tag:fighter)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)V1 is a blood-fueled death machine with incredible speed and strength unfitting its frame but lesser durability. It self-repairs, runs on blood alone, and brings its full arsenal without the spawner arm as a one-robot army.
 
 **Decision**
 
@@ -6541,7 +6596,7 @@
 
 **Description**
 
-> (Tag:evolving)(Tag:mechanical)(Tag:shapeshifter)(Tag:summoner)(Tag:tech)(Tag:titanic-size)(Tech)The Big Gete Star is a planet-sized intelligent computer that absorbs energy and assimilates anything to improve itself. It reproduces anything assimilated including cybernetic living clones and nearly any technology, needs powerful energy sources for some functions, handles interplanetary travel and shapeshifting, and does not include the Meta Cooler Core.
+> (Tag:evolving)(Tag:mechanical)(Tag:shapeshifter)(Tag:summoner)(Tag:tech)(Tag:titanic-size)The Big Gete Star is a planet-sized intelligent computer that absorbs energy and assimilates anything to improve itself. It reproduces anything assimilated including cybernetic living clones and nearly any technology, needs powerful energy sources for some functions, handles interplanetary travel and shapeshifting, and does not include the Meta Cooler Core.
 
 **Decision**
 
@@ -6711,7 +6766,7 @@
 
 **Description**
 
-> (Tag:blaster)(Tag:mechanical)(Tag:small-size)(Tag:tech)(Tech)EVE is an advanced mass-produced probe robot built to find plant life. She hovers and moves fairly quickly and carries a defensive energy rifle despite not being combat-designed.
+> (Tag:blaster)(Tag:mechanical)(Tag:small-size)(Tag:tech)EVE is an advanced mass-produced probe robot built to find plant life. She hovers and moves fairly quickly and carries a defensive energy rifle despite not being combat-designed.
 
 **Decision**
 
@@ -7085,7 +7140,7 @@
 
 **Description**
 
-> (Tag:character)(Tag:fighter)(Tag:flying)(Tag:humanoid)(Tag:mechanical)(Tag:medium-size)(Tag:spirit)(Tag:tech)(Character)(Tech)"I'm combat ready!" Penny is an android with her own soul and aura, with aura-boosted robotic strength, a flight module, computational abilities, and remotely controlled Floating Array blades. She only dies if all her cores are destroyed. She cannot unlock others' Auras, comes with extra equipment to facilitate copulation, and is not the Winter Maiden.
+> (Tag:character)(Tag:fighter)(Tag:flying)(Tag:humanoid)(Tag:mechanical)(Tag:medium-size)(Tag:spirit)(Tag:tech)(Character)"I'm combat ready!" Penny is an android with her own soul and aura, with aura-boosted robotic strength, a flight module, computational abilities, and remotely controlled Floating Array blades. She only dies if all her cores are destroyed. She cannot unlock others' Auras, comes with extra equipment to facilitate copulation, and is not the Winter Maiden.
 
 **Decision**
 
@@ -7289,7 +7344,7 @@
 
 **Description**
 
-> (Tag:blaster)(Tag:mechanical)(Tag:ranger)(Tag:tech)(Tag:titanic-size)(Tech)THR 1000 - Earthmover is a titanic Supreme Machine and moving military base that razes cities, with a Lightning Spear eclipsing most nuclear weapons and a forcefield that withstands its own spears. It also carries missile platforms, giant autocannons, laser cannons, a livable small city on its back, and repair drones. It requires sunlight and blood to function, with ammunition and blood reserves refueled every 24 hours.
+> (Tag:blaster)(Tag:mechanical)(Tag:ranger)(Tag:tech)(Tag:titanic-size)THR 1000 - Earthmover is a titanic Supreme Machine and moving military base that razes cities, with a Lightning Spear eclipsing most nuclear weapons and a forcefield that withstands its own spears. It also carries missile platforms, giant autocannons, laser cannons, a livable small city on its back, and repair drones. It requires sunlight and blood to function, with ammunition and blood reserves refueled every 24 hours.
 
 **Decision**
 
@@ -7323,7 +7378,7 @@
 
 **Description**
 
-> (Tag:fighter)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)(Tech)Swordsmachine is a greater machine that rebuilt itself from scrap, including its own sword. Renowned for fighting hell's denizens, it can build basic tech from scrap and fights with a durable body, shotgun arm, and motorized sword wielded with finesse. It is powered and fueled by blood.
+> (Tag:fighter)(Tag:mechanical)(Tag:medium-size)(Tag:ranger)(Tag:tech)Swordsmachine is a greater machine that rebuilt itself from scrap, including its own sword. Renowned for fighting hell's denizens, it can build basic tech from scrap and fights with a durable body, shotgun arm, and motorized sword wielded with finesse. It is powered and fueled by blood.
 
 **Decision**
 
@@ -7340,7 +7395,7 @@
 
 **Description**
 
-> (Tag:blaster)(Tag:flying)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:teleporter)(Tech)The Mindflayer is a Greater Machine well-adapted to hell's ecology. It harnesses Hell Energy for explosive orbs and laser beams, and can levitate and teleport short distances.
+> (Tag:blaster)(Tag:flying)(Tag:mechanical)(Tag:medium-size)(Tag:tech)(Tag:teleporter)The Mindflayer is a Greater Machine well-adapted to hell's ecology. It harnesses Hell Energy for explosive orbs and laser beams, and can levitate and teleport short distances.
 
 **Decision**
 
@@ -8181,7 +8236,7 @@
 
 **Description**
 
-> (Tag:large-size)(Tag:mechanical)(Tag:ranger)(Tag:tech)(Tech)The Militech Chimera is a state-of-the-art autonomous tank with considerable mobility, self-repair, and many weapons: flechette cannons, plasma cannons, machine guns, poison gas, explosives, and repair bots. It may be vulnerable from above, and is piloted by smart AI.
+> (Tag:large-size)(Tag:mechanical)(Tag:ranger)(Tag:tech)The Militech Chimera is a state-of-the-art autonomous tank with considerable mobility, self-repair, and many weapons: flechette cannons, plasma cannons, machine guns, poison gas, explosives, and repair bots. It may be vulnerable from above, and is piloted by smart AI.
 
 **Decision**
 
@@ -8198,7 +8253,7 @@
 
 **Description**
 
-> (Tag:mechanical)(Tag:non-combatant)(Tag:small-size)(Tag:tech)(Tech)A small sentient treaded robot built by a great mind to pass butter. It can also do other inconsequential menial tasks like pulling a lever or passing margarine.
+> (Tag:mechanical)(Tag:non-combatant)(Tag:small-size)(Tag:tech)A small sentient treaded robot built by a great mind to pass butter. It can also do other inconsequential menial tasks like pulling a lever or passing margarine.
 
 **Decision**
 
@@ -8249,7 +8304,7 @@
 
 **Description**
 
-> The Shogun Ceanataur is a massive lobster-crab creature with giant blade-like limbs. Despite its size it swings those blades with great speed, strength, and agility. It can also shoot pressurized water from its shells at range.
+> (Tag:aquatic)The Shogun Ceanataur is a massive lobster-crab creature with giant blade-like limbs. Despite its size it swings those blades with great speed, strength, and agility. It can also shoot pressurized water from its shells at range.
 
 **Decision**
 
@@ -8623,7 +8678,7 @@
 
 **Description**
 
-> (Tag:avian)(Tag:breeding)(Tag:resource)(Tag:small-size)A cheerful chicken Pal that lays eggs wherever it wanders.
+> (Tag:avian)(Tag:breeding)(Tag:medium-size)(Tag:resource)A cheerful chicken Pal that lays eggs wherever it wanders.
 
 **Decision**
 
@@ -8657,7 +8712,7 @@
 
 **Description**
 
-> (Tag:beast)(Tag:fire)(Tag:shapeshifter)A fox Pal that transforms into a living flamethrower when you hug it. Huggy Fire.
+> (Tag:beast)(Tag:fire)A fox Pal that transforms into a living flamethrower when you hug it. Huggy Fire.
 
 **Decision**
 
@@ -8674,7 +8729,7 @@
 
 **Description**
 
-> (Tag:avian)A penguin Pal that loads itself into a launcher as living ammunition.
+> (Tag:avian)(Tag:ice)(Tag:water)A penguin Pal that loads itself into a launcher as living ammunition.
 
 **Decision**
 
@@ -9031,7 +9086,7 @@
 
 **Description**
 
-> An ancient space-whale matriarch leading her pod across the stars beside you. She and her pod serve as living starships and lookouts, carrying you between worlds and warning of danger, ponderous in a fight, but nigh-unstoppable once moving.
+> (Tag:space)An ancient space-whale matriarch leading her pod across the stars beside you. She and her pod serve as living starships and lookouts, carrying you between worlds and warning of danger, ponderous in a fight, but nigh-unstoppable once moving.
 
 **Decision**
 
@@ -9116,7 +9171,7 @@
 
 **Description**
 
-> An endearing deep-sea pet that plays fetch and follows you home. It retrieves small objects from water or hard-to-reach spots and steadies your nerves in the dark depths, but it has no fighting ability whatsoever.
+> (Tag:aquatic)An endearing deep-sea pet that plays fetch and follows you home. It retrieves small objects from water or hard-to-reach spots and steadies your nerves in the dark depths, but it has no fighting ability whatsoever.
 
 **Decision**
 
@@ -9439,7 +9494,7 @@
 
 **Description**
 
-> The TVA's cheerful cartoon-clock mascot AI, happy to explain the rules while locking the doors.
+> (Tag:non-combatant)(Tag:time)The TVA's cheerful cartoon-clock mascot AI, happy to explain the rules while locking the doors.
 
 **Decision**
 
@@ -9541,7 +9596,7 @@
 
 **Description**
 
-> A chittering alien beetle that hunts whatever it sees, then explodes. Throw away from face.
+> (Tag:alien)(Tag:insectoid)A chittering alien beetle that hunts whatever it sees, then explodes. Throw away from face.
 
 **Decision**
 
@@ -9575,7 +9630,7 @@
 
 **Description**
 
-> A shackled vortigaunt no longer; it heals your wounds and hurls lightning at your enemies.
+> (Tag:electric)(Tag:healer)A shackled vortigaunt no longer; it heals your wounds and hurls lightning at your enemies.
 
 **Decision**
 
@@ -9677,7 +9732,7 @@
 
 **Description**
 
-> A tiny waddling fat blob. Harmless, hungry, and weirdly cheerful about both.
+> A tiny waddling blob of living fat: completely harmless in a fight, endlessly hungry, and cheerful about both. It eats anything you feed it, follows you everywhere, and makes a convenient disposal for scraps.
 
 **Decision**
 
@@ -9694,7 +9749,7 @@
 
 **Description**
 
-> (Tag:small-size)A floating seed that follows the pure-hearted and lands on you approvingly. No further function known.
+> (Tag:small-size)A floating, glowing seed-spirit that drifts after you and lands on your shoulder approvingly. It sheds soft light in darkness and calms nearby animals and plants, but it has no combat value at all.
 
 **Decision**
 
@@ -9728,7 +9783,7 @@
 
 **Description**
 
-> A battlefield robot that tips over on uneven ground and apologizes in beeps.
+> (Tag:golem)(Tag:tech)A battlefield robot that tips over on uneven ground and apologizes in beeps.
 
 **Decision**
 
@@ -9796,7 +9851,7 @@
 
 **Description**
 
-> Misses 95% of shots and panics photogenically. Somehow survives.
+> An XCOM rookie: misses 95% of its shots, panics spectacularly under fire, and against all odds and statistics survives. Treat it as a lucky charm that occasionally fires a weapon.
 
 **Decision**
 
@@ -9813,7 +9868,7 @@
 
 **Description**
 
-> Comes when whistled, from very far away, eventually. Loyal at range.
+> Your horse. Whistle and it comes to you - from wherever you left it, however absurd the distance or obstacle, though never quickly. A loyal mount that always finds its way back.
 
 **Decision**
 
@@ -9830,7 +9885,7 @@
 
 **Description**
 
-> A tiny royal rabbit-pig that demands lettuce and receives it.
+> A tiny royal rabbit-pig that demands lettuce and, being royalty, receives it. Its nose finds edible plants and vegetables nearby, and its displeasure is a squeal audible across a whole castle.
 
 **Decision**
 
@@ -9864,7 +9919,7 @@
 
 **Description**
 
-> Smallest of the litter and fierce about snacks. Will grow; slowly.
+> The runt of a direwolf litter: small now, but it will grow into a horse-sized predator with time. Already it has a keen nose for prey, teeth bigger than its dignity, and fierce loyalty to whoever feeds it.
 
 **Decision**
 
@@ -9881,7 +9936,7 @@
 
 **Description**
 
-> A bat palisman asleep twenty hours a day. The other four hours it judges you.
+> A bat palisman carved from enchanted wood: a magical familiar that can fly, carry a small object, and lend a little power to a witch's staff. It is awake four hours a day. It spends them judging you.
 
 **Decision**
 
@@ -9949,7 +10004,7 @@
 
 **Description**
 
-> A miniature giant space hamster squeaking tactical advice. The tactics are sound.
+> A miniature giant space hamster whose squeaks are sound tactical advice: it spots ambushes, calls target priority, and knows when to run. It cannot fight, but it will not stop optimizing your plans.
 
 **Decision**
 
@@ -9966,7 +10021,7 @@
 
 **Description**
 
-> A floating skull that complains constantly and knows things. Mostly complains.
+> A floating, wisecracking skull stuffed with lore: ask and it recites facts about people, planes, magic or history, then complains about the question. No hands, no body, no filter.
 
 **Decision**
 
@@ -10017,7 +10072,7 @@
 
 **Description**
 
-> Round, friendly, and tongue-first. Loves snacks; fears nothing, understands less.
+> A round, friendly ball of fur with a tongue bigger than its body: it loves snacks, fears nothing, and understands less. It cannot fight, but its absurd good cheer lifts the mood of anyone who sees it.
 
 **Decision**
 
@@ -10034,7 +10089,7 @@
 
 **Description**
 
-> Level one forever. Waddles directly into danger with total confidence.
+> A dodo: it cannot fight or fly, waddles straight into danger with total confidence, and survives mostly through sheer obliviousness. It makes excellent bait.
 
 **Decision**
 
@@ -10051,7 +10106,7 @@
 
 **Description**
 
-> A big-eyed fish that watches you. Just watches.
+> A big-eyed fish that follows you through water and watches everything you do. It has no combat value, but its huge eyes see clearly in the dark depths and it never blinks first.
 
 **Decision**
 
@@ -10068,7 +10123,7 @@
 
 **Description**
 
-> A silent Citadel keeper tending machines. Ignores you completely, which is the job.
+> (Tag:golem)(Tag:tech)A silent Citadel keeper that tends machinery and ignores you completely - which is exactly the job. It keeps any machine you own running smoothly, and will not answer questions, fight, or stop working.
 
 **Decision**
 
@@ -10119,7 +10174,7 @@
 
 **Description**
 
-> (Tag:avian)(Tag:electric)A crow that eats grain and judges your plays. Strictly worse than it thinks.
+> (Tag:avian)(Tag:electric)A grain-eating crow that scouts ahead, carries small objects, and jeers at your plays. In a fight it is a small, fast flyer - strictly worse than it thinks it is, which has never once stopped it.
 
 **Decision**
 
@@ -10136,7 +10191,7 @@
 
 **Description**
 
-> (Tag:dark)(Tag:incorporeal)A mewling dead soul, faintly green. Company, of a sort.
+> (Tag:incorporeal)(Tag:dark)A mewling dead soul from the underworld, faintly green and wholly pathetic: it keeps you company, cannot fight, and complains softly in the corner. It is at least loyal.
 
 **Decision**
 
@@ -10204,7 +10259,7 @@
 
 **Description**
 
-> A flying support drone that heals allies, stuns enemies, and hacks networks from orbit-adjacent altitudes. Sarcastic beeps included free.
+> (Tag:healer)(Tag:tech)A flying support drone that heals allies, stuns enemies, and hacks networks from orbit-adjacent altitudes. Sarcastic beeps included free.
 
 **Decision**
 
@@ -10374,7 +10429,7 @@
 
 **Description**
 
-> A ROZZUM helper robot gone feral: gentle, hyper-competent caretaker of both machines and wild things, fluent in every animal language through patient listening. Accidentally adopts orphans.
+> (Tag:golem)(Tag:tech)A ROZZUM helper robot gone feral: gentle, hyper-competent caretaker of both machines and wild things, fluent in every animal language through patient listening. Accidentally adopts orphans.
 
 **Decision**
 
@@ -10527,7 +10582,7 @@
 
 **Description**
 
-> Guardian of seas and storms: tireless flight carrying you anywhere, storms rising or calming at its wingbeats, and no shipwreck for allies in sight. Waking it fully would be a mistake; it naps lightly.
+> (Tag:light)(Tag:water)Guardian of seas and storms: tireless flight carrying you anywhere, storms rising or calming at its wingbeats, and no shipwreck for allies in sight. Waking it fully would be a mistake; it naps lightly.
 
 **Decision**
 
@@ -10578,7 +10633,7 @@
 
 **Description**
 
-> Spirit of light and peace, offering fusion: all four elements at master grade while merged, and cosmic awareness at the solstices. If she is destroyed while merged, the cycle ends with you.
+> (Tag:light)(Tag:spirit)Spirit of light and peace, offering fusion: all four elements at master grade while merged, and cosmic awareness at the solstices. If she is destroyed while merged, the cycle ends with you.
 
 **Decision**
 
@@ -10595,7 +10650,7 @@
 
 **Description**
 
-> An omnipotent trickster taking an interest: problems, people, and occasionally continuity itself snapped away at a whim. Every favor arrives with a lesson you didn't order; the Continuum fines repeat customers.
+> (Tag:trickster)An omnipotent trickster taking an interest: problems, people, and occasionally continuity itself snapped away at a whim. Every favor arrives with a lesson you didn't order; the Continuum fines repeat customers.
 
 **Decision**
 
@@ -10663,7 +10718,7 @@
 
 **Description**
 
-> A hyper-intelligent hand-parasite: blades, senses, and battlefield calculus at all hours. He sleeps four hours daily (your hand goes dead with him) and considers you a fascinatingly stupid host.
+> (Tag:bio)(Tag:parasitic)A hyper-intelligent hand-parasite: blades, senses, and battlefield calculus at all hours. He sleeps four hours daily (your hand goes dead with him) and considers you a fascinatingly stupid host.
 
 **Decision**
 
@@ -10714,7 +10769,7 @@
 
 **Description**
 
-> The primitive rogue AI from the 1980s: the first helper robot gone haywire, decades alone on its original motherboard evolving. Plug it into anything and it runs the system perfectly, infiltrating networks, commanding connected machines, out-thinking modern AIs with antique cunning. It is godlike in the wires and helpless outside them: the board itself is fragile 80s hardware you must carry and protect, and after decades alone it desperately wants family, related AIs may be adopted on sight, or judged.
+> (Tag:command)(Tag:tech)The primitive rogue AI from the 1980s: the first helper robot gone haywire, decades alone on its original motherboard evolving. Plug it into anything and it runs the system perfectly, infiltrating networks, commanding connected machines, out-thinking modern AIs with antique cunning. It is godlike in the wires and helpless outside them: the board itself is fragile 80s hardware you must carry and protect, and after decades alone it desperately wants family, related AIs may be adopted on sight, or judged.
 
 **Decision**
 
@@ -10765,7 +10820,7 @@
 
 **Description**
 
-> (Tag:aquatic)(Tag:small-size)(Tag:water)A small frog-like Pal with a windbag abdomen. It stores a charge, then launches whoever sits on it high into the air, and it can squeeze out a blast of water hard enough to knock a man down. Cheerful, loyal, and braver than it has any right to be.
+> (Tag:aquatic)(Tag:medium-size)(Tag:water)A small frog-like Pal with a windbag abdomen. It stores a charge, then launches whoever sits on it high into the air, and it can squeeze out a blast of water hard enough to knock a man down. Cheerful, loyal, and braver than it has any right to be.
 
 **Decision**
 
@@ -10987,6 +11042,1009 @@
 **Description**
 
 > (Tag:character)(Tag:draconic)(Tag:magician)(Tag:reality-bender)A feathered serpent in a wizard's robes, and the last word in spellcasting: once in each battle he opens a small glowing zone somewhere on the field, and any ability or spell cast inside it is doubled in power, his, an ally's or an enemy's, because the zone takes no sides. Non-Locality cannot be moved or closed once it opens, so his battles are fought around the glow: he drags enemies into the zone, aims every spell he owns at it, and loses badly the moment a faster enemy claims it first.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 602. Scarecrow Farmers
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.1 | Elite | Generic |
+
+**Description**
+
+> (Tag:golem)(Tag:group)(Tag:medium-size)(Tag:non-combatant)(Tag:worker)A group of animated Scarecrows who are greatly skilled at farming and forestry with their scythes and their untiring physiologies, however they are not very capable at combat despite their scary looks. You start with 5 farmers and acquire more as you become stronger.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 603. Diancie
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.8 | Mythical | Pokemon |
+
+**Description**
+
+> (Tag:character)(Tag:earth)(Tag:golem)(Tag:small-size)Diancie is a Mythical Pokemon of great power, in the form of a golem-like creature made of mineral and gems. Diancie has incredible defensive abilities and the ability to unleash blasts of energy from her gems, however her main ability is to gather and condense carbon from her surroundings(cannot affect living beings) to form diamonds and gems she can telekinetically control. And she is also adorable.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 604. Living Armor
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.5 | Common | Generic |
+
+**Description**
+
+> (Tag:incorporeal)(Tag:spirit)A special kind of spectral entity that has the ability to possess and animate armor and armor specifically, being able to move the armor as if they were living beings. The amount of force the Living Armor can exert depends on the quality of the armor it is given, it cannot possess armor that is being worn by another person.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 605. Typewriter Monkey
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.5 | Common | Generic |
+
+**Description**
+
+> (Tag:beast)(Tag:medium-size)(Tag:worker)Instead of giving a Monkey a typewriter and infinite time to write Shakesphere, they just decided to teach him instead. This Chimpanzee is incredibly well versed in literature, writing, storytelling, and creating a compelling narrative to the point where he could likely become a very famous author if given the platform to publish his works. He is also a chimpanzee and can still absolutely rip a grown mans head off.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 606. Princess Celestia
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.2 | Legendary | My Little Pony |
+
+**Description**
+
+> (Tag:character)(Tag:equine)(Tag:fire)(Tag:flying)(Tag:healer)(Tag:light)(Tag:magician)(Tag:medium-size)Princess Celestia is the former ruler of Equestria and an ancient Alicorn who embodies the Sun of Equestria. While she does not rule over the sun of your local world, Celestia has the ability to bring out her own projection of the sun that affects a large area, granting improved health recovery and promoting plant growth in the area it affects. In addition, Celestia has potent magical prowess, being able to conjure barriers or unleash scorching light and fire as well as general spells like telekinesis and dispel. In addition, she is quite a wise and intelligent ruler due to her longevity and experience in managing a world as chaotic as hers. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 607. Princess Luna
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.1 | Legendary | My Little Pony |
+
+**Description**
+
+> (Tag:character)(Tag:dark)(Tag:divine)(Tag:equine)(Tag:flying)(Tag:healer)(Tag:magician)(Tag:medium-size)(Tag:mental)Princess Luna is the former ruler of Equestria and an ancient Alicorn who embodies the Moon of Equestria. While she does not rule over the Moon of your local world, Luna has the ability to bring out her own projection of the Moon that affects a large area, bolstering natural energy regeneration and promoting mental recovery in the area it affects. In addition, Luna has potent magical prowess, specializing in manipulating the weather to bring forth mist and lightning and having the ability to see, enter and influence dreams. In addition, she is quite a wise and intelligent ruler due to her longevity and experience in managing a world as chaotic as hers. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 608. Rarity
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | My Little Pony |
+
+**Description**
+
+> (Tag:artisan)(Tag:character)(Tag:equine)(Tag:magician)(Tag:medium-size)Rarity is a Unicorn Pony from the world of Equestria, granting her notable physical and magical prowess. Her main skill is her extreme skill with fashion, sewing and creating outfits, being able to make incredible quality clothes in relatively short periods of time and is even skilled at gathering materials herself. She is also quite skilled at magic, specializing precise Telekinesis that she mostly uses to assist her in her work but can also fire off concussive beams, create illusionary objects, detect valuable gems, and make diamond like magical constructs to serve as barriers. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 609. Fluttershy
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | My Little Pony |
+
+**Description**
+
+> (Tag:character)(Tag:equine)(Tag:flying)(Tag:manipulator)(Tag:medium-size)Fluttershy is a Pegasus Pony from Equestria, granting her flight alongside notable Physical and Magical prowess and she embodies Kindness. While skill with magic is not outstanding, Fluttershy has incredible empathy and the ability to communicate with any sapient creature. Her natural affinity with all beasts is incredible, allowing her to employ diplomacy with and pacify almost any lesser creature capable of reasoning. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 610. Rainbow Dash
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | My Little Pony |
+
+**Description**
+
+> (Tag:air)(Tag:equine)(Tag:flying)(Tag:medium-size)Rainbow Dash is a Pegasus Pony from Equestria, which grants her flight alongside great physical prowess. Rainbow Dash is a Pegasus that is far above most of her peers and is extremely fast, more so than other Pegasi, being able to easily break the sound barrier from a starting position and being able to reach up to double digit mach by exerting herself, which paired with her great endurance makes her an excellent mount(given that you can survive riding at that speeds) or a ram. In addition, as a Pegasus, she can also manipulate weather to an extent due to being able to interact with clouds and aspects of the sky physically. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 611. Applejack
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | My Little Pony |
+
+**Description**
+
+> (Tag:artisan)(Tag:character)(Tag:earth)(Tag:equine)(Tag:medium-size)(Tag:nature)(Tag:worker)Applejack is an Earth Pony from Equestria, giving her considerable physical prowess and exceptional strength and endurance. Applejack is a very experienced farmer and herder who can manage entire farms and ranches while being able to make them prosper by herself in addition to being an excellent chef and baker. Her physical prowess is exceptional even among her fellow Earth Ponies, being able to shatter stone floors with her stomps and pull along massive boulders. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 612. Twilight Sparkle
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.8 | Elite | My Little Pony |
+
+**Description**
+
+> (Tag:character)(Tag:equine)(Tag:magician)(Tag:medium-size)Twilight Sparkle is a Unicorn from Equestria, granting her considrable Physical and Magical Prowess. Twilight Sparkle is a dedicated Scholar and Scientist specializing in all magic, her unique talent in magic allows her to learn any kind of magic she can study and comes across, but due to her existing spells relying on the laws of Equestria, she does not have access to any of her existing spells. Despite that, she is still very experienced and talented with all forms of magic and has considerable magic power. Due to the nature of her existence, in a world with majority humanoids, she can also assume a human/humanoid form.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 613. Master Tigress
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Kung Fu Panda |
+
+**Description**
+
+> (Tag:beast)(Tag:character)(Tag:fighter)(Tag:martial-artist)(Tag:medium-size)(Tag:mentor)Tigress is an anthropomorphic tiger and a master martial artist part of the famed Furious Five. Thanks to her Tiger physique, Tigress naturally has superhuman physical abilities and senses, further honed by her skill in martial arts and Wushu. She is both a formidable fighter and teacher.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 614. Master Oogway
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Kung Fu Panda |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:healer)(Tag:martial-artist)(Tag:mentor)(Tag:reptilian)(Tag:small-size)Master Oogway is a humanoid turtle and is a Grandmaster of Martial Arts with few rivals. Despite his elderly age and unassuming size, he has formidable physical prowess, which coupled with his extreme mastery over almost all forms of martial arts from his universe as well as his incredible mastery over his internal energy, allowing him to use it to create barriers, enhance his attacks and heal others makes him an incredibly skilled fighter. However, despite all of that, Oogway is incredibly wise and is an excellent mentor both martially and spiritually. (A/N: Due to Spirit World being dependant on their native cosmology, Wush Hold and Spirit Banishment cannot be performed.)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 615. Master Viper
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.9 | Common | Kung Fu Panda |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:martial-artist)(Tag:reptilian)(Tag:small-size)Master Viper is a fangless snake but an incredibly skilled martial artist and a part of the furious five. Despite her stature and biology, she is strong enough to overpower a rhino and has incredibly dexterity and agility that makes her incredibly difficult to hit. Her fighting style focuses on dodging, constricting and grappling opponents with her unique physiology.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 616. Master Mantis
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.0 | Rare | Kung Fu Panda |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:insectoid)(Tag:martial-artist)(Tag:small-size)Master Mantis is a small mantis who is in actually a very skilled martial artist and a part of the famed Furious Five. Despite his stature, Mantis is incredibly strong for his size, being able to lift several tons and is more durable than his appearance would suggest which coupled with his martial prowess makes him a fearsome fighter. His martial arts revolves around taking advantage of his size and size as well as the pressure points of his opponents, darting around with his small size and attacking with quick yet powerful strikes to disable opponents.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 617. Pegasus
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.2 | Epic | Type Moon |
+
+**Description**
+
+> (Tag:air)(Tag:equine)(Tag:flying)(Tag:holy)(Tag:large-size)(Tag:light)Pegasus is a mighty Phantasmal Beast gifted to Medusa by Poseidon himself. It is a mythical monster on par with a dragon with exceptional resilience and magical resistance, alongside incredible speed and physical prowess. While gentle and kind in nature, Pegasus can cause great damage by releasing devastating shockwaves from their wings or charging forth while wreathing themselves and their rider in light to cause devastating damage like a massive arrow ripping through enemies.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 618. Bucephalus
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:electric)(Tag:equine)(Tag:fighter)(Tag:medium-size)Bucephalus is the trusted legendary mount of King Iskandar and may be descended from Zeus. This horse has incredible physical powess on power with a marrior and being able to trample steel underneath his hooves while gooing at speeds that wouldn't lose out to any modern transportation. In addition, this horse has the ability to gallop through the sky, and by unleashing his true name and borrowing energy from the rider, can wreath himself and the rider in electricity while raining down lightning with his stomps.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 619. Hippogriff
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.8 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:air)(Tag:avian)(Tag:beast)(Tag:flying)(Tag:large-size)The Hippogriff is a legendary phantasmal beast ridden by Bradamante and Astolfo in the form of an impossible mix of Horse and Eagle. Alongside its fearsome physical prowess, the Hippogriff can fly at incredible speeds and is an exceptional mount. In addition, Hippogriff has the ability to amplify it's "Impossible Existence" and phase out of existence for an instant along with its Rider by expending vast amount of the riders energy to phase through any attack.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 620. Trimmau
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.6 | Elite | Type Moon |
+
+**Description**
+
+> (Tag:character)(Tag:golem)(Tag:informant)(Tag:medium-size)(Tag:shapeshifter)Trimmau is an Automaton/Golem formed out of the Volumen Hydrargyrum, an evershifting malleable mass of liquid mercury. She has considerable physical prowess thanks to being able freely control and shapeshift her mercury body, whether that is forming into weapons, dissipating herself into mist or liquid, shooting parts of herself as projectiles, turning herself into armor or shapeshifting to take on a different appearance. As her existence is the mercury itself, she can still control every drop of mercury independantly even if seperated. In addition, her mind is similar to that of a computer, being able to run complex calculations and store information well to assist her user. She can also be repaired if damaged by feeding her liquid mercury, altough she cannot surpass her original mass of 130kg. Do NOT let her watch the Terminator movies.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 621. Ruin
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Darksiders |
+
+**Description**
+
+> (Tag:equine)(Tag:fire)(Tag:large-size)Ruin is the Phantom Horse of the Horseman of War, for what follow War but Ruin? Ruin is a large and extremely strong horse, with resilience to take punishment from angels and demons alike and still keep galloping alongside speed enough to outpace a car. Ruin is also capable of stomping with enough force to shatter steel, and, as a horse that is constantly on fire, it can breathe out flames and make explosions of flame by stomping. It is the dream mount for a warrior.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 622. Spectrier
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Pokemon |
+
+**Description**
+
+> (Tag:dark)(Tag:equine)(Tag:medium-size)(Tag:necro)(Tag:spirit)Spectrier is a legendary pokemon resembling a horse of darkness. As a Legendary Ghost Pokemon, Spectrier shows great prowess when it comes to wielding its powers over shadows, such as unleashing shadow balls, hexes, soul targeting attacks, and rays of dark energy alongside its ability to move incredibly fast. In addition, Specterier has the unique ability to drain energy from nearby sleeping or unconscious creatures to temporarily strengthen itself and its rider temporarily.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 623. Glastrier
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.4 | Elite | Pokemon |
+
+**Description**
+
+> (Tag:equine)(Tag:fighter)(Tag:ice)(Tag:medium-size)Glastrier is a Legendary Pokemon in the form of a cool Icy Horse. Glastirier has exceptional physical prowess and resilience which it takes advantage of along with its power over Ice which allows it to unleash freezing breaths, icicles, hails and freezing stomps to dominate opponents. While it is not known for its speed, Glastrier is still far faster than a regular horse.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 624. Skaven Clan
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Warhammer 40k |
+
+**Description**
+
+> (Tag:artisan)(Tag:beast)(Tag:fighter)(Tag:group)(Tag:medium-size)(Tag:ranger)(Tag:worker)Your very own small Skaven Clan yes-yes, this clan contains roughly 100 full grown Skaven, which are a race of humanoid rats that are born ruthless opportunists that reproduce incredibly quickly, a female Skaven can give birth to a litter of dozen and a Skaven can reach adulthood and sexual maturity in weeks rather than years. While normally Skaven are not that much stronger than a regular human, their short lifespans they learn quickly and your Clan may have Skaven with notable talents such as mechanics, assassins, builders, and even chemist/alchemist Skaven.(A/N: Skaven are not connected to, or have access to the Warp)
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 625. Lizardmen
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.3 | Rare | Overlord |
+
+**Description**
+
+> (Tag:artisan)(Tag:fighter)(Tag:group)(Tag:magician)(Tag:medium-size)(Tag:ranger)(Tag:reptilian)(Tag:worker)A small tribe of Lizeardmen at your command, a Lizardman is a large bipedal lizard roughly the size of a man but with enhanced strength and resilience on account of their tougher hide and scales as well as they maws and claws, they are also capable of thriving in wetlands and have night vision but are vulnerable to cold and cold climates. You start off with 20 Lizardmen and can acquire more as you become stronger. While the Lizardmen are average, unique individuals among them may discover talents like affinity for magic or combat.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 626. Skeletal Dragon
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.2 | Uncommon | Overlord |
+
+**Description**
+
+> (Tag:draconic)(Tag:large-size)(Tag:undead)The Skeletal Dragon is a large dragon-like entity consisting of hundreds of skeletons fused into the shape of a dragon, it has considerable strength and resilience as well as the ability to fly as it's figure would suggest, but it's main ability is that it's body nullifies all attacks and effects from Magic or Elemental attacks below Epic rank and has the ability to heal from Dark and Necro effects. However, it's physical defences are nowhere near as powerful as it's magical defence.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 627. Cocytus
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.0 | Legendary | Overlord |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:ice)(Tag:insectoid)(Tag:large-size)(Tag:martial-artist)Cocytus is a large four armed insectoid warrior, dubbed the Ruler of Frozen Rivers. Cocytus, as a Fighter, Weapon Master and a Knight possesses extreme physical abilities and an incredibly hard and durable armor like exoskeleton over his body that provides him with excellent protection. Cocytus has the ability to passively and actively emit incredible cold from his body that he can use to freeze over the land or his opponents. However, his main ability is his incredible mastery over all forms fo weapon combat, whether is halbers, swords, spears, rapiers, any weapon that he can wield he can display extreme skill with and utilize a variety of skills that take advantage of them. While he does not come equipped with his gear, any weapon he is given, he can make the most out of.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 628. Death Knights
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.0 | Rare | Overlord |
+
+**Description**
+
+> (Tag:fighter)(Tag:group)(Tag:medium-size)(Tag:undead)Your very own squad of Death Knights, fabled as powerful undead clad in heavy armor wielding greatswords and shields the size of a grown man. The Death Knight's have formidable combat ability, being able to cleave a grown man in half with ease and being able to withstand a cannonball without flinching, and despite their stature they are fairly fast. In addition, the Death Knights have the ability to unconditionally survive a single lethal blow and still keep fighting for once a day. If a weaker living target is slain by a death knight, they can end up as ghouls or squires under the Death Knights command, but the Death Knight can only command a limited amount of them. You start with 4 Death Knights and acquire more as you become stronger.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 629. Eevee
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.0 | Rare | Pokemon |
+
+**Description**
+
+> (Tag:beast)(Tag:evolving)(Tag:small-size)Eevee is a small adorabke Fox/Cat/Dog like pokemon who specializes in being absolutely adorable and cute who can also bite pretty hard if need to. But the signature capability of the Eevee is it's ability to evolve into a variety of different evolutions depending on the enviroment and element it is exposed to due to its unstable genetic code. Such as evolving into their fire variant of Flareon when being exposed to hot and flamey enviroments for long enough or turning into Sylveon after being loved enough etc.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 630. Kiriha
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.0 | Elite | Tsugumomo |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:humanoid)(Tag:linked)(Tag:small-size)(Tag:spirit)Kiriha is an ObiTsugumomo, a spiritual creature born from an object that developed a soul over time. As a Tsugumomo, Kiriha can bond with an owner and allow them to wield her. Her powers are that of being an Obi that the user can freely manipulate and shape, the obi itself possessing substantial strength, being able to be woven into layered shields, drills, and even armor over the user etc the toughness and strength of the Obi scale with the user's power level. Due to her nature as a Tsugumomo, her powers scale with the level of power her user possesses.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 631. Kyouka
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.7 | Elite | Tsugumomo |
+
+**Description**
+
+> (Tag:air)(Tag:character)(Tag:humanoid)(Tag:linked)(Tag:magician)(Tag:medium-size)(Tag:spirit)Kyouka is a Flute Tsugumomo, a spiritual creature born from an object that developed a soul over time. As a Flute Tsugumomo, Kyouka can bond with an owner to allow them to use her object form and empower her. Her abilities revolve around soundwaves, allowing her and the user to send out devastating soundwaves and shockwaves by imbuing the flute with their energy and playing it. These abilities can also be used to map out areas like a sonar or use soundwaves to forcefully elevate their physical abilities. Due to her nature as a Tsugumomo, her powers scale with the level of power her user possesses.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 632. Oni Squad
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.8 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:fighter)(Tag:group)(Tag:infernal)(Tag:medium-size)A gang of towering Oni under your command. Oni being Japanese demons with the strength of 10 men, being able to easily crush a grown man with their club or bite their heads off. You start with 5 Oni and acquire more as you get stronger.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 633. Chupacabra
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.8 | Trash | Generic |
+
+**Description**
+
+> (Tag:beast)(Tag:small-size)A chupacabra, a legendary american animal that eerily resembles a skinless dog or coyote with sharp spines. Despite its status in culture, it is ultimately not more capable than a fierce dog.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 634. Cumulonimbus Friend
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.0 | Epic | Generic |
+
+**Description**
+
+> (Tag:air)(Tag:electric)(Tag:flying)(Tag:ice)(Tag:spirit)(Tag:titanic-size)(Tag:water)This familiar takes the form of a massive cloud hanging in the air, and as a massive cloud they are capable of unleashing rain, storm, winds, hail, and even lighting on a wide area, but are mostly useless indoors.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 635. Mender Slime
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.7 | Rare | Generic |
+
+**Description**
+
+> (Tag:amorphous)(Tag:bio)(Tag:healer)(Tag:medium-size)A large pink slime that has the ability to absorb and dissolve dead animals/monsters/people and store it, and also has the ability to use that dissolved bio-goo to heal those who enter its body. The higher quality corpses, the higher quality bio goo.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 636. Tactical Squad
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.8 | Rare | Generic |
+
+**Description**
+
+> (Tag:group)(Tag:medium-size)(Tag:ranger)(Tag:tech)A squad of mannequins with the physical abilities of a peak human clad in tactical equipment from base earth, ranging from shotguns, bulletproof shields, rifles, pistols, etc. with decent aim and skill at handling them.You start with 10 Golems and acquıire more as you get stronger. When they die or leave, their equipment leaves with them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 637. Avatar of Greed
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.3 | Epic | Generic |
+
+**Description**
+
+> (Tag:evolving)(Tag:golem)(Tag:large-size)(Tag:meta)A large golem made of gold, in its base state, the golem is inactive, but if the golem is fed 100g in gold or monetary equivalent, it will become active, possessing the physical abilities of a regular grown man. Every subsequent sacrifice of 100g in gold or equivalent will permanently strengthen it with the strength and endurance of a grown man again.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 638. Cleanup Crew
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:instance-familiar)(Tag:medium-size)(Tag:non-combatant)(Tag:worker)It's the cleanup crew! A squad of mannequins clad in heavy duty hazmat suits wielding heavy duty cleaning supplies. Whenever summoned, these golems will do their best to clean up whatever you need them to, a room that a slaughter happened in? Pristine in 30 minutes. An old decrepit dungeon? 1 hour tops. This Crew are the best cleaners there are. But have zero combat ability and if killed, will be unable to be summoned for 24 hours. When they die or leave, their equipment leaves with them.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 639. Brown Minions
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.0 | Uncommon | Overlord |
+
+**Description**
+
+> (Tag:fighter)(Tag:group)(Tag:infernal)(Tag:small-size)The Brown Minions are short, cruel little creatures that are ruthless and ferocious fighters who can more than contend with humans and other humanoids despite their small stature. They are also naturally able to wield most forms of melee weapons even if they have never held any before. You start with 10 Brown Minions, and you can acquire more minions by sacrificing the lifeforce of those you kill to the spawners in your familiar space.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 640. Red Minions
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.3 | Uncommon | Overlord |
+
+**Description**
+
+> (Tag:blaster)(Tag:fire)(Tag:group)(Tag:infernal)(Tag:small-size)The Red Minions are cruel imp like creatures of short stature. Despite their size, their strength is still even with that of most men. In addition, the Red Minions have the ability to absorb fire and store it in their body to regurgitate it later in the form of fireballs and other projectiles. This means they are also immune to heat and fire. You start with 10 Red Minions, and you can acquire more minions by sacrificing the corpses of those you kill to the spawner in your familiar space.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 641. Green Minions
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Overlord |
+
+**Description**
+
+> (Tag:fighter)(Tag:group)(Tag:infernal)(Tag:small-size)(Tag:trickster)The Green Minions are cruel green creatures of short stature. Despite their small size, they are vicious and ruthless ambush fighters who excel at sneaking. Their main power is their ability to become invisible and unsmellable while standing still and also being immune to all forms of poisons. Even if they absolutely smell rancid. You start with 10 Green Minions, and you can acquire more minions by sacrificing the corpses of those you kill to the spawner in your familiar space.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 642. Blue Minions
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Overlord |
+
+**Description**
+
+> (Tag:group)(Tag:healer)(Tag:infernal)(Tag:magician)(Tag:small-size)The Blue Minions are cruel fishmen like creatures of short stature. Despite their size, they are fairly strong and the Blue Minions specialize in throwing magical projectiles and animating their dead. The Blue Minions have the ability to resurrect their fellow familiars as long as they are Rare Rank and below, the stronger the Familiar, the more time and more Blue Minions you need to resurrect them. You start with 10 Blue Minions, and you can acquire more minions by sacrificing the corpses of those you kill to the spawner in your familiar space.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 643. Minions
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Overlord |
+
+**Description**
+
+> (Tag:blaster)(Tag:fighter)(Tag:fire)(Tag:group)(Tag:infernal)(Tag:magician)(Tag:small-size)(Tag:trickster)The Minions are useful creatures for any aspiring Overlord to have, these small imp like creatures are stronger than grown despite their looks and are utterly ruthless. You can produce 4 types of Minions. Brown Minions who specialize in direct melee combat. Red Minions who specialize in throwing flames for ranged combat. Green Minions who specialize in sneaking and assasination. Blue Minions who specialize in throwing magical projectiles and resurrecting familiars(Max Rare Familiars). You start with 25 minions of each type and can spawn more by sacrificing corpses to the spawner in your Familiar Space. The cost of producing a Minion is increased in order of top to bottom.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 644. Filth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.5 | Trash | Ultrakill |
+
+**Description**
+
+> (Tag:infernal)(Tag:medium-size)A filth, a singular one. A tortured, mutilated, armless distorted former human plucked out of hell. They aren't very strong or useful. But can serve as a freaky lil' pet.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 645. Avatar of Sloth
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.3 | Elite | Generic |
+
+**Description**
+
+> (Tag:infernal)(Tag:medium-size)(Tag:meta)"Let me do it for you." The laziest master needs the most diligent servant. When summoned, you cannot use any of your ability slots and instead Avatars of Sloth are summoned, equal to the number of ability slots you aren't using. These Avatars can use the abiltiy in the slots they occupy and are fairly skilled and intelligent and infinitely diligent and dedicated to whatever tasks you order them to do.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 646. Capri
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.8 | Epic | Cyberpunk 2077 |
+
+**Description**
+
+> (Tag:electric)(Tag:incorporeal)(Tag:tech)(Tag:technopath)Capri, or Project Capricorn is a Gestalt Virtual Construct made of the brainscans of dozens to hundreds of netrunners to form an entity that can harness the power of the Blackwall without going out of control. She has the power to take control of and command electronics with her powers as well as the ability to exert control over electromagnetism to influence even closed systems and telekinetically move metals and metal based items. However, she needs a human host to exert her powers properly.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 647. Tier Harribel
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:character)(Tag:dark)(Tag:fighter)(Tag:magician)(Tag:medium-size)(Tag:necro)(Tag:spirit)Harribel is an Arrancar, a Hollow, an evil spirit who has removed their mask after devouring countless souls and fellow Hollows. Even among the highest class, Vasto Lorde, Harribel is immensely powerful, with spiritual power and pressure that allow her to fight mighty combatants and unleash attacks that can devastate cities with her true form unleashed. In addition to standard mastery of her spiritual energy and Hollow abilities such as Cero blasts, Harribel's Zanpakuto and its forms allow her to create and control water with extreme potency.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 648. Nelliel
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.7 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:character)(Tag:dark)(Tag:fighter)(Tag:magician)(Tag:medium-size)(Tag:necro)(Tag:spirit)Nelliel is an Arrancar, a Hollow, an evil spirit who has removed their mask after devouring countless souls and fellow Hollows. Even among the highest class, Vasto Lorde, Nelliel possesses immense power and combat prowess with her extremely vast spiritual energy reserves and spiritual pressure. Alongside her basic mastered Hollow abilities such as the Cero blast, Nelliel can absorb pure energy attacks and mix them with her own energy to return them at twice the power. In addition, with the power of her Zanpakuto, she can return to her true centaur-like form, granting her even further speed and the ability to throw her lance like a devastating drill attack.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 649. Ulquiorra
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.0 | Mythical | Bleach |
+
+**Description**
+
+> (Tag:character)(Tag:dark)(Tag:fighter)(Tag:magician)(Tag:medium-size)(Tag:necro)(Tag:spirit)Ulquiorra is an Arrancar, a Hollow, an evil spirit who has removed their mask after devouring countless souls and fellow Hollows. Among Hollows, Ulquiorra is among the most powerful of all Hollows, having tremendous spiritual energy that lets him unleash immense destructive power that far outstrips even nuclear weaponry, especially when he unleashes his final form no Hollow has ever managed to achieve.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 650. White
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.3 | Legendary | Bleach |
+
+**Description**
+
+> (Tag:dark)(Tag:fighter)(Tag:manipulator)(Tag:medium-size)(Tag:necro)(Tag:spirit)An exceptionally powerful Hollow made out of the souls of Shinigami, White is very powerful with their Hollow abilities and notable combat skills, able to match experienced fighters in combat. They can also unleash beams of destructive dark spirit energy in the form of Cero and become stronger by devouring spirits. In addition, by biting a sentient Spiritual Creature, White is able to transfer a Hollowfication Venom that will grievously damage them and turn them into a Hollow if they survive.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 651. Gillians
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.1 | Epic | Bleach |
+
+**Description**
+
+> (Tag:blaster)(Tag:dark)(Tag:evolving)(Tag:fighter)(Tag:group)(Tag:massive-size)(Tag:necro)(Tag:spirit)A group of Gillians under your command, the weakest of the Menos Grande, they are hollows born from a conglomerate of humanoid spirits who have turned into hollows. They are truly massive in size, with strength comparable to their size and the ability to unleash beams of negative spiritual energy in the form of Cero's to attack from a distance. You start with one Gillian and acquire more Gillians as you kill more humanoids. Perhaps with enough time, the Gillians under your command can overcome their separate indistinct nature and evolve.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 652. Chess Set
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Generic |
+
+**Description**
+
+> (Tag:fighter)(Tag:golem)(Tag:group)(Tag:medium-size)A set of animated Black or White(Cosmetic) Marble statues under your command. In order for any piece to be able to act, the King must be in the same location as them. 8x Pawns: Pawns are simple soldiers five times stronger than a regular human. If a fight goes on for long enough, one at a time, they can be temporarily promoted to the position of any piece other than King and Queen. 2x Knights: Knights are mounted soldiers with lances riding horses that have greater strength and mobility compared to Pawns. 2x: Rooks: Rooks are large heavily armored soldiers with exceptional durability and strength, they also possess the ability to swap their position with the King or the User as long as they in their line of sight once per hour. 2x Bishops: Bishops are pieces wielding healing magic that allows them to repair destroyed pieces even if they are completely annihilated. While less effective, they can also heal living beings. 1x Queen. The Queen is the strongest piece with exceptional agility, strength, and resilience that surpass those of the other pieces. 1x King: The King possesses no notable powers or strength that goes beyond that of a regular human, but they are the one that allows the pieces to remain animate.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 653. Ancient Gear Golem
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.9 | Rare | Yugioh |
+
+**Description**
+
+> (Tag:fighter)(Tag:golem)(Tag:massive-size)(Tag:mechanical)(Tag:tech)A massive towering golem made of ancient foreign technology with immense strength rivaling that of even the Blue-Eyes White Dragon. The Ancient Gear Golem possesses immense physical strength and resilience, as well as considerable speed despite its size. Even if the Ancient Gear Golem is greatly damaged, it can be repaired by someone with enough expertise in Mechanics.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 654. The Tinkers
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.7 | Elite | Generic |
+
+**Description**
+
+> (Tag:artisan)(Tag:golem)(Tag:group)(Tag:mechanic)(Tag:mechanical)(Tag:medium-size)(Tag:tech)The Tinkers are a group of Mannequins dressed like scientists and mechanics; the number of Tinkers scale with the number of Tinker abilities you have. While no stronger or more capable than ordinary humans, the Tinkers have the ability to be given any Tinker ability you have and design and create machinery using that Tinker ability while still being able to take inspiration from your abilities and traits. A single Tinker may only have one Tinker ability at a time, and the Tinker abilities are not shared across the Tinkers, each Tinker requires a different ability. Tinkers who are not given abilities will instead assist the Tinker with the ability and increase their efficiency. Abilities given to the Tinkers can be taken back.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 655. Rabbit of Caerbannog
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.5 | Common | Monty Python |
+
+**Description**
+
+> (Tag:beast)(Tag:fighter)(Tag:small-size)A regular-looking innocent white rabbit... is what it wants you to think! In reality, this little rabbit is a vicious, ruthless, remorseless, cruel, brutal, savage, malevolent, and lethal creature that can kill a trained knight in moments with teeth that can easily go through plate and mail alike.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 656. Starter Egg
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.3 | Uncommon | Pokemon |
+
+**Description**
+
+> (Tag:evolving)(Tag:meta)(Tag:small-size)An indistinct Pokémon egg that contains a traditional Starter Pokémon, which hatches after enough time and attention into the starter Pokémon that suits the hatcher's temperament.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 657. Venusaur
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Pokemon |
+
+**Description**
+
+> (Tag:beast)(Tag:large-size)(Tag:nature)(Tag:plant)(Tag:poison)Venusaur is the seed Pokemon, a massive reptile with plants growing upon its back that it can control to unleash waves of razor leaves, vine whips, poisonous pollen, sleep pollen, and even seeds that drain the vitality of targets over time. In addition, Venusaur is also capable of absorbing and storing sunlight energy in the plant on its back and unleash it in powerful blasts.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 658. Blastoise
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Pokemon |
+
+**Description**
+
+> (Tag:beast)(Tag:large-size)(Tag:reptilian)(Tag:water)Blastoise is the shellfish Pokemon, a large turtle-like Pokemon with water cannons that are naturally a part of its body. Blastoise's shell is incredibly hard, and it can make it even harder to withstand attacks with incredible defence. But what they excel in is their firepower, with them being able to fire blasts and streams of water strong enough to punch through steel even at great distances.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 659. Rem
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.5 | Rare | Deadlock |
+
+**Description**
+
+> (Tag:character)(Tag:healer)(Tag:manipulator)(Tag:small-size)(Tag:spirit)(Tag:summoner)Rem is a familiar/dream being-esque creature who resembles a childlike humanoid vaguely griffin-like thing. He has the ability to induce sleep in others and view and gather information from their dreams as well as manipulate said dreams to an extent. He also has the ability to help restore the health and injuries of those he is sleeping alongside of. He can also summon his own little familiars who are somewhat capable.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 660. Ivy the Gargoyle
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Deadlock |
+
+**Description**
+
+> (Tag:character)(Tag:fighter)(Tag:golem)(Tag:medium-size)(Tag:nature)(Tag:ranger)Ivy is a sentient animated gargoyle woman who grew up in the Spanish Harlem of New York. She is a very capable fighter and is very skilled at wielding firearms. As a Gargoyle, she has great physical abilities far greater than a human and has the ability to return to her immobile statue form to massively increase her durability. She also has the ability to conjure and manipulate Ivy vines like the ones that grow on her body.
 
 **Decision**
 

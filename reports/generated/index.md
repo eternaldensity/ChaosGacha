@@ -6,11 +6,11 @@ Navigable view of the gacha data and the review reports.
 
 | File | Entries | Page |
 |---|---|---|
-| skill | 371 | [entries/skill.md](entries/skill.md) |
-| trait | 720 | [entries/trait.md](entries/trait.md) |
-| familiar | 601 | [entries/familiar.md](entries/familiar.md) |
-| item | 1129 | [entries/item.md](entries/item.md) |
-| ability | 1507 | [entries/ability.md](entries/ability.md) |
+| skill | 390 | [entries/skill.md](entries/skill.md) |
+| trait | 763 | [entries/trait.md](entries/trait.md) |
+| familiar | 660 | [entries/familiar.md](entries/familiar.md) |
+| item | 1216 | [entries/item.md](entries/item.md) |
+| ability | 1633 | [entries/ability.md](entries/ability.md) |
 
 ## Reports
 

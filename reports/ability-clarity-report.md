@@ -36,7 +36,7 @@ slotless grants, slot-bypass pricing).
 - **390. Reality Slash / 392. Stillness / 456. Vector Manipulation /
   458. Lockdown / 462. Absolute Gateway / 465. Adamantine Skin / 481. Full
   Counter / 482-484 (Destruction/Incarnate, Ice Man, Phoenix Force) /
-  485. Stinger / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
+  485. Sting / 490. Immune / 511. Unlock / 534. Penetrate / 544. Gravity /
   564. Overhaul / 579-581 True Magics / 650. Dust Release / 654. Rinnegan /
   715. Dark Matter / 718. Calamity / 731. Divinity Fire / 794. Schrodinger /
   809. Save & Load (+801/808) / 878-881 (Invulnerable, Immortal,
@@ -73,7 +73,7 @@ slotless grants, slot-bypass pricing).
   (mass affection + financial ruin) / 497. Arousal (NSFW, vision-range) /
   511. Unlock / 534. Penetrate / 541. Condemnation (karma judge?) /
   556. Date Scouter (non-consensual kink reveal) / 561-562 (mimic/drain —
-  theft vs copy? storage? consent?) / 570. Devil Control / 572. Contractual
+  theft vs copy? storage? consent?) / 570. Conquest / 572. Contractual
   Recreation (receipt power — who defines? bans?) / 576. Phantom Touch
   (sexual-touch vector) / 577. Collaring (PC slavery — defeat threshold?
   release? ban?) / 601. Tantric Healing (sex-gated healing scaling) /
@@ -136,8 +136,8 @@ slotless grants, slot-bypass pricing).
   (179/187 — size/damage caps?), 186/206/251 (ranges? break DCs? volume?
   living beings?), 242-253 DxD line + 248-253 Longinus marbles (scaling-gear
   caps vs fixed effects?), 265. Cursecraft (power cap? duration? cleanse?
-  allow/ban lists?), 283. Shadow Monarch (count/rank caps? PC corpses?
-  immortality breaks?), 336. Immunity System (references non-existent
+  allow/ban lists?), 283. Shadow Extraction (count/rank caps? PC corpses?
+  immortality breaks?), 336. Immunity Shot (references non-existent
   `Immutable` — typo for itself? condition?), 111. Divinity (concrete kit
   or cut?), 297. Regression (who defines "intended"? forced
   de-transformation consent?), 307. Blessing of Arms (stage map + skill

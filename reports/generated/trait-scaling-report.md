@@ -54,7 +54,7 @@ interactions. No numbers changed here — all fixes are owner proposals.
 | 105/348/349/350/351 | Iron Skeleton 3.5 / Mithril 4.1 / Adamantium Skeleton 5.7 / Vibranium 6.6 / Bonding (REAL adamantium + poison) 4.2 | — | Real-but-poisonous 1.5 cheaper than fake-but-safe; Mithril→Adamantium jumps 1.6 | Bonding → 4.9, or 349 → 5.2 |
 | 422–428 | Demon line 2.1/3.7/4.9/5.7/6.8/7.7/7.7 | — | Imp→Demon 1.6; Daemon→Kaiser 0.0 (same price, different entries) | Demon → 3.5; Kaiser → 8.0 (primordial capstone) |
 | [166](entries/trait.md#166-sky-monarch) | Sky Monarch | 7.9 | +0.5–0.8 above identical-template siblings (Sea 7.1 … Earth 7.4) | → 7.3 |
-| [617](entries/trait.md#617-waterbending) | Waterbending | 6.2 | +1.1 over Fire 5.1; Air 5.8 also floats above Earth 5.2 | Water → 5.9, Air → 5.6 (or justify bloodbend/heal premium) |
+| [617](entries/trait.md#617-waterbender) | Waterbender | 6.2 | +1.1 over Fire 5.1; Air 5.8 also floats above Earth 5.2 | Water → 5.9, Air → 5.6 (or justify bloodbend/heal premium) |
 | [483](entries/trait.md#483-royal-beastkin) | Royal Beastkin | 6.1 | Noble→Royal gap 0.4 (line: 3.5/4.4/5.7/6.1) | Royal → 6.4 |
 | 99/584/585 | Iron Fist 2.1 → Mythril Fist 4.8 | — | +2.7 skips Rare entirely | Add Steel Fist ~3.4, or Iron → 2.8 |
 | 204/205/206 | Bloodless 2.2 / Bloodbank 2.7 / Eternal Bleed 4.2 | — | Gaps 0.5/1.5 (clan-feeding utility jump) | 205 → 3.0 |

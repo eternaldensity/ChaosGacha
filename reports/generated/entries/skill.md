@@ -1,23 +1,23 @@
 # skill — Entry Reference
 
-371 entries. Sorted by rarity, then number.
+390 entries. Sorted by rarity, then number.
 
 | Tier | Count |
 |---|---|
-| Trash | 16 |
-| Common | 48 |
-| Uncommon | 70 |
-| Rare | 63 |
-| Elite | 49 |
-| Epic | 49 |
-| Legendary | 32 |
-| Mythical | 19 |
-| Divine | 23 |
+| Trash | 17 |
+| Common | 51 |
+| Uncommon | 75 |
+| Rare | 65 |
+| Elite | 51 |
+| Epic | 51 |
+| Legendary | 34 |
+| Mythical | 20 |
+| Divine | 24 |
 | Transcendent | 2 |
 
 ## Index by tier
 
-### Trash (16)
+### Trash (17)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -31,6 +31,7 @@
 | 342 | [Coin Spin](#342-coin-spin) | 0.3 | Generic |
 | 343 | [Stone Skip](#343-stone-skip) | 0.3 | Generic |
 | 345 | [Speed Walking](#345-speed-walking) | 0.3 | Generic |
+| 387 | [Frontflipping](#387-frontflipping) | 0.3 | Generic |
 | 336 | [Barrel Roll](#336-barrel-roll) | 0.4 | Star Fox |
 | 338 | [Running Down Corridors](#338-running-down-corridors) | 0.4 | Doctor Who |
 | 298 | [Crying](#298-crying) | 0.5 | Generic |
@@ -38,7 +39,7 @@
 | 199 | [Calligraphy](#199-calligraphy) | 0.8 | Generic |
 | 269 | [Sign Language](#269-sign-language) | 0.8 | Generic |
 
-### Common (48)
+### Common (51)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -48,13 +49,14 @@
 | 55 | [Novice Mechanics](#55-novice-mechanics) | 1.1 | Generic |
 | 56 | [Novice Biology](#56-novice-biology) | 1.1 | Generic |
 | 67 | [Novice Taming](#67-novice-taming) | 1.1 | Generic |
-| 69 | [Novice Driving](#69-novice-driving) | 1.1 | Generic |
+| 69 | [Novice Riding](#69-novice-riding) | 1.1 | Generic |
 | 202 | [Swimming](#202-swimming) | 1.1 | Generic |
 | 255 | [Clowning Around](#255-clowning-around) | 1.1 | Generic |
 | 68 | [Novice Massage](#68-novice-massage) | 1.2 | Generic |
 | 122 | [Makeup](#122-makeup) | 1.2 | Generic |
 | 213 | [Novice Discipline](#213-novice-discipline) | 1.2 | Generic |
 | 231 | [Novice Communication](#231-novice-communication) | 1.2 | Generic |
+| 379 | [Novice Flexible Weapon Mastery](#379-novice-flexible-weapon-mastery) | 1.2 | Generic |
 | 49 | [Novice Cooking](#49-novice-cooking) | 1.3 | Generic |
 | 51 | [Novice Acting](#51-novice-acting) | 1.4 | Generic |
 | 54 | [Novice Programming](#54-novice-programming) | 1.4 | Generic |
@@ -63,18 +65,20 @@
 | 190 | [Novice Stealth](#190-novice-stealth) | 1.4 | Generic |
 | 263 | [Novice Fine Arts](#263-novice-fine-arts) | 1.4 | Generic |
 | 296 | [Boggart's Boiling Brilliance](#296-boggarts-boiling-brilliance) | 1.4 | Elden Ring |
+| 372 | [Novice Seamstering](#372-novice-seamstering) | 1.4 | Generic |
 | 53 | [Novice Hand-to-Hand Combat](#53-novice-hand-to-hand-combat) | 1.5 | Generic |
 | 59 | [Novice Math](#59-novice-math) | 1.5 | Generic |
 | 63 | [Novice Blunt Weapon Mastery](#63-novice-blunt-weapon-mastery) | 1.5 | Generic |
 | 66 | [Novice Kama Sutra](#66-novice-kama-sutra) | 1.5 | Generic |
 | 72 | [Novice Medicine](#72-novice-medicine) | 1.5 | Generic |
-| 52 | [Novice Shooting](#52-novice-shooting) | 1.6 | Generic |
+| 52 | [Novice Marksmanship](#52-novice-marksmanship) | 1.6 | Generic |
 | 57 | [Novice Physics](#57-novice-physics) | 1.6 | Generic |
 | 208 | [Novice Management](#208-novice-management) | 1.6 | Generic |
 | 329 | [Model Railroad Building](#329-model-railroad-building) | 1.6 | Generic |
 | 60 | [Novice Blacksmithing](#60-novice-blacksmithing) | 1.7 | Generic |
 | 261 | [Stylist](#261-stylist) | 1.7 | Generic |
-| 35 | [Intermediate Driving](#35-intermediate-driving) | 1.8 | Generic |
+| 389 | [Decorum](#389-decorum) | 1.7 | Generic |
+| 35 | [Intermediate Riding](#35-intermediate-riding) | 1.8 | Generic |
 | 61 | [Novice Teaching](#61-novice-teaching) | 1.8 | Generic |
 | 64 | [Novice Polearm Mastery](#64-novice-polearm-mastery) | 1.8 | Generic |
 | 185 | [Novice Savoir Faire](#185-novice-savoir-faire) | 1.8 | Generic |
@@ -91,7 +95,7 @@
 | 268 | [Farming](#268-farming) | 1.9 | Generic |
 | 270 | [Mental Image Blocking](#270-mental-image-blocking) | 1.9 | Batman |
 
-### Uncommon (70)
+### Uncommon (75)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -107,7 +111,8 @@
 | 204 | [Intermediate Performance](#204-intermediate-performance) | 2.1 | Generic |
 | 253 | [Aura Farming](#253-aura-farming) | 2.1 | Generic |
 | 256 | [Novice Spycraft](#256-novice-spycraft) | 2.1 | Generic |
-| 5 | [Intermediate Shooting](#5-intermediate-shooting) | 2.2 | Generic |
+| 390 | [Sparing](#390-sparing) | 2.1 | Generic |
+| 5 | [Intermediate Marksmanship](#5-intermediate-marksmanship) | 2.2 | Generic |
 | 8 | [Intermediate Mechanics](#8-intermediate-mechanics) | 2.2 | Generic |
 | 30 | [Intermediate Kama Sutra](#30-intermediate-kama-sutra) | 2.2 | Generic |
 | 38 | [Throwing](#38-throwing) | 2.2 | Generic |
@@ -118,6 +123,7 @@
 | 326 | [Reasoning](#326-reasoning) | 2.2 | I Was a Teenage Exocolonist |
 | 328 | [Train Hopping](#328-train-hopping) | 2.2 | Divergent |
 | 334 | [Crowbar Combat](#334-crowbar-combat) | 2.2 | Half-Life |
+| 386 | [Herbalism](#386-herbalism) | 2.2 | Generic |
 | 2 | [Intermediate Cooking](#2-intermediate-cooking) | 2.3 | Generic |
 | 15 | [Intermediate Blade Weapon Mastery](#15-intermediate-blade-weapon-mastery) | 2.3 | Generic |
 | 181 | [Intermediate Interfacing](#181-intermediate-interfacing) | 2.3 | Generic |
@@ -135,6 +141,7 @@
 | 312 | [Masonry](#312-masonry) | 2.4 | Dwarf Fortress |
 | 322 | [Engineering](#322-engineering) | 2.4 | I Was a Teenage Exocolonist |
 | 330 | [Train Driving](#330-train-driving) | 2.4 | Generic |
+| 373 | [Intermediate Seamstering](#373-intermediate-seamstering) | 2.4 | Generic |
 | 6 | [Intermediate Hand-to-Hand Combat](#6-intermediate-hand-to-hand-combat) | 2.5 | Generic |
 | 11 | [Intermediate Chemistry](#11-intermediate-chemistry) | 2.5 | Generic |
 | 33 | [Intermediate Massage](#33-intermediate-massage) | 2.5 | Generic |
@@ -144,6 +151,7 @@
 | 249 | [Litigation](#249-litigation) | 2.5 | Generic |
 | 297 | [Hacking](#297-hacking) | 2.5 | Generic |
 | 300 | [Commerce](#300-commerce) | 2.5 | Generic |
+| 380 | [Intermediate Flexible Weapon Mastery](#380-intermediate-flexible-weapon-mastery) | 2.5 | Generic |
 | 9 | [Intermediate Biology](#9-intermediate-biology) | 2.6 | Generic |
 | 17 | [Intermediate Polearm Mastery](#17-intermediate-polearm-mastery) | 2.6 | Generic |
 | 46 | [Krav Maga](#46-krav-maga) | 2.6 | Generic |
@@ -156,6 +164,7 @@
 | 237 | [Intermediate Persuasion](#237-intermediate-persuasion) | 2.7 | Generic |
 | 278 | [Kujin Style](#278-kujin-style) | 2.7 | Kengan Ashura |
 | 299 | [Judging](#299-judging) | 2.7 | Generic |
+| 388 | [Self Temperance](#388-self-temperance) | 2.7 | Generic |
 | 12 | [Intermediate Math](#12-intermediate-math) | 2.8 | Generic |
 | 252 | [Servitude](#252-servitude) | 2.8 | Generic |
 | 305 | [Bushcraft](#305-bushcraft) | 2.8 | Tomb Raider |
@@ -166,11 +175,11 @@
 | 221 | [Intermediate Conceptualization](#221-intermediate-conceptualization) | 2.9 | Generic |
 | 280 | [Novice Arms Mastery](#280-novice-arms-mastery) | 2.9 | Generic |
 
-### Rare (63)
+### Rare (65)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
-| 93 | [Adept Driving](#93-adept-driving) | 3.0 | Generic |
+| 93 | [Adept Riding](#93-adept-riding) | 3.0 | Generic |
 | 277 | [Lingshu Chin Na](#277-lingshu-chin-na) | 3.0 | Kengan Ashura |
 | 307 | [Colony Construction](#307-colony-construction) | 3.0 | RimWorld |
 | 311 | [Persuasion](#311-persuasion) | 3.0 | Divinity Original Sin |
@@ -205,9 +214,10 @@
 | 304 | [Machine Override](#304-machine-override) | 3.4 | Horizon Zero Dawn |
 | 308 | [Deep Space Survey](#308-deep-space-survey) | 3.4 | Stellaris |
 | 316 | [Computer Hacking](#316-computer-hacking) | 3.4 | Deus Ex |
+| 381 | [Adept Flexible Weapon Mastery](#381-adept-flexible-weapon-mastery) | 3.4 | Generic |
 | 19 | [Polar Channel Flow - Cellular Overdrive](#19-polar-channel-flow-cellular-overdrive) | 3.5 | Generic |
 | 41 | [Bajiquan](#41-bajiquan) | 3.5 | Generic |
-| 76 | [Adept Shooting](#76-adept-shooting) | 3.5 | Generic |
+| 76 | [Adept Marksmanship](#76-adept-marksmanship) | 3.5 | Generic |
 | 86 | [Adept Blade Weapon Mastery](#86-adept-blade-weapon-mastery) | 3.5 | Generic |
 | 77 | [Adept Hand-to-Hand Combat](#77-adept-hand-to-hand-combat) | 3.6 | Generic |
 | 80 | [Adept Biology](#80-adept-biology) | 3.6 | Generic |
@@ -218,6 +228,7 @@
 | 286 | [Intermediate Total Concentration Breathing](#286-intermediate-total-concentration-breathing) | 3.6 | Demon Slayer |
 | 306 | [Colony Medicine](#306-colony-medicine) | 3.6 | RimWorld |
 | 315 | [Slime Science](#315-slime-science) | 3.6 | Slime Rancher |
+| 374 | [Adept Seamstering](#374-adept-seamstering) | 3.6 | Generic |
 | 42 | [Taekwondo](#42-taekwondo) | 3.7 | Generic |
 | 82 | [Adept Chemistry](#82-adept-chemistry) | 3.7 | Generic |
 | 210 | [Adept Management](#210-adept-management) | 3.7 | Generic |
@@ -234,14 +245,14 @@
 | 238 | [Adept Persuasion](#238-adept-persuasion) | 3.9 | Generic |
 | 281 | [Intermediate Arms Mastery](#281-intermediate-arms-mastery) | 3.9 | Generic |
 
-### Elite (49)
+### Elite (51)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
 | 28 | [Thunder Breathing](#28-thunder-breathing) | 4.0 | Demon Slayer |
 | 45 | [Suppression](#45-suppression) | 4.0 | Generic |
 | 116 | [Expert Massage](#116-expert-massage) | 4.0 | Generic |
-| 117 | [Expert Driving](#117-expert-driving) | 4.0 | Generic |
+| 117 | [Expert Riding](#117-expert-riding) | 4.0 | Generic |
 | 327 | [Mystic Arts](#327-mystic-arts) | 4.0 | MCU |
 | 96 | [Adept Medicine](#96-adept-medicine) | 4.1 | Generic |
 | 102 | [Expert Programming](#102-expert-programming) | 4.1 | Generic |
@@ -253,6 +264,7 @@
 | 94 | [Adept Leadership](#94-adept-leadership) | 4.2 | Generic |
 | 103 | [Expert Mechanics](#103-expert-mechanics) | 4.2 | Generic |
 | 219 | [Caryll Runecraft](#219-caryll-runecraft) | 4.2 | Bloodborne |
+| 382 | [Expert Flexible Weapon Mastery](#382-expert-flexible-weapon-mastery) | 4.2 | Generic |
 | 183 | [Expert Interfacing](#183-expert-interfacing) | 4.3 | Generic |
 | 29 | [Sun Breathing](#29-sun-breathing) | 4.4 | Demon Slayer |
 | 95 | [Adept Charisma](#95-adept-charisma) | 4.4 | Generic |
@@ -264,7 +276,8 @@
 | 114 | [Expert Kama Sutra](#114-expert-kama-sutra) | 4.5 | Generic |
 | 243 | [Adept Ninjutsu](#243-adept-ninjutsu) | 4.5 | Generic |
 | 266 | [Expert Fine Arts](#266-expert-fine-arts) | 4.5 | Generic |
-| 100 | [Expert Shooting](#100-expert-shooting) | 4.6 | Generic |
+| 375 | [Expert Seamstering](#375-expert-seamstering) | 4.5 | Generic |
+| 100 | [Expert Marksmanship](#100-expert-marksmanship) | 4.6 | Generic |
 | 105 | [Expert Physics](#105-expert-physics) | 4.6 | Generic |
 | 111 | [Expert Blunt Weapon Mastery](#111-expert-blunt-weapon-mastery) | 4.6 | Generic |
 | 196 | [Queen of All Trades](#196-queen-of-all-trades) | 4.6 | Generic |
@@ -288,11 +301,11 @@
 | 188 | [Expert Savoir Faire](#188-expert-savoir-faire) | 4.9 | Generic |
 | 282 | [Adept Arms Mastery](#282-adept-arms-mastery) | 4.9 | Generic |
 
-### Epic (49)
+### Epic (51)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
-| 141 | [Master Driving](#141-master-driving) | 5.0 | Generic |
+| 141 | [Master Riding](#141-master-riding) | 5.0 | Generic |
 | 218 | [Rokushiki](#218-rokushiki) | 5.0 | One Piece |
 | 254 | [Fishman Karate](#254-fishman-karate) | 5.0 | One Piece |
 | 139 | [Master Taming](#139-master-taming) | 5.1 | Generic |
@@ -310,7 +323,7 @@
 | 349 | [Wall Ride](#349-wall-ride) | 5.2 | Overwatch |
 | 351 | [Chem-Baron Negotiation](#351-chem-baron-negotiation) | 5.2 | League of Legends / Arcane |
 | 118 | [Expert Leadership](#118-expert-leadership) | 5.3 | Generic |
-| 124 | [Master Shooting](#124-master-shooting) | 5.3 | Generic |
+| 124 | [Master Marksmanship](#124-master-marksmanship) | 5.3 | Generic |
 | 259 | [Expert Spycraft](#259-expert-spycraft) | 5.3 | Generic |
 | 288 | [Expert Total Concentration Breathing](#288-expert-total-concentration-breathing) | 5.3 | Demon Slayer |
 | 346 | [Cyber Warfare](#346-cyber-warfare) | 5.3 | Ghost in the Shell |
@@ -318,6 +331,7 @@
 | 352 | [Madcap Gadgeteering](#352-madcap-gadgeteering) | 5.3 | League of Legends / Arcane |
 | 267 | [Master Fine Arts](#267-master-fine-arts) | 5.4 | Generic |
 | 289 | [Pre-Initiative](#289-pre-initiative) | 5.4 | Kengan Ashura |
+| 376 | [Master Seamstering](#376-master-seamstering) | 5.4 | Generic |
 | 125 | [Master Hand-to-Hand Combat](#125-master-hand-to-hand-combat) | 5.5 | Generic |
 | 140 | [Master Massage](#140-master-massage) | 5.5 | Generic |
 | 23 | [Whirlwind Iron Cutting Fist](#23-whirlwind-iron-cutting-fist) | 5.6 | One Punch Man |
@@ -336,13 +350,14 @@
 | 184 | [Master Interfacing](#184-master-interfacing) | 5.8 | Generic |
 | 194 | [Master Stealth](#194-master-stealth) | 5.8 | Generic |
 | 212 | [Master Management](#212-master-management) | 5.8 | Generic |
+| 383 | [Master Flexible Weapon Mastery](#383-master-flexible-weapon-mastery) | 5.8 | Generic |
 | 1 | [Water Stream Crushing Rock](#1-water-stream-crushing-rock) | 5.9 | One Punch Man |
 | 132 | [Master Blacksmithing](#132-master-blacksmithing) | 5.9 | Generic |
 | 134 | [Master Blade Weapon Mastery](#134-master-blade-weapon-mastery) | 5.9 | Generic |
 | 189 | [Master Savoir Faire](#189-master-savoir-faire) | 5.9 | Generic |
 | 283 | [Expert Arms Mastery](#283-expert-arms-mastery) | 5.9 | Generic |
 
-### Legendary (32)
+### Legendary (34)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -359,13 +374,15 @@
 | 292 | [Akuma's Shotokan](#292-akumas-shotokan) | 6.2 | Street Fighter |
 | 129 | [Master Physics](#129-master-physics) | 6.3 | Generic |
 | 137 | [Master Item Construction](#137-master-item-construction) | 6.3 | Generic |
-| 146 | [Grandmaster Shooting](#146-grandmaster-shooting) | 6.3 | Generic |
+| 146 | [Grandmaster Marksmanship](#146-grandmaster-marksmanship) | 6.3 | Generic |
 | 293 | [The Shotokan](#293-the-shotokan) | 6.3 | Street Fighter |
 | 160 | [Grandmaster Leadership](#160-grandmaster-leadership) | 6.4 | Generic |
 | 245 | [Master Ninjutsu](#245-master-ninjutsu) | 6.4 | Generic |
 | 138 | [Master Kama Sutra](#138-master-kama-sutra) | 6.5 | Generic |
 | 147 | [Grandmaster Hand-to-Hand Combat](#147-grandmaster-hand-to-hand-combat) | 6.5 | Generic |
 | 161 | [Grandmaster Medicine](#161-grandmaster-medicine) | 6.5 | Generic |
+| 377 | [Grandmaster Seamstering](#377-grandmaster-seamstering) | 6.5 | Generic |
+| 384 | [Grandmaster Flexible Weapon mastery](#384-grandmaster-flexible-weapon-mastery) | 6.5 | Generic |
 | 43 | [Renewal Taekwondo](#43-renewal-taekwondo) | 6.6 | God of High School |
 | 145 | [Grandmaster Cooking](#145-grandmaster-cooking) | 6.6 | Generic |
 | 21 | [Spear of Untraceable Trajectory](#21-spear-of-untraceable-trajectory) | 6.7 | Everyone Else is a Returnee |
@@ -379,7 +396,7 @@
 | 157 | [Grandmaster Blunt Weapon Mastery](#157-grandmaster-blunt-weapon-mastery) | 6.9 | Generic |
 | 284 | [Master Arms Mastery](#284-master-arms-mastery) | 6.9 | Generic |
 
-### Mythical (19)
+### Mythical (20)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -390,7 +407,8 @@
 | 172 | [Divine Teaching](#172-divine-teaching) | 7.2 | Generic |
 | 151 | [Grandmaster Physics](#151-grandmaster-physics) | 7.3 | Generic |
 | 162 | [Divine Cooking](#162-divine-cooking) | 7.3 | Generic |
-| 163 | [Divine Shooting](#163-divine-shooting) | 7.4 | Generic |
+| 385 | [Divine Flexible Weapon Mastery](#385-divine-flexible-weapon-mastery) | 7.3 | Generic |
+| 163 | [Divine Marksmanship](#163-divine-marksmanship) | 7.4 | Generic |
 | 177 | [Divine Leadership](#177-divine-leadership) | 7.4 | Generic |
 | 166 | [Divine Mechanics](#166-divine-mechanics) | 7.5 | Generic |
 | 179 | [Divine Medicine](#179-divine-medicine) | 7.5 | Generic |
@@ -403,7 +421,7 @@
 | 176 | [Divine Item Construction](#176-divine-item-construction) | 7.9 | Generic |
 | 178 | [Divine Charisma](#178-divine-charisma) | 7.9 | Generic |
 
-### Divine (23)
+### Divine (24)
 
 | # | Name | Rarity | Source |
 |---|---|---|---|
@@ -413,6 +431,7 @@
 | 354 | [Multiversal Etiquette](#354-multiversal-etiquette) | 8.1 | Generic |
 | 169 | [Principle of Matter](#169-principle-of-matter) | 8.2 | Generic |
 | 355 | [Grandmaster Diplomacy](#355-grandmaster-diplomacy) | 8.2 | Generic |
+| 378 | [Divine Seamstering](#378-divine-seamstering) | 8.2 | Generic |
 | 369 | [Vulcan Mind Meld](#369-vulcan-mind-meld) | 8.3 | Star Trek |
 | 20 | [All Life Eradication Fist](#20-all-life-eradication-fist) | 8.4 | One Punch Man |
 | 356 | [Doomsday Prepping](#356-doomsday-prepping) | 8.4 | Generic |
@@ -508,7 +527,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 5. Intermediate Shooting
+## 5. Intermediate Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -516,7 +535,7 @@
 
 **Description**
 
-> (Tag:ranged)You are a pretty decent shot. You handle most firearms and projectiles with familiarity, but you do not land headshot after headshot.
+> (Tag:ranged)You are decently skilled at handling and using ranged weapons such as Bows, Guns, Slings and Throwables, having good enough aim to make effective use of them in combat in most cases.
 
 **Decision**
 
@@ -957,7 +976,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Nsfw) You are experienced in the sexual arts. You skillfully pleasure your partner, are a pleasant recipient, and know how to spot arousal and what your partner responds to.
+> (Tag:nsfw) You are experienced in the sexual arts. You skillfully pleasure your partner, are a pleasant recipient, and know how to spot arousal and what your partner responds to.
 
 **Decision**
 
@@ -1038,7 +1057,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 35. Intermediate Driving
+## 35. Intermediate Riding
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1046,7 +1065,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)You are a seasoned driver. You handle a variety of vehicles ranging from bikes and cars to aircraft with familiarity.
+> (Tag:motor)(Tag:movement)You are pretty skilled at riding conventional mounts and vehicles, being familiar with how most things you ride on or drive will react to your inputs and actions. You could probably get a job as a jockey or a professional driver.
 
 **Decision**
 
@@ -1080,7 +1099,7 @@
 
 **Description**
 
-> (Tag:social)You have an aura of charisma around you, less a skill than something just around you. People of note feel more attracted to your presence, paying more attention to you, taking you more seriously, and similar subtle effects.
+> (Tag:deleted)(Tag:social)You have an aura of charisma around you, less a skill than something just around you. People of note feel more attracted to your presence, paying more attention to you, taking you more seriously, and similar subtle effects.
 
 **Decision**
 
@@ -1335,7 +1354,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 52. Novice Shooting
+## 52. Novice Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1343,7 +1362,7 @@
 
 **Description**
 
-> (Tag:ranged)You know how to handle firearms. You are no marksman but aim and shoot projectiles as well as the average soldier, though you improve much faster than others if you train yourself.
+> (Tag:ranged)You know how to wield most types of basic ranged weapons such as slings, bows, guns and throwables. Not to any notable degree but you know how your weapon works and how to aim at the target.
 
 **Decision**
 
@@ -1589,7 +1608,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Nsfw) You are reasonably talented in the carnal arts. You know what goes where, how to pleasure your partner, and what not to do during coitus.
+> (Tag:nsfw) You are reasonably talented in the carnal arts. You know what goes where, how to pleasure your partner, and what not to do during coitus.
 
 **Decision**
 
@@ -1632,7 +1651,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 69. Novice Driving
+## 69. Novice Riding
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1640,7 +1659,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)You know how to drive most vehicles. You are no expert, but you do not fall off your bike or drive into pedestrians.
+> (Tag:motor)(Tag:movement)You know how to ride most conventional mounts and vehicles, not to any notable skill but if you ride a horse you probably won't fall off and you probably won't crash your crash.
 
 **Decision**
 
@@ -1674,7 +1693,7 @@
 
 **Description**
 
-> (Tag:social)You have an aura of charisma around you, less a skill than a change in your demeanour and how you hold yourself. People of note feel more attracted to your presence, paying more attention to you and taking you more seriously, though at this level it is not too noticeable.
+> (Tag:deleted)(Tag:social)You have an aura of charisma around you, less a skill than a change in your demeanour and how you hold yourself. People of note feel more attracted to your presence, paying more attention to you and taking you more seriously, though at this level it is not too noticeable.
 
 **Decision**
 
@@ -1755,7 +1774,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 76. Adept Shooting
+## 76. Adept Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -1763,7 +1782,7 @@
 
 **Description**
 
-> (Tag:ranged)You are a natural crack shot, wielding most projectile weaponry with great accuracy and rarely missing except against opponents of similar skill.
+> (Tag:ranged)You are very skilled at handling and using ranged weapons such as Bows, Guns, Slings and even aiming your own Projectile Attacks, skilled enough to make most of your shots count even in chaotic situations.
 
 **Decision**
 
@@ -2005,7 +2024,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Nsfw) You are very talented in the carnal arts, able to spot signs of arousal and attraction, and you instinctively know how to pleasure your partner in bed while being a very pleasant recipient, enhancing pleasure for both of you.
+> (Tag:nsfw) You are very talented in the carnal arts, able to spot signs of arousal and attraction, and you instinctively know how to pleasure your partner in bed while being a very pleasant recipient, enhancing pleasure for both of you.
 
 **Decision**
 
@@ -2048,7 +2067,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 93. Adept Driving
+## 93. Adept Riding
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2056,7 +2075,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)You are as skilled as a veteran driver, handling any vehicle with ease. In a race, you would likely embarrass the competition.
+> (Tag:motor)(Tag:movement)You are very skilled at riding most mounts and vehicles, being handle even unwieldy mounts such as supernatural beasts and overspecced vehciles with finesse, regardles of what kind of vehicle or mount it is, you can probably find a way to handle it.
 
 **Decision**
 
@@ -2090,7 +2109,7 @@
 
 **Description**
 
-> (Tag:social)You have an aura of charisma that is less a skill and more something around you. People of note feel more attracted to your presence, and you are more intimidating when you want to be and more persuasive when you try to be.
+> (Tag:deleted)(Tag:social)You have an aura of charisma that is less a skill and more something around you. People of note feel more attracted to your presence, and you are more intimidating when you want to be and more persuasive when you try to be.
 
 **Decision**
 
@@ -2171,7 +2190,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 100. Expert Shooting
+## 100. Expert Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2179,7 +2198,7 @@
 
 **Description**
 
-> (Tag:ranged)You are an expert marksman, handling all firearms and projectiles with such skill and finesse that others might wonder if you have a special power. You can curve shots, utilize ricochets, and better predict the trajectory of enemy projectiles.
+> (Tag:ranged)You are an Expert Marksman, handling and using ranged weapons such as Bows, Guns, Slings and even your own Projectiles with notable expertise. You are good enough to aim even with unwieldy weapons and projectiles and even calculate ballistic and richochet trajectories on the fly.
 
 **Decision**
 
@@ -2417,7 +2436,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Nsfw) You are an expert in the carnal arts, intimately familiar with reading signs of arousal and pleasuring partners in bed. Unless your partner is completely frigid, no one leaves your bed unsatisfied, and your skill is unmatched by most. If given magic, you could probably create Eromancy.
+> (Tag:nsfw) You are an expert in the carnal arts, intimately familiar with reading signs of arousal and pleasuring partners in bed. Unless your partner is completely frigid, no one leaves your bed unsatisfied, and your skill is unmatched by most. If given magic, you could probably create Eromancy.
 
 **Decision**
 
@@ -2460,7 +2479,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 117. Expert Driving
+## 117. Expert Riding
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2468,7 +2487,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)You are an expert driver of all vehicles from scooters to spaceships, able to outrace a motorcycle while riding a tricycle. If it has steering controls, you can make it purr as others can only hope to imitate.
+> (Tag:motor)(Tag:movement)You are incredibly skilled at riding and handling any Mount or Vehicle, be it dragons, cars, shapeships, tricycles, wolves, you can very quickly figure out how to handle them and ride them effectively through instinct, even if you have never ridden one before.
 
 **Decision**
 
@@ -2502,7 +2521,7 @@
 
 **Description**
 
-> (Tag:social)You have an aura of charisma that is less a skill and more something about your presence. People of note feel more attracted to your presence, and you are more intimidating when you want to be and more persuasive when you try to be.
+> (Tag:deleted)(Tag:social)You have an aura of charisma that is less a skill and more something about your presence. People of note feel more attracted to your presence, and you are more intimidating when you want to be and more persuasive when you try to be.
 
 **Decision**
 
@@ -2579,7 +2598,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 124. Master Shooting
+## 124. Master Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2587,11 +2606,7 @@
 
 **Description**
 
-> (Tag:ranged)You have marksmanship on the level of legends like Orion or Arash, or you could with enough training. Few mortals can dodge your projectiles, and in old times you would have been hailed as a legendary archer.
-
-**Flagged in reports**
-
-- [clarity] - **124. Master Shooting** — "You have … or you could with enough training":
+> (Tag:ranged)You are a Master Marksman, spoken of in the same leagues as Arash or Hayk, or you may be if you train enough. You are extremly skilled at handling and using ranged weapons such as Bows, Guns, Slings and aiming your own Projectiles, allowing you to wield practically any ranged weapon even ones completely foreign to you with extreme proficiency.
 
 **Decision**
 
@@ -2837,7 +2852,7 @@
 
 **Description**
 
-> (Tag:nsfw)(Nsfw) You are a true master of lovemaking and passion whom no mortal man can match, with your partners' bodies as putty in your hands. Even gods would be reduced to helpless messes by your skills.
+> (Tag:nsfw) You are a true master of lovemaking and passion whom no mortal man can match, with your partners' bodies as putty in your hands. Even gods would be reduced to helpless messes by your skills.
 
 **Decision**
 
@@ -2880,7 +2895,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 141. Master Driving
+## 141. Master Riding
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2888,7 +2903,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)You are a true master at driving any vehicle or mount with steering, riding it as an extension of your body, ranging from rollerblades to star-sized spacecraft.
+> (Tag:motor)(Tag:movement)You have mastered the art of Riding, any Mount or Vehicle, you can handle riding and handling it with contemptuous ease. Any living mount under you, you can instinctively communicate your intentions with and understand their intentions and you can even handle completely foreign or completely technology completely by feel and instinct. You can joust from the back of an Elder Dragon or operate a Planet Sized spaceship, it doesn't matter to you, they may as well both be bicycles.
 
 **Decision**
 
@@ -2922,7 +2937,7 @@
 
 **Description**
 
-> (Tag:social)You have an aura of charisma that is less a skill and more something about your presence. People of note feel more attracted to your presence, your presence strikes fear when you want to intimidate, and your aura appears serene when you want to calm others.
+> (Tag:deleted)(Tag:social)You have an aura of charisma that is less a skill and more something about your presence. People of note feel more attracted to your presence, your presence strikes fear when you want to intimidate, and your aura appears serene when you want to calm others.
 
 **Decision**
 
@@ -2965,7 +2980,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 146. Grandmaster Shooting
+## 146. Grandmaster Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -2973,7 +2988,7 @@
 
 **Description**
 
-> (Tag:ranged)You are a Grandmaster Marksman, better than any mortal has any right to be, in the vein of Bullseye. Your accuracy with any ranged weapon and projectile is almost absolute, and their lethality in your hands is unmatched. You could kill a man two streets away by flicking a toothpick through his eyesocket into his brain.
+> (Tag:ranged)You are a Grandmaster Marksman, spoken of in the same leagues as Atalanta or Orion. You are inhumanly skilled at handling and using ranged weapons such as Bows, Guns, Slings and your own Projectiles to the point where there would be legends and myths written about your skill. However, you may need some practice to fully assimilate this skill.
 
 **Decision**
 
@@ -3262,7 +3277,7 @@
 - [ ] Set source     (see **Proposed source** in responses.tsv)
 - [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
 
-## 163. Divine Shooting
+## 163. Divine Marksmanship
 
 | Rarity | Tier | Source |
 |---|---|---|
@@ -3270,7 +3285,7 @@
 
 **Description**
 
-> (Tag:ranged)Your skill with bow and arrow is on the level of the gods. With training, you take Artemis, Apollo, and Arjuna's lunch money.
+> (Tag:ranged)Your skill and talent with the bow and arrow are on the level of the God, your skill and comprehension with any ranged weapon or projectile is on a level mortals cannot match. With enough training to fully assimilate this skill, you could take Arjjuna, Artemis and Apollo's lunch money.
 
 **Decision**
 
@@ -3529,7 +3544,7 @@
 
 **Description**
 
-> (Tag:social)You carry the presence and aura of a god. Your sheer charisma brings people to their knees, draws people of note to you, calms a raging beast, and inspires awe in the masses. You are the most popular being alive.
+> (Tag:deleted)(Tag:social)You carry the presence and aura of a god. Your sheer charisma brings people to their knees, draws people of note to you, calms a raging beast, and inspires awe in the masses. You are the most popular being alive.
 
 **Decision**
 
@@ -5772,7 +5787,7 @@
 
 **Description**
 
-> Forage, hunt, craft, and read the land in any hostile wild.
+> (Tag:craft)Forage, hunt, craft, and read the land in any hostile wild.
 
 **Decision**
 
@@ -6027,7 +6042,7 @@
 
 **Description**
 
-> Defend the colony with blades, bows, and level-headed aim when the planet pushes back.
+> (Tag:martial)(Tag:weapon)Defend the colony with blades, bows, and level-headed aim when the planet pushes back.
 
 **Decision**
 
@@ -6146,7 +6161,7 @@
 
 **Description**
 
-> (Tag:technique)Kamar-Taj training in spellcraft, relics, and dimensional etiquette, from mandalas to the Mirror Dimension.
+> (Tag:technique)Kamar-Taj training in spellcraft, relics, and dimensional etiquette, from mandalas to the Mirror Dimension. You can craft and enchant your own sling ring (the ring itself isn't included; it takes materials and the ritual), which opens portals to places you can visualize. Reaching other realities takes more than a standard ring.
 
 **Decision**
 
@@ -6163,7 +6178,7 @@
 
 **Description**
 
-> (Tag:movement)Board and ride moving trains Dauntless-style: sprint, grab, swing up, and do not look down.
+> (Tag:railway)(Tag:movement)Board and ride moving trains Dauntless-style: sprint, grab, swing up, and do not look down.
 
 **Decision**
 
@@ -6180,7 +6195,7 @@
 
 **Description**
 
-> Design and build detailed model railroads, from benchwork and wiring to weathered tiny trees.
+> (Tag:railway)Design and build detailed model railroads, from benchwork and wiring to weathered tiny trees.
 
 **Decision**
 
@@ -6197,7 +6212,7 @@
 
 **Description**
 
-> (Tag:motor)(Tag:movement)Operate locomotives properly: signals, timetables, braking curves, and all.
+> (Tag:railway)(Tag:motor)(Tag:movement)Operate locomotives properly: signals, timetables, braking curves, and all.
 
 **Decision**
 
@@ -6214,7 +6229,7 @@
 
 **Description**
 
-> (Tag:craft)(Tag:tech)Survey grades, lay out yards, and engineer full-size railways that stay up and on time.
+> (Tag:railway)(Tag:craft)(Tag:tech)Survey grades, lay out yards, and engineer full-size railways that stay up and on time.
 
 **Decision**
 
@@ -6282,7 +6297,7 @@
 
 **Description**
 
-> Glimpse the immediate future and quietly rearrange it: look at the next few outcomes, keep the order or bury the worst of them. Stronger minds see further and bury deeper.
+> (Tag:mental)Glimpse the immediate future and quietly rearrange it: look at the next few outcomes, keep the order or bury the worst of them. Stronger minds see further and bury deeper.
 
 **Decision**
 
@@ -6333,7 +6348,7 @@
 
 **Description**
 
-> (Tag:movement)Run down corridors with purpose while shouting explanations. Slightly faster when pursued.
+> (Tag:movement)You know how to run down corridors with purpose while shouting explanations. You are slightly faster when pursued and never lose your breath mid-explanation.
 
 **Decision**
 
@@ -6350,7 +6365,7 @@
 
 **Description**
 
-> Sustain conversations about the weather indefinitely. Any other topic ends them.
+> You know how to keep a conversation about the weather going indefinitely; any other topic ends it within a minute. Excellent for defusing tension, useless for anything else.
 
 **Decision**
 
@@ -6367,7 +6382,7 @@
 
 **Description**
 
-> Fall asleep anywhere in under a minute and wake in ten, mostly refreshed. Loud noises void the warranty.
+> You know how to fall asleep anywhere in under a minute and wake after ten, refreshed enough to keep going. Loud noises wake you early and leave you groggy.
 
 **Decision**
 
@@ -6384,7 +6399,7 @@
 
 **Description**
 
-> Stop the microwave with one second left, usually. The beep fears you, mostly.
+> You know microwave timing down to the second: you can stop it with exactly one second left, most of the time. The beep never surprises you.
 
 **Decision**
 
@@ -6401,7 +6416,7 @@
 
 **Description**
 
-> Spin a coin on a table and catch it about half the time.
+> You know how to spin a coin on a table and how to catch it, succeeding about half the time - a coin flip's odds with a flourish.
 
 **Decision**
 
@@ -6418,7 +6433,7 @@
 
 **Description**
 
-> Skip a stone once on calm water. Twice, if nobody is watching.
+> You know how to pick flat stones and skip them once across calm water; with no audience watching, twice.
 
 **Decision**
 
@@ -6435,7 +6450,7 @@
 
 **Description**
 
-> Spin a pen around your thumb. You drop it four times out of five.
+> You know the mechanics of pen spinning - thumb around, fountain, sonic - and can land the basic tricks, though you still drop the pen four times out of five.
 
 **Decision**
 
@@ -6452,7 +6467,7 @@
 
 **Description**
 
-> Walk just below a jog without technically running. Race walkers nod respectfully.
+> (Tag:movement)You know the technique of race walking: moving just below a jog without ever technically running, and you can keep it up for hours.
 
 **Decision**
 
@@ -6503,7 +6518,7 @@
 
 **Description**
 
-> Split attention across many simultaneous tasks: stutter-stepping, focus-firing, and retreating the wounded, all at once. APM bragging rights included.
+> (Tag:mental)Split attention across many simultaneous tasks: stutter-stepping, focus-firing, and retreating the wounded, all at once. APM bragging rights included.
 
 **Decision**
 
@@ -6571,7 +6586,7 @@
 
 **Description**
 
-> Build devastating weapons from scrap that work despite violating several design principles and most safety regulations. Brilliant, usually; explosive, occasionally, including the successes.
+> (Tag:craft)(Tag:weapon)Build devastating weapons from scrap that work despite violating several design principles and most safety regulations. Brilliant, usually; explosive, occasionally, including the successes.
 
 **Decision**
 
@@ -6741,7 +6756,7 @@
 
 **Description**
 
-> Numbered spells 1-99 in destruction and binding at full incantation power, spoken whole or shortened (and weaker). Above number 90, the spell risks the caster. Spell List: https://bleach.fandom.com/wiki/Kid%C5%8D
+> (Tag:magic)Numbered spells 1-99 in destruction and binding at full incantation power, spoken whole or shortened (and weaker). Above number 90, the spell risks the caster. Spell List: https://bleach.fandom.com/wiki/Kid%C5%8D
 
 **Decision**
 
@@ -6843,7 +6858,7 @@
 
 **Description**
 
-> Prana-bindu mastery of muscle, nerve, and chemistry: move faster than eyes track, slow your heart to stillness, neutralize poisons mid-bloodstream. Requires the conditioning; caffeine doesn't count.
+> (Tag:martial)Prana-bindu mastery of muscle, nerve, and chemistry: move faster than eyes track, slow your heart to stillness, neutralize poisons mid-bloodstream. Requires the conditioning; caffeine doesn't count.
 
 **Decision**
 
@@ -6877,7 +6892,7 @@
 
 **Description**
 
-> The electromagnetic palm strike: discharge a point-blank shockwave from your palm that stuns flesh, stops weak hearts, and scrambles machines and cyborgs. It needs a conductive body or focus to channel, and each full-power strike numbs your own arm for minutes.
+> (Tag:martial)The electromagnetic palm strike: discharge a point-blank shockwave from your palm that stuns flesh, stops weak hearts, and scrambles machines and cyborgs. It needs a conductive body or focus to channel, and each full-power strike numbs your own arm for minutes.
 
 **Decision**
 
@@ -6895,6 +6910,329 @@
 **Description**
 
 > The cyborg martial art, mastered: anti-cyborg techniques that destroy stronger opponents by turning their own armor and momentum against them, fully effective in zero gravity. Demands constant practice to maintain; rust shows within weeks of idleness.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 372. Novice Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.4 | Common | Generic |
+
+**Description**
+
+> (Tag:craft)You are a novice Seamster, having basic skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. at this level you can somewhat repair clothing and attempt to make your own attire, even if it won't look pretty.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 373. Intermediate Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.4 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:craft)You are a novice Seamster, having basic skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. You show decent skill with those materials, being able to repair and alter most clothing and allowing you to create suitable and useable items.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 374. Adept Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.6 | Rare | Generic |
+
+**Description**
+
+> (Tag:craft)You are an Adept Seamster, having considerable skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. You can work well with most materials and fix and alter even complex garments and armors, and create clothing that would be acceptable by the standards of nobles or create soft/flexible armor good enough to be used in warfare. You can also alter the shape and form of items made of appropriate material below Rare level without making them weaker or having them lose their effectiveness.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 375. Expert Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.5 | Elite | Generic |
+
+**Description**
+
+> (Tag:craft)You are an Expert Seamster, having great skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. At this level fo skill, you can fix even the most elaborate gowns to the most tattered armor, and you can work with even the harder materials to work with like Dragon Leather, Arachne Silk, Mana Cloth, etc. to create suitable and high performance garments and armor. In addition, you can alter the shape and form of items who are made of the appropriate material provided they are Epic level or below without compromising their effects or their functions.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 376. Master Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.4 | Epic | Generic |
+
+**Description**
+
+> (Tag:craft)You are a Master Seamster, having masterful skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. At this level you can practically fix, mend and alter any garment and items made of appropriate materials. And work with even the most troublesome of materials, at this level you might even be able to sew and tailor even metals and other troublesome into thread to work with and are able to alter the form and shape of appropriate gacha items below Legendary rank. You can create items and garments of exceptional quality, bringing out the utmost of the items you use, even basic clothes you make out of fabric can be bulletproof.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 377. Grandmaster Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Generic |
+
+**Description**
+
+> (Tag:craft)You are a Grandmaster Seamster, having legendary skill in working on tailoring, designing, mending and creating garment and items out of flexible and soft materials like Leather, Cloth, Fabric, Silk etc. At this level you can masterfully fix, mend and alter any garment and items made of appropriate materials. And you can almost effortlessly work with even the most troublesome of materials, whether that is Dragon Skin, Mythril, or even raw energy, you can even weave metals and hard materials into flexible thread and fabric and alter the form and shape of all appropriate items below Mythical rank. You can create even legendary garments and items, you can even use your abilities to weave supernatural garments, such as using pyrokinesis alongside your skills to make a cloak of solid flame that can endure bullets and swords, and you are a true master at bringing out the utmost quality out of any material you use.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 378. Divine Seamstering
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 8.2 | Divine | Generic |
+
+**Description**
+
+> (Tag:craft)You are a Divine Seamster, your level of mastery with Sewing, Stitching, Tailoring and Threads can be considered on the level of a god who specializes in it. You can weave, mend and alter garments and items out any kind of fabric, leather and thread, and even spin practically any material into thread to use for your arts, the items you create can be considered as true artifacts that can even reach the level of Mythical given enough time, experience and resources. In addition you are able to weave your energy itself, using it to create temporary divine garments on yourself or use the threads for combat or to unravel other items into fabric.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 379. Novice Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.2 | Common | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You know how to wield flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. with enough proficiency to hurt your enemy more often than you hurt yourself.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 380. Intermediate Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.5 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You are able to wield flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. with notable proficiency, being able to use them effectively in most forms of battle and confrontation.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 381. Adept Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 3.4 | Rare | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You are considerably skilled in wielding weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. being a lethal combatant with flexible weapons in your hands in both long, medium and close range.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 382. Expert Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 4.2 | Elite | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You are greatly skilled in wielding flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. to the point where you'd be lauded in folk tales as someone who can flip a man in half with a single whip.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 383. Master Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 5.8 | Epic | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You a master of wielding flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. controlling and wielding them as naturally as if they were a part of your body or a limb.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 384. Grandmaster Flexible Weapon mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 6.5 | Legendary | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You have entered the Saint with flexible weapons such as whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. your innate skill with the weapons allowing you to interact with even the intagible with your whips, you could cut through a ghost with a whip without any abilities, and apply the principle of Flexibility to the world around you, grabbing a stream of water and imbuing it with your energy to wield that as a whip.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 385. Divine Flexible Weapon Mastery
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 7.3 | Mythical | Generic |
+
+**Description**
+
+> (Tag:martial)(Tag:weapon)You have reached the level of True Wielder with whips, wires, strings, chains, flails, meteors hammers, rope darts, etc. being able to wield any flexible weapon as an extension of your very existence and able to wield even the world even the world around yourself as your weapon with the principle of wielding a weapon of flow, being able to grab the wind around you and redirecting the streams of air, redirecting the stream of starlight into a razor whip that cuts across the world, etc. however, due to the sheer scale of knowledge and skill, your body and mind will need time and training to adapt to it.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 386. Herbalism
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.2 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:expertise)You are quite knowledgeable about the flora of your native world and their properties and their medicinal uses, making you quite proficient in the field.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 387. Frontflipping
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 0.3 | Trash | Generic |
+
+**Description**
+
+> (Tag:movement)(Tag:technique)You are skilled in performing and landing gnarly frontflips.However, this does not include the skill to do backflips.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 388. Self Temperance
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.7 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:expertise)You are very good at self control when it comes to matters of addiction and indulgence, such as refraining from alcohol, crime, lewd acts, etc. but just because you can refrain, doesn't mean you have to.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 389. Decorum
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 1.7 | Common | Generic |
+
+**Description**
+
+> (Tag:expertise)Decorum lets you have intimate knowledge of dignified propriety, good manners, and polite behavior according to the society you are a part of. Whether you are the type of person that obeys those decorums, however, depends on you.
+
+**Decision**
+
+- [ ] No change
+- [ ] Adjust rarity  (see **Proposed value** in responses.tsv)
+- [ ] Set source     (see **Proposed source** in responses.tsv)
+- [ ] Reword / Remove / Other (see **Notes** in responses.tsv)
+
+## 390. Sparing
+
+| Rarity | Tier | Source |
+|---|---|---|
+| 2.1 | Uncommon | Generic |
+
+**Description**
+
+> (Tag:expertise)You are very skilled in the art of subduing or defeating opponents without causing lethal injury, such as instinctively aiming for non-lethal hits.
 
 **Decision**
 

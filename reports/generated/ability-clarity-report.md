@@ -42,7 +42,7 @@ slotless grants, slot-bypass pricing).
 - **[390. Reality Slash](entries/ability.md#390-reality-slash) — 5.7 Epic (Generic) / [392. Stillness](entries/ability.md#392-stillness) — 6.8 Legendary (Re:Zero) / [456. Vector Manipulation](entries/ability.md#456-vector-manipulation) — 8.8 Divine (Toaru) /
   [458. Lockdown](entries/ability.md#458-lockdown) — 6.0 Legendary (Generic) / [462. Absolute Gateway](entries/ability.md#462-absolute-gateway) — 6.0 Legendary (Generic) / [465. Adamantine Skin](entries/ability.md#465-adamantine-skin) — 6.8 Legendary (Generic) / 481. Full
   Counter / 482-484 (Destruction/Incarnate, Ice Man, Phoenix Force) /
-  [485. Stinger](entries/ability.md#485-stinger) — 8.2 Divine (Generic) / [490. Immune](entries/ability.md#490-immune) — 5.5 Epic (Generic) / [511. Unlock](entries/ability.md#511-unlock) — 6.0 Legendary (Generic) / [534. Penetrate](entries/ability.md#534-penetrate) — 4.6 Elite (Generic) / 544. Gravity /
+  [485. Sting](entries/ability.md#485-sting) — 8.2 Divine (Generic) / [490. Immune](entries/ability.md#490-immune) — 5.5 Epic (Generic) / [511. Unlock](entries/ability.md#511-unlock) — 6.0 Legendary (Generic) / [534. Penetrate](entries/ability.md#534-penetrate) — 4.6 Elite (Generic) / 544. Gravity /
   [564. Overhaul](entries/ability.md#564-overhaul) — 7.6 Mythical (MHA) / 579-581 True Magics / [650. Dust Release](entries/ability.md#650-dust-release) — 7.2 Mythical (Naruto) / [654. Rinnegan](entries/ability.md#654-rinnegan) — 8.8 Divine (Naruto) /
   [715. Dark Matter](entries/ability.md#715-dark-matter) — 9.5 Transcendent (Toaru) / 718. Calamity / [731. Divinity Fire](entries/ability.md#731-divinity-fire) — 8.5 Divine (Generic) / [794. Schrodinger](entries/ability.md#794-schrodinger) — 7.9 Mythical (Hellsing) /
   [809. Save & Load](entries/ability.md#809-save-load) — 9.0 Transcendent (Generic) (+801/808) / 878-881 (Invulnerable, Immortal,
@@ -79,7 +79,7 @@ slotless grants, slot-bypass pricing).
   (mass affection + financial ruin) / [497. Arousal](entries/ability.md#497-arousal) — 3.6 Rare (Generic) (NSFW, vision-range) /
   [511. Unlock](entries/ability.md#511-unlock) — 6.0 Legendary (Generic) / [534. Penetrate](entries/ability.md#534-penetrate) — 4.6 Elite (Generic) / [541. Condemnation](entries/ability.md#541-condemnation) — 7.1 Mythical (Generic) (karma judge?) /
   [556. Date Scouter](entries/ability.md#556-date-scouter) — 2.8 Uncommon (Generic) (non-consensual kink reveal) / 561-562 (mimic/drain —
-  theft vs copy? storage? consent?) / [570. Devil Control](entries/ability.md#570-devil-control) — 8.3 Divine (Generic) / 572. Contractual
+  theft vs copy? storage? consent?) / [570. Conquest](entries/ability.md#570-conquest) — 8.3 Divine (Generic) / 572. Contractual
   Recreation (receipt power — who defines? bans?) / [576. Phantom Touch](entries/ability.md#576-phantom-touch) — 2.3 Uncommon (Generic)
   (sexual-touch vector) / [577. Collaring](entries/ability.md#577-collaring) — 3.8 Rare (Generic) (PC slavery — defeat threshold?
   release? ban?) / [601. Tantric Healing](entries/ability.md#601-tantric-healing) — 3.3 Rare (Generic) (sex-gated healing scaling) /
@@ -142,8 +142,8 @@ slotless grants, slot-bypass pricing).
   (179/187 — size/damage caps?), 186/206/251 (ranges? break DCs? volume?
   living beings?), 242-253 DxD line + 248-253 Longinus marbles (scaling-gear
   caps vs fixed effects?), [265. Cursecraft](entries/ability.md#265-cursecraft) — 4.8 Elite (Generic) (power cap? duration? cleanse?
-  allow/ban lists?), [283. Shadow Monarch](entries/ability.md#283-shadow-monarch) — 6.7 Legendary (Solo Leveling) (count/rank caps? PC corpses?
-  immortality breaks?), [336. Immunity System](entries/ability.md#336-immunity-system) — 3.9 Rare (Generic) (references non-existent
+  allow/ban lists?), [283. Shadow Extraction](entries/ability.md#283-shadow-extraction) — 6.7 Legendary (Solo Leveling) (count/rank caps? PC corpses?
+  immortality breaks?), [336. Immunity Shot](entries/ability.md#336-immunity-shot) — 3.9 Rare (Generic) (references non-existent
   `Immutable` — typo for itself? condition?), 111. Divinity (concrete kit
   or cut?), 297. Regression (who defines "intended"? forced
   de-transformation consent?), [307. Blessing of Arms](entries/ability.md#307-blessing-of-arms) — 3.6 Rare (Generic) (stage map + skill
