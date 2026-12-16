@@ -2430,3 +2430,5 @@
 #(Tag:card)(Tag:water)A spell card that, when imbued with sufficient energy, creates an extremely destructive torrential flood of water, sweeping and damaging everything in a large radius, but the user is not immune to its effects. Cooldown: 72 Hours
 1221. Mato Peach, 5.3, Chained Soldier
 #(Tag:consumable)(Tag:elixir)(Tag:meta)A Mato Peach, a special fruit grown in the demonic Mato dimension with the extraordinary ability to awaken a powerful ability in a female who consumes it, based on her desires, personality, and disposition, ranging from Uncommon to Legendary rank at the highest. Consuming multiple peaches has no effect. Restock Timer: 2400 Hours
+1222. Artifact in a Box, 7.0, MTG
+#(Tag:magic)(Tag:meta)(Tag:storage)A darksteel box full of possibility. Once per day you may pull out a random artifact (roll one: https://scryfall.com/random?q=t%3Aartifact+unique%3Aart&unique=cards), but only if the previous one has been returned, destroyed, or lost forever.

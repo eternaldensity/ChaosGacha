@@ -2827,17 +2827,17 @@
 1417. Word of Serenity, 3.4, RimWorld
 #(Tag:mental)Speak with irresistible calm that ends mental breaks on the spot and steadies volatile colonists.
 1418. Time Walk, 7.8, MTG
-#(Tag:time)Take an extra turn after this one. Two mana, one extra turn, and a permanent seat on every banned list.
+#(Tag:time)Time bends around you: you take another turn right after this one - acting again while everyone else is still on theirs. It is one of the most banned effects in Magic for exactly that reason.
 1419. Ancestral Recall, 7.4, MTG
-#(Tag:magic)Target player draws three cards. One blue mana for the most efficient draw spell ever printed.
+#(Tag:magic)Floods one mind with insight: a target of your choice, yourself included, instantly gains three draws' worth of new options, resources or spells. A single blue mana buys it in Magic, making it the most efficient draw spell ever printed.
 1420. Counterspell, 4.4, MTG
-#(Tag:anti-magic)(Tag:magic)Counter target spell. Two blue mana that simply says no to anything.
+#(Tag:magic)(Tag:anti-magic)Say no: negate one spell, ability or magical effect as it is being cast, preventing it entirely. Two blue mana that simply says no to anything.
 1421. Swords to Plowshares, 4.2, MTG
-#(Tag:martial)Exile target creature; its controller gains life equal to its power. One mana of unconditional removal.
+#(Tag:martial)Banish one creature from play entirely - no corpse left behind, no resurrection - while its owner heals in proportion to the power it had. One mana of unconditional removal: the creature is gone, but its side is patched up first.
 1422. Dark Ritual, 3.8, MTG
-#(Tag:dark)Add three black mana in a burst. The turn-one kill enabler since Alpha.
+#(Tag:dark)A burst of three units of black mana from one cheap spell: dark power front-loaded all at once. It has enabled first-turn kills since the game's first printing.
 1423. Giant Growth, 2.4, MTG
-#(Tag:growth)Target creature gets +3/+3 until end of turn. One green mana of timeless combat math.
+#(Tag:growth)Flood one target with green vitality: +3 power and +3 toughness for a minute - it hits much harder and survives much more damage. The classic one-green-mana combat trick.
 1424. Nether Swap, 4.0, Divinity Original Sin
 #(Tag:dark)(Tag:infernal)Swap the positions of any two characters or objects in range, teleporting both at once.
 1425. Adrenaline, 3.2, Divinity Original Sin

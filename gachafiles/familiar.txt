@@ -985,7 +985,7 @@
 493. Chirpy, 1.6, Cities Skylines
 #The relentlessly cheerful seagull mascot, narrating your city one chirp at a time. Wherever you settle, his chatter alerts you to civic problems early, shortages, unrest, fires, though he never shuts up about it.
 494. Shivan Dragon, 6.4, MTG
-#(Tag:draconic)The iconic 5/5 flying dragon that pumps +1/+0 for a single red mana.
+#(Tag:draconic)The iconic flying dragon: huge, tough, and able to spend red mana to swell its own strength, growing mightier with every burst. The classic red dragon since Alpha.
 495. Captain Boomer, 4.8, Q-UP
 #(Tag:aquatic)(Tag:tactician)A 3-ton whale with a day job who competes in the coin-flipping esport beside you. He serves as tireless aquatic transport, and his professional fairness settles any game of chance beyond dispute, though he insists on a fair ruling every time.
 496. Peska the Troll, 3.2, Q-UP
@@ -1318,3 +1318,5 @@
 #(Tag:character)(Tag:healer)(Tag:manipulator)(Tag:small-size)(Tag:spirit)(Tag:summoner)Rem is a familiar/dream being-esque creature who resembles a childlike humanoid vaguely griffin-like thing. He has the ability to induce sleep in others and view and gather information from their dreams as well as manipulate said dreams to an extent. He also has the ability to help restore the health and injuries of those he is sleeping alongside of. He can also summon his own little familiars who are somewhat capable.
 660. Ivy the Gargoyle, 2.5, Deadlock
 #(Tag:character)(Tag:fighter)(Tag:golem)(Tag:medium-size)(Tag:nature)(Tag:ranger)Ivy is a sentient animated gargoyle woman who grew up in the Spanish Harlem of New York. She is a very capable fighter and is very skilled at wielding firearms. As a Gargoyle, she has great physical abilities far greater than a human and has the ability to return to her immobile statue form to massively increase her durability. She also has the ability to conjure and manipulate Ivy vines like the ones that grow on her body.
+661. Visiting Spark, 7.0, MTG
+#(Tag:character)(Tag:magician)(Tag:meta)When summoned, it takes on the form, persona and abilities of a random Planeswalker - one drawn from across the multiverse (roll one: https://scryfall.com/random?q=t%3Aplaneswalker+unique%3Aart&unique=cards), ranging from a humble healer to a world-ending tyrant. It remains for a day or until its loyalty runs out, whichever comes first: every ability it uses spends loyalty, and at zero it vanishes. A once-per-day summoning.
