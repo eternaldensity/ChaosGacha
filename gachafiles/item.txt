@@ -2401,7 +2401,7 @@
 1206. Night Reflection, 6.0, Highschool DxD
 #(Tag:bound)(Tag:dark)Night Reflection is a Sacred Gear created by the Heavenly God, which fuses with the user's soul and grants them its abilities. The Night Reflection allows the user to manipulate and manifest their shadow and use it to reflect energy-based attacks. As a Sacred Gear, the abilities of this item are influenced by the user's growth and desires. This item manifests as a marble that bonds with whoever swallows it.
 1207. Forty Cakes, 0.4, DC
-#(Tag:consumable)Perhaps the worst crime ever committed by Lex Luthor: these are the Forty Cakes he stole; that's as many as four tens, and that is horrible.
+#(Tag:consumable)Perhaps the worst crime ever committed by Lex Luthor: these are the Forty Cakes he stole from his school's bake sale. (That's as many as four tens. And that's terrible.)
 1208. Spell Card: Mystical Space Typhoon, 3.5, Yugioh
 #(Tag:card)(Tag:magic)A spell card that, when imbued with sufficient energy, allows the user to unleash a tornado of mystical energy that does not harm living beings but is exceptionally effective against energy constructs, spells, and the effects of abilities, tearing apart their structure and dispelling them. Cooldown: 24 Hours
 1209. Spell Card: Raigeki, 4.1, Yugioh
