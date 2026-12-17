@@ -2184,8 +2184,8 @@
 #An animatronic pet that never needs feeding and judges you silently. Batteries included; affection sold separately.
 1093. Head Key, 5.5, Locke and Key
 #(Tag:tool)A whispering iron key that unlocks the inside of a willing or restrained head, letting you walk around their memories and rearrange the furniture. What you break in there stays broken.
-1094. Anywhere Key, 5.7, Locke and Key
-#(Tag:tool)A pale key that opens any door onto anywhere you have seen, one trip per turn. Doors remember being used; some start locking themselves.
+1094. Anywhere Key, 7.4, Locke and Key
+#(Tag:tool)A pale key that opens any door onto anywhere you have seen, once per day. Doors remember being used: a door opened this way locks forever behind you.
 1095. Echo Key, 5.2, Locke and Key
 #(Tag:sound)(Tag:tool)A key that summons an echo of a dead person: speak their name while turning it in any lock and they appear, knowing full well they are dead and mostly resenting it. They persist only while the key stays turned; remove it and they are gone.
 1096. Hextech Gauntlets, 5.5, League of Legends / Arcane
