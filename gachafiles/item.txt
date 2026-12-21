@@ -175,11 +175,11 @@
 88. Altar of Earth, 3.9, Hota
 #(Tag:barracks)(Tag:building)(Tag:earth)(Tag:spirit)Altar of fire collecting nature's mana to birth earth spirits naturally loyal to the altar's owner.
 89. Ring of Favor and Protection, 3.6, Dark Souls
-#(Tag:accessory)(Tag:stamina+)(Tag:vitality+)Ring of goddess Fina's favor and protection, famed for "fateful beauty". Boosts Health, Stamina, and Endurance, but breaks if removed.
+#(Tag:vitality+)(Tag:stamina+)(Tag:accessory)Ring of goddess Fina's favor and protection, famed for "fateful beauty". Bolsters vitality and stamina and eases the weight of what you carry, but it breaks if ever removed.
 90. Covetous Gold Serpent Ring, 4.5, Dark Souls
 #(Tag:accessory)(Tag:luck+)Gold ring engraved with the gluttonous serpent, imperfect dragon and symbol of the Undead. Boosts wearer luck so more items are amassed.
 91. Ring of the Sun Princess, 4.2, Dark Souls
-#(Tag:accessory)(Tag:health-regeneration+)(Tag:recovery+)Warm ring of Gwynevere, princess of sunlight and Gwyn's eldest daughter. Grants regeneration and restoration, amplified by sunlight.
+#(Tag:recovery+)(Tag:health-regeneration+)(Tag:accessory)Warm ring of Gwynevere, princess of sunlight and Gwyn's eldest daughter. Grants passive minor regeneration and boosts the potency of Recovery abilities while worn, further amplified in sunlight.
 92. Slumbering Dragoncrest Ring, 2.9, Dark Souls
 #(Tag:accessory)(Tag:stealth)Ring secretly worn by a surreptitious Vinheim Dragon School sorcerer, engraved with a slumbering everlasting dragon. Masks all sound from the wearer.
 93. Cloranthy Ring, 2.4, Dark Souls
@@ -191,7 +191,7 @@
 96. Yellow Stoneplate Ring, 2.8, Dark Souls
 #(Tag:accessory)(Tag:air-resistance+)(Tag:electric-resistance+)True knight's stoneplate for facing hardship. Yellow stoneplate symbolizes lightning and storms, boosting lightning and wind defense.
 97. Speckled Stoneplate Ring, 3.2, Dark Souls
-#(Tag:accessory)(Tag:air-resistance+)(Tag:electric-resistance+)(Tag:fire-resistance+)(Tag:ice-resistance+)True knight's stoneplate for facing hardship. Precious rare speckled stoneplate grants small defense boost against all elemental effects.
+#(Tag:ice-resistance+)(Tag:air-resistance+)(Tag:electric-resistance+)(Tag:fire-resistance+)(Tag:accessory)True knight's stoneplate for facing hardship. The precious rare speckled stoneplate grants a small boost to resistance against Fire, Ice, Electric and Air.
 98. Ring of Steel Protection, 2.8, Dark Souls
 #(Tag:accessory)(Tag:defence+)Ring of Knight King Rendal boosting defense against physical attacks.
 99. Energy Drink, 2.6, Generic
@@ -723,7 +723,7 @@
 362. Chaos Witch's Ring, 3.8, Generic
 #(Tag:accessory)(Tag:fire+)The Witch of Izalith and her daughters, scorched by the Flame of Chaos, offered this pyromancy-teaching ring to humans. It greatly bolsters its wearer's flames, increasing fire ability and spell potency.
 363. Sage's Ring, 3.1, Dark Souls
-#(Tag:accessory)(Tag:magic+)A ring from a preacher twin, the Crystal Sages, to Farron's Undead Legion that eases learning and casting while worn, reducing spell energy costs.
+#(Tag:accessory)(Tag:magic+)A ring given to Farron's Undead Legion by the Crystal Sages. Wearing it grants greater comprehension and learning speed for magic, and makes spells easier and faster to cast.
 364. Sahelanthropus, 5.1, Metal Gear
 #(Tag:machine)(Tag:tech)(Tag:vehicle)(Tag:weapon) A nuclear-armed bipedal tank modified for a human operator, armed with a high-power railgun, guided missile launchers, retractable flexible nanofiber HF blades, and independent sensory drones deploying explosives, flamethrowers, and high-caliber machine guns. Its depleted uranium armor can be enriched by its internal reactor and detonated as a nuclear explosion. Ammo and missiles restock every 24 hours, and it self-repairs via nanomachines.
 365. Twilight Healing, 4.8, Highschool DxD
@@ -1299,7 +1299,7 @@
 650. Super Rod, 1.5, Pokemon
 #(Tag:tool)A baitless fishing rod that lures compelled fish and is more likely to attract quality or powerful sea-dwellers.
 651. Dragonslayer Spear, 2.6, Dark Souls
-#(Tag:anti-dragon)(Tag:electric)(Tag:polearm)(Tag:weapon)Ornstein the Dragonslayer's large essence-imbued spear that channels the user's energy to wreathe it in lightning. It is more lethal against draconic enemies.
+#(Tag:anti-dragon)(Tag:electric)(Tag:polearm)(Tag:weapon)Ornstein the Dragonslayer's large essence-imbued spear: channel your energy through it to wreathe it in lightning and send bolts flying with a forward stab. More lethal against draconic enemies.
 652. Cipher Pata, 1.7, Elden Ring
 #(Tag:fist)(Tag:holy)(Tag:weapon)A holy hand-worn blade of shapeless ciphers that is almost impossible to clash with. Its power scales with the user's maximum energy.
 653. Crystal Spear, 1.5, Elden Ring

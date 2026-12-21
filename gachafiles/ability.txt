@@ -1401,7 +1401,7 @@
 701. Technopathy, 4.8, Generic
 #(Tag:mental)(Tag:tech) "Talk to the power" to communicate with and command machines with code or interfaces. Resistance equals firewall strength.
 702. Dark Hand, 3.7, Dark Souls
-#(Tag:dark)(Tag:infernal)(Tag:martial)(Tag:recovery)(Tag:spirit)Drain lifeforce from grabbed people into yourself if they cannot resist. You can also coat your hand for extra damage or spread it as a medium-sized shield.
+#(Tag:infernal)(Tag:martial)(Tag:dark)(Tag:recovery)(Tag:spirit)Absorb the lifeforce and vitality of those you grab and overpower, leaving them a frail husk - far more effective against Humans. It can also empower your strikes or spread into a medium-sized shield.
 703. Polymerization, 4.3, Generic
 #(Tag:spirit)(Tag:summon)Temporarily fuse your familiars together or with yourself. Stronger fusions cost more energy, and maintaining fusion drains energy over time.
 704. Viltrumite Form, 7.1, Invincible

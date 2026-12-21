@@ -51,7 +51,7 @@
 26. Evil Natural Water, 6.6, One Punch Man
 #(Tag:amorphous)(Tag:evolving)(Tag:small-size)(Tag:water)An evil amorphous blob of living water with eyes that are also water, not weak points. It senses emotions, freely manipulates its body and any water it assimilates, absorbing all water it contacts including oceans to grow proportionally stronger. It can only be killed by scattering a majority of its body in one overwhelming blow or vaporizing all its water.
 27. Sif, 2.8, Dark Souls
-#(Tag:beast)(Tag:large-size)Artorias's loyal companion, Sif is a giant dog with immense battle experience and intelligence far above an average dog.
+#(Tag:beast)(Tag:large-size)Artorias's loyal companion: a giant dog and veteran of many battles who fights with skill far beyond an average beast, and can wield appropriately sized weapons.
 28. Capra Demons, 2.2, Dark Souls
 #(Tag:fighter)(Tag:group)(Tag:humanoid)(Tag:infernal)(Tag:medium-size)A Chaos-formed Capra Demon, far larger and stronger than humans with resistance to fire and unholy abilities. Multiple Capras can be summoned at once depending on energy expended.
 29. Taurus Demons, 3.1, Dark Souls
