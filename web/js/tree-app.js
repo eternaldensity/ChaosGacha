@@ -127,7 +127,13 @@
       `${nd.source ? ", " + nd.source : ""}${tags.length ? ", #" + tags.join(" #") : ""})` +
       (nd.description ? `\n${nd.description}` : "");
   }
+  // Escape Mode: markdown hosts (Obsidian) read [ and # as links/tags.
+  function mdEscaped(t) {
+    return (DB.settings && DB.settings.escapeMode)
+      ? String(t).replace(/[[#]/g, ch => "\\" + ch) : t;
+  }
   async function copyText(t, what) {
+    t = mdEscaped(t);
     try {
       if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(t);
@@ -3103,6 +3109,12 @@
       refreshAll();
     });
   }
+  $("escapeMode").checked = !!(DB.settings && DB.settings.escapeMode);
+  $("escapeMode").addEventListener("change", () => {
+    DB.settings = DB.settings || {};
+    DB.settings.escapeMode = $("escapeMode").checked;
+    saveDB();
+  });
   if ($("newNsfw")) $("newNsfw").addEventListener("change", updateNonconRows);
   updateNonconRows();
   if (!DB.guideSeen) $("guideCard").style.display = "block";

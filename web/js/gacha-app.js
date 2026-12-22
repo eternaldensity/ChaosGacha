@@ -246,6 +246,12 @@
     t._h = setTimeout(() => { t.style.display = "none"; }, 3000);
   }
 
+  // Escape Mode: markdown hosts (Obsidian) read [ and # as links/tags.
+  function mdEscaped(t) {
+    return (DB.settings && DB.settings.escapeMode)
+      ? String(t).replace(/[[#]/g, ch => "\\" + ch) : t;
+  }
+
   async function copyText(t, what) {
     if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
       await navigator.clipboard.writeText(t);
@@ -865,7 +871,7 @@
   $("btnCopy").addEventListener("click", async () => {
     const rows = lastResult ? [lastResult] : (lastResults || []);
     if (!rows.length) return toast("Nothing to copy yet.", true);
-    const text = rows.map(resultText).join("\n\n");
+    const text = mdEscaped(rows.map(resultText).join("\n\n"));
     try { await copyText(text, lastResult ? "" : `${rows.length} results`); }
     catch (e) { toast("Copy failed.", true); }
   });
@@ -887,7 +893,7 @@
 
   $("btnTicketBB").addEventListener("click", async () => {
     const form = formTicket();
-    const code = T.bbcode(T.gacha(form), T.tierColor(form.tier, DATA.tiers));
+    const code = mdEscaped(T.bbcode(T.gacha(form), T.tierColor(form.tier, DATA.tiers)));
     try { await copyText(code, "BBCode"); }
     catch (e) { toast("Copy failed.", true); }
   });
@@ -996,7 +1002,7 @@
   });
   if ($("btnCopyHist")) $("btnCopyHist").addEventListener("click", () => {
     if (!DB.history.length) return toast("History is empty.", true);
-    copyText(historyCopyText(), `${DB.history.length} history entr${DB.history.length === 1 ? "y" : "ies"}`)
+    copyText(mdEscaped(historyCopyText()), `${DB.history.length} history entr${DB.history.length === 1 ? "y" : "ies"}`)
       .catch(() => toast("Copy failed.", true));
   });
   if ($("histSort")) {
@@ -1052,6 +1058,12 @@
       save(); updatePoolCount();
     });
   }
+  $("escapeMode").checked = !!(DB.settings && DB.settings.escapeMode);
+  $("escapeMode").addEventListener("change", () => {
+    DB.settings = DB.settings || {};
+    DB.settings.escapeMode = $("escapeMode").checked;
+    save();
+  });
   $("spinSpeed").addEventListener("change", () => {
     DB.settings.spin = $("spinSpeed").value;
     save();
