@@ -1287,7 +1287,7 @@
 643. Ocean-Born, 3.2, Stellaris
 #(Tag:water)Born to water worlds; you swim, dive, and work the seas better than any landwalker.
 644. Iron-Willed, 3.0, RimWorld
-#(Tag:earth)Your mood barely moves; break risks, pain, and horror slide off a steady mind.
+#Your mood barely moves; break risks, pain, and horror slide off a steady mind.
 645. Kind, 2.6, RimWorld
 #You lift everyone around you and never start social fights; even raiders hesitate.
 646. Psychopath, 3.8, RimWorld

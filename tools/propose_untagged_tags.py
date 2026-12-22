@@ -78,6 +78,12 @@ NEG_STRIP = re.compile(
 # Clauses that talk about weakness/resistance/damage describe targets, not what
 # an entry IS ("severe light and holy weakness", "immune to poison"); drop them.
 NEG_CLAUSE = re.compile(r"\b(weak|resist|immune|vulnerab|damage|effective|slay|bane|lethal)", re.I)
+# Material words used as metaphors ("iron-willed", "stone-faced") say nothing
+# about an element, so blank them before matching names.
+NAME_METAPHOR = re.compile(
+    r"\b(?:iron|steel|stone|rock|gold|silver|copper|bronze|glass)"
+    r"[- ](?:will(?:ed)?|clad|heart(?:ed)?|nerves?|jawed|fisted|faced|"
+    r"skinned|stomached)\b", re.I)
 
 
 def R(tag, cats, name=None, desc=None):
@@ -504,12 +510,13 @@ def proposals_for(e):
         tags.add("race-change"); why["race-change"] = "structural"
     keep = [c for c in re.split(r"[.;]", raw) if not NEG_CLAUSE.search(c)]
     desc = NEG_STRIP.sub(" ", " . ".join(keep))
+    name = NAME_METAPHOR.sub(" ", e["name"])
     for tag, cats, rx_name, rx_desc in COMPILED:
         if e["file"] not in cats or tag not in valid:
             continue
-        if rx_name and rx_name.search(e["name"]):
+        if rx_name and rx_name.search(name):
             tags.add(tag); why.setdefault(tag, "name"); continue
-        if rx_desc and (rx_desc.search(desc) or rx_desc.search(e["name"])):
+        if rx_desc and (rx_desc.search(desc) or rx_desc.search(name)):
             tags.add(tag); why.setdefault(tag, "desc")
     return tags, why
 
