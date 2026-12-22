@@ -51,6 +51,13 @@
     clearTimeout(t._h);
     t._h = setTimeout(() => { t.style.display = "none"; }, 3200);
   }
+  // Escape Mode: markdown hosts (Obsidian) read [ and # as links/tags.
+  const ESC_KEY = "chaosEntries.escapeMode";
+  let escapeMode = false;
+  try { escapeMode = localStorage.getItem(ESC_KEY) === "1"; } catch (e) {}
+  function mdEscaped(t) {
+    return escapeMode ? String(t).replace(/[[#]/g, ch => "\\" + ch) : t;
+  }
   async function copyText(t, what) {
     try {
       if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
@@ -229,7 +236,7 @@
       cp.style.cssText = "width:44px;min-height:44px;padding:0;font-size:1.05rem;vertical-align:middle";
       cp.addEventListener("click", ev => {
         ev.stopPropagation();
-        copyText(entryText(e), e.name);
+        copyText(mdEscaped(entryText(e)), e.name);
       });
       tr.children[2].appendChild(cp);
       tr.addEventListener("click", () => {
@@ -386,6 +393,13 @@
     refreshSrcCount(); state.shown = PAGE; render();
   });
   $("eqMore").addEventListener("click", () => { state.shown += PAGE; render(); });
+  if ($("eqEscape")) {
+    $("eqEscape").checked = escapeMode;
+    $("eqEscape").addEventListener("change", () => {
+      escapeMode = $("eqEscape").checked;
+      try { localStorage.setItem(ESC_KEY, escapeMode ? "1" : "0"); } catch (e) {}
+    });
+  }
   if ($("eqTagQ")) $("eqTagQ").addEventListener("input", renderTagChips);
   if ($("eqExTags")) {
     $("eqExTags").addEventListener("input", () => {
