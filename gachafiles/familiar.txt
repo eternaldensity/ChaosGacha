@@ -1017,7 +1017,7 @@
 509. Goose the Flerken, 4.4, MCU
 #(Tag:avian)A perfectly ordinary cat who is secretly a Flerken, with pocket dimensions and tentacles inside.
 510. Miss Minutes, 3.2, MCU
-#(Tag:non-combatant)(Tag:time)The TVA's cheerful cartoon-clock mascot AI, happy to explain the rules while locking the doors.
+#(Tag:non-combatant)(Tag:technopath)(Tag:time)The TVA's cheerful cartoon-clock AI, a living hologram with deep knowledge of TVA technology - TemPads, pruning charges, time doors and the rest. She must be summoned into a computing device, from which she can travel any connected network and manifest as a hologram at any screen on it. Feed her timeline data and she can analyse it, all while happily explaining the rules and locking the doors.
 511. Coalossal, 4.4, Pokemon
 #A walking coal furnace the size of a truck; its G-Max wildfire form once ended a broadcast early.
 512. The Last Stag, 3.4, Hollow Knight
