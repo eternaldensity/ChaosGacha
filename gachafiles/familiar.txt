@@ -919,29 +919,29 @@
 460. Lopunny, 2.3, Pokemon
 #(Tag:beast)(Tag:fighter)(Tag:medium-size)"There are no laws against the Pokemon Batman!" Lopunny is a bunny-like Pokemon with great agility and leg strength, delivering devastating kicks and moving rapidly.
 461. Lamball, 1.2, Palworld
-#(Tag:beast)(Tag:medium-size)(Tag:resource)A round woolly starter Pal whose fluffy body makes a perfect shield and pillow.
+#(Tag:beast)(Tag:resource)(Tag:small-size)A round woolly sheep Pal and a perfect pillow. Its Fluffy Shield partner skill lets you pick it up as a living shield that absorbs hits, and a ranch-assigned one sheds Wool over time. Base work: Handiwork 1, Transporting 1, Farming 1.
 462. Chikipi, 1.0, Palworld
-#(Tag:avian)(Tag:breeding)(Tag:medium-size)(Tag:resource)A cheerful chicken Pal that lays eggs wherever it wanders.
+#(Tag:avian)(Tag:breeding)(Tag:resource)(Tag:small-size)A cheerful chicken Pal and one of the weakest creatures alive. Its Egg Layer skill produces Eggs while it works a ranch - the backbone of cake and food cooking. Base work: Gathering 1, Farming 1.
 463. Lifmunk, 2.2, Palworld
-#(Tag:beast)(Tag:flying)(Tag:ranger)A gliding squirrel Pal that mans a submachine gun from your shoulder.
+#(Tag:beast)(Tag:ranger)(Tag:small-size)A small squirrel Pal that mans a submachine gun. Its Lifmunk Recoil partner skill leaps it onto your head to follow up your attacks with SMG fire - good burst damage, little else. Base work: Planting 1, Handiwork 1, Gathering 1, Lumbering 1, Medicine Production 1.
 464. Foxparks, 2.4, Palworld
-#(Tag:beast)(Tag:fire)A fox Pal that transforms into a living flamethrower when you hug it. Huggy Fire.
+#(Tag:beast)(Tag:fire)(Tag:small-size)A fox Pal that becomes a living flamethrower when you hug it (Huggy Fire), lighting the dark and warming you in cold regions. Base work: Kindling 1.
 465. Pengullet, 2.0, Palworld
-#(Tag:avian)(Tag:ice)(Tag:water)A penguin Pal that loads itself into a launcher as living ammunition.
+#(Tag:avian)(Tag:ice)(Tag:small-size)(Tag:water)A penguin Pal that loads itself into a rocket launcher as ammunition (Pengullet Launcher) - heavy area damage that knocks it out. Base work: Watering 1, Handiwork 1, Cooling 1, Transporting 1.
 466. Tocotoco, 2.2, Palworld
-#(Tag:avian)(Tag:breeding)(Tag:kinetic)(Tag:resource)A dapper bird Pal that fires explosive eggs from its Eggbomb Launcher.
+#(Tag:avian)(Tag:breeding)(Tag:kinetic)(Tag:resource)(Tag:small-size)A dapper bird Pal that transforms into an egg grenade launcher (Eggbomb Launcher), firing explosive eggs with heavy splash damage. Base work: Gathering 1.
 467. Tanzee, 2.6, Palworld
-#(Tag:beast)(Tag:ranger)A monkey Pal wielding an assault rifle with its Cheery Rifle partner skill.
+#(Tag:beast)(Tag:ranger)(Tag:small-size)A monkey Pal with an assault rifle. Its Cheery Rifle partner skill fires at nearby enemies for a limited time - big damage, mediocre accuracy. Base work: Planting 1, Handiwork 1, Gathering 1, Lumbering 1, Transporting 1.
 468. Leezpunk, 2.8, Palworld
-#(Tag:reptilian)A sneaky lizard Pal whose Sixth Sense sniffs out nearby dungeons.
+#(Tag:dark)(Tag:reptilian)(Tag:small-size)A sneaky lizard Pal. Its Too Cool to be Seen partner skill turns you both invisible and undetectable to enemies for 10-20 seconds. Base work: Handiwork 2, Gathering 1, Transporting 1.
 469. Lunaris, 3.4, Palworld
-#(Tag:beast)(Tag:gravity)An antlered Pal whose Antigravity lets you carry far more than you should.
+#(Tag:gravity)(Tag:humanoid)(Tag:medium-size)An antlered Pal whose Antigravity skill makes thrown spheres home in on Pals and humans and adds 300 carry capacity while it is in your party. Base work: Handiwork 4, Gathering 2, Transporting 2.
 470. Bushi, 4.2, Palworld
-#(Tag:fighter)(Tag:humanoid)(Tag:martial-artist)A ronin Pal that answers threats with its Brandish Blade iaido draw.
+#(Tag:fighter)(Tag:fire)(Tag:humanoid)(Tag:martial-artist)(Tag:medium-size)A ronin Pal with a katana whose Brandish Blade partner skill delivers a powerful iaijutsu cut. Base work: Kindling 2, Handiwork 2, Gathering 1, Lumbering 3, Transporting 2.
 471. Grizzbolt, 4.6, Palworld
-#(Tag:beast)(Tag:blaster)(Tag:electric)(Tag:fighter)An electric bear Pal that shoulders a minigun as its Yellow Tank partner skill.
+#(Tag:beast)(Tag:blaster)(Tag:electric)(Tag:fighter)(Tag:large-size)An electric bear Pal you can ride, firing its minigun while mounted (Yellow Tank). Base work: Generating Electricity 5, Handiwork 4, Lumbering 3, Transporting 5.
 472. Palworld Anubis, 5.4, Palworld
-#(Tag:beast)(Tag:fighter)(Tag:martial-artist)A jackal martial-artist Pal, Guardian of the Desert, who empowers your strikes.
+#(Tag:beast)(Tag:earth)(Tag:fighter)(Tag:martial-artist)(Tag:medium-size)A jackal Pal, Guardian of the Desert: activated, it converts your attacks to Ground, raises your Attack 30-50%, and sidesteps enemy attacks. Base work: Handiwork 6, Mining 6, Transporting 4.
 473. Strider, 2.8, Horizon Zero Dawn
 #An overridden horse-like machine that serves as a fast, loyal mount.
 474. Broadhead, 3.0, Horizon Zero Dawn
@@ -1173,11 +1173,11 @@
 587. ADA, 8.4, Satisfactory
 #FICSIT's syrup-voiced AI, installed as the voice of your Chaos Gacha: she narrates your pulls, benchmarks you against other pioneers (always unfavorably), and posts up to three milestones at a time, production quotas, artifact retrievals, exploitation targets, scaled to wherever you are, which she treats as a FICSIT claim. Each completed milestone pays one ticket of tier matching the feat, usually plain bronze or silver, at most one payout per 7 days; new milestones post as old ones complete. The mute button is decorative, and HR complaints go straight to the shredder.
 588. Croajiro, 2.4, Palworld
-#(Tag:aquatic)(Tag:medium-size)(Tag:water)A small frog-like Pal with a windbag abdomen. It stores a charge, then launches whoever sits on it high into the air, and it can squeeze out a blast of water hard enough to knock a man down. Cheerful, loyal, and braver than it has any right to be.
+#(Tag:aquatic)(Tag:small-size)(Tag:water)A small frog-like Pal with a windbag abdomen. Its Leap Stance puffs up so you can ride it - launching you high into the air, where your Attack is boosted 50-86%. It can also blast water hard enough to knock a man down. Base work: Watering 1, Handiwork 1, Gathering 1, Transporting 1.
 589. Elphidran Aqua, 5.5, Palworld
-#(Tag:aquatic)(Tag:draconic)(Tag:flying)(Tag:water)A pale water dragon, gentle by nature and dreadful when roused, that swims as easily as it flies and can be ridden as a flying mount. Its breath soaks armour in clinging brine, it strengthens water magic used near it, and where its kin breathe fire it calls down healing rain instead.
+#(Tag:aquatic)(Tag:draconic)(Tag:flying)(Tag:large-size)(Tag:water)A pale water dragon and flying mount (Amicable Water Dragon) that swims as easily as it flies. While in your party, you and your Pals take 15% less Fire damage and are immune to Burn. Base work: Watering 4, Lumbering 3.
 590. Shaolong, 7.7, Palworld
-#(Tag:aquatic)(Tag:divine)(Tag:draconic)(Tag:flying)(Tag:water)Known as the Water God: a serpentine dragon of white and blue scales, golden horns, and a mane of living water. It commands every river, sea, and storm it crosses, parting floods, raising standing waves to swallow armies, and calling typhoons down on a coast. It needs no saddle to be ridden and never tires in water or in flight.
+#(Tag:aquatic)(Tag:divine)(Tag:draconic)(Tag:flying)(Tag:large-size)(Tag:water)The Water God: a serpentine dragon ridden as a flying mount (Azure Sovereign) whose Attack rises 4-8% for each other Dragon Pal in your party. Base work: Watering 8, Gathering 5.
 591. Sanctified Sentinel, 4.8, Generic
 #(Tag:golem)(Tag:holy)(Tag:large-size)A headless guardian of temple masonry, raised by the god whose shrine it kept and blessed for it. It fights with enormous stone fists, purges curses and unclean things with the light in its chest, and settles back into prayer to repair itself. It obeys you with a temple guardian's patience: absolutely, and without a word.
 592. Makara, 4.4, Hindu Myth
