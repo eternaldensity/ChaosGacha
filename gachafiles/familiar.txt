@@ -1320,3 +1320,13 @@
 #(Tag:character)(Tag:fighter)(Tag:golem)(Tag:medium-size)(Tag:nature)(Tag:ranger)Ivy is a sentient animated gargoyle woman who grew up in the Spanish Harlem of New York. She is a very capable fighter and is very skilled at wielding firearms. As a Gargoyle, she has great physical abilities far greater than a human and has the ability to return to her immobile statue form to massively increase her durability. She also has the ability to conjure and manipulate Ivy vines like the ones that grow on her body.
 661. Visiting Spark, 7.0, MTG
 #(Tag:character)(Tag:magician)(Tag:meta)When summoned, it takes on the form, persona and abilities of a random Planeswalker - one drawn from across the multiverse (roll one: https://scryfall.com/random?q=t%3Aplaneswalker+unique%3Aart&unique=cards), ranging from a humble healer to a world-ending tyrant. It remains for a day or until its loyalty runs out, whichever comes first: every ability it uses spends loyalty, and at zero it vanishes. A once-per-day summoning.
+662. Lyleen, 6.0, Palworld
+#(Tag:healer)(Tag:humanoid)(Tag:large-size)A docile plant empress who mothers orphaned Pals. Harvest Goddess greatly restores your Health on activation, and she is a top-tier base worker: Planting 7, Gathering 6, Handiwork 5, Medicine Production 5.
+663. Chillet, 3.2, Palworld
+#(Tag:draconic)(Tag:ice)(Tag:medium-size)A beloved weasel-like Ice/Dragon Pal. Wriggling Weasel lets you ride it, converting your attacks to Dragon and raising your Attack 5-20% while mounted - a great early-to-midgame mount that also swims fast. Base work: Gathering 1, Cooling 2.
+664. Xenolord, 9.0, Palworld
+#(Tag:dark)(Tag:draconic)(Tag:fighter)(Tag:flying)(Tag:large-size)An invader from space: a raid-boss dragon and one of the fastest flying mounts, with vast stamina and weapons usable while mounted. Meteor Wings raises weapon-wielding partner skill damage 20-50% while in your party. Base work: Gathering 2.
+665. Dupin, 6.5, Palworld
+#(Tag:beast)(Tag:fire)(Tag:medium-size)(Tag:trickster)A clownish rabbit Pal. Trick-Loving Fluffle erupts in an explosion around you and boosts your Attack 30-50% whenever your Health drops below half - a bodyguard that turns low health into a threat. Base work: Kindling 7, Handiwork 5, Medicine Production 4, Transporting 2.
+666. Gloopie Primo, 3.8, Palworld
+#(Tag:aquatic)(Tag:small-size)(Tag:water)A pink octopus Pal and a princess among cephalopods. Cephalo-Princess raises the Defense of every Water Pal in your party by 15-30%. Base work: Watering 2, Handiwork 2, Transporting 2.
